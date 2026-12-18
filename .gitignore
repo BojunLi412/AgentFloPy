@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# run folders that the harness writes next to benchmark/
+*_runs/
+# figures drawn by benchmark/paper/scripts
+benchmark/paper/figures/
+# local MODFLOW 6 executables
+.bin/

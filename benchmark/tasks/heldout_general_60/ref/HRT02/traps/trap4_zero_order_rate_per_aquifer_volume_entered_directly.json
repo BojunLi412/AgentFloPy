@@ -1,0 +1,17 @@
+{
+ "override": {
+  "denit_per_water": false
+ },
+ "answer": {
+  "no3N_pumped_15yr_mg_per_L": 7.184798041389859,
+  "time_pumped_exceeds_6_mgN_per_L_yr": 11.697258837664322
+ },
+ "rel_shift": {
+  "no3N_pumped_15yr_mg_per_L": 0.3482936447200209,
+  "time_pumped_exceeds_6_mgN_per_L_yr": -0.3241772856596181
+ },
+ "shift_over_tol": {
+  "no3N_pumped_15yr_mg_per_L": 6.965872894400418,
+  "time_pumped_exceeds_6_mgN_per_L_yr": 8.104432141490452
+ }
+}

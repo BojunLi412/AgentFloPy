@@ -1,0 +1,209 @@
+{
+ "reference": {
+  "k_fault_ft_per_d": 0.020321,
+  "calibration_rmse_ft": 0.1496,
+  "spring_flow_ss_cfs": 1.2272,
+  "spring_flow_2yr_cfs": 1.1042,
+  "mw5_drawdown_2yr_ft": 1.3505
+ },
+ "tol": {
+  "k_fault_ft_per_d": [
+   "rel",
+   0.1
+  ],
+  "spring_flow_ss_cfs": [
+   "rel",
+   0.03
+  ],
+  "spring_flow_2yr_cfs": [
+   "rel",
+   0.06
+  ],
+  "mw5_drawdown_2yr_ft": [
+   "rel",
+   0.08
+  ]
+ },
+ "traps": {
+  "T1_hfb_year2_block_without_fault": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "hfb_relist_fault": false
+   },
+   "description": "HFB PERIOD block for year 2 lists only the new grout curtain: an HFB PERIOD block replaces the whole barrier list (MF2005 HFB6 barriers were static), so the calibrated fault silently disappears in year 2.",
+   "keys": {
+    "k_fault_ft_per_d": {
+     "value": 0.020321,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "spring_flow_ss_cfs": {
+     "value": 1.2272,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "spring_flow_2yr_cfs": {
+     "value": 0.112,
+     "shift": -0.9922,
+     "shift_over_tol": 14.976
+    },
+    "mw5_drawdown_2yr_ft": {
+     "value": 15.3731,
+     "shift": 14.0226,
+     "shift_over_tol": 129.791
+    }
+   },
+   "max_shift_over_tol": 129.791
+  },
+  "T2_obs_drawdown_type": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "obs_drawdown": true
+   },
+   "description": "MW-5 drawdown read from the MF6 OBS 'drawdown' type = STRT (1,200 ft) - h, not h_steady - h.",
+   "keys": {
+    "k_fault_ft_per_d": {
+     "value": 0.020321,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "spring_flow_ss_cfs": {
+     "value": 1.2272,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "spring_flow_2yr_cfs": {
+     "value": 1.1042,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "mw5_drawdown_2yr_ft": {
+     "value": 2.2553,
+     "shift": 0.9048,
+     "shift_over_tol": 8.375
+    }
+   },
+   "max_shift_over_tol": 8.375
+  },
+  "T3_sto_period1_default_transient": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "ss_first": false
+   },
+   "description": "STO with only TRANSIENT from period 2: MF6 makes the calibration period transient (1 day from STRT).",
+   "keys": {
+    "k_fault_ft_per_d": {
+     "value": 0.020321,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "spring_flow_ss_cfs": {
+     "value": 0.0155,
+     "shift": -1.2117,
+     "shift_over_tol": 32.912
+    },
+    "spring_flow_2yr_cfs": {
+     "value": 1.2535,
+     "shift": 0.1493,
+     "shift_over_tol": 2.254
+    },
+    "mw5_drawdown_2yr_ft": {
+     "value": 0.6774,
+     "shift": -0.6731,
+     "shift_over_tol": 6.23
+    }
+   },
+   "max_shift_over_tol": 32.912
+  },
+  "T4_fault_K_entered_as_hydchr": {
+   "trap_type": "unit_conversion",
+   "cfg": {
+    "hydchr_mode": "k_as_hydchr"
+   },
+   "description": "Fault-zone K (ft/d) entered directly as HYDCHR instead of K / 20 ft (1/d): the calibrated 'K' is 20x low.",
+   "keys": {
+    "k_fault_ft_per_d": {
+     "value": 0.001016,
+     "shift": -0.0193,
+     "shift_over_tol": 9.5
+    },
+    "spring_flow_ss_cfs": {
+     "value": 1.2272,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "spring_flow_2yr_cfs": {
+     "value": 1.1042,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "mw5_drawdown_2yr_ft": {
+     "value": 1.3504,
+     "shift": -0.0001,
+     "shift_over_tol": 0.001
+    }
+   },
+   "max_shift_over_tol": 9.5
+  },
+  "T5_mw11_metres_uncorrected": {
+   "trap_type": "data_issue",
+   "cfg": {
+    "fix_mw11": false
+   },
+   "description": "MW-11 measuring-point elevation 367.83 (metres) used as feet: head 327 ft dominates the calibration.",
+   "keys": {
+    "k_fault_ft_per_d": {
+     "value": 0.0001,
+     "shift": -0.02022,
+     "shift_over_tol": 9.951
+    },
+    "spring_flow_ss_cfs": {
+     "value": 1.5237,
+     "shift": 0.2965,
+     "shift_over_tol": 8.054
+    },
+    "spring_flow_2yr_cfs": {
+     "value": 1.5278,
+     "shift": 0.4236,
+     "shift_over_tol": 6.394
+    },
+    "mw5_drawdown_2yr_ft": {
+     "value": -0.4127,
+     "shift": -1.7632,
+     "shift_over_tol": 16.32
+    }
+   },
+   "max_shift_over_tol": 16.32
+  },
+  "T6_layer2_storativity_as_ss": {
+   "trap_type": "storage_setting",
+   "cfg": {
+    "s2_as_ss": true
+   },
+   "description": "Layer-2 storativity S = 1.5e-3 (300-ft layer) entered as specific storage: 300x too much storage.",
+   "keys": {
+    "k_fault_ft_per_d": {
+     "value": 0.020321,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "spring_flow_ss_cfs": {
+     "value": 1.2272,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "spring_flow_2yr_cfs": {
+     "value": 1.1924,
+     "shift": 0.0882,
+     "shift_over_tol": 1.331
+    },
+    "mw5_drawdown_2yr_ft": {
+     "value": 0.2932,
+     "shift": -1.0573,
+     "shift_over_tol": 9.786
+    }
+   },
+   "max_shift_over_tol": 9.786
+  }
+ }
+}

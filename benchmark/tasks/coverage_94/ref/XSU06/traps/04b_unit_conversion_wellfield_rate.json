@@ -1,0 +1,30 @@
+{
+ "trap": "wellfield rate in L/s converted with 3.6",
+ "trap_type": "unit_conversion",
+ "answer": {
+  "gauge_mean_Ls": 132.58245518975693,
+  "gauge_p5_Ls": 90.36315994674767,
+  "prob_below_min": 0.2,
+  "drawdown_hollins_p95_m": 0.692628158345289,
+  "lake_outflow_mean_Ls": 296.066614753183,
+  "max_wellfield_rate_Ls": null
+ },
+ "reference": {
+  "gauge_mean_Ls": 105.28139885922454,
+  "gauge_p5_Ls": 64.10889938939815,
+  "prob_below_min": 0.6333333333333333,
+  "drawdown_hollins_p95_m": 1.1883783513080544,
+  "lake_outflow_mean_Ls": 294.84332041036345,
+  "max_wellfield_rate_Ls": null
+ },
+ "shift_over_tol": {
+  "gauge_mean_Ls": 6.48287746609389,
+  "gauge_p5_Ls": 8.190519820931838,
+  "prob_below_min": 10.833333333333332,
+  "drawdown_hollins_p95_m": 8.343305689086147,
+  "lake_outflow_mean_Ls": 0.13829880235113343,
+  "max_wellfield_rate_Ls": 0.0
+ },
+ "moves_a_key_beyond_tol": true,
+ "prob_below_min_without_wellfield": 0.2
+}

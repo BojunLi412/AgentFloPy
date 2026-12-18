@@ -1,0 +1,66 @@
+{
+  "t1_salt_mass_as_NaCl_not_Cl": {
+    "wellfield_chloride_20yr_mg_per_L": {
+      "value": 35.670054194649325,
+      "shift": 2.89108745535907,
+      "rel_shift": 0.08819946883480285,
+      "shift_over_tol": 2.9399822944934284,
+      "outside_tol": true
+    },
+    "road_salt_share_20yr_percent": {
+      "value": 20.60448283128941,
+      "shift": 7.002860325292312,
+      "rel_shift": 0.5148547772300458,
+      "shift_over_tol": 7.002860325292312,
+      "outside_tol": true
+    }
+  },
+  "t2_river_infiltration_missing_from_ssm": {
+    "wellfield_chloride_20yr_mg_per_L": {
+      "value": 19.381181868335865,
+      "shift": -13.39778487095439,
+      "rel_shift": -0.40873115304440755,
+      "shift_over_tol": 13.624371768146919,
+      "outside_tol": true
+    },
+    "road_salt_share_20yr_percent": {
+      "value": 23.004125071075585,
+      "shift": 9.402502565078487,
+      "rel_shift": 0.6912780119381218,
+      "shift_over_tol": 9.402502565078487,
+      "outside_tol": true
+    }
+  },
+  "t3_background_inflow_missing_from_ssm": {
+    "wellfield_chloride_20yr_mg_per_L": {
+      "value": 21.01200411314694,
+      "shift": -11.766962626143314,
+      "rel_shift": -0.3589790587278926,
+      "shift_over_tol": 11.965968624263088,
+      "outside_tol": true
+    },
+    "road_salt_share_20yr_percent": {
+      "value": 21.218686676607863,
+      "shift": 7.617064170610766,
+      "rel_shift": 0.560011437404054,
+      "shift_over_tol": 7.617064170610766,
+      "outside_tol": true
+    }
+  },
+  "t4_wellfield_unweighted_mean": {
+    "wellfield_chloride_20yr_mg_per_L": {
+      "value": 32.9790442952255,
+      "shift": 0.2000775559352448,
+      "rel_shift": 0.006103839621504096,
+      "shift_over_tol": 0.20346132071680323,
+      "outside_tol": false
+    },
+    "road_salt_share_20yr_percent": {
+      "value": 16.146252117405176,
+      "shift": 2.5446296114080784,
+      "rel_shift": 0.18708279915033113,
+      "shift_over_tol": 2.5446296114080784,
+      "outside_tol": true
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "reference": {
+  "pit_inflow_L_per_s": 15.510337328252948
+ },
+ "refined_x3": 15.67188019100605,
+ "refined_x5": 15.68517085640962,
+ "rel_diff_refined_x3": 0.010415174043883813,
+ "rel_diff_refined_x5": 0.011272064846597596,
+ "rel_diff_newton": 0.004758982448949567,
+ "max_rel_diff_default_solver_any_start": 0.0004107155737713697,
+ "confined_instead_of_unconfined_L_per_s": 17.15745923302016,
+ "stated_start_and_closure_1e-6_difference_over_tolerance": {
+  "MF6_DEFAULT": 1.3316419365006963e-05,
+  "SIMPLE": 1.3316419365006963e-05,
+  "MODERATE": 1.2741222986670846e-06,
+  "COMPLEX": 2.8177597774509777e-06
+ },
+ "outer_closure_1e-6_only": {
+  "MF6_DEFAULT": "MF6 did not converge",
+  "SIMPLE": "MF6 did not converge",
+  "MODERATE": 1.761941504275504e-06,
+  "COMPLEX": 3.5772370794072778e-06
+ }
+}

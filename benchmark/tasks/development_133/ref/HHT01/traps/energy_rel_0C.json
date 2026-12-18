@@ -1,0 +1,31 @@
+{
+ "trap": "recovered energy computed relative to 0 degC instead of the 11 degC ambient",
+ "kwargs": {
+  "e_ref": 0.0
+ },
+ "keys": {
+  "produced_temp_end_C": {
+   "value": 13.528930797421753,
+   "ref": 13.528930797421753,
+   "shift": 0.0,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 0.0
+  },
+  "recovered_energy_MWh": {
+   "value": 1612.870705225306,
+   "ref": 508.29470522530585,
+   "shift": 1104.576,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "tol_abs": 20.331788209012235,
+   "shift_over_tol": 54.327538170518004
+  }
+ },
+ "any_key_outside_tol": true
+}

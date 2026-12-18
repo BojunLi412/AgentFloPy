@@ -1,0 +1,48 @@
+{
+ "task": "XSS14",
+ "trap": 7,
+ "name": "inflow_age_not_in_ssm",
+ "trap_type": "missing_ssm",
+ "description": "The northern inflow has no entry in the SSM sources (for example the auxiliary variable is added to the GHB package but not named in SSM): MF6 then lets the inflow enter with age 0 without any message.",
+ "keys": {
+  "age_mw3_yr": {
+   "ref": 10114.426561443213,
+   "value": 8220.512116094482,
+   "shift": -1893.9144453487315,
+   "tol_abs": 303.4327968432964,
+   "ratio": 6.241627355551869
+  },
+  "age_mw9_yr": {
+   "ref": 74879.02991395428,
+   "value": 72202.02876721887,
+   "shift": -2677.001146735405,
+   "tol_abs": 2246.3708974186284,
+   "ratio": 1.1917004221393834
+  },
+  "age_mw10_yr": {
+   "ref": 7432.798149119776,
+   "value": 299.76879208948435,
+   "shift": -7133.029357030292,
+   "tol_abs": 222.98394447359328,
+   "ratio": 31.988981869835996
+  },
+  "mean_age_warm_springs_yr": {
+   "ref": 7026.75191555876,
+   "value": 1151.1633173139583,
+   "shift": -5875.588598244802,
+   "tol_abs": 210.80255746676278,
+   "ratio": 27.87247303283408
+  },
+  "playa_et_m3_per_yr": {
+   "ref": 3713794.903818965,
+   "value": 3713794.903818965,
+   "shift": 0.0,
+   "tol_abs": 74275.89807637931,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 31.988981869835996,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

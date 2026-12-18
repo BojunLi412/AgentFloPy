@@ -1,0 +1,10 @@
+{
+ "answer": {
+  "mean_age_pumped_water_yr": 141.55766541783223,
+  "median_travel_time_yr": 118.39925653391822,
+  "area_100yr_zone_ha": 128.5
+ },
+ "verification": "Reference (model.py, 3 chained MF6 runs, 21 s): mean age 141.56 yr, median travel time 118.40 yr, 100-year zone 128.50 ha (1455 of 6144 particles captured, all others end at the river; no particle timed out). State: water table 30.0-34.0 m inside layer 1 (bottom 20 m, top 45 m), deeper layers full, river inflow 0, budget error 0.00 %, ages 39-342 yr (none negative), age steady (change over the last 10 % of the 4000-yr run 3.7e-13). Refinement (shift of mean age / median / zone area in %): layers x2 +0.60 / +0.22 / -0.39; layers x3 +0.76 / +0.24 / -0.39; cells x3 in plan -0.92 / -0.84 / -0.19; both -0.37 / -0.60 / -2.14; transport steps halved and horizon doubled: no change; 25 m lattice -0.48 / +0.68 (worst shift/tol 0.36). Independent checks: (mean age) balance of age, sum(outflow x age) = water volume of the model to 8e-12; flux-weighted mean travel time of the captured particles 143.6 yr vs 141.6 yr (+1.5 %). (median, zone) the same site on a uniform structured 25 m DIS grid: shift/tol 0.25 / 0.24 / 0.19; first entry into a well cell read from the full pathlines of a run without stop option reproduces median and zone exactly (118.40 yr, 128.50 ha); captured recharge / pumping = 1.010; mean travel time of all particles 137.0 yr vs water volume / recharge 135.8 yr. Open choices (13 variants, incl. Gridgen grid, random cell numbering, XT3D, Newton, TVD): worst shift/tol 0.09. Traps (max shift/tol): recharge_internal_source 105.0, weak_sink_pass_through 5.7, no_extend_tracking 2.4, icelltype_default_confined 10.3, age_run_too_short 3.5, structured_cell_index 13.2. Evidence models for the PRT behaviour (IFLOWFACE, EXTEND_TRACKING, weak sink): evidence/prt_evidence.txt.",
+ "runtime_s": 21.4,
+ "reference_script": "ref/HSS07/model.py"
+}

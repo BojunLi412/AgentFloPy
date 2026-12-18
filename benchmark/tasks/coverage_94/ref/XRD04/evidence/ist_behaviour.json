@@ -1,0 +1,17 @@
+{
+ "expected_equilibrium_from_bulk_porosities": 3.5087719298245617,
+ "A_cim_not_given": 3.5087720313928292,
+ "A_cim_given_100": 100.0,
+ "B_converted_volfrac_0.992": 3.5087720313928292,
+ "B_converted_volfrac_0.5": 3.5087719772222794,
+ "B_bulk_values_direct_volfrac_0.992": 0.02931692033251518,
+ "B_bulk_values_direct_volfrac_0.22": 11.42020513038064,
+ "C_well_rate_by_period_no_block_for_period_2": [
+  -0.1,
+  -0.1
+ ],
+ "C_well_rate_by_period_empty_block_for_period_2": [
+  -0.1,
+  0.0
+ ]
+}

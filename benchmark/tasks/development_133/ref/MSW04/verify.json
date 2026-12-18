@@ -1,0 +1,31 @@
+{
+  "ref": {
+    "peak_discharge_m3_per_s": 10.33312724311645
+  },
+  "dt1s": {
+    "peak_discharge_m3_per_s": 10.349625811473288
+  },
+  "dt5s": {
+    "peak_discharge_m3_per_s": 10.284394958953271
+  },
+  "dt10s": {
+    "peak_discharge_m3_per_s": 10.205485012450936
+  },
+  "dx10m_dt2s": {
+    "peak_discharge_m3_per_s": 12.12176131233673
+  },
+  "richardson_dt0_peak_m3_per_s": 10.366124379830126,
+  "cum_PCP_in,out_m3": [
+    19440.0,
+    0.0
+  ],
+  "cum_ZDG_in,out_m3": [
+    0.0,
+    18526.2734
+  ],
+  "cum_STO_in,out_m3": [
+    17783.09,
+    18696.8166
+  ],
+  "rain_volume_analytic_m3": 19439.999999999996
+}

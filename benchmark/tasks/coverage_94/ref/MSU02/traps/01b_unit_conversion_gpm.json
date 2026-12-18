@@ -1,0 +1,23 @@
+{
+ "trap": "well rate 25 gpm converted with 7.48 gal/ft3 but without the minutes-per-day factor (3.34 ft3/d)",
+ "trap_type": "unit_conversion",
+ "answer": {
+  "c_mean_mgL": 3.1055388498947805,
+  "c_p50_mgL": 0.8947932205024869,
+  "c_p90_mgL": 9.555631637883934,
+  "prob_exceed": 0.65
+ },
+ "reference": {
+  "c_mean_mgL": 4.543628558339809,
+  "c_p50_mgL": 3.644612919548968,
+  "c_p90_mgL": 11.125008068046954,
+  "prob_exceed": 0.85
+ },
+ "shift_over_tol": {
+  "c_mean_mgL": 6.330137642107304,
+  "c_p50_mgL": 7.544888194565198,
+  "c_p90_mgL": 3.5266860494927514,
+  "prob_exceed": 6.666666666666665
+ },
+ "moves_a_key_beyond_tol": true
+}

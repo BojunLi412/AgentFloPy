@@ -1,0 +1,77 @@
+{
+ "trap": "trap1_mf6_behavior",
+ "wrong_setup": "VSC with the viscosities in Pa s but VISCREF not set: MF6 uses 1.0, so mu/mu_ref stays 1.000 to 1.001 and the brine is as mobile as fresh water (same result as leaving VSC out)",
+ "options": {
+  "vsc": "viscref_default"
+ },
+ "answer": {
+  "toe_1996_m": 167.981,
+  "toe_2020_m": 84.486,
+  "years_to_half_brine_mw": 11.915
+ },
+ "reference": {
+  "toe_1996_m": 137.782,
+  "toe_2020_m": 67.663,
+  "years_to_half_brine_mw": 4.685
+ },
+ "shift_in_units_of_tol": {
+  "toe_1996_m": 4.38,
+  "toe_2020_m": 3.11,
+  "years_to_half_brine_mw": 7.23
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 27.6,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": -420.04517302161594,
+  "head_max_m": -405.4,
+  "inland_inflow_1996_m3d": 1.3439747464700067,
+  "toe_5yr_before_1996_m": 168.27916490417914,
+  "mw_tds_1996_gL": 235.441084514,
+  "mw_tds_2020_gL": 1.46913330903,
+  "toe_every_4yr_from_1996": [
+   167.98,
+   144.69,
+   124.34,
+   115.57,
+   102.45,
+   90.69,
+   84.49
+  ],
+  "years_to_half_at_x": {
+   "75.0": NaN,
+   "85.0": 23.863397955599332,
+   "95.0": 18.546891034665638,
+   "105.0": 15.279054554555724,
+   "115.0": 11.914702205015983,
+   "125.0": 7.942507348481676
+  },
+  "mw_tds_each_year_gL": [
+   235.44,
+   234.63,
+   228.44,
+   221.01,
+   213.92,
+   205.31,
+   197.57,
+   192.36,
+   180.16,
+   172.14,
+   166.88,
+   156.81,
+   152.47,
+   142.91,
+   118.82,
+   102.06,
+   86.98,
+   53.87,
+   25.53,
+   18.11,
+   9.86,
+   5.89,
+   2.39,
+   1.62,
+   1.47
+  ]
+ }
+}

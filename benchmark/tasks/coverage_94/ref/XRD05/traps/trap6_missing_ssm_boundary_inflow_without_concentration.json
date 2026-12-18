@@ -1,0 +1,25 @@
+{
+ "what": "No auxiliary concentration / SSM entry for the GHB inflow: the gravel inflow is clean.",
+ "options": {
+  "ghb_conc": false
+ },
+ "answer": {
+  "mass_removed_lb": 6.1987613498216545,
+  "c_ew1_10yr_ug_L": 9.860900757350054,
+  "c_mw5_10yr_ug_L": 37.15771001354661,
+  "capture_fraction_ew1": 0.34375
+ },
+ "reference": {
+  "mass_removed_lb": 7.314,
+  "c_ew1_10yr_ug_L": 23.6891,
+  "c_mw5_10yr_ug_L": 37.5748,
+  "capture_fraction_ew1": 0.3438
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_lb": 1.52,
+  "c_ew1_10yr_ug_L": 7.3,
+  "c_mw5_10yr_ug_L": 0.11,
+  "capture_fraction_ew1": 0.0
+ },
+ "fails": true
+}

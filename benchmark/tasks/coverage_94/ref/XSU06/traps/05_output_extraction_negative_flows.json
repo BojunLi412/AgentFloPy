@@ -1,0 +1,29 @@
+{
+ "trap": "SFR downstream-flow observations are negative (flow leaving the reach); the 5th percentile taken on the raw values and then made positive is the 95th percentile of the flow",
+ "trap_type": "output_extraction",
+ "answer": {
+  "gauge_mean_Ls": 105.28139885922454,
+  "gauge_p5_Ls": 166.21279074241897,
+  "prob_below_min": 0.6333333333333333,
+  "drawdown_hollins_p95_m": 1.1883783513080544,
+  "lake_outflow_mean_Ls": 294.84332041036345,
+  "max_wellfield_rate_Ls": null
+ },
+ "reference": {
+  "gauge_mean_Ls": 105.28139885922454,
+  "gauge_p5_Ls": 64.10889938939815,
+  "prob_below_min": 0.6333333333333333,
+  "drawdown_hollins_p95_m": 1.1883783513080544,
+  "lake_outflow_mean_Ls": 294.84332041036345,
+  "max_wellfield_rate_Ls": null
+ },
+ "shift_over_tol": {
+  "gauge_mean_Ls": 0.0,
+  "gauge_p5_Ls": 31.853266028742965,
+  "prob_below_min": 0.0,
+  "drawdown_hollins_p95_m": 0.0,
+  "lake_outflow_mean_Ls": 0.0,
+  "max_wellfield_rate_Ls": 0.0
+ },
+ "moves_a_key_beyond_tol": true
+}

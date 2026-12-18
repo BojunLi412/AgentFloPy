@@ -1,0 +1,36 @@
+{
+ "what": "spread over the plausible range of the missing value: 0.5 ML/d per well",
+ "keys": {
+  "toe_base_m": {
+   "reference": 602.1629,
+   "trap": 602.1629,
+   "shift_in_tol": 0.0
+  },
+  "toe_advance_m": {
+   "reference": 148.6395,
+   "trap": 86.4716,
+   "shift_in_tol": -5.23
+  },
+  "drawdown_ow1_3months_m": {
+   "reference": 0.2572,
+   "trap": 0.1607,
+   "shift_in_tol": -3.752
+  },
+  "fw_head_mw3_m": {
+   "reference": 0.7878,
+   "trap": 0.8005,
+   "shift_in_tol": 0.42
+  },
+  "creek_salinity_change_kgm3": {
+   "reference": 0.2538,
+   "trap": 0.1425,
+   "shift_in_tol": -5.48
+  },
+  "sea_discharge_change_m3d": {
+   "reference": -601.2237,
+   "trap": -376.8953,
+   "shift_in_tol": 7.46
+  }
+ },
+ "max_abs_shift_in_tol": 7.46
+}

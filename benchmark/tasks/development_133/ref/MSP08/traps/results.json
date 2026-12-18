@@ -1,0 +1,18 @@
+{
+ "rule_applied_one_day_late": {
+  "volume_pumped_180d_m3": 555923.4861654425,
+  "sentinel_head_day180_m": 27.18772023752065
+ },
+ "aquifer_left_confined_no_sy": {
+  "volume_pumped_180d_m3": 20001.600000000002,
+  "sentinel_head_day180_m": 25.999999999647745
+ },
+ "rate_written_to_BOUND_not_Q": {
+  "volume_pumped_180d_m3": 720057.5999999983,
+  "sentinel_head_day180_m": 26.19031082548551
+ },
+ "reference": {
+  "volume_pumped_180d_m3": 569339.6836808862,
+  "sentinel_head_day180_m": 27.056033483253323
+ }
+}

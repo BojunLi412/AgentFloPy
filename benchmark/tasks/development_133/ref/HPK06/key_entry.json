@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "pond_stage_3yr_m": 108.8893,
+  "pond_sulfate_3yr_mg_per_L": 655.8765
+ },
+ "reference_script": "ref/HPK06/model.py",
+ "verification": "Time-step halving (24/yr): stage +0.029 m, sulfate -0.05 %; grid 25 -> 12.5 m: stage +0.000 m, sulfate -0.03 % (all < tol/2 = 0.075 m / 2 %). Geometry check: cumulative LAK storage change 660321 m3 equals the closed-form frustum volume at the final stage 660320 m3. Trap shifts (tol 0.15 m stage, 4 % sulfate): bedleak_k: stage +1.40 m (9.3 tol), sulfate +0.5 % (0.1 tol); vertical_walls: stage +2.20 m (14.7 tol), sulfate -6.8 % (1.7 tol); mvr_upto: stage +8.89 m (59.3 tol), sulfate -24.2 % (6.0 tol); runoff_conc0: stage +0.00 m (0.0 tol), sulfate -37.6 % (9.4 tol). All trap runs Normal termination. Omitting MVT is not a trap (MF6 stops with an error); omitting MWT shifts sulfate only ~1 % (not used)."
+}

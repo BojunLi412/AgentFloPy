@@ -1,0 +1,8 @@
+{
+  "T1_rain_not_stopped": {
+    "peak_discharge_m3_per_s": 18.93
+  },
+  "T2_coarse_time_step_60s": {
+    "peak_discharge_m3_per_s": 2.55
+  }
+}

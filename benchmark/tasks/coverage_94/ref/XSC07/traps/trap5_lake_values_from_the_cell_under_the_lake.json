@@ -1,0 +1,21 @@
+{
+ "what": "lake temperature and stage read from the GWE temperature and GWF head of the layer-1 cell under the middle of the lake instead of the LKE and LAK output",
+ "keys": {
+  "lake_temp_present_C": {
+   "reference": 18.233,
+   "trap": 13.8899,
+   "shift_in_tol": -8.69
+  },
+  "lake_temp_rise_C": {
+   "reference": 2.8457,
+   "trap": 2.4252,
+   "shift_in_tol": -4.2
+  },
+  "lake_stage_rise_m": {
+   "reference": 0.0108,
+   "trap": 0.0094,
+   "shift_in_tol": -0.96
+  }
+ },
+ "max_abs_shift_in_tol": 8.69
+}

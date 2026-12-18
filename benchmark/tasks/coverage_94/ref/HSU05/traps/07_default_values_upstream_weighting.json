@@ -1,0 +1,35 @@
+{
+ "trap": "ADV scheme left at the MF6 default (upstream) instead of TVD",
+ "trap_type": "default_values",
+ "answer": {
+  "dT_well_K": -0.919269045854,
+  "t_half_kelvin_d": 822.336211445767,
+  "energy_deficit_GJ": 198.13739966654015,
+  "css_dT_hk_K": 0.6791965735000072,
+  "css_dT_lambda_K": 0.22201106330000941,
+  "css_thalf_heatcap_d": 949.5380575909849,
+  "css_dT_porosity_K": 3.510000068374097e-08,
+  "css_energy_hk_GJ": -230.00646628655943
+ },
+ "reference": {
+  "dT_well_K": -0.920117609773,
+  "t_half_kelvin_d": 793.8452357691874,
+  "energy_deficit_GJ": 194.41904681973813,
+  "css_dT_hk_K": 0.7452288803999951,
+  "css_dT_lambda_K": 0.22736370429999875,
+  "css_thalf_heatcap_d": 994.0189682452569,
+  "css_dT_porosity_K": 0.0,
+  "css_energy_hk_GJ": -226.23778824609246
+ },
+ "shift_over_tol": {
+  "dT_well_K": 0.01844468380969793,
+  "t_half_kelvin_d": 0.7177967289549486,
+  "energy_deficit_GJ": 0.38250911190297215,
+  "css_dT_hk_K": 1.1075843381255182,
+  "css_dT_lambda_K": 0.2354219648412617,
+  "css_thalf_heatcap_d": 0.5593569146471404,
+  "css_dT_porosity_K": 3.5100000683740973e-06,
+  "css_energy_hk_GJ": 0.20822549526781242
+ },
+ "moves_a_key_beyond_tol": true
+}

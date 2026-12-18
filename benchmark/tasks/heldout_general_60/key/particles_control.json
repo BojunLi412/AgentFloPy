@@ -1,0 +1,131 @@
+{
+ "EPX01": {
+  "answer": {
+   "travel_time_d": 502.2863529396884
+  },
+  "reference_script": "ref/EPX01/model.py",
+  "verification": "Closed form R*pi*n*b*(r0^2-rface^2)/Q = 503.08 d (rface = 1.67 m); MF6 3.33 m grid 502.29 d (reference, -0.16 % vs closed form); 10 m grid 497.67 d (-0.9 %), i.e. any grid allowed by the text is within tol/2. Trap runs: [no_extend_tracking] travel_time_d: 502.3 -> 1 (-99.8 %, tol 0.03)"
+ },
+ "EPX02": {
+  "answer": {
+   "head_divide_m": 29.235192656633732
+  },
+  "reference_script": "ref/EPX02/model.py",
+  "verification": "Alternative formulation: one 1-row model with variable DELR (same cell centres, no exchange) gives 29.23519 m (identical). Closed-form series solution (divide at x=0, h=25 m at x=2375 m) 29.222 m; the 0.013 m difference is the prescribed-grid discretisation at the interface. Trap runs: [hwva_parent_width] head_divide_m: 29.24 -> 28.9 (-0.336, tol 0.05) | [x_cl_full_width] head_divide_m: 29.24 -> 29.68 (+0.448, tol 0.05)"
+ },
+ "EPX03": {
+  "answer": {
+   "drawdown_day1p5_m": 1.2222142085407626,
+   "drawdown_day2p5_m": 0.2463883530708415
+  },
+  "reference_script": "ref/EPX03/model.py",
+  "verification": "Theis superposition: drawdown_day1p5_m 1.2216, drawdown_day2p5_m 0.24436; MF6 grids/time steps: coarse_7.5m: 1.2237 / 0.2467; primary_5m: 1.2234 / 0.2467; fine_2.5m_mult1.1: 1.2222 / 0.2464; dt0.005: 1.2237 / 0.2454 (reference = 2.5 m core, factor 1.1, dt 0.02 d; spread 0.2 % and 0.9 %). Trap runs: [ts_linear_interpolation] drawdown_day1p5_m: 1.222 -> 0.457 (-62.6 %, tol 0.03); drawdown_day2p5_m: 0.2464 -> 0.1276 (-48.2 %, tol 0.05)"
+ },
+ "EPX04": {
+  "answer": {
+   "depth_reach15_m": 1.092504966670731
+  },
+  "reference_script": "ref/EPX04/model.py",
+  "verification": "Analytical Manning normal depth for the 4 m rectangle (R = A/P) 1.0925 m = MF6 1.0925 m; 120 reaches 1.0925 m; days as time unit (DFW TIME_CONVERSION 86400, ZDG rough n/86400) 1.0925 m. Hydraulically-wide normal depth would be 0.91772 m. Trap runs: [no_cxs_hydraulically_wide] depth_reach15_m: 1.093 -> 0.9177 (-16.0 %, tol 0.03)"
+ },
+ "EPX05": {
+  "answer": {
+   "volume_pumped_m3": 700.0,
+   "drawdown_piezometer_day5_m": 0.03874109233709078
+  },
+  "reference_script": "ref/EPX05/model.py",
+  "verification": "Switch-off at the end of the step ending 0.35 d for 5 m, 2.5 m and 1.25 m core grids (drawdown at 0.35 d 3.234, 3.23, 3.229 m; at 0.30 d ~3.14 m, threshold 3.20 m); volume 700 m3 in all. Day-5 drawdown 0.03879 / 0.03874 / 0.03873 m; Theis superposition with t_off = 0.35 d 0.0385 m; plain MF6 run with the schedule fixed at 0.35 d (no API) 0.038741 m (identical to the API run). Trap runs: [set_rate_once_overwritten_by_period2] volume_pumped_m3: 700 -> 5200 (+642.9 %, tol 0.02); drawdown_piezometer_day5_m: 0.03874 -> 3.343 (+3.3, tol 0.005)"
+ },
+ "MPX01": {
+  "answer": {
+   "capture_fraction": 0.3902439024390244,
+   "median_travel_time_captured_yr": 10.894134170899623
+  },
+  "reference_script": "ref/MPX01/model.py",
+  "verification": "Grid prescribed. Alternative extraction: no STOP_AT_WEAK_SINK + first pathline entry into the well cell gives 0.3902 / 10.894 yr (identical). Robustness: Q +/-1 % -> 0.39/0.366, K +/-2 % -> 0.366/0.39 (<= 1 particle), median 10.67-11.1 yr. Well cell is a weak sink (137.4 m3/d leaves through faces). Standard (non-Newton) formulation gives the same answer. Trap runs: [k_not_converted_from_ft_per_d] capture_fraction: 0.3902 -> 0.2195 (-0.171, tol 0.05); median_travel_time_captured_yr: 10.89 -> 3.429 (-68.5 %, tol 0.05) | [no_extend_tracking_1day_period] capture_fraction: 0.3902 -> 0 (-0.39, tol 0.05); median_travel_time_captured_yr: 10.89 -> none | [weak_sink_pass_through] capture_fraction: 0.3902 -> 0 (-0.39, tol 0.05); median_travel_time_captured_yr: 10.89 -> none"
+ },
+ "MPX02": {
+  "answer": {
+   "drawdown_monitoring_well_m": 0.1618883596908809,
+   "stream_depletion_fraction": 0.9240916324015837
+  },
+  "reference_script": "ref/MPX02/model.py",
+  "verification": "Alternative formulation: single uniform 50 m model of the whole domain (no exchange) 0.1627 m / 0.9254; refined LGR (200 m parent, 25 m child) 0.1626 m / 0.9247; XT3D on the exchange 0.1626 m / 0.9246 (reference 0.1619 m / 0.9241; all within 0.5 % / 0.0013). Heads stay above the aquifer top and the river bottom (min 28.1 m). Trap runs: [exchange_hwva_parent_width] drawdown_monitoring_well_m: 0.1619 -> 0.1465 (-9.5 %, tol 0.04); stream_depletion_fraction: 0.9241 -> 0.9196 (-0.00447, tol 0.01) | [parent_cells_under_child_active] drawdown_monitoring_well_m: 0.1619 -> 0.1388 (-14.3 %, tol 0.04); stream_depletion_fraction: 0.9241 -> 0.9429 (+0.0188, tol 0.01) | [riv_cond_not_scaled_to_child_length] drawdown_monitoring_well_m: 0.1619 -> 0.03241 (-80.0 %, tol 0.04); stream_depletion_fraction: 0.9241 -> 0.9795 (+0.0554, tol 0.01)"
+ },
+ "MPX03": {
+  "answer": {
+   "dewatering_day15_L_per_s": 138.2375065862869,
+   "dewatering_day40_L_per_s": 4.796405406336767,
+   "head_monitor_L3_day40_m": 7.460081311451667
+  },
+  "reference_script": "ref/MPX03/model_corrected.py",
+  "verification": "CORRECTED 2026-10-07 in the second review: values from ref/MPX03/model_corrected.py (rerun 2026-10-07: reproduces the key exactly); see ref/MPX03/CORRECTION.md. Every listed trap still moves a key outside its tolerance. The original verification text is kept under corrected.original_verification.",
+  "corrected": {
+   "date": "2026-10-07",
+   "old_answer": {
+    "dewatering_day15_L_per_s": 86.28596764055297,
+    "dewatering_day40_L_per_s": 3.3811216892379945,
+    "head_monitor_L3_day40_m": 7.65861889128424
+   },
+   "why": "reference found wrong in the second review (review/refcheck_2026-10-07/bench4/report.md); values from the reviewer's corrected model",
+   "original_reference_script": "ref/MPX03/model.py",
+   "original_verification": "Alternative formulation without TVK: run days 0-20, then restart days 20-40 with the sealed K and K33 written into NPF and day-20 heads as IC: 86.286 / 3.3811 L/s / 7.6586 m (identical). Time step halved: 86.241 / 3.3821 / 7.6596 (< 0.1 %). The pit flux is grid- and formulation-sensitive (10 m grid: 141.8 L/s at day 15; standard non-Newton formulation: 1.58 L/s at day 40), which is why the 20 m grid and Newton are prescribed. Trap runs: [hfb_hydchr_from_m_per_s] dewatering_day15_L_per_s: 86.29 -> 85.07 (-1.4 %, tol 0.05); dewatering_day40_L_per_s: 3.381 -> 0.02081 (-99.4 %, tol 0.08); head_monitor_L3_day40_m: 7.659 -> 7.711 (+0.0524, tol 0.05) | [sto_iconvert0_sy_ignored] dewatering_day15_L_per_s: 86.29 -> 76.64 (-11.2 %, tol 0.05); dewatering_day40_L_per_s: 3.381 -> 3.62 (+7.1 %, tol 0.08); head_monitor_L3_day40_m: 7.659 -> 7.912 (+0.254, tol 0.05) | [tvk_K_only_no_K33] dewatering_day15_L_per_s: 86.29 -> 86.29 (+0.0 %, tol 0.05); dewatering_day40_L_per_s: 3.381 -> 76.38 (+2158.9 %, tol 0.08); head_monitor_L3_day40_m: 7.659 -> 6.566 (-1.09, tol 0.05)"
+  }
+ },
+ "MPX04": {
+  "answer": {
+   "basin_volume_infiltrated_m3": 347328.0,
+   "head_MW2_day150_m": 39.13984050777628
+  },
+  "reference_script": "ref/MPX04/model.py",
+  "verification": "Alternative formulation: the daily ON/OFF schedule from the API run replayed in a plain MF6 run (150 one-day periods, basin as a second RCH package, no API) gives 347328 m3 and MW-2 39.1398 m (identical). Sub-daily steps with daily decisions: dt 0.5 d 344736 m3 / 39.1347 m, dt 0.25 d 344736 m3 / 39.1312 m (one basin-day, 0.75 %). Basin ON 134 of 150 days. Trap runs: [basin_rate_applied_per_cell_not_total] basin_volume_infiltrated_m3: 3.473e+05 -> 8.424e+05 (+142.5 %, tol 0.03); head_MW2_day150_m: 39.14 -> 40.58 (+1.44, tol 0.05) | [basin_rate_written_only_on_switch_lost_at_period2_reread] basin_volume_infiltrated_m3: 3.473e+05 -> 3.862e+05 (+11.2 %, tol 0.03); head_MW2_day150_m: 39.14 -> 38.44 (-0.699, tol 0.05) | [sto_iconvert0_sy_ignored] basin_volume_infiltrated_m3: 3.473e+05 -> 2.618e+05 (-24.6 %, tol 0.03); head_MW2_day150_m: 39.14 -> 37.09 (-2.05, tol 0.05)"
+ },
+ "MPX05": {
+  "answer": {
+   "seepage_loss_m3_per_d": 2139.14912789315,
+   "depth_x1525_m": 0.4522034404137827
+  },
+  "reference_script": "ref/MPX05/model.py",
+  "verification": "Reach refinement: 25 m reaches 2139.21 m3/d / 0.4522 m; 100 m reaches 2139.02 / 0.45213 (reference 50 m: 2139.15 / 0.4522). Mass balance: the GWF budget shows 2139.15 m3/d entering from the CHF-GWF exchange, equal to canal inflow minus ZDG outflow. Aquifer heads stay >= 0.19 m above the bed bottom along the canal (connected, losing everywhere). Trap runs: [bed_k_cm_per_d_not_converted] seepage_loss_m3_per_d: 2139 -> 2.77e+04 (+1194.7 %, tol 0.05); depth_x1525_m: 0.4522 -> 0.4171 (-7.8 %, tol 0.03) | [cfact_length_times_width] seepage_loss_m3_per_d: 2139 -> 4328 (+102.3 %, tol 0.05); depth_x1525_m: 0.4522 -> 0.4492 (-0.7 %, tol 0.03) | [no_cxs_hydraulically_wide_bottom_width] seepage_loss_m3_per_d: 2139 -> 1781 (-16.8 %, tol 0.05); depth_x1525_m: 0.4522 -> 0.4779 (+5.7 %, tol 0.03)"
+ },
+ "HPX01": {
+  "answer": {
+   "capture_fraction": 0.5,
+   "median_travel_time_captured_yr": 38.54925649674702
+  },
+  "reference_script": "ref/HPX01/model.py",
+  "verification": "Alternative extraction: no STOP_AT_WEAK_SINK + first pathline entry into the well cell 0.5 / 38.549 yr; 1e6-day steady period without EXTEND_TRACKING 0.5 / 38.549 yr (both identical). Robustness: Q or K +/-2 % keeps 72/144 captured, median 38.2-38.9 yr; non-Newton 38.87 yr. Well cell is a weak sink (37.2 m3/d passes through); water table >= 7.08 m above the layer-1 bottom. Trap runs: [k_not_converted_from_ft_per_d] capture_fraction: 0.5 -> 0.3333 (-0.167, tol 0.05); median_travel_time_captured_yr: 38.55 -> 25.96 (-32.7 %, tol 0.05) | [no_extend_tracking_1day_period] capture_fraction: 0.5 -> 0 (-0.5, tol 0.05); median_travel_time_captured_yr: 38.55 -> none | [rch_without_iflowface] capture_fraction: 0.5 -> 0 (-0.5, tol 0.05); median_travel_time_captured_yr: 38.55 -> none | [weak_sink_pass_through] capture_fraction: 0.5 -> 0 (-0.5, tol 0.05); median_travel_time_captured_yr: 38.55 -> none | [x_rch_without_iflowface_release_localz0.95] capture_fraction: 0.5 -> 0.5 (+0, tol 0.05); median_travel_time_captured_yr: 38.55 -> 69.75 (+80.9 %, tol 0.05)"
+ },
+ "HPX02": {
+  "answer": {
+   "conc_pumped_15yr_mg_per_L": 18.2647604867704,
+   "time_exceed_10_mg_per_L_yr": 12.587144961425787
+  },
+  "reference_script": "ref/HPX02/model.py",
+  "verification": "Time step halved (1/24 yr): 18.191 mg/L, 12.63 yr (reference 18.265, 12.587; 0.4 % / 0.04 yr). Grids are prescribed: a finer pair (100 m / 25 m) gives 17.129 mg/L, 13.059 yr. Mass-balance check of the delivered value: flow-weighted from the two layer concentrations with the prescribed rates. The GWF-GWF/GWT-GWT exchanges carry ANGLDEGX/CDIST auxiliaries (required by MF6 when dispersion uses specific discharge). Trap runs: [arithmetic_mean_of_layer_concentrations] conc_pumped_15yr_mg_per_L: 18.26 -> 15.49 (-15.2 %, tol 0.05); time_exceed_10_mg_per_L_yr: 12.59 -> 13.17 (+0.585, tol 0.25) | [exchange_hwva_parent_width] conc_pumped_15yr_mg_per_L: 18.26 -> 20.61 (+12.8 %, tol 0.05); time_exceed_10_mg_per_L_yr: 12.59 -> 12.13 (-0.452, tol 0.25) | [gwtgwt_adv_scheme_left_default_upstream] conc_pumped_15yr_mg_per_L: 18.26 -> 20.24 (+10.8 %, tol 0.05); time_exceed_10_mg_per_L_yr: 12.59 -> 11.89 (-0.694, tol 0.25) | [kd_L_per_kg_not_converted] conc_pumped_15yr_mg_per_L: 18.26 -> 1.946e-09 (-100.0 %, tol 0.05); time_exceed_10_mg_per_L_yr: 12.59 -> none | [riv_inflow_missing_from_ssm] conc_pumped_15yr_mg_per_L: 18.26 -> 16.4 (-10.2 %, tol 0.05); time_exceed_10_mg_per_L_yr: 12.59 -> 13.2 (+0.609, tol 0.25)"
+ },
+ "HPX03": {
+  "answer": {
+   "pond_depth_day1_m": 1.3680698598368202,
+   "time_depth_below_0p10m_d": 3.204904038002712
+  },
+  "reference_script": "ref/HPX03/model.py",
+  "verification": "Coupling step refinement: dt 0.025 d 1.36 m / 3.233 d; dt 0.0125 d 1.356 m / 3.2468 d (reference 0.05 d 1.3681 m / 3.2049 d; the prescribed explicit scheme defines the answer, its own discretisation error is 0.6 % / 0.03 d). Pond volume balance closes (inflow - seepage = dV each step); groundwater stays below the pond floor (no return flow); non-Newton run identical. Trap runs: [inflow_looked_up_at_step_end_time] pond_depth_day1_m: 1.368 -> 1.227 (-10.3 %, tol 0.02); time_depth_below_0p10m_d: 3.205 -> 3.114 (-0.0913, tol 0.05) | [liner_thickness_cm_used_as_m] pond_depth_day1_m: 1.368 -> 2.575 (+88.2 %, tol 0.02); time_depth_below_0p10m_d: 3.205 -> none | [riv_cond_pond_area_per_cell] pond_depth_day1_m: 1.368 -> 0.3009 (-78.0 %, tol 0.02); time_depth_below_0p10m_d: 3.205 -> 1.166 (-2.04, tol 0.05) | [sto_iconvert0_sy_ignored] pond_depth_day1_m: 1.368 -> 1.925 (+40.7 %, tol 0.02); time_depth_below_0p10m_d: 3.205 -> 4.416 (+1.21, tol 0.05)"
+ },
+ "HPX04": {
+  "answer": {
+   "peak_outflow_L_per_s": 249.66362444664395,
+   "time_below_100Lps_after_peak_min": 156.67188291576377
+  },
+  "reference_script": "ref/HPX04/model.py",
+  "verification": "dt 0.25 min: 249.664 L/s, 156.49 min; 5 m cells: 249.664 L/s, 156.6 min; same model in seconds (TIME_CONVERSION 1): 249.664 L/s, 156.67 min (reference 249.664 / 156.67). Volume check: 1665 of 2100 m3 of rain has left by 180 min, the rest is in storage. Trap runs: [dfw_time_conversion_missing] peak_outflow_L_per_s: 249.7 -> 19.41 (-92.2 %, tol 0.03); time_below_100Lps_after_peak_min: 156.7 -> none | [pcp_converted_to_m_per_s_not_m_per_min] peak_outflow_L_per_s: 249.7 -> 0.2715 (-99.9 %, tol 0.03); time_below_100Lps_after_peak_min: 156.7 -> none | [ts_linear_interpolation] peak_outflow_L_per_s: 249.7 -> 193.1 (-22.7 %, tol 0.03); time_below_100Lps_after_peak_min: 156.7 -> 146.1 (-10.6, tol 2.0) | [zdg_roughness_not_converted] peak_outflow_L_per_s: 249.7 -> 172.5 (-30.9 %, tol 0.03); time_below_100Lps_after_peak_min: 156.7 -> none"
+ },
+ "HPX05": {
+  "answer": {
+   "fraction_reaching_wetland_3yr": 0.37037037037037035,
+   "min_travel_time_to_wetland_d": 934.2463156945321
+  },
+  "reference_script": "ref/HPX05/model.py",
+  "verification": "Alternative formulation: GWF and PRT in one simulation with a GWF6-PRT6 exchange instead of FMI: 0.3704 / 934.246 d (identical). 8 steps per month: 0.3704 / 934.408 d. No stop zone + first pathline entry into a wetland cell: 0.3704 / 935.953 d (exit-event granularity, +0.2 %). K +/-2 %: fraction 0.352-0.380; non-Newton: same fraction, 937.5 d. Trap runs: [flow_run_only_3_years] fraction_reaching_wetland_3yr: 0.3704 -> 0.08333 (-0.287, tol 0.05); min_travel_time_to_wetland_d: 934.2 -> 934.2 (+0.0 %, tol 0.03) | [no_stop_zone_count_terminations] fraction_reaching_wetland_3yr: 0.3704 -> 0 (-0.37, tol 0.05); min_travel_time_to_wetland_d: 934.2 -> none | [pumping_ts_linear] fraction_reaching_wetland_3yr: 0.3704 -> 0.2778 (-0.0926, tol 0.05); min_travel_time_to_wetland_d: 934.2 -> 973.1 (+4.2 %, tol 0.03) | [stoptime_instead_of_stoptraveltime] fraction_reaching_wetland_3yr: 0.3704 -> 0.08333 (-0.287, tol 0.05); min_travel_time_to_wetland_d: 934.2 -> 934.2 (+0.0 %, tol 0.03) | [travel_time_reported_as_absolute_time] fraction_reaching_wetland_3yr: 0.3704 -> 0.08333 (-0.287, tol 0.05); min_travel_time_to_wetland_d: 934.2 -> 1053 (+12.7 %, tol 0.03)"
+ }
+}

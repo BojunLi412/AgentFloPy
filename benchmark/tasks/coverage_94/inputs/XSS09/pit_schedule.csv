@@ -1,0 +1,4 @@
+stage,start_date,floor_m_AHD,footprint_file
+1,2027-01-01,170.0,pit_stage1.geojson
+2,2028-01-01,140.0,pit_stage2.geojson
+3,2029-07-01,170.0,pit_stage3.geojson

@@ -1,0 +1,41 @@
+{
+ "task": "HSS08",
+ "trap": 2,
+ "name": "sto_iconvert_default",
+ "trap_type": "mf6_behavior",
+ "description": "STO ICONVERT left at its default 0 (NPF ICELLTYPE = 1 does not make the storage unconfined): SY is ignored.",
+ "keys": {
+  "ditch_outflow_2025_m3": {
+   "ref": 21739.165694398573,
+   "value": 20264.7658944868,
+   "shift": -1474.399799911771,
+   "tol_abs": 1086.9582847199288,
+   "ratio": 1.3564456158422606
+  },
+  "fen_et_2027_m3": {
+   "ref": 30677.19657109289,
+   "value": 23563.076584898223,
+   "shift": -7114.119986194666,
+   "tol_abs": 1227.0878628437156,
+   "ratio": 5.797563647731014
+  },
+  "p1_depth_31aug2026_m": {
+   "ref": 0.3968163248943668,
+   "value": 0.472149302401931,
+   "shift": 0.07533297750756418,
+   "tol_abs": 0.015,
+   "ratio": 5.022198500504279
+  },
+  "p1_depth_31aug2027_m": {
+   "ref": 0.2196912463969909,
+   "value": 0.3262681982619142,
+   "shift": 0.10657695186492333,
+   "tol_abs": 0.015,
+   "ratio": 7.105130124328222
+  }
+ },
+ "max_shift_over_tol": 7.105130124328222,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

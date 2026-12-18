@@ -1,0 +1,45 @@
+{
+ "primary": {
+  "fraction_reaching_wetland_3yr": 0.37037037037037035,
+  "min_travel_time_to_wetland_d": 934.2463156945321,
+  "n_particles": 108,
+  "n_arrived": 40,
+  "status_counts": {
+   "5": 67,
+   "6": 40,
+   "10": 1
+  }
+ },
+ "nstp8": {
+  "fraction_reaching_wetland_3yr": 0.37037037037037035,
+  "min_travel_time_to_wetland_d": 934.4082128347759,
+  "n_particles": 108,
+  "n_arrived": 40,
+  "status_counts": {
+   "5": 67,
+   "6": 40,
+   "10": 1
+  }
+ },
+ "no_stopzone_pathline_entry_count": {
+  "fraction_reaching_wetland_3yr": 0.37037037037037035,
+  "min_travel_time_to_wetland_d": 935.953125,
+  "n_particles": 108,
+  "n_arrived": 40,
+  "status_counts": {
+   "5": 67,
+   "10": 41
+  }
+ },
+ "same_simulation_gwf_prt_exchange": {
+  "fraction_reaching_wetland_3yr": 0.37037037037037035,
+  "min_travel_time_to_wetland_d": 934.2463156945321,
+  "n_particles": 108,
+  "n_arrived": 40,
+  "status_counts": {
+   "5": 67,
+   "6": 40,
+   "10": 1
+  }
+ }
+}

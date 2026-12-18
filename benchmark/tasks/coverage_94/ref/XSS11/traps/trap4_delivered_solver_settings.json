@@ -1,0 +1,48 @@
+{
+ "task": "XSS11",
+ "trap": 4,
+ "name": "delivered_solver_settings",
+ "trap_type": "solver_convergence",
+ "description": "The IMS file of the delivered model is kept (OUTER_DVCLOSE 0.2 ft, INNER_DVCLOSE 0.1 ft, INNER_RCLOSE 10000 ft3/d): normal termination, budget errors of several percent.",
+ "keys": {
+  "stage_15may_ft": {
+   "ref": 5223.742746220956,
+   "value": 5223.5017839398915,
+   "shift": -0.24096228106463968,
+   "tol_abs": 0.1,
+   "ratio": 2.409622810646397
+  },
+  "stage_30sep_ft": {
+   "ref": 5218.575496134972,
+   "value": 5218.597954779099,
+   "shift": 0.022458644127254956,
+   "tol_abs": 0.1,
+   "ratio": 0.22458644127254956
+  },
+  "seepage_jul_sep_acft": {
+   "ref": 80.82547480100872,
+   "value": 80.87147827992584,
+   "shift": 0.04600347891711465,
+   "tol_abs": 4.041273740050436,
+   "ratio": 0.011383410745281637
+  },
+  "toe_drain_peak_gpm": {
+   "ref": 566.9995960027082,
+   "value": 552.3777434750073,
+   "shift": -14.62185252770098,
+   "tol_abs": 22.67998384010833,
+   "ratio": 0.6447029517650282
+  },
+  "head_pzn2_31aug_ft": {
+   "ref": 5208.277273540946,
+   "value": 5208.284101085461,
+   "shift": 0.00682754451463552,
+   "tol_abs": 0.05,
+   "ratio": 0.1365508902927104
+  }
+ },
+ "max_shift_over_tol": 2.409622810646397,
+ "proven": true,
+ "comfortable": true,
+ "note": "time steps reported as not converged in this trap run: 0 (the run ends with normal termination)"
+}

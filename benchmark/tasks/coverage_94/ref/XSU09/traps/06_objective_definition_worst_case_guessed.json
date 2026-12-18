@@ -1,0 +1,29 @@
+{
+ "trap": "worst case taken as the 'fastest' corner (high K, high recharge, low porosity, high boundary head) instead of the largest of all 16 combinations; the response is not monotone in K",
+ "trap_type": "objective_definition",
+ "answer": {
+  "capture_base": 0.25,
+  "capture_worst": 0.22916666666666666,
+  "capture_best": 0.0,
+  "capture_mean_corners": 0.2326388888888889,
+  "river_discharge_base_cfs": 13.395208634989675,
+  "river_discharge_min_cfs": 8.318579629024553
+ },
+ "reference": {
+  "capture_base": 0.25,
+  "capture_worst": 0.3611111111111111,
+  "capture_best": 0.0,
+  "capture_mean_corners": 0.2326388888888889,
+  "river_discharge_base_cfs": 13.395208634989675,
+  "river_discharge_min_cfs": 8.318579629024553
+ },
+ "shift_over_tol": {
+  "capture_base": 0.0,
+  "capture_worst": 6.597222222222222,
+  "capture_best": 0.0,
+  "capture_mean_corners": 0.0,
+  "river_discharge_base_cfs": 0.0,
+  "river_discharge_min_cfs": 0.0
+ },
+ "moves_a_key_beyond_tol": true
+}

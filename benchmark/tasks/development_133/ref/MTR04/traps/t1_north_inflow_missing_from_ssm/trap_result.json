@@ -1,0 +1,16 @@
+{
+  "plant_blend_no3n_15yr_mg_per_L": {
+    "value": 2.5270706105182277,
+    "shift": -6.862531203417067,
+    "rel_shift": -0.7308649865463142,
+    "shift_over_tol": 14.617299730926282,
+    "outside_tol": true
+  },
+  "pw2_no3n_15yr_mg_per_L": {
+    "value": 2.7731952043646184,
+    "shift": -5.732539027542726,
+    "rel_shift": -0.6739616911657548,
+    "shift_over_tol": 13.479233823315095,
+    "outside_tol": true
+  }
+}

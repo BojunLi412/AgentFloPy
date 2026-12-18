@@ -1,0 +1,18 @@
+{
+  "trap": "trap1_river_as_GHB_no_bottom",
+  "kwargs": {
+    "riv_as_ghb": true
+  },
+  "answer": {
+    "capture_fraction": 0.5311313174544642,
+    "river_net_to_aquifer_pumping_m3_per_d": 2417.8092122378257
+  },
+  "reference": {
+    "capture_fraction": 0.40316716792961044,
+    "river_net_to_aquifer_pumping_m3_per_d": 1911.8236318906168
+  },
+  "shift": {
+    "capture_fraction": 0.12796414952485374,
+    "river_net_to_aquifer_pumping_m3_per_d": 505.98558034720895
+  }
+}

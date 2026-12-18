@@ -1,0 +1,530 @@
+{
+ "reference": {
+  "age_wellfield_yr": 100.2739201827219,
+  "age_pw3_yr": 106.44138198916819,
+  "age_mw_r7_yr": 145.18282599187538,
+  "age_mw_w2_yr": 78.42756590469853
+ },
+ "tol": {
+  "age_wellfield_yr": [
+   "rel",
+   0.04
+  ],
+  "age_pw3_yr": [
+   "rel",
+   0.04
+  ],
+  "age_mw_r7_yr": [
+   "rel",
+   0.05
+  ],
+  "age_mw_w2_yr": [
+   "rel",
+   0.05
+  ]
+ },
+ "refinement": {
+  "plan_x3": {
+   "note": "both grids refined 3 x in plan (regional 166.7 ft, wellfield 55.6 ft)",
+   "answer": {
+    "age_wellfield_yr": 100.61455518702097,
+    "age_pw3_yr": 105.25570093607158,
+    "age_mw_r7_yr": 142.5222672200403,
+    "age_mw_w2_yr": 77.709772328686
+   },
+   "shift_percent": {
+    "age_wellfield_yr": 0.34,
+    "age_pw3_yr": -1.11,
+    "age_mw_r7_yr": -1.83,
+    "age_mw_w2_yr": -0.92
+   },
+   "max_shift_over_tol": 0.367,
+   "mf6_s": 13.1,
+   "mean_age_all_discharge_yr": 76.06431906738905,
+   "water_volume_over_discharge_yr": 76.06490919957415
+  },
+  "layers_x3": {
+   "note": "every layer below the water-table layer split in 3 (regional 19, wellfield 37 layers)",
+   "answer": {
+    "age_wellfield_yr": 101.51496048690194,
+    "age_pw3_yr": 108.1803201507883,
+    "age_mw_r7_yr": 148.2509441576384,
+    "age_mw_w2_yr": 77.32918509784166
+   },
+   "shift_percent": {
+    "age_wellfield_yr": 1.24,
+    "age_pw3_yr": 1.63,
+    "age_mw_r7_yr": 2.11,
+    "age_mw_w2_yr": -1.4
+   },
+   "max_shift_over_tol": 0.423,
+   "mf6_s": 4.9,
+   "mean_age_all_discharge_yr": 76.07406754831936,
+   "water_volume_over_discharge_yr": 76.07466025046628
+  },
+  "plan_x3_layers_x3": {
+   "note": "both",
+   "answer": {
+    "age_wellfield_yr": 101.86272777338138,
+    "age_pw3_yr": 106.95807337167835,
+    "age_mw_r7_yr": 145.53483727147437,
+    "age_mw_w2_yr": 76.66081715040217
+   },
+   "shift_percent": {
+    "age_wellfield_yr": 1.58,
+    "age_pw3_yr": 0.49,
+    "age_mw_r7_yr": 0.24,
+    "age_mw_w2_yr": -2.25
+   },
+   "max_shift_over_tol": 0.451,
+   "mf6_s": 55.8,
+   "mean_age_all_discharge_yr": 76.05907312850367,
+   "water_volume_over_discharge_yr": 76.05966395903884
+  }
+ },
+ "run_length": {
+  "one_step_1e6_yr": {
+   "note": "reference is one step of 1e7 years",
+   "answer": {
+    "age_wellfield_yr": 100.26612861332089,
+    "age_pw3_yr": 106.43347577309882,
+    "age_mw_r7_yr": 145.170084241114,
+    "age_mw_w2_yr": 78.42118244403157
+   },
+   "shift_percent": {
+    "age_wellfield_yr": -0.01,
+    "age_pw3_yr": -0.01,
+    "age_mw_r7_yr": -0.01,
+    "age_mw_w2_yr": -0.01
+   },
+   "max_shift_over_tol": 0.002,
+   "mf6_s": 1.5,
+   "mean_age_all_discharge_yr": 76.06939674788455,
+   "water_volume_over_discharge_yr": 76.07530204956271
+  },
+  "one_step_1e8_yr": {
+   "note": "",
+   "answer": {
+    "age_wellfield_yr": 100.27469940276885,
+    "age_pw3_yr": 106.44217266954612,
+    "age_mw_r7_yr": 145.18410027285472,
+    "age_mw_w2_yr": 78.42820430769021
+   },
+   "shift_percent": {
+    "age_wellfield_yr": 0.0,
+    "age_pw3_yr": 0.0,
+    "age_mw_r7_yr": 0.0,
+    "age_mw_w2_yr": 0.0
+   },
+   "max_shift_over_tol": 0.0,
+   "mf6_s": 1.5,
+   "mean_age_all_discharge_yr": 76.07524149785914,
+   "water_volume_over_discharge_yr": 76.07530204956271
+  },
+  "2000_yr_100_steps": {
+   "note": "20-year steps",
+   "answer": {
+    "age_wellfield_yr": 100.274782733785,
+    "age_pw3_yr": 106.442266585911,
+    "age_mw_r7_yr": 145.18424509232153,
+    "age_mw_w2_yr": 78.42826967706058
+   },
+   "shift_percent": {
+    "age_wellfield_yr": 0.0,
+    "age_pw3_yr": 0.0,
+    "age_mw_r7_yr": 0.0,
+    "age_mw_w2_yr": 0.0
+   },
+   "max_shift_over_tol": 0.0,
+   "mf6_s": 22.2,
+   "mean_age_all_discharge_yr": 76.07529845145768,
+   "water_volume_over_discharge_yr": 76.07529996742382
+  },
+  "one_step_1e5_yr": {
+   "note": "",
+   "answer": {
+    "age_wellfield_yr": 100.18827597625912,
+    "age_pw3_yr": 106.35447234118834,
+    "age_mw_r7_yr": 145.0427725532971,
+    "age_mw_w2_yr": 78.35740471350883
+   },
+   "shift_percent": {
+    "age_wellfield_yr": -0.09,
+    "age_pw3_yr": -0.08,
+    "age_mw_r7_yr": -0.1,
+    "age_mw_w2_yr": -0.09
+   },
+   "max_shift_over_tol": 0.021,
+   "mf6_s": 1.5,
+   "mean_age_all_discharge_yr": 76.01630302268644,
+   "water_volume_over_discharge_yr": 76.07530204956271
+  },
+  "one_step_1e4_yr": {
+   "note": "",
+   "answer": {
+    "age_wellfield_yr": 99.41600577346156,
+    "age_pw3_yr": 105.57026897870162,
+    "age_mw_r7_yr": 143.78015488152099,
+    "age_mw_w2_yr": 77.72526666297556
+   },
+   "shift_percent": {
+    "age_wellfield_yr": -0.86,
+    "age_pw3_yr": -0.82,
+    "age_mw_r7_yr": -0.97,
+    "age_mw_w2_yr": -0.9
+   },
+   "max_shift_over_tol": 0.214,
+   "mf6_s": 1.5,
+   "mean_age_all_discharge_yr": 75.48933608433688,
+   "water_volume_over_discharge_yr": 76.07530204956271
+  }
+ },
+ "independent": {
+  "global_age_balance": {
+   "mean_age_all_discharge_yr": 76.07471012055998,
+   "water_volume_over_discharge_yr": 76.07530204956271,
+   "note": "sum(Q_out * age) / sum(Q_out) over all WEL, RIV and GHB outflow cells of both models, against porosity * saturated volume / total discharge computed from the grids and heads"
+  },
+  "single_grid": {
+   "note": "whole valley on one 166.7 ft, 13-layer grid: no exchange of any kind",
+   "answer": {
+    "age_wellfield_yr": 101.47396453011902,
+    "age_pw3_yr": 106.74121279827185,
+    "age_mw_r7_yr": 142.27223590864156,
+    "age_mw_w2_yr": 77.95932564624523
+   },
+   "shift_percent": {
+    "age_wellfield_yr": 1.2,
+    "age_pw3_yr": 0.28,
+    "age_mw_r7_yr": -2.0,
+    "age_mw_w2_yr": -0.6
+   },
+   "max_shift_over_tol": 0.401,
+   "mf6_s": 8.4,
+   "mean_age_all_discharge_yr": 76.05834976061172,
+   "water_volume_over_discharge_yr": 76.05894046083122
+  }
+ },
+ "open_choices": {
+  "xt3d_off": {
+   "note": "DSP with XT3D_OFF in both transport models",
+   "answer": {
+    "age_wellfield_yr": 99.69376542055366,
+    "age_pw3_yr": 105.65552085293933,
+    "age_mw_r7_yr": 143.2282925916886,
+    "age_mw_w2_yr": 77.9783983236142
+   },
+   "shift_percent": {
+    "age_wellfield_yr": -0.58,
+    "age_pw3_yr": -0.74,
+    "age_mw_r7_yr": -1.35,
+    "age_mw_w2_yr": -0.57
+   },
+   "max_shift_over_tol": 0.269,
+   "mf6_s": 0.8,
+   "mean_age_all_discharge_yr": 76.07472010512018,
+   "water_volume_over_discharge_yr": 76.07530204956271
+  },
+  "atv_equal_ath1": {
+   "note": "transverse dispersivity for vertical flow 10 ft instead of 1 ft",
+   "answer": {
+    "age_wellfield_yr": 100.06622811388675,
+    "age_pw3_yr": 106.14912011838534,
+    "age_mw_r7_yr": 144.7392004483219,
+    "age_mw_w2_yr": 78.7722220100325
+   },
+   "shift_percent": {
+    "age_wellfield_yr": -0.21,
+    "age_pw3_yr": -0.27,
+    "age_mw_r7_yr": -0.31,
+    "age_mw_w2_yr": 0.44
+   },
+   "max_shift_over_tol": 0.088,
+   "mf6_s": 1.5,
+   "mean_age_all_discharge_yr": 76.07471030043706,
+   "water_volume_over_discharge_yr": 76.07530204956271
+  },
+  "exchange_defaults": {
+   "note": "GWT-GWT exchange without ADV_SCHEME",
+   "answer": {
+    "age_wellfield_yr": 100.2739201827219,
+    "age_pw3_yr": 106.44138198916819,
+    "age_mw_r7_yr": 145.18282599187538,
+    "age_mw_w2_yr": 78.42756590469853
+   },
+   "shift_percent": {
+    "age_wellfield_yr": 0.0,
+    "age_pw3_yr": 0.0,
+    "age_mw_r7_yr": 0.0,
+    "age_mw_w2_yr": 0.0
+   },
+   "max_shift_over_tol": 0.0,
+   "mf6_s": 1.5,
+   "mean_age_all_discharge_yr": 76.07471012055998,
+   "water_volume_over_discharge_yr": 76.07530204956271
+  },
+  "transport_closure": {
+   "note": "tighter transport closure",
+   "answer": {
+    "age_wellfield_yr": 100.27392018272185,
+    "age_pw3_yr": 106.44138198916752,
+    "age_mw_r7_yr": 145.1828259918754,
+    "age_mw_w2_yr": 78.4275659046984
+   },
+   "shift_percent": {
+    "age_wellfield_yr": -0.0,
+    "age_pw3_yr": -0.0,
+    "age_mw_r7_yr": 0.0,
+    "age_mw_w2_yr": -0.0
+   },
+   "max_shift_over_tol": 0.0,
+   "mf6_s": 1.5,
+   "mean_age_all_discharge_yr": 76.07471012055994,
+   "water_volume_over_discharge_yr": 76.07530204956271
+  },
+  "one_period_with_wells": {
+   "note": "NPER = 1 with the WEL data moved to period 1",
+   "answer": {
+    "age_wellfield_yr": 100.27392413081928,
+    "age_pw3_yr": 106.44138833499929,
+    "age_mw_r7_yr": 145.1828264344323,
+    "age_mw_w2_yr": 78.42756796727038
+   },
+   "shift_percent": {
+    "age_wellfield_yr": 0.0,
+    "age_pw3_yr": 0.0,
+    "age_mw_r7_yr": 0.0,
+    "age_mw_w2_yr": 0.0
+   },
+   "max_shift_over_tol": 0.0,
+   "mf6_s": 1.2,
+   "mean_age_all_discharge_yr": 76.07471310609445,
+   "water_volume_over_discharge_yr": 76.07530505746054
+  },
+  "flow_ims_0.001_10": {
+   "note": "flow closure 0.001 ft / 10 ft3/d (budget error about 0.1 %)",
+   "answer": {
+    "age_wellfield_yr": 100.13619617732856,
+    "age_pw3_yr": 106.44312695886019,
+    "age_mw_r7_yr": 145.11310642473822,
+    "age_mw_w2_yr": 78.20382977005474
+   },
+   "shift_percent": {
+    "age_wellfield_yr": -0.14,
+    "age_pw3_yr": 0.0,
+    "age_mw_r7_yr": -0.05,
+    "age_mw_w2_yr": -0.29
+   },
+   "max_shift_over_tol": 0.057,
+   "mf6_s": 1.4,
+   "mean_age_all_discharge_yr": 75.97156823354247,
+   "water_volume_over_discharge_yr": 75.97215261988443
+  }
+ },
+ "not_open_but_measured": {
+  "arithmetic_mean_of_well_cells": {
+   "note": "plain mean of the well cells instead of the flow-weighted mean the text defines",
+   "answer": {
+    "age_wellfield_yr": 98.63250158736265,
+    "age_pw3_yr": 106.44132608045415,
+    "age_mw_r7_yr": 145.18282599187538,
+    "age_mw_w2_yr": 78.42756590469853
+   },
+   "shift_percent": {
+    "age_wellfield_yr": -1.64,
+    "age_pw3_yr": -0.0,
+    "age_mw_r7_yr": 0.0,
+    "age_mw_w2_yr": 0.0
+   },
+   "max_shift_over_tol": 0.409,
+   "mf6_s": 1.5,
+   "mean_age_all_discharge_yr": 76.07471012055998,
+   "water_volume_over_discharge_yr": 76.07530204956271
+  },
+  "one_step_1000_yr": {
+   "note": "violates the stated doubling test",
+   "answer": {
+    "age_wellfield_yr": 92.27297383179413,
+    "age_pw3_yr": 98.27217971540918,
+    "age_mw_r7_yr": 132.12704823704402,
+    "age_mw_w2_yr": 71.92315114323016
+   },
+   "shift_percent": {
+    "age_wellfield_yr": -7.98,
+    "age_pw3_yr": -7.67,
+    "age_mw_r7_yr": -8.99,
+    "age_mw_w2_yr": -8.29
+   },
+   "max_shift_over_tol": 1.995,
+   "mf6_s": 1.5,
+   "mean_age_all_discharge_yr": 70.58893960655843,
+   "water_volume_over_discharge_yr": 76.07530204956271
+  },
+  "flow_ims_0.01_100": {
+   "note": "flow closure 0.01 ft / 100 ft3/d: budget errors near 1 %, violates the stated 0.05 %",
+   "answer": {
+    "age_wellfield_yr": 98.46968379241025,
+    "age_pw3_yr": 106.76705179229826,
+    "age_mw_r7_yr": 137.62341949019827,
+    "age_mw_w2_yr": 74.14356200340856
+   },
+   "shift_percent": {
+    "age_wellfield_yr": -1.8,
+    "age_pw3_yr": 0.31,
+    "age_mw_r7_yr": -5.21,
+    "age_mw_w2_yr": -5.46
+   },
+   "max_shift_over_tol": 1.092,
+   "mf6_s": 1.4,
+   "mean_age_all_discharge_yr": 75.24970899587578,
+   "water_volume_over_discharge_yr": 75.25009931082663
+  }
+ },
+ "missing_value_porosity": {
+  "0.15": {
+   "note": "",
+   "answer": {
+    "age_wellfield_yr": 68.36876977635002,
+    "age_pw3_yr": 72.57386013455853,
+    "age_mw_r7_yr": 98.9885976175215,
+    "age_mw_w2_yr": 53.47349427843719
+   },
+   "shift_percent": {
+    "age_wellfield_yr": -31.82,
+    "age_pw3_yr": -31.82,
+    "age_mw_r7_yr": -31.82,
+    "age_mw_w2_yr": -31.82
+   },
+   "max_shift_over_tol": 7.955,
+   "mf6_s": 1.5,
+   "mean_age_all_discharge_yr": 51.86924862751094,
+   "water_volume_over_discharge_yr": 51.86952412470185
+  },
+  "0.2": {
+   "note": "",
+   "answer": {
+    "age_wellfield_yr": 91.15818081253832,
+    "age_pw3_yr": 96.76496532548805,
+    "age_mw_r7_yr": 131.98450428169542,
+    "age_mw_w2_yr": 71.29784581030103
+   },
+   "shift_percent": {
+    "age_wellfield_yr": -9.09,
+    "age_pw3_yr": -9.09,
+    "age_mw_r7_yr": -9.09,
+    "age_mw_w2_yr": -9.09
+   },
+   "max_shift_over_tol": 2.273,
+   "mf6_s": 1.5,
+   "mean_age_all_discharge_yr": 69.15887617872497,
+   "water_volume_over_discharge_yr": 69.15936549960247
+  },
+  "0.25": {
+   "note": "",
+   "answer": {
+    "age_wellfield_yr": 113.94750240492718,
+    "age_pw3_yr": 120.9559797568971,
+    "age_mw_r7_yr": 164.98026467643123,
+    "age_mw_w2_yr": 89.12212406244055
+   },
+   "shift_percent": {
+    "age_wellfield_yr": 13.64,
+    "age_pw3_yr": 13.64,
+    "age_mw_r7_yr": 13.64,
+    "age_mw_w2_yr": 13.64
+   },
+   "max_shift_over_tol": 3.409,
+   "mf6_s": 1.5,
+   "mean_age_all_discharge_yr": 86.44844273482153,
+   "water_volume_over_discharge_yr": 86.44920687450308
+  },
+  "0.3": {
+   "note": "",
+   "answer": {
+    "age_wellfield_yr": 136.73673455401556,
+    "age_pw3_yr": 145.14690342924987,
+    "age_mw_r7_yr": 197.97587880256626,
+    "age_mw_w2_yr": 106.94632903530571
+   },
+   "shift_percent": {
+    "age_wellfield_yr": 36.36,
+    "age_pw3_yr": 36.36,
+    "age_mw_r7_yr": 36.36,
+    "age_mw_w2_yr": 36.36
+   },
+   "max_shift_over_tol": 9.091,
+   "mf6_s": 1.5,
+   "mean_age_all_discharge_yr": 103.73794829611711,
+   "water_volume_over_discharge_yr": 103.7390482494037
+  },
+  "0.35": {
+   "note": "",
+   "answer": {
+    "age_wellfield_yr": 159.52587726030228,
+    "age_pw3_yr": 169.33773634301133,
+    "age_mw_r7_yr": 230.97134666093788,
+    "age_mw_w2_yr": 124.77046072934674
+   },
+   "shift_percent": {
+    "age_wellfield_yr": 59.09,
+    "age_pw3_yr": 59.09,
+    "age_mw_r7_yr": 59.09,
+    "age_mw_w2_yr": 59.09
+   },
+   "max_shift_over_tol": 14.773,
+   "mf6_s": 1.5,
+   "mean_age_all_discharge_yr": 121.02739286292822,
+   "water_volume_over_discharge_yr": 121.0288896243043
+  }
+ },
+ "states": {
+  "nexg": 1248,
+  "mf6_s": 1.5471420288085938,
+  "cell_MW-R7": [
+   "age_reg",
+   6,
+   12,
+   14
+  ],
+  "cell_MW-W2": [
+   "age_wf",
+   6,
+   9,
+   11
+  ],
+  "regional_min_saturated_thickness_layer1_ft": 12.013891546053628,
+  "regional_max_head_above_land_surface_ft": -6.502222084810683,
+  "regional_RIV_in_ft3_per_d": 0.0,
+  "regional_GHB_in_ft3_per_d": 0.0,
+  "wellfield_min_saturated_thickness_layer1_ft": 11.907598802100097,
+  "wellfield_max_head_above_land_surface_ft": -6.441267442367462,
+  "wellfield_WEL_in_ft3_per_d": 0.0,
+  "wellfield_RIV_in_ft3_per_d": 0.0,
+  "mean_age_all_discharge_yr": 76.07471012055998,
+  "water_volume_over_discharge_yr": 76.07530204956271,
+  "total_discharge_ft3_per_d": 261119.66749778902,
+  "age_reg_age_min_yr": 9.426342557000632,
+  "age_reg_age_max_yr": 231.5302594338563,
+  "age_reg_age_mean_yr": 71.14001589919803,
+  "age_reg_percent_discrepancy": 0.0,
+  "age_wf_age_min_yr": 13.508094477329834,
+  "age_wf_age_max_yr": 176.5610018702138,
+  "age_wf_age_mean_yr": 75.04331673397417,
+  "age_wf_percent_discrepancy": -0.0,
+  "regional_percent_discrepancy": -0.0,
+  "wellfield_percent_discrepancy": 0.0,
+  "well_cell_ages_yr": {
+   "pw-1(8, 13, 13)": 93.78,
+   "pw-1(9, 13, 13)": 107.19,
+   "pw-1(10, 13, 13)": 113.2,
+   "pw-1(11, 13, 13)": 115.62,
+   "pw-2(10, 6, 16)": 78.57,
+   "pw-2(11, 6, 16)": 81.98,
+   "pw-2(12, 6, 16)": 88.47,
+   "pw-2(13, 6, 16)": 94.65,
+   "pw-3(8, 18, 9)": 104.56,
+   "pw-3(9, 18, 9)": 108.32
+  }
+ },
+ "seconds": 219.4
+}

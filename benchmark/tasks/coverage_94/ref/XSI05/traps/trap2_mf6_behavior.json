@@ -1,0 +1,80 @@
+{
+ "trap": "trap2_mf6_behavior",
+ "wrong_setup": "channel GHB with its salinity in an aux column named CONCENTRATION and no DENSITY column: BUY looks for the species name of the delivered model (SALINITY) and silently treats the channel as fresh water",
+ "options": {
+  "channel_kw": "{'boundary': 'ghb_no_density'}"
+ },
+ "answer": {
+  "lens_depth_mw1_today_m": 8.886,
+  "lens_thinning_mw1_drought_m": 2.476,
+  "lens_depth_mw1_month60_m": 8.241,
+  "gallery_chloride_peak_mgL": 1970.622,
+  "gallery_chloride_month60_mgL": 713.35,
+  "lens_thinning_mw2_channel_m": 1.954
+ },
+ "reference": {
+  "lens_depth_mw1_today_m": 8.886,
+  "lens_thinning_mw1_drought_m": 2.476,
+  "lens_depth_mw1_month60_m": 8.241,
+  "gallery_chloride_peak_mgL": 1970.622,
+  "gallery_chloride_month60_mgL": 713.35,
+  "lens_thinning_mw2_channel_m": 1.514
+ },
+ "shift_in_units_of_tol": {
+  "lens_depth_mw1_today_m": 0.0,
+  "lens_thinning_mw1_drought_m": 0.0,
+  "lens_depth_mw1_month60_m": -0.0,
+  "gallery_chloride_peak_mgL": -0.0,
+  "gallery_chloride_month60_mgL": 0.0,
+  "lens_thinning_mw2_channel_m": 2.91
+ },
+ "mf6_error": null,
+ "diag": {
+  "today": {
+   "mf6_seconds": 113.5,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_m": -0.014787144280104286,
+   "head_max_m": 0.25073880824359923,
+   "c_min": 0.0003340790489806035,
+   "c_max": 1.0277511785952336
+  },
+  "drought": {
+   "mf6_seconds": 29.0,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  "channel": {
+   "mf6_seconds": 56.8,
+   "flow_max_pct_discrepancy": 0.0,
+   "channel_cells": 19
+  },
+  "mw1_cell_1based": 291,
+  "mw2_cell_1based": 392,
+  "gallery_chloride_today_mgL": 257.4124738807916,
+  "lens_depth_mw2_today_m": 8.466761055432647,
+  "gallery_chloride_month": 24,
+  "lens_depth_mw1_by_6_months": [
+   8.113,
+   7.504,
+   6.882,
+   6.41,
+   6.718,
+   7.15,
+   7.506,
+   7.796,
+   8.038,
+   8.241
+  ],
+  "gallery_chloride_by_6_months": [
+   414.9,
+   626.2,
+   1307.1,
+   1970.6,
+   1450.0,
+   1166.1,
+   991.5,
+   872.0,
+   783.4,
+   713.4
+  ]
+ }
+}

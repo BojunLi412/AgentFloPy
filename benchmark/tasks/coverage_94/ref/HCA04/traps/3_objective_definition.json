@@ -1,0 +1,43 @@
+{
+ "trap": "3_objective_definition",
+ "type": "objective_definition",
+ "what": "Unweighted sum of squares (heads in m, flows in L/s) instead of heads / 0.10 m and flows / 5 % of the measured flow.",
+ "runs": {
+  "unweighted": {
+   "keys": {
+    "phi_min": {
+     "trap": 6.25241232291705,
+     "reference": 10.890135704473927,
+     "shift_over_tol": 10.65
+    },
+    "k_zone1_m_per_d": {
+     "trap": 40.52842623370934,
+     "reference": 42.37325845438848,
+     "shift_over_tol": 1.45
+    },
+    "streambed_k_m_per_d": {
+     "trap": 0.3097376889848653,
+     "reference": 0.23484903548467148,
+     "shift_over_tol": 6.38
+    },
+    "flow_s5_pred_L_per_s": {
+     "trap": 119.74889701748691,
+     "reference": 118.89182516796423,
+     "shift_over_tol": 0.72
+    },
+    "depletion_s5_L_per_s": {
+     "trap": 22.94481948954308,
+     "reference": 22.420325964706237,
+     "shift_over_tol": 0.78
+    },
+    "sens_flow_s5_to_streambed_k_L_per_s": {
+     "trap": 3.092323797187646,
+     "reference": 5.03559190818379,
+     "shift_over_tol": 2.57
+    }
+   },
+   "max_shift_over_tol": 10.65
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

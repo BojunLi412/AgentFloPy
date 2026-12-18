@@ -1,0 +1,27 @@
+{
+ "trap": "trap2_mf6_behavior",
+ "wrong_setup": "DSP given as ALH = 10, ATH1 = 1, ATV = 0.25 (MT3D/SEAWAT habit): MF6 then uses ATH2 = ATH1 = 1 m for the vertical spreading of the horizontally flowing water",
+ "options": {
+  "ath2": "mt3d_style"
+ },
+ "answer": {
+  "toe_stage1_m": 92.437,
+  "q_max_m3d_per_km": 210.0,
+  "toe_at_q_max_m": 205.17,
+  "tds_at_150_gL": 0.0
+ },
+ "reference": {
+  "toe_stage1_m": 215.314,
+  "q_max_m3d_per_km": 130.0,
+  "toe_at_q_max_m": 335.607,
+  "tds_at_150_gL": 0.766
+ },
+ "shift_in_units_of_tol": {
+  "toe_stage1_m": -8.15,
+  "q_max_m3d_per_km": 5.33,
+  "toe_at_q_max_m": -6.48,
+  "tds_at_150_gL": -4.0
+ },
+ "mf6_error": null,
+ "max_flow_pct_discrepancy": 0.0
+}

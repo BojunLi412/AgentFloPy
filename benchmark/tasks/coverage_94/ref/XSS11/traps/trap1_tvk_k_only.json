@@ -1,0 +1,48 @@
+{
+ "task": "XSS11",
+ "trap": 1,
+ "name": "tvk_k_only",
+ "trap_type": "mf6_behavior",
+ "description": "TVK changes K of the lined layer-1 cells only. The NPF package uses K33OVERK: the ratio was turned into an absolute K33 when NPF was read, TVK leaves it alone, so the liner does not act vertically.",
+ "keys": {
+  "stage_15may_ft": {
+   "ref": 5223.742746220956,
+   "value": 5223.742746220956,
+   "shift": 0.0,
+   "tol_abs": 0.1,
+   "ratio": 0.0
+  },
+  "stage_30sep_ft": {
+   "ref": 5218.575496134972,
+   "value": 5216.734375820487,
+   "shift": -1.8411203144851243,
+   "tol_abs": 0.1,
+   "ratio": 18.411203144851243
+  },
+  "seepage_jul_sep_acft": {
+   "ref": 80.82547480100872,
+   "value": 336.9784321088797,
+   "shift": 256.15295730787096,
+   "tol_abs": 4.041273740050436,
+   "ratio": 63.38421343976419
+  },
+  "toe_drain_peak_gpm": {
+   "ref": 566.9995960027082,
+   "value": 859.1167047029948,
+   "shift": 292.1171087002865,
+   "tol_abs": 22.67998384010833,
+   "ratio": 12.87995224157493
+  },
+  "head_pzn2_31aug_ft": {
+   "ref": 5208.277273540946,
+   "value": 5213.915335543729,
+   "shift": 5.638062002783045,
+   "tol_abs": 0.05,
+   "ratio": 112.76124005566089
+  }
+ },
+ "max_shift_over_tol": 112.76124005566089,
+ "proven": true,
+ "comfortable": true,
+ "note": "time steps reported as not converged in this trap run: 0 (the run ends with normal termination)"
+}

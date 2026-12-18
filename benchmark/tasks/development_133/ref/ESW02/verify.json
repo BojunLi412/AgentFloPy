@@ -1,0 +1,17 @@
+{
+  "ref_dx1_dt2": {
+    "q_out_5min_L_per_s_per_m": 1.1937252427602907,
+    "time_to_90pct_equilibrium_min": 7.41830390433789
+  },
+  "dx0.5_dt1": {
+    "q_out_5min_L_per_s_per_m": 1.1937252431195589,
+    "time_to_90pct_equilibrium_min": 7.352089350434725
+  },
+  "dx1_dt1": {
+    "q_out_5min_L_per_s_per_m": 1.1937252431084566,
+    "time_to_90pct_equilibrium_min": 7.389596324448331
+  },
+  "kinematic_q5min_L_per_s_per_m": 1.1937252429114136,
+  "kinematic_te_min": 7.790967324650735,
+  "kinematic_t90_min": 7.313695730994183
+}

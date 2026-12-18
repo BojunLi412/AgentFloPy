@@ -1,0 +1,48 @@
+{
+ "trap": "west/east CHD inflow temperature set to 9.5 degC in all aquifer layers instead of the geotherm of each layer",
+ "kwargs": {
+  "chd_temp": [
+   9.5,
+   9.5,
+   9.5,
+   9.5,
+   9.5,
+   9.5,
+   9.5,
+   9.5,
+   9.5,
+   9.5,
+   9.5,
+   9.5,
+   9.5,
+   9.5,
+   9.5,
+   9.5
+  ]
+ },
+ "keys": {
+  "bhe_mean_temp_25yr_C": {
+   "value": 4.976712263695014,
+   "ref": 5.663960317635697,
+   "shift": -0.6872480539406824,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 2.2908268464689416
+  },
+  "temp_mw_layer4_25yr_C": {
+   "value": 6.750774433422084,
+   "ref": 7.3590623415994045,
+   "shift": -0.6082879081773207,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 2.027626360591069
+  }
+ },
+ "any_key_outside_tol": true
+}

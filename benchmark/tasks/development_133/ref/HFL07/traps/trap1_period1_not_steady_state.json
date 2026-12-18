@@ -1,0 +1,18 @@
+{
+  "trap": "trap1_period1_not_steady_state",
+  "kwargs": {
+    "sp1_transient": true
+  },
+  "answer": {
+    "t50_days": 0.9389533877347742,
+    "q_spring_365d_m3_per_d": 770.8930045633988
+  },
+  "reference": {
+    "t50_days": 316.01103217375606,
+    "q_spring_365d_m3_per_d": 997.4266136234219
+  },
+  "rel_shift": {
+    "t50_days": -0.9970287322525547,
+    "q_spring_365d_m3_per_d": -0.22711807161138253
+  }
+}

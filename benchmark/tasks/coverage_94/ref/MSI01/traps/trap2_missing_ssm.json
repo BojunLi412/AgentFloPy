@@ -1,0 +1,31 @@
+{
+ "trap": "trap2_missing_ssm",
+ "wrong_setup": "sea GHB not listed in SSM: water entering from the sea carries no chloride",
+ "options": {
+  "ssm_sea": false
+ },
+ "answer": {
+  "toe_year40_m": null,
+  "toe_year50_m": null,
+  "cl_mw_year50_mgL": 0.0
+ },
+ "reference": {
+  "toe_year40_m": 131.528,
+  "toe_year50_m": 176.809,
+  "cl_mw_year50_mgL": 12271.284
+ },
+ "shift_in_units_of_tol": {
+  "toe_year40_m": "undefined (no 50 % contour: no wedge)",
+  "toe_year50_m": "undefined (no 50 % contour: no wedge)",
+  "cl_mw_year50_mgL": -10.0
+ },
+ "normal_termination": true,
+ "diag": {
+  "mf6_seconds": 2.8,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": 0.1934303874447705,
+  "head_max_m": 0.9167500239810603,
+  "conc_min": 0.0,
+  "conc_max": 0.0
+ }
+}

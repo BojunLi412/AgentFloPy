@@ -1,0 +1,2 @@
+IRCH given: False  recharge that enters the model: 1.000 m3/d of 2.0 applied   warning in listing: False
+IRCH given: True   recharge that enters the model: 2.000 m3/d of 2.0 applied   warning in listing: False

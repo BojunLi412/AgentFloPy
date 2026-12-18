@@ -1,0 +1,34 @@
+{
+ "task": "MSS02",
+ "trap": 1,
+ "name": "pile_thickness_inches_as_feet",
+ "trap_type": "unit_conversion",
+ "description": "Sheet-pile thickness 0.5 in used as 0.5 ft when forming K/thickness (all other conversions right): the pile is 12 times too tight.",
+ "keys": {
+  "seepage_gpm_per_100ft": {
+   "ref": 30.923997633178022,
+   "value": 27.798453713773426,
+   "shift": -3.1255439194045955,
+   "tol_abs": 0.9277199289953406,
+   "ratio": 3.3690598010429214
+  },
+  "uplift_head_p1_ft": {
+   "ref": 520.8298952321663,
+   "value": 516.3226856321884,
+   "shift": -4.507209599977955,
+   "tol_abs": 0.3,
+   "ratio": 15.024031999926517
+  },
+  "uplift_force_kip_per_ft": {
+   "ref": 59.415741543878525,
+   "value": 50.662521519063944,
+   "shift": -8.753220024814581,
+   "tol_abs": 1.4853935385969632,
+   "ratio": 5.8928625965900485
+  }
+ },
+ "max_shift_over_tol": 15.024031999926517,
+ "proven": true,
+ "comfortable": true,
+ "note": "head range in the trap run 506.00 to 532.00 ft; MF6 budget discrepancy 0.0 %"
+}

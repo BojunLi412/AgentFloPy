@@ -1,0 +1,19 @@
+{
+  "reference": {
+    "peak_conc_mg_per_L": 230.9032519193705,
+    "time_of_peak_d": 103.69999999999837
+  },
+  "analytical_peak_mg_per_L": 232.39757553622093,
+  "analytical_peak_time_d": 103.64000000000009,
+  "analytical_daily_peak": 232.3761191423426,
+  "analytical_daily_peak_day": 104,
+  "fine_dx0.25_dt0.05": {
+    "peak_conc_mg_per_L": 231.954076736625,
+    "time_of_peak_d": 103.39999999999611
+  },
+  "coarse_dx1_dt0.25": {
+    "peak_conc_mg_per_L": 227.91263920603345,
+    "time_of_peak_d": 104.0
+  },
+  "rel_err_peak_vs_analytical": -0.006430031007864517
+}

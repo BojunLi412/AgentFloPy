@@ -1,0 +1,1 @@
+{"heat_recovered_mean_MWh": ["rel", 0.06], "efficiency_p10": ["abs", 0.025], "prob_efficiency_below_40pct": ["abs", 0.05], "cooling_delivered_mean_MWh": ["rel", 0.10]}

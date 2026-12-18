@@ -1,0 +1,41 @@
+{
+ "task": "HSS08",
+ "trap": 1,
+ "name": "tvk_xt3d_k_only",
+ "trap_type": "mf6_behavior",
+ "description": "XT3D switched on for the nested grid and TVK lists only K for the ditch cells: K22 keeps the open-ditch value (NPF copied K into K22 when it read its input), so the backfilled ditch still conducts along its length.",
+ "keys": {
+  "ditch_outflow_2025_m3": {
+   "ref": 21739.165694398573,
+   "value": 21713.7788434776,
+   "shift": -25.386850920971483,
+   "tol_abs": 1086.9582847199288,
+   "ratio": 0.02335586496542762
+  },
+  "fen_et_2027_m3": {
+   "ref": 30677.19657109289,
+   "value": 29980.664248765137,
+   "shift": -696.5323223277519,
+   "tol_abs": 1227.0878628437156,
+   "ratio": 0.5676303575471544
+  },
+  "p1_depth_31aug2026_m": {
+   "ref": 0.3968163248943668,
+   "value": 0.39606600277717163,
+   "shift": -0.000750322117195168,
+   "tol_abs": 0.015,
+   "ratio": 0.05002147447967786
+  },
+  "p1_depth_31aug2027_m": {
+   "ref": 0.2196912463969909,
+   "value": 0.263668136266503,
+   "shift": 0.04397688986951209,
+   "tol_abs": 0.015,
+   "ratio": 2.931792657967473
+  }
+ },
+ "max_shift_over_tol": 2.931792657967473,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

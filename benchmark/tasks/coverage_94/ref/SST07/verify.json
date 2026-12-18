@@ -1,0 +1,38 @@
+{
+ "reference": {
+  "head_corner_m": 3.4585615740411817,
+  "head_centre_m": 2.443561287619625
+ },
+ "refined_x3": {
+  "head_corner_m": 3.4462653753504724,
+  "head_centre_m": 2.431524899249267
+ },
+ "max_abs_diff_refined_x3_m": 0.012296198690709303,
+ "max_abs_diff_default_solver_m": 0.00027313367422099333,
+ "max_abs_diff_convertible_cells_m": 0.0,
+ "recharge_total_m3_per_d": 1800.0,
+ "mean_head_rise_in_sea_cells_m": 0.7563025210084033,
+ "stated_start_and_closure_1e-6_difference_over_tolerance": {
+  "MF6_DEFAULT": 3.5983650170656745e-05,
+  "SIMPLE": 3.5983650170656745e-05,
+  "MODERATE": 5.271974590215223e-06,
+  "COMPLEX": 6.000995966815026e-06
+ },
+ "preset_without_stated_closure": {
+  "COMPLEX_only_start_17_m": {
+   "head_corner_m": 3.2617487835149075,
+   "head_centre_m": 2.3171646620961557,
+   "difference_over_tolerance": 4.920319763156855
+  },
+  "COMPLEX_only_start_1_m": {
+   "head_corner_m": 3.4505079755968238,
+   "head_centre_m": 2.4427681856902863,
+   "difference_over_tolerance": 0.20133996110894836
+  },
+  "MODERATE_only_start_17_m": {
+   "head_corner_m": 3.4606119876059176,
+   "head_centre_m": 2.44438516213777,
+   "difference_over_tolerance": 0.05126033911839745
+  }
+ }
+}

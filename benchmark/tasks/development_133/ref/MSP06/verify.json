@@ -1,0 +1,10 @@
+{
+ "disu_single_model": {
+  "tile_drain_outflow_m3_per_d": 1502.4671703563013,
+  "head_deep_obs_m": 17.831626260030067
+ },
+ "reference": {
+  "tile_drain_outflow_m3_per_d": 1502.4671703566783,
+  "head_deep_obs_m": 17.831626260030067
+ }
+}

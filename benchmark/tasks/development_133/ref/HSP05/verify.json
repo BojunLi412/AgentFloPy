@@ -1,0 +1,18 @@
+{
+ "dt5": {
+  "fw_conc_pumped_year15_ug_per_L": 306.90527010800116,
+  "time_pumped_exceeds_5ug_per_L_yr": 8.304160839371235
+ },
+ "dt2.5": {
+  "fw_conc_pumped_year15_ug_per_L": 307.0946216855292,
+  "time_pumped_exceeds_5ug_per_L_yr": 8.355583299108593
+ },
+ "upstream": {
+  "fw_conc_pumped_year15_ug_per_L": 305.7965042783525,
+  "time_pumped_exceeds_5ug_per_L_yr": 6.5150249453518265
+ },
+ "reference": {
+  "fw_conc_pumped_year15_ug_per_L": 306.49536853380965,
+  "time_pumped_exceeds_5ug_per_L_yr": 8.20423346763276
+ }
+}

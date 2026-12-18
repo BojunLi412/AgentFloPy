@@ -1,0 +1,16 @@
+{
+  "trap": "trap1_iconvert0_specific_yield_ignored",
+  "kwargs": {
+    "iconvert0": true
+  },
+  "answer": {
+    "Sy": null,
+    "note": "no root in [0.02, 0.4]: s - s_obs = 1.2240, 1.2240"
+  },
+  "reference": {
+    "Sy": 0.07487548828125
+  },
+  "shift": {
+    "Sy_abs": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "time_to_mcl_5ug_yr": {
+    "value": 2.737411495212442,
+    "shift": -3.795713689170914,
+    "rel_shift": -0.5809950953096854,
+    "shift_over_tol": 9.683251588494757,
+    "outside_tol": true
+  },
+  "tce_pumped_3yr_ug_per_L": {
+    "value": 3.2969511409577477,
+    "shift": -45.41458236349322,
+    "rel_shift": -0.9323168271707872,
+    "shift_over_tol": 9.323168271707871,
+    "outside_tol": true
+  }
+}

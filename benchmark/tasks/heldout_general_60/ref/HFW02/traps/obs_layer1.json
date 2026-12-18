@@ -1,0 +1,36 @@
+{
+ "variant": "obs_layer1",
+ "trap": "piezometer heads compared with layer-1 heads although the piezometers are screened in the lower sand (layer 3)",
+ "trap_type": "output_extraction",
+ "keys": {
+  "K_sand_m_per_d": {
+   "reference": 14.073654719505726,
+   "trap_value": 16.430341953925524,
+   "abs_shift": 2.356687234419798,
+   "rel_shift": 0.16745381930917275,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "shift_over_tol": 4.186345482729319
+  },
+  "recharge_mm_per_yr": {
+   "reference": 280.5916118429081,
+   "trap_value": 276.48611547527247,
+   "abs_shift": -4.105496367635624,
+   "rel_shift": -0.014631571987027627,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 0.48771906623425426
+  }
+ },
+ "keys_outside_tol": [
+  "K_sand_m_per_d"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "fit_cost": 82.58565918771394
+ }
+}

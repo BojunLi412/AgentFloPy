@@ -1,0 +1,39 @@
+{
+ "trap": "4_time_discretization",
+ "type": "time_discretization",
+ "what": "48 uniform 1-hour time steps with each reading compared at the nearest step end, instead of one step per reading interval.",
+ "keys": {
+  "phi_min_ft2": {
+   "trap": 2.383439013830382,
+   "reference": 0.0023375224234995252,
+   "shift_over_tol": 25466.08
+  },
+  "k_aquifer_ft_per_d": {
+   "trap": 89.98104815766145,
+   "reference": 84.96798458761785,
+   "shift_over_tol": 1.97
+  },
+  "storativity": {
+   "trap": 0.0002970251782866951,
+   "reference": 0.0001516061300861743,
+   "shift_over_tol": 19.18
+  },
+  "kv_clay_ft_per_d": {
+   "trap": 0.013622664002338393,
+   "reference": 0.01982228137035149,
+   "shift_over_tol": 6.26
+  },
+  "drawdown_hollis_180d_ft": {
+   "trap": 1.6117569491000268,
+   "reference": 1.5253030907000493,
+   "shift_over_tol": 1.89
+  },
+  "watertable_decline_tw1_180d_ft": {
+   "trap": 0.8510015990899547,
+   "reference": 1.0734741555299934,
+   "shift_over_tol": 5.18
+  }
+ },
+ "max_shift_over_tol": 25466.08,
+ "moves_a_key_beyond_tol": true
+}

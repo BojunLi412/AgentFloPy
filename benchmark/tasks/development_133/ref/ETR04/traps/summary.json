@@ -1,0 +1,14 @@
+{
+  "t1_one_step_per_period": {
+    "peak_conc_mg_per_L": {
+      "value": 47.85836629135673,
+      "shift": -183.04488562801376,
+      "rel_shift": -0.7927341174559617
+    },
+    "time_of_peak_d": {
+      "value": 250.0,
+      "shift": 146.30000000000163,
+      "rel_shift": 1.4108003857280997
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# Cedar Flats wellfield model, regional + nested wellfield grid (feet, days)
+BEGIN options
+  BOUNDNAMES
+END options
+
+BEGIN dimensions
+  MAXBOUND  10
+END dimensions
+
+BEGIN period  2
+  8 13 13 -1.25119600E+04 PW-1
+  9 13 13 -1.25126800E+04 PW-1
+  10 13 13 -1.25126800E+04 PW-1
+  11 13 13 -1.25126800E+04 PW-1
+  10 6 16 -9.14388000E+03 PW-2
+  11 6 16 -9.14388000E+03 PW-2
+  12 6 16 -9.14337000E+03 PW-2
+  13 6 16 -9.14388000E+03 PW-2
+  8 18 9 -1.34746000E+04 PW-3
+  9 18 9 -1.34754000E+04 PW-3
+END period  2
+

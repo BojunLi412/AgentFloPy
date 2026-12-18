@@ -1,0 +1,13 @@
+month,days,heat_extracted_kWh
+Oct,31,2100
+Nov,30,4300
+Dec,31,6200
+Jan,31,7000
+Feb,28,5600
+Mar,31,3900
+Apr,30,1700
+May,31,0
+Jun,30,-1400
+Jul,31,-2600
+Aug,31,-2200
+Sep,30,-600

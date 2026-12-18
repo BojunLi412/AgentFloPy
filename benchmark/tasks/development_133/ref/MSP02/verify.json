@@ -1,0 +1,18 @@
+{
+ "ndelaycells39": {
+  "subsidence_well_m": 0.1595258981894841,
+  "subsidence_benchmark_m": 0.03193611668013533
+ },
+ "nstp480": {
+  "subsidence_well_m": 0.15952591300869212,
+  "subsidence_benchmark_m": 0.03193613203365116
+ },
+ "ndelay39_nstp480": {
+  "subsidence_well_m": 0.15952592218558587,
+  "subsidence_benchmark_m": 0.031936140744634876
+ },
+ "reference": {
+  "subsidence_well_m": 0.15952589543054121,
+  "subsidence_benchmark_m": 0.03193611405226536
+ }
+}

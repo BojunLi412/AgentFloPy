@@ -1,0 +1,61 @@
+{
+ "T1_uzt_with_uzf_seepage": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "seepage_nitrate_fw_mgN_per_L",
+   "creek_inflow_nitrate_fw_mgN_per_L",
+   "denitrification_kgN_per_yr"
+  ],
+  "max_shift_over_tol": 43.31
+ },
+ "T2_decay_keyword_missing": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "seepage_nitrate_fw_mgN_per_L",
+   "creek_inflow_nitrate_fw_mgN_per_L",
+   "pw1_nitrate_mgN_per_L",
+   "denitrification_kgN_per_yr"
+  ],
+  "max_shift_over_tol": 30.03
+ },
+ "T3_atv_not_ath2": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "seepage_nitrate_fw_mgN_per_L",
+   "creek_inflow_nitrate_fw_mgN_per_L",
+   "pw1_nitrate_mgN_per_L",
+   "denitrification_kgN_per_yr"
+  ],
+  "max_shift_over_tol": 12.13
+ },
+ "T4_ghb_inflow_not_in_ssm": {
+  "type": "missing_ssm",
+  "keys_beyond_tol": [
+   "seepage_nitrate_fw_mgN_per_L",
+   "creek_inflow_nitrate_fw_mgN_per_L",
+   "pw1_nitrate_mgN_per_L",
+   "denitrification_kgN_per_yr"
+  ],
+  "max_shift_over_tol": 3.29
+ },
+ "T5_lagoon_as_no3": {
+  "type": "unit_conversion",
+  "keys_beyond_tol": [
+   "seepage_nitrate_fw_mgN_per_L",
+   "creek_inflow_nitrate_fw_mgN_per_L",
+   "pw1_nitrate_mgN_per_L",
+   "denitrification_kgN_per_yr"
+  ],
+  "max_shift_over_tol": 24.83
+ },
+ "T6_not_steady": {
+  "type": "time_discretization",
+  "keys_beyond_tol": [
+   "seepage_nitrate_fw_mgN_per_L",
+   "creek_inflow_nitrate_fw_mgN_per_L",
+   "pw1_nitrate_mgN_per_L",
+   "denitrification_kgN_per_yr"
+  ],
+  "max_shift_over_tol": 14.78
+ }
+}

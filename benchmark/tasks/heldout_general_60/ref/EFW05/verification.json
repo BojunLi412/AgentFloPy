@@ -1,0 +1,3 @@
+{
+ "text": "Kinematic-wave closed form (theta_in 0.2224, front speed 0.02438 m/d): arrival 820.2 d, cumulative 689.0 mm vs MF6 818.1 d (-0.25 %) and 694.1 mm (+0.74 %); 4x finer steps 818.2 d / 694.1 mm. Trap runs (ref/EFW05/traps/): no_sto: cum_recharge_3yr_mm 694.1 -> 2738 (98.1 x tol)."
+}

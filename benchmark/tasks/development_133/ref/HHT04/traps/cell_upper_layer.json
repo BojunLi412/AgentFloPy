@@ -1,0 +1,31 @@
+{
+ "trap": "pumped temperature read from the upper-layer aquifer cell at the well instead of the MWE well temperature",
+ "kwargs": {
+  "report": "cell0"
+ },
+ "keys": {
+  "pumped_temp_60d_C": {
+   "value": 11.802646400361738,
+   "ref": 13.245334572470622,
+   "shift": -1.442688172108884,
+   "tol": [
+    "abs",
+    0.25
+   ],
+   "tol_abs": 0.25,
+   "shift_over_tol": 5.770752688435536
+  },
+  "pumped_temp_120d_C": {
+   "value": 14.872489973170673,
+   "ref": 14.265652042786032,
+   "shift": 0.606837930384641,
+   "tol": [
+    "abs",
+    0.25
+   ],
+   "tol_abs": 0.25,
+   "shift_over_tol": 2.427351721538564
+  }
+ },
+ "any_key_outside_tol": true
+}

@@ -1,0 +1,40 @@
+{
+ "trap": "4_unit_conversion",
+ "description": "pumping rates in m3/h entered as m3/d (not multiplied by 24)",
+ "changed": {
+  "m3h_to_m3d": 1.0
+ },
+ "keys": {
+  "compaction_l2_2025_mm": {
+   "reference": 23.01452187820897,
+   "trap": 0.117752522679565,
+   "shift_over_tol": 39.8
+  },
+  "compaction_l3_2025_mm": {
+   "reference": 95.25126776322226,
+   "trap": 4.4795503750055685,
+   "shift_over_tol": 31.77
+  },
+  "days_to_100mm": {
+   "reference": 4088.5083417422297,
+   "trap": null,
+   "shift_over_tol": null
+  },
+  "residual_subsidence_2080_mm": {
+   "reference": 88.77638766922362,
+   "trap": 3.2686059819814925,
+   "shift_over_tol": 38.53
+  },
+  "days_after_shutdown_back_to_50mm": {
+   "reference": null,
+   "trap": 15.21875,
+   "wrong": true
+  }
+ },
+ "minimum_subsidence_after_shutdown_mm": {
+  "reference": 88.77638766922362,
+  "trap": 3.2686059819814925
+ },
+ "note": "shift_over_tol null = 100 mm is never reached in the trap run; 'wrong' = the trap run returns a number for the key whose correct answer is null",
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,33 @@
+{
+ "trap": "6_output_extraction_month_ends",
+ "type": "output_extraction",
+ "what": "The observation file has one row per time step (the steady period first, then 3 per month); month-end heads are rows 4, 7, 10, ... Taking rows 3, 6, 9, ... (steady row not skipped) compares each reading with the head one time step (about 10 days) earlier.",
+ "runs": {
+  "rows_misindexed": {
+   "keys": {
+    "phi_min_m2": {
+     "trap": 0.2601122193563977,
+     "reference": 0.15101064401288278,
+     "shift_over_tol": 24.08
+    },
+    "specific_yield": {
+     "trap": 0.11330904716426217,
+     "reference": 0.1179652286781074,
+     "shift_over_tol": 1.97
+    },
+    "recharge_fraction": {
+     "trap": 0.20874006707211293,
+     "reference": 0.20983559873601146,
+     "shift_over_tol": 0.26
+    },
+    "head_ow2_end_2022_m": {
+     "trap": 61.599946451519,
+     "reference": 61.659012980572,
+     "shift_over_tol": 1.97
+    }
+   },
+   "max_shift_over_tol": 24.08
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

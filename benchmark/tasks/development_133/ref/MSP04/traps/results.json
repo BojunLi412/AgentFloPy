@@ -1,0 +1,18 @@
+{
+ "viscosity_reference_temperature_20C": {
+  "head_rise_obs_m": 2.002920689935415,
+  "temperature_obs_C": 58.10097789414843
+ },
+ "no_ssm_for_injection_temperature": {
+  "head_rise_obs_m": 1.6903009219350116,
+  "temperature_obs_C": 2.9815394765591945
+ },
+ "bulk_heat_capacity_entered_as_solid": {
+  "head_rise_obs_m": 1.6451192699596167,
+  "temperature_obs_C": 49.865416583285345
+ },
+ "reference": {
+  "head_rise_obs_m": 1.6303487101430374,
+  "temperature_obs_C": 58.100965898885114
+ }
+}

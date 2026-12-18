@@ -1,0 +1,10 @@
+A contractor will dewater a foundation excavation next to Mill Creek and pipe the pumped water straight into the creek. The county wants to know the creek flow at the outlet gauge and the pumping level after 60 days. Site: a straight alluvial valley 2,000 m long (west to east) and 1,500 m wide (south to north), bounded on all four sides by bedrock (treat all valley edges as no-flow). The alluvium is unconfined sand and gravel: land surface at 32.0 m, base at 0.0 m, hydraulic conductivity 25 m/d, specific yield 0.15, specific storage 1e-5 1/m. Areal recharge is 6 inches per year. Mill Creek runs straight from the west edge to the east edge along a line 1,100 m north of the south valley wall; it enters at the west edge with a flow of 40 L/s, has a rectangular channel 6.0 m wide with a bed slope of 0.0015 and Manning's n of 0.035 (SI), a streambed top elevation of 27.0 m at the west edge that falls along the channel at the bed slope, and a 0.5-m-thick streambed with vertical hydraulic conductivity 0.3 m/d. The outlet gauge is where the creek leaves the valley at the east edge. Before pumping, the aquifer and creek are in equilibrium with the recharge. The dewatering well is 1,000 m east of the west edge and 250 m south of the creek, fully penetrates the alluvium, has a 12-inch diameter, and pumps a constant 25 L/s for 60 days; all of the pumped water is piped to the creek and discharged into it 600 m east of the west edge. Build a MODFLOW 6 model (metres, days; one layer and a uniform grid of 25 m or finer is fine) with the creek in SFR, the well in MAW and the pipeline in MVR. Report in answer.json: gauge_flow_L_per_s, the creek flow at the outlet gauge 60 days after pumping starts (L/s), and well_water_level_m, the water level inside the dewatering well at that time (m).
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `gauge_flow_L_per_s`
+- `well_water_level_m`
+
+Compute every value from MODFLOW 6 output written by your own model run.

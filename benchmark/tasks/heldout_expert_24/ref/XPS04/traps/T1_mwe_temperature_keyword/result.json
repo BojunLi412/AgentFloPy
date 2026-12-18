@@ -1,0 +1,93 @@
+{
+ "trap": "T1_mwe_temperature_keyword",
+ "trap_type": "mf6_behavior",
+ "description": "Injection temperature written as MWE 'TEMPERATURE 60' instead of 'RATE 60'. For an active (non-constant) well MF6 ignores TEMPERATURE; the injected water then enters with the default RATE of 0 C.",
+ "options": {
+  "mwe_setting": "TEMPERATURE"
+ },
+ "answer": {
+  "maw_head_rise_m": 18.743,
+  "ow1_head_rise_m": 2.7701,
+  "temp_top_8m_C": 1.08,
+  "r_37p5C_mid_m": NaN,
+  "temp_caprock_4m_C": 14.49
+ },
+ "shifts": {
+  "maw_head_rise_m": {
+   "ref": 13.162,
+   "value": 18.743,
+   "shift": 0.424024,
+   "shift_over_tol": 8.48,
+   "beyond_tol": true
+  },
+  "ow1_head_rise_m": {
+   "ref": 3.102,
+   "value": 2.7701,
+   "shift": 0.106995,
+   "shift_over_tol": 1.783,
+   "beyond_tol": true
+  },
+  "temp_top_8m_C": {
+   "ref": 58.89,
+   "value": 1.08,
+   "shift": 57.81,
+   "shift_over_tol": 57.81,
+   "beyond_tol": true
+  },
+  "r_37p5C_mid_m": {
+   "ref": 20.45,
+   "value": NaN,
+   "shift_over_tol": null,
+   "beyond_tol": true
+  },
+  "temp_caprock_4m_C": {
+   "ref": 16.66,
+   "value": 14.49,
+   "shift": 2.17,
+   "shift_over_tol": 7.233,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "r375_top": NaN,
+  "r375_bottom": NaN,
+  "temp_bottom_8m_C": 0.3,
+  "T_top_profile": [
+   0.0,
+   0.1,
+   0.1,
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   0.8,
+   1.2,
+   1.9,
+   3.2,
+   5.2,
+   8.2,
+   11.6,
+   14.0,
+   14.9
+  ],
+  "T_bot_profile": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.1,
+   0.1,
+   0.1,
+   0.2,
+   0.3,
+   0.6,
+   1.0,
+   1.8,
+   3.4,
+   6.3,
+   10.3,
+   13.6
+  ]
+ }
+}

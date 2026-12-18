@@ -1,0 +1,14 @@
+{
+  "T1_no_time_conversion": {
+    "peak_inflow_to_lake_m3_per_s": 45.72,
+    "time_of_peak_h": 105.6
+  },
+  "T2_no_sto_steady": {
+    "peak_inflow_to_lake_m3_per_s": 6.93,
+    "time_of_peak_h": 14.23
+  },
+  "T3_uniform_main_channel_n": {
+    "peak_inflow_to_lake_m3_per_s": 3.4,
+    "time_of_peak_h": 5.82
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "reference_daily": {
+    "recharge_to_water_table_m3": 56019.05316546284,
+    "total_et_m3": 280737.21652155224
+  },
+  "half_day_steps": {
+    "recharge_to_water_table_m3": 55935.05719883452,
+    "total_et_m3": 280614.1199835527
+  },
+  "six_steps_per_month": {
+    "recharge_to_water_table_m3": 56772.81078097745,
+    "total_et_m3": 281787.27294019196
+  },
+  "waves_80_14": {
+    "recharge_to_water_table_m3": 56018.759926363404,
+    "total_et_m3": 280738.36926765647
+  },
+  "grid_25m": {
+    "recharge_to_water_table_m3": 56359.805697481585,
+    "total_et_m3": 280436.20688236755
+  }
+}

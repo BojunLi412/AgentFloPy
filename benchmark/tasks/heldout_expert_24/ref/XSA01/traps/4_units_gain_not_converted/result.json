@@ -1,0 +1,50 @@
+{
+ "trap": "4_units_gain_not_converted",
+ "description": "Controller computed in model units (ft3/d) with the gain left as 80 per ft (i.e. 80 ft3/d per ft instead of 80 gpm per ft).",
+ "answer": {
+  "total_pumped_mgal": 203.28884556788122,
+  "q_day61_gpm": 1132.1240230604044,
+  "q_day120_gpm": 1428.547781610625,
+  "max_h_pz1_days31_60_ft": 88.3245601621481,
+  "pond_seepage_day120_gpm": 117.54325327666747
+ },
+ "shifts": {
+  "total_pumped_mgal": {
+   "value": 203.28884556788122,
+   "reference": 380.346328437333,
+   "shift": 0.46551647704054094,
+   "shift_over_tol": 23.275823852027045
+  },
+  "q_day61_gpm": {
+   "value": 1132.1240230604044,
+   "reference": 2379.3589291571943,
+   "shift": 0.5241894742373232,
+   "shift_over_tol": 26.20947371186616
+  },
+  "q_day120_gpm": {
+   "value": 1428.547781610625,
+   "reference": 2734.4474775739636,
+   "shift": 0.47757351591991426,
+   "shift_over_tol": 23.87867579599571
+  },
+  "max_h_pz1_days31_60_ft": {
+   "value": 88.3245601621481,
+   "reference": 83.69665690655094,
+   "shift": 4.627903255597161,
+   "shift_over_tol": 46.27903255597161
+  },
+  "pond_seepage_day120_gpm": {
+   "value": 117.54325327666747,
+   "reference": 258.79026696627955,
+   "shift": 0.5457972409295307,
+   "shift_over_tol": 10.915944818590614
+  }
+ },
+ "moved_beyond_tol": [
+  "total_pumped_mgal",
+  "q_day61_gpm",
+  "q_day120_gpm",
+  "max_h_pz1_days31_60_ft",
+  "pond_seepage_day120_gpm"
+ ]
+}

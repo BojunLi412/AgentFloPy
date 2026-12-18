@@ -1,0 +1,73 @@
+{
+ "primary": {
+  "capture_fraction": 0.3902439024390244,
+  "median_travel_time_captured_yr": 10.894134170899623,
+  "n_captured": 16,
+  "well_cell_is_weak_sink": true,
+  "well_cell_outflow_m3d": 137.40696660926176,
+  "Q_m3d": 545.099296896,
+  "status_counts": {
+   "5": 25,
+   "3": 16
+  }
+ },
+ "pathline_visit_count_no_stop": {
+  "capture_fraction": 0.3902439024390244,
+  "median_travel_time_captured_yr": 10.894134170899623,
+  "n_captured": 16,
+  "well_cell_is_weak_sink": true,
+  "well_cell_outflow_m3d": 137.40696660926176,
+  "Q_m3d": 545.099296896,
+  "status_counts": {
+   "5": 41
+  }
+ },
+ "Q_plus1pct": {
+  "capture_fraction": 0.3902439024390244,
+  "median_travel_time_captured_yr": 10.888194339504997,
+  "n_captured": 16,
+  "well_cell_is_weak_sink": true,
+  "well_cell_outflow_m3d": 136.01027994825606,
+  "Q_m3d": 550.5502898649601,
+  "status_counts": {
+   "5": 25,
+   "3": 16
+  }
+ },
+ "Q_minus1pct": {
+  "capture_fraction": 0.36585365853658536,
+  "median_travel_time_captured_yr": 10.877197807593394,
+  "n_captured": 15,
+  "well_cell_is_weak_sink": true,
+  "well_cell_outflow_m3d": 138.8036475923178,
+  "Q_m3d": 539.64830392704,
+  "status_counts": {
+   "5": 26,
+   "3": 15
+  }
+ },
+ "K_plus2pct": {
+  "capture_fraction": 0.36585365853658536,
+  "median_travel_time_captured_yr": 10.665086220327758,
+  "n_captured": 15,
+  "well_cell_is_weak_sink": true,
+  "well_cell_outflow_m3d": 141.94585739922763,
+  "Q_m3d": 545.099296896,
+  "status_counts": {
+   "5": 26,
+   "3": 15
+  }
+ },
+ "K_minus2pct": {
+  "capture_fraction": 0.3902439024390244,
+  "median_travel_time_captured_yr": 11.101373159101595,
+  "n_captured": 16,
+  "well_cell_is_weak_sink": true,
+  "well_cell_outflow_m3d": 132.8680951606354,
+  "Q_m3d": 545.099296896,
+  "status_counts": {
+   "5": 25,
+   "3": 16
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "task": "XSS11",
+ "trap": 2,
+ "name": "lak_conductance_not_updated",
+ "trap_type": "mf6_behavior",
+ "description": "TVK sets K = 0.003 and K33 = 1.0 (ratio) correctly, but LAK keeps the lake-to-cell conductance it computed at the start from the old K33 (half of the 2-ft layer): only the lower half of the liner acts.",
+ "keys": {
+  "stage_15may_ft": {
+   "ref": 5223.742746220956,
+   "value": 5223.742746220956,
+   "shift": 0.0,
+   "tol_abs": 0.1,
+   "ratio": 0.0
+  },
+  "stage_30sep_ft": {
+   "ref": 5218.575496134972,
+   "value": 5218.46861050183,
+   "shift": -0.10688563314215571,
+   "tol_abs": 0.1,
+   "ratio": 1.0688563314215571
+  },
+  "seepage_jul_sep_acft": {
+   "ref": 80.82547480100872,
+   "value": 95.07272096262317,
+   "shift": 14.247246161614441,
+   "tol_abs": 4.041273740050436,
+   "ratio": 3.525434572872223
+  },
+  "toe_drain_peak_gpm": {
+   "ref": 566.9995960027082,
+   "value": 566.9995960027082,
+   "shift": 0.0,
+   "tol_abs": 22.67998384010833,
+   "ratio": 0.0
+  },
+  "head_pzn2_31aug_ft": {
+   "ref": 5208.277273540946,
+   "value": 5208.560486870719,
+   "shift": 0.2832133297724795,
+   "tol_abs": 0.05,
+   "ratio": 5.66426659544959
+  }
+ },
+ "max_shift_over_tol": 5.66426659544959,
+ "proven": true,
+ "comfortable": true,
+ "note": "time steps reported as not converged in this trap run: 0 (the run ends with normal termination)"
+}

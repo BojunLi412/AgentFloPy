@@ -1,0 +1,361 @@
+{
+ "reference": {
+  "peak_head_rw4_ft": 21.6340181102,
+  "peak_relief_flow_gpm": 2010.4298046747833,
+  "peak_channel_stage_ft": 8.289421707168573,
+  "relief_volume_acre_ft": 12.337438995142582
+ },
+ "reference_run": {
+  "wall_s_mf6": 19.453709840774536,
+  "wall_s_workflow": 19.94061303138733,
+  "nstep": 295,
+  "dt_min_h": 0.04999999999999716,
+  "dt_max_h": 2.000000000000007,
+  "t_peak_head_h": 19.85,
+  "t_peak_flow_h": 19.85,
+  "peak_depth_ft": 1.266921707168573,
+  "peak_well_heads_ft": [
+   11.99636739836509,
+   11.96473392334303,
+   11.9647644456493,
+   13.25984470114138,
+   11.92549624016397,
+   11.94646498681679,
+   11.98407778035367
+  ],
+  "peak_well_flows_gpm": [
+   249.09184947564208,
+   241.18348072139344,
+   241.1911112920643,
+   564.9611753952889,
+   231.3740599161752,
+   236.61624657950787,
+   246.0194449680546
+  ],
+  "peak_head_far_side_ft": 18.3644298009,
+  "max_abs_budget_discrepancy_percent": 0.0,
+  "failed_steps_retried_by_ats": 0,
+  "head_range_all_cells_all_steps_ft": [
+   7.999999999999892,
+   30.973333333333333
+  ],
+  "n_saved_steps": 295
+ },
+ "A_time_step": {
+  "dtmax_halved": {
+   "variant": {
+    "dtmax": "(0.125, 1.0)",
+    "dt0": "0.025"
+   },
+   "values": {
+    "peak_head_rw4_ft": 21.6376546509,
+    "peak_relief_flow_gpm": 2011.095607652611,
+    "peak_channel_stage_ft": 8.289729886994357,
+    "relief_volume_acre_ft": 12.392579659005028
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 0.014546162800002094,
+    "peak_relief_flow_gpm": 0.008279361162966042,
+    "peak_channel_stage_ft": 0.007704495644578202,
+    "relief_volume_acre_ft": 0.11173442049876656
+   },
+   "max_shift_over_tol": 0.11173442049876656,
+   "nstep": 583,
+   "wall_s": 33.600239992141724
+  },
+  "dtmax_quartered": {
+   "variant": {
+    "dtmax": "(0.0625, 0.5)",
+    "dt0": "0.0125"
+   },
+   "values": {
+    "peak_head_rw4_ft": 21.6392475356,
+    "peak_relief_flow_gpm": 2011.4013109418368,
+    "peak_channel_stage_ft": 8.289871381671851,
+    "relief_volume_acre_ft": 12.421921668057673
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 0.020917701599998395,
+    "peak_relief_flow_gpm": 0.012080827999993061,
+    "peak_channel_stage_ft": 0.011241862581945483,
+    "relief_volume_acre_ft": 0.17119167306187338
+   },
+   "max_shift_over_tol": 0.17119167306187338,
+   "nstep": 1159,
+   "wall_s": 58.22326421737671
+  }
+ },
+ "B_grid": {
+  "layers_16": {
+   "variant": {
+    "vrefine": "2"
+   },
+   "values": {
+    "peak_head_rw4_ft": 21.7242506809,
+    "peak_relief_flow_gpm": 2043.2270695190111,
+    "peak_channel_stage_ft": 8.304581379483153,
+    "relief_volume_acre_ft": 12.519615489969219
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 0.3609302827999983,
+    "peak_relief_flow_gpm": 0.4078389701541116,
+    "peak_channel_stage_ft": 0.3789918078644927,
+    "relief_volume_acre_ft": 0.3691537905442978
+   },
+   "max_shift_over_tol": 0.4078389701541116,
+   "nstep": 295,
+   "wall_s": 47.03815412521362
+  },
+  "cells_16.7ft": {
+   "variant": {
+    "refine": "3"
+   },
+   "values": {
+    "peak_head_rw4_ft": 21.5989423193,
+    "peak_relief_flow_gpm": 1983.8546497163486,
+    "peak_channel_stage_ft": 8.277106091767907,
+    "relief_volume_acre_ft": 12.189239931348355
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 0.14030316359999517,
+    "peak_relief_flow_gpm": 0.33046608860255194,
+    "peak_channel_stage_ft": 0.30789038501666255,
+    "relief_volume_acre_ft": 0.30030353919596836
+   },
+   "max_shift_over_tol": 0.33046608860255194,
+   "nstep": 295,
+   "wall_s": 311.49692273139954
+  }
+ },
+ "D_open_choices": {
+  "stage_step_average_LINEAR": {
+   "variant": {
+    "stage": "linear"
+   },
+   "values": {
+    "peak_head_rw4_ft": 21.6343407974,
+    "peak_relief_flow_gpm": 2010.4705314806172,
+    "peak_channel_stage_ft": 8.289440558877043,
+    "relief_volume_acre_ft": 12.442814846257878
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 0.0012907488000024614,
+    "peak_relief_flow_gpm": 0.0005064440168360425,
+    "peak_channel_stage_ft": 0.00047129271174561893,
+    "relief_volume_acre_ft": 0.21352861634570983
+   },
+   "max_shift_over_tol": 0.21352861634570983,
+   "nstep": 295,
+   "wall_s": 18.849466800689697
+  },
+  "equal_steps_no_ats": {
+   "variant": {
+    "ats": "False"
+   },
+   "values": {
+    "peak_head_rw4_ft": 21.6347190317,
+    "peak_relief_flow_gpm": 2010.5468520338509,
+    "peak_channel_stage_ft": 8.289475886112061,
+    "relief_volume_acre_ft": 12.32845682887488
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 0.002803686000007133,
+    "peak_relief_flow_gpm": 0.0014555016891834448,
+    "peak_channel_stage_ft": 0.0013544735872006441,
+    "relief_volume_acre_ft": 0.018201034816135324
+   },
+   "max_shift_over_tol": 0.018201034816135324,
+   "nstep": 288,
+   "wall_s": 19.057702779769897
+  },
+  "ats_dt0_0.01_dtadj_1.5": {
+   "variant": {
+    "dt0": "0.01",
+    "dtadj": "1.5"
+   },
+   "values": {
+    "peak_head_rw4_ft": 21.6346614281,
+    "peak_relief_flow_gpm": 2010.5346398610395,
+    "peak_channel_stage_ft": 8.289470233361014,
+    "relief_volume_acre_ft": 12.341290181254786
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 0.002573271599999316,
+    "peak_relief_flow_gpm": 0.0013036414652780484,
+    "peak_channel_stage_ft": 0.0012131548110083656,
+    "relief_volume_acre_ft": 0.007803860496737174
+   },
+   "max_shift_over_tol": 0.007803860496737174,
+   "nstep": 307,
+   "wall_s": 20.114108324050903
+  },
+  "one_period_per_record_ats": {
+   "variant": {
+    "per_record": "True"
+   },
+   "values": {
+    "peak_head_rw4_ft": 21.6350273249,
+    "peak_relief_flow_gpm": 2010.5888546268868,
+    "peak_channel_stage_ft": 8.28949532815906,
+    "relief_volume_acre_ft": 12.346374226686791
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 0.004036858800006371,
+    "peak_relief_flow_gpm": 0.0019778103136659357,
+    "peak_channel_stage_ft": 0.0018405247621533505,
+    "relief_volume_acre_ft": 0.018105928523186123
+   },
+   "max_shift_over_tol": 0.018105928523186123,
+   "nstep": 340,
+   "wall_s": 21.241761684417725
+  },
+  "outer_maximum_25": {
+   "variant": {
+    "outer_maximum": "25"
+   },
+   "values": {
+    "peak_head_rw4_ft": 21.6340181102,
+    "peak_relief_flow_gpm": 2010.4298046747833,
+    "peak_channel_stage_ft": 8.289421707168573,
+    "relief_volume_acre_ft": 12.337438995142582
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 0.0,
+    "peak_relief_flow_gpm": 0.0,
+    "peak_channel_stage_ft": 0.0,
+    "relief_volume_acre_ft": 0.0
+   },
+   "max_shift_over_tol": 0.0,
+   "nstep": 295,
+   "wall_s": 18.75367522239685
+  },
+  "fw_smoothing_0.01ft": {
+   "variant": {
+    "fwrlen": "0.01"
+   },
+   "values": {
+    "peak_head_rw4_ft": 21.6340133696,
+    "peak_relief_flow_gpm": 2010.4289038256463,
+    "peak_channel_stage_ft": 8.289421290180893,
+    "relief_volume_acre_ft": 12.338863412740755
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 1.8962399991551138e-05,
+    "peak_relief_flow_gpm": 1.1202195855111755e-05,
+    "peak_channel_stage_ft": 1.0424691998522917e-05,
+    "relief_volume_acre_ft": 0.0028863721205305147
+   },
+   "max_shift_over_tol": 0.0028863721205305147,
+   "nstep": 295,
+   "wall_s": 17.479188680648804
+  },
+  "fw_smoothing_0.25ft": {
+   "variant": {
+    "fwrlen": "0.25"
+   },
+   "values": {
+    "peak_head_rw4_ft": 21.6341857737,
+    "peak_relief_flow_gpm": 2010.4616655388381,
+    "peak_channel_stage_ft": 8.28943645499723,
+    "relief_volume_acre_ft": 12.309713460815365
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 0.0006706540000038785,
+    "peak_relief_flow_gpm": 0.00039619468410089973,
+    "peak_channel_stage_ft": 0.0003686957164017457,
+    "relief_volume_acre_ft": 0.0561817050080922
+   },
+   "max_shift_over_tol": 0.0561817050080922,
+   "nstep": 295,
+   "wall_s": 23.917076110839844
+  },
+  "no_well_storage": {
+   "variant": {
+    "no_well_storage": "True"
+   },
+   "values": {
+    "peak_head_rw4_ft": 21.6340413025,
+    "peak_relief_flow_gpm": 2010.4342118151187,
+    "peak_channel_stage_ft": 8.289423747158091,
+    "relief_volume_acre_ft": 12.337497718117707
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 9.276919999479105e-05,
+    "peak_relief_flow_gpm": 5.4803459503292245e-05,
+    "peak_channel_stage_ft": 5.0999737943868695e-05,
+    "relief_volume_acre_ft": 0.00011899344577802108
+   },
+   "max_shift_over_tol": 0.00011899344577802108,
+   "nstep": 295,
+   "wall_s": 18.91721272468567
+  },
+  "well_conductance_by_hand_re_sqrt_A_over_8pi": {
+   "variant": {
+    "maw_specified_re": "9.973557010035817"
+   },
+   "values": {
+    "peak_head_rw4_ft": 21.6340181066,
+    "peak_relief_flow_gpm": 2010.4298035677066,
+    "peak_channel_stage_ft": 8.289421706656126,
+    "relief_volume_acre_ft": 12.33743898865864
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 1.4400001191461342e-08,
+    "peak_relief_flow_gpm": 1.3766667441173069e-08,
+    "peak_channel_stage_ft": 1.2811174343596576e-08,
+    "relief_volume_acre_ft": 1.3138752448010176e-08
+   },
+   "max_shift_over_tol": 1.4400001191461342e-08,
+   "nstep": 295,
+   "wall_s": 19.55647587776184
+  },
+  "well_conductance_by_hand_peaceman_re_0.14_diagonal": {
+   "variant": {
+    "maw_specified_re": "9.899494936611667"
+   },
+   "values": {
+    "peak_head_rw4_ft": 21.628419782,
+    "peak_relief_flow_gpm": 2012.3747429225602,
+    "peak_channel_stage_ft": 8.290321909148187,
+    "relief_volume_acre_ft": 12.348713958619001
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 0.02239331279999135,
+    "peak_relief_flow_gpm": 0.024185602541984055,
+    "peak_channel_stage_ft": 0.022505049490328943,
+    "relief_volume_acre_ft": 0.022847050106707685
+   },
+   "max_shift_over_tol": 0.024185602541984055,
+   "nstep": 295,
+   "wall_s": 19.498813152313232
+  }
+ },
+ "C_independent": {
+  "finite_difference_solver": {
+   "values": {
+    "peak_head_rw4_ft": 21.634036184766245,
+    "peak_relief_flow_gpm": 2010.4332398791098,
+    "peak_channel_stage_ft": 8.28936948045831,
+    "relief_volume_acre_ft": 12.338971394343481
+   },
+   "shift_over_tol": {
+    "peak_head_rw4_ft": 7.229826498189595e-05,
+    "peak_relief_flow_gpm": 4.2717287598044485e-05,
+    "peak_channel_stage_ft": 0.001305667756579254,
+    "relief_volume_acre_ft": 0.0031051809080928773
+   }
+  },
+  "stage_by_hand_manning_at_mf6_peak_flow_ft": 8.289367890436953,
+  "stage_hand_minus_mf6_ft": -5.3816731620415226e-05,
+  "volume_from_listing_cumulative_budget_acre_ft": 12.337438994490357,
+  "volume_listing_minus_obs_rel": -5.286548976357608e-11,
+  "channel_outflow_peak_gpm": 2010.4298046747824,
+  "channel_outflow_volume_acre_ft": 12.337438995142582
+ },
+ "worst": {
+  "A_time_step": 0.17119167306187338,
+  "B_grid": 0.4078389701541116,
+  "D_open_choices": 0.21352861634570983,
+  "C_fd": 0.0031051809080928773
+ }
+}

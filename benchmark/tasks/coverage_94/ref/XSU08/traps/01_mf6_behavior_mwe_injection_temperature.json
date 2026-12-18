@@ -1,0 +1,23 @@
+{
+ "trap": "the delivered MWE package sets an injection temperature (RATE) for the warm well only; the cold well, which starts to inject in the first winter, is given flow rates in MAW but no temperature in MWE and injects at 0 C",
+ "trap_type": "mf6_behavior",
+ "answer": {
+  "heat_recovered_mean_MWh": 595.0469215492267,
+  "efficiency_p10": 0.34504466880146156,
+  "prob_efficiency_below_40pct": 0.20833333333333334,
+  "cooling_delivered_mean_MWh": 492.80066423978684
+ },
+ "reference": {
+  "heat_recovered_mean_MWh": 601.287455051305,
+  "efficiency_p10": 0.34663628494800003,
+  "prob_efficiency_below_40pct": 0.20833333333333334,
+  "cooling_delivered_mean_MWh": 216.46682451530145
+ },
+ "shift_over_tol": {
+  "heat_recovered_mean_MWh": 0.1729769860115077,
+  "efficiency_p10": 0.06366464586153864,
+  "prob_efficiency_below_40pct": 0.0,
+  "cooling_delivered_mean_MWh": 12.765643896852753
+ },
+ "moves_a_key_beyond_tol": true
+}

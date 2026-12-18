@@ -1,0 +1,67 @@
+{
+ "base": {
+  "warm_extraction_temp_winter5_C": 15.6776637246493,
+  "warm_recovery_efficiency_cycle5": 0.8044257201486424,
+  "cold_extraction_temp_summer5_C": 8.191691724567447,
+  "warm_bubble_radius_14C_east_m": 71.15069934022972,
+  "clay_temp_m38p5_above_W_end_sep2029_C": 15.43426825427762,
+  "clay_temp_m33_above_W_end_sep2029_C": 13.51920797044418
+ },
+ "nstp12": {
+  "warm_extraction_temp_winter5_C": 15.702692887775173,
+  "warm_recovery_efficiency_cycle5": 0.809245184782299,
+  "cold_extraction_temp_summer5_C": 8.169417412551041,
+  "warm_bubble_radius_14C_east_m": 70.79063506290214,
+  "clay_temp_m38p5_above_W_end_sep2029_C": 15.44097663277528,
+  "clay_temp_m33_above_W_end_sep2029_C": 13.5225853457603,
+  "_change": {
+   "warm_extraction_temp_winter5_C": 0.025029163125873666,
+   "warm_recovery_efficiency_cycle5": 0.004819464633656567,
+   "cold_extraction_temp_summer5_C": -0.022274312016405062,
+   "warm_bubble_radius_14C_east_m": -0.36006427732758084,
+   "clay_temp_m38p5_above_W_end_sep2029_C": 0.006708378497659595,
+   "clay_temp_m33_above_W_end_sep2029_C": 0.003377375316119924
+  }
+ },
+ "refine2": {
+  "warm_extraction_temp_winter5_C": 15.679302429440957,
+  "warm_recovery_efficiency_cycle5": 0.8047412592559108,
+  "cold_extraction_temp_summer5_C": 8.190438866515478,
+  "warm_bubble_radius_14C_east_m": 72.52925685341694,
+  "clay_temp_m38p5_above_W_end_sep2029_C": 15.52245732638316,
+  "clay_temp_m33_above_W_end_sep2029_C": 13.55728021408996,
+  "_change": {
+   "warm_extraction_temp_winter5_C": 0.0016387047916577302,
+   "warm_recovery_efficiency_cycle5": 0.00031553910726833667,
+   "cold_extraction_temp_summer5_C": -0.0012528580519681753,
+   "warm_bubble_radius_14C_east_m": 1.3785575131872179,
+   "clay_temp_m38p5_above_W_end_sep2029_C": 0.08818907210553917,
+   "clay_temp_m33_above_W_end_sep2029_C": 0.038072243645780546
+  }
+ },
+ "upstream": {
+  "warm_extraction_temp_winter5_C": 15.37383679821927,
+  "warm_recovery_efficiency_cycle5": 0.7459226403885448,
+  "cold_extraction_temp_summer5_C": 8.456338965022784,
+  "warm_bubble_radius_14C_east_m": 73.6722672111581,
+  "clay_temp_m38p5_above_W_end_sep2029_C": 15.36583181874124,
+  "clay_temp_m33_above_W_end_sep2029_C": 13.44271051513578,
+  "_change": {
+   "warm_extraction_temp_winter5_C": -0.3038269264300304,
+   "warm_recovery_efficiency_cycle5": -0.05850307976009761,
+   "cold_extraction_temp_summer5_C": 0.2646472404553375,
+   "warm_bubble_radius_14C_east_m": 2.5215678709283793,
+   "clay_temp_m38p5_above_W_end_sep2029_C": -0.06843643553638046,
+   "clay_temp_m33_above_W_end_sep2029_C": -0.07649745530840057
+  }
+ },
+ "tvd_dv0.05": {
+  "status": "classic TVD with outer_dvclose 0.05 C: 2 convergence failures, premature termination (outer-iteration limit cycle next to the injecting MAW)"
+ },
+ "energy_balance": {
+  "energy_from_wells_J": 5075883841375.204,
+  "energy_in_temperature_field_J": 5075727018848.017,
+  "relative_difference": 3.089560992495294e-05,
+  "note": "relative to 11.5 C at the end of 30 Sep 2029; residual = heat carried across the CHD edges"
+ }
+}

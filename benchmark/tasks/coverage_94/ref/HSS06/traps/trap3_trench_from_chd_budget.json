@@ -1,0 +1,55 @@
+{
+ "task": "HSS06",
+ "trap": 3,
+ "name": "trench_from_chd_budget",
+ "trap_type": "mf6_behavior",
+ "description": "Trench inflow read from the CHD budget (listing or budget file) of the parent model: MF6 counts there only the flow through connections inside the model, not what the trench cells receive through the GWF-GWF exchange.",
+ "keys": {
+  "reservoir_seepage_L_per_min": {
+   "ref": 4882.908690592356,
+   "value": 4882.908690592356,
+   "shift": 0.0,
+   "tol_abs": 146.48726071777068,
+   "ratio": 0.0
+  },
+  "trench_inflow_north_L_per_min": {
+   "ref": 2493.952945424587,
+   "value": 85.94209076382553,
+   "shift": -2408.0108546607617,
+   "tol_abs": 74.81858836273761,
+   "ratio": 32.18466035453883
+  },
+  "trench_inflow_south_L_per_min": {
+   "ref": 2388.9557451582,
+   "value": 83.62056117435941,
+   "shift": -2305.3351839838406,
+   "tol_abs": 71.668672354746,
+   "ratio": 32.16656745883166
+  },
+  "head_pz_a_m": {
+   "ref": 101.1690319398568,
+   "value": 101.1690319398568,
+   "shift": 0.0,
+   "tol_abs": 0.25,
+   "ratio": 0.0
+  },
+  "head_pz_b_m": {
+   "ref": 111.22819078748991,
+   "value": 111.22819078748991,
+   "shift": 0.0,
+   "tol_abs": 0.25,
+   "ratio": 0.0
+  },
+  "head_pz_c_m": {
+   "ref": 108.98382337119507,
+   "value": 108.98382337119507,
+   "shift": 0.0,
+   "tol_abs": 0.25,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 32.18466035453883,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

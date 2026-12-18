@@ -1,0 +1,27 @@
+{
+ "variant": "cell_head",
+ "trap": "well water level taken from the GWF cell head instead of the MAW well-bore head",
+ "trap_type": "cell_vs_wellbore",
+ "keys": {
+  "wellbore_drawdown_m": {
+   "reference": 9.169326871142353,
+   "trap_value": 7.930371526229152,
+   "abs_shift": -1.238955344913201,
+   "rel_shift": -0.13511955264812658,
+   "tol": [
+    "rel",
+    0.02
+   ],
+   "shift_over_tol": 6.755977632406329
+  }
+ },
+ "keys_outside_tol": [
+  "wellbore_drawdown_m"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "maw_head_m": 38.83067312885765,
+  "cell_head_at_well_m": 40.06962847377085,
+  "n": 211
+ }
+}

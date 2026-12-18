@@ -1,0 +1,18 @@
+{
+ "override": {
+  "kf_model": 0.19905358527674857
+ },
+ "answer": {
+  "peak_atrazine_well_ug_per_L": 9.215673243737423e-23,
+  "time_well_exceeds_0p1_ug_per_L_yr": NaN,
+  "_time_of_peak_yr": 0.43026506162397254
+ },
+ "rel_shift": {
+  "peak_atrazine_well_ug_per_L": -1.0,
+  "time_well_exceeds_0p1_ug_per_L_yr": null
+ },
+ "shift_over_tol": {
+  "peak_atrazine_well_ug_per_L": 20.0,
+  "time_well_exceeds_0p1_ug_per_L_yr": "threshold never reached"
+ }
+}

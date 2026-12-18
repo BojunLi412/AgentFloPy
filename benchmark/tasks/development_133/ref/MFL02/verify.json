@@ -1,0 +1,47 @@
+{
+  "maxarea=4000,fine=300": {
+    "capture_fraction": 0.4025039078424863,
+    "river_net_to_aquifer_pumping_m3_per_d": 1883.765041565001,
+    "_river_net_nopump": 492.7115360613683,
+    "_ndisconnected": 41,
+    "_nreach": 55,
+    "_ncpl": 1180,
+    "_dd_wellcell": 17.934292931674378
+  },
+  "maxarea=2000,fine=150": {
+    "capture_fraction": 0.4028636770949274,
+    "river_net_to_aquifer_pumping_m3_per_d": 1896.8921096517317,
+    "_river_net_nopump": 504.5952416116628,
+    "_ndisconnected": 50,
+    "_nreach": 69,
+    "_ncpl": 1910,
+    "_dd_wellcell": 17.97655388559036
+  },
+  "maxarea=1000,fine=80": {
+    "capture_fraction": 0.40316716792961044,
+    "river_net_to_aquifer_pumping_m3_per_d": 1911.8236318906168,
+    "_river_net_nopump": 518.477899525883,
+    "_ndisconnected": 63,
+    "_nreach": 92,
+    "_ncpl": 3421,
+    "_dd_wellcell": 18.07886151724817
+  },
+  "maxarea=600,fine=40": {
+    "capture_fraction": 0.4032320727105592,
+    "river_net_to_aquifer_pumping_m3_per_d": 1911.7961438314571,
+    "_river_net_nopump": 518.2261005437645,
+    "_ndisconnected": 77,
+    "_nreach": 115,
+    "_ncpl": 5376,
+    "_dd_wellcell": 18.25273642274098
+  },
+  "maxarea=300,fine=20": {
+    "capture_fraction": 0.4032597285788815,
+    "river_net_to_aquifer_pumping_m3_per_d": 1917.6037565088336,
+    "_river_net_nopump": 523.9381345402192,
+    "_ndisconnected": 111,
+    "_nreach": 160,
+    "_ncpl": 10417,
+    "_dd_wellcell": 18.50774595872469
+  }
+}

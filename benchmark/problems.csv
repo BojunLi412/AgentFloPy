@@ -1,0 +1,329 @@
+problem,folder,part,tier,class,model_types,packages,requested_values
+EFL01,tasks/development_133,development,Easy,Groundwater flow,GWF,DIS NPF IC CHD RCH OC,3
+EFL02,tasks/development_133,development,Easy,Groundwater flow,GWF,DIS NPF STO IC CHD WEL OC,2
+EFL03,tasks/development_133,development,Easy,Groundwater flow,GWF,DIS NPF IC CHD OC,2
+EFL04,tasks/development_133,development,Easy,Groundwater flow,GWF,DIS NPF IC CHD HFB OC,3
+EFL05,tasks/development_133,development,Easy,Groundwater flow,GWF,DIS NPF STO IC CHD OC,2
+EFL06,tasks/development_133,development,Easy,Groundwater flow,GWF,DISV NPF IC CHD RCHA OC,2
+EHT01,tasks/development_133,development,Easy,Heat transport,GWE,DIS IC EST CND CTP OC,1
+EHT02,tasks/development_133,development,Easy,Heat transport,GWF GWE,DIS NPF IC WEL CHD OC ADV EST CND SSM,1
+EHT03,tasks/development_133,development,Easy,Heat transport,GWE,DIS IC EST CND CTP ESL OC,1
+EHT04,tasks/development_133,development,Easy,Heat transport,GWE,DIS IC EST CND ESL OC,1
+EHT05,tasks/development_133,development,Easy,Heat transport,GWF GWE,DIS NPF IC WEL CHD OC ADV EST CND SSM OBS,1
+EPK01,tasks/development_133,development,Easy,"Wells, streams, lakes, unsaturated zone",GWF,MAW CHD NPF,2
+EPK02,tasks/development_133,development,Easy,"Wells, streams, lakes, unsaturated zone",GWF,SFR CHD,3
+EPK03,tasks/development_133,development,Easy,"Wells, streams, lakes, unsaturated zone",GWF,LAK CHD,2
+EPK04,tasks/development_133,development,Easy,"Wells, streams, lakes, unsaturated zone",GWF,UZF GHB STO,1
+EPK05,tasks/development_133,development,Easy,"Wells, streams, lakes, unsaturated zone",GWF,MAW CHD NPF,2
+EPK06,tasks/development_133,development,Easy,"Wells, streams, lakes, unsaturated zone",GWF,SFR RCH,2
+EPK07,tasks/development_133,development,Easy,"Wells, streams, lakes, unsaturated zone",GWF,UZF SFR MVR GHB,1
+EPT01,tasks/development_133,development,Easy,Particle tracking,GWF PRT,CHD NPF MIP PRP,1
+EPT02,tasks/development_133,development,Easy,Particle tracking,GWF PRT,CHD RCH NPF MIP PRP,1
+EPT03,tasks/development_133,development,Easy,Particle tracking,GWF PRT,CHD WEL NPF MIP PRP,1
+EPT04,tasks/development_133,development,Easy,Particle tracking,GWF PRT,CHD WEL NPF MIP PRP,1
+EPT05,tasks/development_133,development,Easy,Particle tracking,GWF PRT,CHD NPF MIP PRP,1
+ESP01,tasks/development_133,development,Easy,Variable density flow,GWF GWT,BUY VSC CHD SSM MST ADV,1
+ESP02,tasks/development_133,development,Easy,Land subsidence,GWF,CSUB CHD STO,1
+ESP03,tasks/development_133,development,Easy,Groundwater flow,GWF,CHD GWFGWF,2
+ESP04,tasks/development_133,development,Easy,Groundwater flow,GWF,CHD STO OBS TS,2
+ESP05,tasks/development_133,development,Easy,Groundwater flow,GWF,CHD STO TVK,3
+ESP06,tasks/development_133,development,Easy,Groundwater flow,GWF,WEL STO API,2
+ESW01,tasks/development_133,development,Easy,Surface water flow,CHF,DISV1D DFW FLW CHD,2
+ESW02,tasks/development_133,development,Easy,Surface water flow,OLF,DIS2D DFW STO PCP ZDG,2
+ESW03,tasks/development_133,development,Easy,Surface water flow,CHF,DISV1D DFW FLW CDB,2
+ETR01,tasks/development_133,development,Easy,Solute transport,GWF GWT,DIS NPF WEL CHD ADV DSP MST SSM,1
+ETR02,tasks/development_133,development,Easy,Solute transport,GWF GWT,DIS NPF CHD ADV DSP MST SSM,1
+ETR03,tasks/development_133,development,Easy,Solute transport,GWF GWT,DIS NPF CHD ADV DSP MST SSM,1
+ETR04,tasks/development_133,development,Easy,Solute transport,GWF GWT,DIS NPF CHD ADV DSP MST SSM,2
+ETR05,tasks/development_133,development,Easy,Solute transport,GWF GWT,DIS NPF CHD ADV DSP MST SRC SSM,2
+ETR06,tasks/development_133,development,Easy,Solute transport,GWF GWT,DIS NPF CHD RCH WEL ADV DSP MST SSM,1
+MFL01,tasks/development_133,development,Medium,Groundwater flow,GWF,DIS NPF IC CHD RCHA WEL HFB OC,3
+MFL02,tasks/development_133,development,Medium,Groundwater flow,GWF,DISV NPF IC CHD RCHA RIV WEL OC,2
+MFL03,tasks/development_133,development,Medium,Groundwater flow,GWF,DIS NPF STO IC CHD RCHA WEL OC,2
+MFL04,tasks/development_133,development,Medium,Groundwater flow,GWF,DISU NPF IC CHD RCH WEL GNC OC,2
+MFL05,tasks/development_133,development,Medium,Groundwater flow,GWF,DIS NPF IC CHD WEL OC,2
+MFL06,tasks/development_133,development,Medium,Groundwater flow,GWF,DIS NPF STO IC CHD RCHA OC,3
+MFL07,tasks/development_133,development,Medium,Groundwater flow,GWF,DIS NPF STO IC CHD TS OBS,2
+MFL08,tasks/development_133,development,Medium,Groundwater flow,GWF,DISV NPF IC CHD RCHA WEL OC,2
+MHT01,tasks/development_133,development,Medium,Heat transport,GWF GWE,DIS NPF IC WEL CHD OC ADV EST CND SSM,2
+MHT02,tasks/development_133,development,Medium,Heat transport,GWF GWE,DIS NPF IC CHD SFR OC ADV EST CND SSM SFE,2
+MHT03,tasks/development_133,development,Medium,Heat transport,GWF GWE,DIS NPF IC CHD LAK OC ADV EST CND SSM LKE,2
+MHT04,tasks/development_133,development,Medium,Heat transport,GWF GWE,DIS NPF IC STO CHD UZF OC ADV EST CND SSM UZE,2
+MHT05,tasks/development_133,development,Medium,Heat transport,GWF GWE,DIS NPF IC CHD MAW OC ADV EST CND SSM MWE,2
+MHT06,tasks/development_133,development,Medium,Heat transport,GWF GWE,DIS NPF IC CHD OC ADV EST CND SSM ESL,2
+MPK01,tasks/development_133,development,Medium,"Wells, streams, lakes, unsaturated zone",GWF,MAW STO NPF,2
+MPK02,tasks/development_133,development,Medium,"Wells, streams, lakes, unsaturated zone",GWF,SFR WEL RCH CHD STO,2
+MPK03,tasks/development_133,development,Medium,"Wells, streams, lakes, unsaturated zone",GWF,SFR CHD,3
+MPK04,tasks/development_133,development,Medium,"Wells, streams, lakes, unsaturated zone",GWF,LAK CHD RCH NPF,2
+MPK05,tasks/development_133,development,Medium,"Wells, streams, lakes, unsaturated zone",GWF,UZF RIV STO,2
+MPK06,tasks/development_133,development,Medium,Solute transport,GWF GWT,SFR SFT RCH CHD SSM MST ADV DSP,2
+MPK07,tasks/development_133,development,Medium,"Wells, streams, lakes, unsaturated zone",GWF,MAW SFR MVR RCH STO NPF,2
+MPK08,tasks/development_133,development,Medium,Solute transport,GWF GWT,LAK LKT CHD RCH SSM STO MST ADV DSP,2
+MPK09,tasks/development_133,development,Medium,Solute transport,GWF GWT,UZF UZT GHB STO MST SSM,2
+MPT01,tasks/development_133,development,Medium,Particle tracking,GWF PRT,CHD RIV RCH WEL NPF MIP PRP,3
+MPT02,tasks/development_133,development,Medium,Particle tracking,GWF PRT,CHD RCH MAW NPF MIP PRP,2
+MPT03,tasks/development_133,development,Medium,Particle tracking,GWF PRT,CHD DRN RCH WEL NPF MIP PRP,2
+MPT04,tasks/development_133,development,Medium,Particle tracking,GWF PRT,CHD WEL STO NPF MIP PRP,2
+MPT05,tasks/development_133,development,Medium,Particle tracking,GWF PRT,CHD WEL NPF MIP PRP FMI,2
+MPT06,tasks/development_133,development,Medium,Particle tracking,GWF PRT,CHD HFB WEL NPF MIP PRP,2
+MSP01,tasks/development_133,development,Medium,Variable density flow,GWF GWT,BUY CHD WEL SSM MST ADV DSP,2
+MSP02,tasks/development_133,development,Medium,Land subsidence,GWF,CSUB CHD WEL STO,2
+MSP03,tasks/development_133,development,Medium,Groundwater flow,GWF,CHD GHB RCH WEL GWFGWF,2
+MSP04,tasks/development_133,development,Medium,Heat transport,GWF GWE,VSC WEL CHD SSM EST CND ADV STO,2
+MSP05,tasks/development_133,development,Medium,Groundwater flow,GWF,WEL TS OBS STO CHD,2
+MSP06,tasks/development_133,development,Medium,Groundwater flow,GWF,DRN RCH CHD WEL GWFGWF,2
+MSP07,tasks/development_133,development,Medium,Solute transport,GWF GWT,CHD RCH WEL SSM MST ADV DSP GWFGWF GWTGWT,2
+MSP08,tasks/development_133,development,Medium,Groundwater flow,GWF,WEL RIV RCH STO API,2
+MSW01,tasks/development_133,development,Medium,Surface water flow,CHF GWF,DISV1D DFW CXS FLW CHD DIS NPF RCH,3
+MSW02,tasks/development_133,development,Medium,Surface water flow,OLF GWF,DIS2D DFW STO PCP ZDG DIS NPF STO CHD,2
+MSW03,tasks/development_133,development,Medium,Surface water flow,CHF,DISV1D DFW CXS STO FLW CHD TS,2
+MSW04,tasks/development_133,development,Medium,Surface water flow,OLF,DIS2D DFW STO PCP ZDG,1
+MTR01,tasks/development_133,development,Medium,Solute transport,GWF GWT,DIS NPF CHD RCH ADV DSP MST SSM,2
+MTR02,tasks/development_133,development,Medium,Solute transport,GWF GWT,DIS NPF CHD RCH WEL ADV DSP MST SSM,2
+MTR03,tasks/development_133,development,Medium,Solute transport,GWF GWT,DIS NPF CHD WEL ADV DSP MST IST SSM,2
+MTR04,tasks/development_133,development,Medium,Solute transport,GWF GWT,DIS NPF CHD RIV RCH WEL ADV DSP MST SSM,2
+MTR05,tasks/development_133,development,Medium,Solute transport,GWF GWT,DIS NPF CHD RCH WEL ADV DSP MST SRC SSM,2
+MTR06,tasks/development_133,development,Medium,Solute transport,GWF GWT,DIS NPF CHD RCH WEL ADV DSP MST SSM,2
+MTR07,tasks/development_133,development,Medium,Solute transport,GWF GWT,DIS NPF CHD CNC ADV DSP MST SSM,2
+HFL01,tasks/development_133,development,Hard,Groundwater flow,GWF,DIS NPF IC RCHA EVTA WEL RIV OC,1
+HFL02,tasks/development_133,development,Hard,Groundwater flow,GWF,DIS NPF STO IC CHD HFB WEL OC,1
+HFL03,tasks/development_133,development,Hard,Groundwater flow,GWF,DIS NPF STO IC CHD WEL OC,1
+HFL04,tasks/development_133,development,Hard,Groundwater flow,GWF,DIS NPF STO IC CHD GHB RCHA WEL OC,1
+HFL05,tasks/development_133,development,Hard,Groundwater flow,GWF,DIS NPF IC CHD RCHA RIV WEL OC,1
+HFL06,tasks/development_133,development,Hard,Groundwater flow,GWF,DIS NPF IC CHD RCHA WEL HFB OC,2
+HFL07,tasks/development_133,development,Hard,Groundwater flow,GWF,DIS NPF STO IC CHD RCHA DRN WEL OC,2
+HFL08,tasks/development_133,development,Hard,Groundwater flow,GWF,DISV NPF STO IC CHD RCHA RIV WEL OC,2
+HHT01,tasks/development_133,development,Hard,Heat transport,GWF GWE,DIS NPF IC CHD MAW OC ADV EST CND SSM MWE,2
+HHT02,tasks/development_133,development,Hard,Heat transport,GWF GWE,DIS NPF IC CHD WEL OC ADV EST CND SSM,2
+HHT03,tasks/development_133,development,Hard,Heat transport,GWF GWE,DIS NPF IC CHD WEL OC ADV EST CND SSM,2
+HHT04,tasks/development_133,development,Hard,Heat transport,GWF GWE,DIS NPF IC CHD SFR MAW OC ADV EST CND SSM SFE MWE,2
+HHT05,tasks/development_133,development,Hard,Heat transport,GWF GWE,DIS NPF IC CHD SFR LAK MVR OC ADV EST CND SSM SFE LKE MVE,2
+HHT06,tasks/development_133,development,Hard,Heat transport,GWF GWE,DIS NPF IC CHD OC ADV EST CND SSM CTP ESL,2
+HPK01,tasks/development_133,development,Hard,"Wells, streams, lakes, unsaturated zone",GWF,SFR LAK MAW MVR CHD RCH,3
+HPK02,tasks/development_133,development,Hard,"Wells, streams, lakes, unsaturated zone",GWF,MAW SFR CHD STO NPF,2
+HPK03,tasks/development_133,development,Hard,"Wells, streams, lakes, unsaturated zone",GWF,UZF SFR DRN MVR STO,2
+HPK04,tasks/development_133,development,Hard,Solute transport,GWF GWT,SFR SFT RCH CHD SSM MST ADV DSP,2
+HPK05,tasks/development_133,development,Hard,Solute transport,GWF GWT,MAW MWT CHD SSM MST ADV DSP,3
+HPK06,tasks/development_133,development,Hard,Solute transport,GWF GWT,MAW MWT LAK LKT MVR MVT CHD SSM MST ADV DSP STO,2
+HPK07,tasks/development_133,development,Hard,"Wells, streams, lakes, unsaturated zone",GWF,LAK CHD RCH WEL NPF,2
+HPK08,tasks/development_133,development,Hard,Solute transport,GWF GWT,UZF UZT MAW MWT CHD STO SSM MST ADV DSP,2
+HPK09,tasks/development_133,development,Hard,Solute transport,GWF GWT,SFR SFT RCH GHB CHD SSM MST ADV DSP,3
+HPT01,tasks/development_133,development,Hard,Particle tracking,GWF PRT,CHD RIV RCH WEL NPF MIP PRP,1
+HPT02,tasks/development_133,development,Hard,Particle tracking,GWF PRT,RIV RCH WEL NPF MIP PRP,2
+HPT03,tasks/development_133,development,Hard,Particle tracking,GWF PRT,CHD WEL STO NPF MIP PRP,2
+HPT04,tasks/development_133,development,Hard,Particle tracking,GWF PRT,CHD RCH DRN MAW NPF MIP PRP,3
+HPT05,tasks/development_133,development,Hard,Particle tracking,GWF GWT PRT,CHD RIV WEL NPF SSM MST ADV MIP PRP FMI,2
+HPT06,tasks/development_133,development,Hard,Particle tracking,GWF PRT,CHD RCH WEL NPF MIP PRP,2
+HSP01,tasks/development_133,development,Hard,Variable density flow,GWF GWT,BUY CHD WEL SSM MST ADV DSP OBS,2
+HSP02,tasks/development_133,development,Hard,Land subsidence,GWF,CSUB WEL TS CHD STO,2
+HSP03,tasks/development_133,development,Hard,Groundwater flow,GWF,WEL RIV RCH STO API,2
+HSP04,tasks/development_133,development,Hard,Groundwater flow,GWF,RCH CHD STO API,2
+HSP05,tasks/development_133,development,Hard,Solute transport,GWF GWT,MAW RCH CHD SSM MST ADV DSP GWFGWF GWTGWT,2
+HSP06,tasks/development_133,development,Hard,Groundwater flow,GWF,TVK WEL CHD STO OBS,2
+HSP07,tasks/development_133,development,Hard,Variable density flow,GWF GWT,BUY RCH CHD SSM MST ADV DSP,2
+HSP08,tasks/development_133,development,Hard,Land subsidence,GWF,CSUB WEL CHD STO,1
+HSW01,tasks/development_133,development,Hard,Surface water flow,CHF GWF,DISV1D DFW CXS STO FLW CHD TS DIS NPF STO CHD,2
+HSW02,tasks/development_133,development,Hard,Surface water flow,OLF GWF,DIS2D DFW STO PCP ZDG DIS NPF STO,1
+HSW03,tasks/development_133,development,Hard,Surface water flow,OLF,DISV2D DFW STO PCP CDB,2
+HTR01,tasks/development_133,development,Hard,Solute transport,GWF GWT,DIS NPF CHD RIV WEL ADV DSP MST SRC SSM,2
+HTR02,tasks/development_133,development,Hard,Solute transport,GWF GWT,DIS NPF CHD WEL ADV DSP MST SRC SSM,2
+HTR03,tasks/development_133,development,Hard,Solute transport,GWF GWT,DIS NPF CHD WEL ADV DSP MST IST SSM,3
+HTR04,tasks/development_133,development,Hard,Solute transport,GWF GWT,DIS NPF CHD RIV RCH WEL ADV DSP MST SRC SSM,2
+HTR05,tasks/development_133,development,Hard,Solute transport,GWF GWT,DIS NPF CHD RCH WEL ADV DSP MST SSM,3
+HTR06,tasks/development_133,development,Hard,Solute transport,GWF GWT,DIS NPF STO CHD WEL ADV DSP MST SSM,2
+HTR07,tasks/development_133,development,Hard,Solute transport,GWF GWT,DIS NPF CHD RCH WEL ADV DSP MST SSM,2
+XFW01,tasks/heldout_expert_24,test,Expert,"Wells, streams, lakes, unsaturated zone",GWF,DIS NPF IC STO GHB RCH MAW OC,4
+XFW02,tasks/heldout_expert_24,test,Expert,"Wells, streams, lakes, unsaturated zone",GWF,DIS NPF IC STO GHB RCH SFR WEL OBS OC,4
+XFW03,tasks/heldout_expert_24,test,Expert,"Wells, streams, lakes, unsaturated zone",GWF,DIS NPF IC STO GHB RCH LAK SFR WEL MVR OBS OC,4
+XFW04,tasks/heldout_expert_24,test,Expert,"Wells, streams, lakes, unsaturated zone",GWF,DIS NPF IC STO RIV GHB UZF OC,4
+XFW05,tasks/heldout_expert_24,test,Expert,Groundwater flow,GWF,DISU NPF IC STO GHB RCH WEL OBS OC,3
+XFW06,tasks/heldout_expert_24,test,Expert,Groundwater flow,GWF,DISV NPF IC STO GHB RIV RCH DRN WEL HFB OBS OC,4
+XPS01,tasks/heldout_expert_24,test,Expert,Particle tracking,GWF PRT,DIS NPF STO IC GHB CHD RIV RCH WEL OC PRT-DIS MIP PRP FMI EMS IMS,5
+XPS02,tasks/heldout_expert_24,test,Expert,Variable density flow,GWF GWT,DIS NPF STO IC CHD GHB WEL BUY OC IMS GWT-DIS MST ADV DSP SSM CNC,4
+XPS03,tasks/heldout_expert_24,test,Expert,Land subsidence,GWF,DIS NPF STO IC CHD GHB TS CSUB OC IMS,5
+XPS04,tasks/heldout_expert_24,test,Expert,Heat transport,GWF GWE,DIS NPF STO IC CHD MAW BUY VSC OC IMS GWE-DIS EST ADV CND SSM MWE,5
+XPS05,tasks/heldout_expert_24,test,Expert,Solute transport,GWF GWT,DIS NPF IC CHD RCHA WEL OC IMS GWF-GWF GWT-GWT GWT-DIS MST ADV DSP SSM CNC OBS,4
+XPS06,tasks/heldout_expert_24,test,Expert,Variable density flow,GWF GWT,DIS NPF STO IC CHD GHB WEL BUY VSC OC IMS GWT-DIS MST ADV DSP SSM,4
+XSA01,tasks/heldout_expert_24,test,Expert,Groundwater flow,GWF,TDIS IMS DIS NPF TVK STO IC RCHA RIV TS GHB WEL CHD OC,5
+XSA02,tasks/heldout_expert_24,test,Expert,Groundwater flow,GWF,TDIS IMS DIS NPF STO IC CHD GHB RCH OC,5
+XSA03,tasks/heldout_expert_24,test,Expert,Groundwater flow,GWF,TDIS IMS DIS NPF STO IC RCHA GHB DRN WEL OC,5
+XSA04,tasks/heldout_expert_24,test,Expert,Surface water flow,GWF CHF,TDIS IMS DIS NPF STO IC RCHA GHB WEL OC DISV1D DFW CXS FLW TS ZDG CHF6-GWF6,5
+XSA05,tasks/heldout_expert_24,test,Expert,Surface water flow,GWF OLF,TDIS IMS DIS NPF STO IC OC DIS2D DFW PCP TS CDB OLF6-GWF6,5
+XSA06,tasks/heldout_expert_24,test,Expert,Surface water flow,GWF CHF,TDIS IMS DIS NPF STO IC GHB OC DISV1D DFW CXS FLW CDB CHF6-GWF6,5
+XTH01,tasks/heldout_expert_24,test,Expert,Solute transport,GWF GWT,DIS NPF IC CHD WEL OC IMS TDIS MST IST ADV DSP SSM,5
+XTH02,tasks/heldout_expert_24,test,Expert,Solute transport,GWF GWT,DIS NPF STO IC RCH EVT RIV DRN GHB OC IMS TDIS MST ADV DSP SSM,4
+XTH03,tasks/heldout_expert_24,test,Expert,Solute transport,GWF GWT,DIS NPF IC CHD MAW IMS TDIS MST ADV DSP SSM SRC MWT OBS,4
+XTH04,tasks/heldout_expert_24,test,Expert,Heat transport,GWF GWE,DIS NPF IC CHD MAW OC IMS TDIS EST CND ADV SSM MWE OBS,6
+XTH05,tasks/heldout_expert_24,test,Expert,Heat transport,GWF GWE,DIS NPF STO IC GHB RCH WEL SFR OC IMS TDIS EST CND ADV SSM SFE OBS,4
+XTH06,tasks/heldout_expert_24,test,Expert,Solute transport,GWF GWT,DIS NPF IC UZF GHB RIV WEL MAW OC IMS TDIS MST ADV DSP SSM SPC MWT,4
+EFW01,tasks/heldout_general_60,test,Easy,Groundwater flow,GWF,CHD RCH,3
+EFW02,tasks/heldout_general_60,test,Easy,Groundwater flow,GWF,WEL STO,2
+EFW03,tasks/heldout_general_60,test,Easy,Groundwater flow,GWF,HFB CHD,2
+EFW04,tasks/heldout_general_60,test,Easy,"Wells, streams, lakes, unsaturated zone",GWF,MAW CHD,1
+EFW05,tasks/heldout_general_60,test,Easy,"Wells, streams, lakes, unsaturated zone",GWF,UZF GHB STO,2
+EHD01,tasks/heldout_general_60,test,Easy,Heat transport,GWF GWE,CTP CND EST,2
+EHD02,tasks/heldout_general_60,test,Easy,Heat transport,GWF GWE,WEL CHD SSM ADV CND EST,2
+EHD03,tasks/heldout_general_60,test,Easy,Heat transport,GWF GWE,WEL CHD SSM CTP ADV CND EST,2
+EHD04,tasks/heldout_general_60,test,Easy,Land subsidence,GWF,CSUB GHB STO TS,2
+EHD05,tasks/heldout_general_60,test,Easy,Land subsidence,GWF,CSUB GHB STO,2
+EPX01,tasks/heldout_general_60,test,Easy,Particle tracking,GWF PRT,CHD WEL MIP PRP,1
+EPX02,tasks/heldout_general_60,test,Easy,Groundwater flow,GWF,RCH CHD GWFGWF,1
+EPX03,tasks/heldout_general_60,test,Easy,Groundwater flow,GWF,WEL STO TS OBS,2
+EPX04,tasks/heldout_general_60,test,Easy,Surface water flow,CHF,DISV1D DFW CXS IC FLW ZDG,1
+EPX05,tasks/heldout_general_60,test,Easy,Groundwater flow,GWF,WEL STO OBS,2
+ERT01,tasks/heldout_general_60,test,Easy,Solute transport,GWF GWT,WEL CHD SSM ADV DSP MST,2
+ERT02,tasks/heldout_general_60,test,Easy,Solute transport,GWF GWT,WEL CHD SSM ADV DSP MST,2
+ERT03,tasks/heldout_general_60,test,Easy,Solute transport,GWF GWT,WEL CHD SSM ADV DSP MST,2
+ERT04,tasks/heldout_general_60,test,Easy,Solute transport,GWF GWT,CHD SRC SSM ADV DSP MST,2
+ERT05,tasks/heldout_general_60,test,Easy,Solute transport,GWT,CNC DSP MST,2
+HFW01,tasks/heldout_general_60,test,Hard,"Wells, streams, lakes, unsaturated zone",GWF,UZF SFR LAK MVR DRN CHD STO,3
+HFW02,tasks/heldout_general_60,test,Hard,Groundwater flow,GWF,RIV RCH WEL,2
+HFW03,tasks/heldout_general_60,test,Hard,"Wells, streams, lakes, unsaturated zone",GWF,MAW HFB RIV CHD RCH,2
+HFW04,tasks/heldout_general_60,test,Hard,"Wells, streams, lakes, unsaturated zone",GWF,SFR MAW RCH STO,3
+HFW05,tasks/heldout_general_60,test,Hard,"Wells, streams, lakes, unsaturated zone",GWF,MAW STO,2
+HHD01,tasks/heldout_general_60,test,Hard,Heat transport,GWF GWE,ESL CHD STO SSM ADV CND EST,2
+HHD02,tasks/heldout_general_60,test,Hard,Variable density flow,GWF GWT,BUY MAW MWT GHB WEL SSM ADV DSP MST STO,2
+HHD03,tasks/heldout_general_60,test,Hard,Land subsidence,GWF,CSUB WEL CHD STO NPF,2
+HHD04,tasks/heldout_general_60,test,Hard,Heat transport,GWF GWE,MAW MWE BUY VSC CHD STO SSM ADV CND EST,2
+HHD05,tasks/heldout_general_60,test,Hard,Heat transport,GWF GWE,LAK LKE WEL CHD STO SSM ADV CND EST,3
+HPX01,tasks/heldout_general_60,test,Hard,Particle tracking,GWF PRT,RCH RIV CHD WEL MIP PRP,2
+HPX02,tasks/heldout_general_60,test,Hard,Solute transport,GWF GWT,RIV RCH CHD WEL ADV DSP MST SSM GWFGWF GWTGWT,2
+HPX03,tasks/heldout_general_60,test,Hard,Groundwater flow,GWF,RIV CHD STO,2
+HPX04,tasks/heldout_general_60,test,Hard,Surface water flow,OLF,DIS2D DFW IC STO PCP ZDG TS,2
+HPX05,tasks/heldout_general_60,test,Hard,Particle tracking,GWF PRT,WEL TS CHD STO FMI MIP PRP,2
+HRT01,tasks/heldout_general_60,test,Hard,Solute transport,GWF GWT,CHD CNC SRC SSM MST ADV DSP,3
+HRT02,tasks/heldout_general_60,test,Hard,Solute transport,GWF GWT,CHD RIV RCH MAW MWT SSM MST ADV DSP,2
+HRT03,tasks/heldout_general_60,test,Hard,Solute transport,GWF GWT,CHD RCH WEL CNC SSM MST ADV DSP,1
+HRT04,tasks/heldout_general_60,test,Hard,Solute transport,GWF GWT,CHD WEL SSM IST MST ADV DSP,3
+HRT05,tasks/heldout_general_60,test,Hard,Solute transport,GWF GWT,CHD RCH LAK LKT SSM MST ADV DSP,2
+MFW01,tasks/heldout_general_60,test,Medium,"Wells, streams, lakes, unsaturated zone",GWF,MAW STO CHD,2
+MFW02,tasks/heldout_general_60,test,Medium,"Wells, streams, lakes, unsaturated zone",GWF,SFR GHB RCH WEL,3
+MFW03,tasks/heldout_general_60,test,Medium,"Wells, streams, lakes, unsaturated zone",GWF,LAK CHD RCH,3
+MFW04,tasks/heldout_general_60,test,Medium,"Wells, streams, lakes, unsaturated zone",GWF,UZF STO CHD,2
+MFW05,tasks/heldout_general_60,test,Medium,Groundwater flow,GWF,HFB WEL CHD,3
+MHD01,tasks/heldout_general_60,test,Medium,Heat transport,GWF GWE,WEL CHD STO VSC SSM ADV CND EST,2
+MHD02,tasks/heldout_general_60,test,Medium,Heat transport,GWF GWE,SFR SFE WEL CHD RCH SSM ADV CND EST,2
+MHD03,tasks/heldout_general_60,test,Medium,Variable density flow,GWF GWT,BUY GHB WEL SSM ADV DSP MST STO,2
+MHD04,tasks/heldout_general_60,test,Medium,Land subsidence,GWF,CSUB WEL CHD STO NPF,2
+MHD05,tasks/heldout_general_60,test,Medium,Heat transport,GWF GWE,MAW MWE CHD STO SSM ADV CND EST,2
+MPX01,tasks/heldout_general_60,test,Medium,Particle tracking,GWF PRT,CHD RCHA WEL MIP PRP,2
+MPX02,tasks/heldout_general_60,test,Medium,Groundwater flow,GWF,RIV RCHA CHD WEL GWFGWF,2
+MPX03,tasks/heldout_general_60,test,Medium,Groundwater flow,GWF,TVK HFB CHD STO OBS,3
+MPX04,tasks/heldout_general_60,test,Medium,Groundwater flow,GWF,RCH WEL CHD STO,2
+MPX05,tasks/heldout_general_60,test,Medium,Surface water flow,CHF GWF,DISV1D DFW CXS FLW ZDG CHD,2
+MRT01,tasks/heldout_general_60,test,Medium,Solute transport,GWF GWT,CHD RIV RCH WEL SSM ADV DSP MST,2
+MRT02,tasks/heldout_general_60,test,Medium,Solute transport,GWF GWT,CHD WEL SSM IST MST ADV DSP,3
+MRT03,tasks/heldout_general_60,test,Medium,Solute transport,GWF GWT,CHD CNC SSM ADV DSP MST,2
+MRT04,tasks/heldout_general_60,test,Medium,Solute transport,GWF GWT,CHD RCH WEL SSM MST ADV DSP,2
+MRT05,tasks/heldout_general_60,test,Medium,Solute transport,GWF GWT,CHD RIV DRN RCH EVT SSM MST,2
+MCA01,tasks/coverage_94,development,Medium,Groundwater flow,GWF,DIS IC NPF RCH RIV CHD WEL OC,6
+MCA02,tasks/coverage_94,test,Medium,Solute transport,GWF GWT,DIS IC NPF CHD ADV DSP MST SSM SRC OBS OC,5
+HCA03,tasks/coverage_94,test,Hard,Groundwater flow,GWF,DIS IC NPF STO WEL OBS,6
+HCA04,tasks/coverage_94,test,Hard,"Wells, streams, lakes, unsaturated zone",GWF,DIS IC NPF RCH GHB WEL SFR OBS OC,6
+HCA05,tasks/coverage_94,test,Hard,Groundwater flow,GWF,DIS IC NPF STO RCH RIV WEL OBS OC,4
+XCA06,tasks/coverage_94,test,Expert,"Wells, streams, lakes, unsaturated zone",GWF,DIS IC NPF STO CHD RCH SFR MAW TS OBS OC,6
+XCA07,tasks/coverage_94,test,Expert,Solute transport,GWF GWT,DIS IC NPF CHD ADV DSP MST SSM CNC OBS OC,5
+XCA08,tasks/coverage_94,test,Expert,Groundwater flow,GWF,DIS IC NPF RCH GHB RIV DRN WEL OBS OC,7
+XCA09,tasks/coverage_94,test,Expert,Groundwater flow,GWF,DIS IC NPF STO RIV GHB DRN TS OBS OC,6
+MRD01,tasks/coverage_94,development,Medium,Solute transport,GWF GWT,DIS NPF CHD RCH WEL ADV DSP MST SSM OC,3
+HRD02,tasks/coverage_94,test,Hard,Particle tracking,GWF PRT,DIS NPF CHD RIV DRN RCH WEL HFB MIP PRP OC,3
+HRD03,tasks/coverage_94,test,Hard,Particle tracking,GWF GWT PRT,DISV NPF CHD RCH HFB MIP PRP ADV DSP MST CNC SSM OC,4
+XRD04,tasks/coverage_94,test,Expert,Solute transport,GWF GWT,DIS NPF CHD WEL ADV DSP MST IST SSM OC,5
+XRD05,tasks/coverage_94,test,Expert,Particle tracking,GWF GWT PRT,DIS NPF TVK GHB RIV RCH HFB MAW MWT ADV DSP MST SSM MIP PRP OC,4
+XRD06,tasks/coverage_94,test,Expert,Particle tracking,GWF GWT PRT,DIS NPF CHD RCH MAW MVR MWT MVT ADV DSP MST SSM MIP PRP OC,4
+XRD07,tasks/coverage_94,test,Expert,Solute transport,GWF GWT,DISU GNC NPF CHD RIV RCH ADV DSP MST SSM OC,4
+MSB01,tasks/coverage_94,development,Medium,Land subsidence,GWF,DIS IC NPF STO CHD RCH WEL CSUB OBS OC,3
+HSB02,tasks/coverage_94,test,Hard,Land subsidence,GWF,DIS IC NPF STO CHD WEL CSUB OBS OC,4
+HSB03,tasks/coverage_94,test,Hard,Land subsidence,GWF,DIS IC NPF STO GHB TS CSUB OBS OC,4
+XSB04,tasks/coverage_94,test,Expert,Land subsidence,GWF,DIS IC NPF STO RCH RIV GHB WEL CSUB OBS OC,4
+XSB05,tasks/coverage_94,test,Expert,Land subsidence,GWF,DIS IC NPF STO RCH RIV WEL MAW CSUB OBS OC,4
+XSB06,tasks/coverage_94,test,Expert,Land subsidence,GWF,DIS IC NPF STO CHD GHB RCH WEL TS CSUB OBS OC,5
+MSC01,tasks/coverage_94,development,Medium,"Wells, streams, lakes, unsaturated zone",GWF,DIS NPF STO RCH GHB WEL SFR OC,4
+HSC02,tasks/coverage_94,test,Hard,Groundwater flow,GWF,DIS NPF TVK STO TVS RCH TAS CHD RIV WEL OC,4
+HSC03,tasks/coverage_94,test,Hard,Variable density flow,GWF GWT,DIS NPF BUY GHB TS DRN RCH ADV DSP MST SSM OC,4
+HSC04,tasks/coverage_94,test,Hard,Heat transport,GWF GWE,DIS NPF CHD WEL TS ADV CND EST SSM OC,3
+XSC05,tasks/coverage_94,test,Expert,Solute transport,GWF GWT,DIS NPF STO RCH TAS GHB SFR LAK MVR SSM SFT LKT MVT ADV DSP MST OC,7
+XSC06,tasks/coverage_94,test,Expert,Variable density flow,GWF GWT,DIS NPF STO BUY GHB RCH WEL TS DRN SFR MVR ADV DSP MST SSM SFT MVT OC,6
+XSC07,tasks/coverage_94,test,Expert,Heat transport,GWF GWE,DIS NPF STO CHD RCH WEL SFR LAK MVR TS ADV CND EST SSM SFE LKE MVE OC,6
+XSC08,tasks/coverage_94,test,Expert,Heat transport,GWF GWE,DIS NPF STO CHD RIV RCH UZF TS ADV CND EST SSM UZE OC,7
+MSI01,tasks/coverage_94,development,Medium,Variable density flow,GWF GWT,DIS NPF IC BUY WEL GHB OC ADV DSP MST SSM IMS,3
+HSI02,tasks/coverage_94,test,Hard,Variable density flow,GWF GWT,DIS NPF IC BUY CHD MAW MWT OC ADV DSP MST SSM CNC OBS IMS,3
+HSI03,tasks/coverage_94,test,Hard,Variable density flow,GWF GWT,DIS NPF IC BUY RCH GHB WEL OC ADV DSP MST SSM OBS IMS,4
+HSI04,tasks/coverage_94,test,Hard,Variable density flow,GWF GWT,DIS NPF IC BUY VSC CHD TS OC ADV DSP MST SSM CNC OBS IMS,3
+XSI05,tasks/coverage_94,test,Expert,Variable density flow,GWF GWT,DISV NPF IC BUY RCH GHB WEL OC ADV DSP MST SSM IMS,6
+XSI06,tasks/coverage_94,test,Expert,Variable density flow,GWF GWT,DIS NPF IC BUY GHB WEL RCH RIV MAW MWT OC ADV DSP MST SSM OBS IMS,5
+XSI07,tasks/coverage_94,test,Expert,Variable density flow,GWF GWT,DIS NPF IC BUY GHB CHD TS OC ADV DSP MST SSM OBS IMS,5
+XSI08,tasks/coverage_94,test,Expert,Variable density flow,GWF GWT,DIS NPF IC BUY GHB CHD WEL ATS OC ADV DSP MST SSM IMS,3
+MSS01,tasks/coverage_94,development,Medium,"Wells, streams, lakes, unsaturated zone",GWF,NPF HFB MAW CHD,3
+MSS02,tasks/coverage_94,test,Medium,Groundwater flow,GWF,NPF HFB CHD,3
+MSS03,tasks/coverage_94,test,Medium,Particle tracking,GWF PRT,NPF RCH CHD WEL PRP MIP,3
+HSS04,tasks/coverage_94,test,Hard,Groundwater flow,GWF,NPF STO TVK TVS DRN CHD RCH,4
+HSS05,tasks/coverage_94,test,Hard,"Wells, streams, lakes, unsaturated zone",GWF,NPF STO CHD MAW SFR MVR ATS TS OBS,4
+HSS06,tasks/coverage_94,test,Hard,Groundwater flow,GWF,NPF GNC HFB GHB CHD,6
+HSS07,tasks/coverage_94,test,Hard,Particle tracking,GWF GWT PRT,DISV NPF RCH CHD WEL ADV DSP MST SSM FMI MIP PRP,3
+HSS08,tasks/coverage_94,test,Hard,Groundwater flow,GWF,NPF STO CHD DRN RCH EVT TAS TVK,4
+XSS09,tasks/coverage_94,test,Expert,"Wells, streams, lakes, unsaturated zone",GWF,NPF STO TVK TVS GNC DRN SFR MAW MVR RCH GHB WEL,5
+XSS10,tasks/coverage_94,test,Expert,Groundwater flow,GWF,NPF STO CHD GHB DRN TVK ATS GNC TS OBS,5
+XSS11,tasks/coverage_94,test,Expert,"Wells, streams, lakes, unsaturated zone",GWF,NPF STO LAK DRN MVR TVK TAS TS RCH GNC CHD,5
+XSS12,tasks/coverage_94,test,Expert,Particle tracking,GWF PRT,DISV NPF RCH RIV GHB WEL FMI MIP PRP,4
+XSS13,tasks/coverage_94,test,Expert,Solute transport,GWF GWT,NPF GNC MST ADV DSP SSM WEL RCH RIV GHB,4
+XSS14,tasks/coverage_94,test,Expert,Solute transport,GWF GWT,DISU NPF RCH EVT DRN GHB MST ADV DSP SSM,5
+XSS15,tasks/coverage_94,test,Expert,Solute transport,GWF GWT,NPF STO CHD UZF UZT ATS ADV MST SSM,5
+XSS16,tasks/coverage_94,test,Expert,Solute transport,GWF GWT,NPF STO LAK LKT UZF UZT MVR MVT EVT TAS MST ADV DSP SSM RCH DRN GHB TS SPC OBS,6
+SST01,tasks/coverage_94,development,Starter,Groundwater flow,GWF,DIS IC NPF CHD RCH OC,2
+SST02,tasks/coverage_94,development,Starter,Groundwater flow,GWF,DIS IC NPF CHD WEL OC,2
+SST03,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF RIV RCH OC,2
+SST04,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF CHD DRN OC,1
+SST05,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF CHD EVT OC,2
+SST06,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF CHD OC,2
+SST07,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF GHB RCH OC,2
+SST08,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF CHD WEL OC,2
+SST09,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF CHD RCH OC,2
+SST10,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF CHD OC,2
+SST11,tasks/coverage_94,development,Starter,Groundwater flow,GWF,DIS IC NPF STO WEL OC,2
+SST12,tasks/coverage_94,development,Starter,Groundwater flow,GWF,DIS IC NPF RIV CHD WEL OC,2
+SST13,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF CHD RCH OC,3
+SST14,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF CHD DRN OC,1
+SST15,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF STO CHD OC,2
+SST16,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF CHD EVT OC,2
+SST17,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF CHD WEL OC,2
+SST18,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF CHD WEL OC,2
+SST19,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF STO WEL OC,2
+SST20,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF RIV RCH WEL OC,2
+SST21,tasks/coverage_94,development,Starter,Groundwater flow,GWF,DIS IC NPF STO WEL OC,2
+SST22,tasks/coverage_94,development,Starter,Solute transport,GWF GWT,DIS IC NPF CHD OC ADV DSP MST SSM CNC,1
+SST23,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF STO WEL OC,2
+SST24,tasks/coverage_94,test,Starter,Groundwater flow,GWF,DIS IC NPF STO CHD WEL OC,2
+SST25,tasks/coverage_94,test,Starter,Solute transport,GWF GWT,DIS IC NPF CHD OC ADV DSP MST SSM CNC,2
+SST26,tasks/coverage_94,test,Starter,Particle tracking,GWF PRT,DIS IC NPF CHD RCH OC MIP PRP,1
+SST27,tasks/coverage_94,test,Starter,Solute transport,GWF GWT,DIS IC NPF CHD GHB OC ADV DSP MST SSM CNC,1
+SST28,tasks/coverage_94,test,Starter,Solute transport,GWF GWT,DIS IC NPF CHD WEL OC ADV DSP MST SSM CNC,1
+SST29,tasks/coverage_94,test,Starter,Particle tracking,GWF PRT,DIS IC NPF CHD WEL OC MIP PRP,1
+SST30,tasks/coverage_94,test,Starter,Solute transport,GWF GWT,DIS IC NPF RIV CHD OC ADV DSP MST SSM CNC,2
+MSU01,tasks/coverage_94,development,Medium,Groundwater flow,GWF,DIS NPF STO IC RCH RIV WEL OC,6
+MSU02,tasks/coverage_94,development,Medium,Solute transport,GWF GWT,DIS NPF IC CHD WEL OC ADV DSP MST SSM CNC,4
+HSU03,tasks/coverage_94,test,Hard,Solute transport,GWF GWT,DIS NPF IC CHD RCH OC ADV DSP MST SSM OBS,8
+HSU04,tasks/coverage_94,test,Hard,Particle tracking,GWF PRT,DIS NPF IC RCH RIV WEL OC MIP PRP,6
+HSU05,tasks/coverage_94,test,Hard,Heat transport,GWF GWE,DIS NPF IC CHD OC ADV CND EST SSM ESL OBS,8
+XSU06,tasks/coverage_94,test,Expert,"Wells, streams, lakes, unsaturated zone",GWF,DIS NPF STO IC RCH SFR GHB WEL OC OBS,6
+XSU07,tasks/coverage_94,test,Expert,Solute transport,GWF GWT,DIS NPF IC CHD RCH WEL MAW OC ADV DSP MST SSM MWT OBS,7
+XSU08,tasks/coverage_94,test,Expert,Heat transport,GWF GWE,DIS NPF IC CHD MAW OC ADV CND EST SSM MWE GWFGWF GWEGWE OBS,4
+XSU09,tasks/coverage_94,test,Expert,Particle tracking,GWF PRT,DIS NPF IC RCH RIV GHB WEL OC MIP PRP,6
+XSU10,tasks/coverage_94,test,Expert,Heat transport,GWF GWE,DIS NPF STO IC GHB SFR UZF MVR OC ADV CND EST SSM SFE UZE MVE OBS,8
+PBS01,tasks/published_models,test,Published model,"Wells, streams, lakes, unsaturated zone",GWF,TDIS IMS DIS IC NPF STO OC SFR MVR WEL EVT RCH RIV DRN OBS,5
+PBS02,tasks/published_models,test,Published model,"Wells, streams, lakes, unsaturated zone",GWF,TDIS IMS DIS IC NPF STO OC SFR MVR WEL EVT RCH RIV DRN OBS,5
+PBS03,tasks/published_models,test,Published model,"Wells, streams, lakes, unsaturated zone",GWF,TDIS IMS DIS IC NPF STO OC SFR MVR WEL EVT RCH RIV DRN,5
+PBS04,tasks/published_models,test,Published model,"Wells, streams, lakes, unsaturated zone",GWF,TDIS IMS DIS IC NPF STO OC SFR MVR WEL EVT RCH RIV DRN OBS,5
+PGM01,tasks/published_models,test,Published model,Groundwater flow,gwf6,tdis ims dis ic npf rch riv drn chd wel obs oc,5
+PGM02,tasks/published_models,test,Published model,Groundwater flow,gwf6,tdis ims dis ic npf rch riv drn chd wel obs oc,5
+PGM03,tasks/published_models,test,Published model,Groundwater flow,gwf6,tdis ims dis ic npf rch riv drn chd wel obs oc,5
+PGM04,tasks/published_models,test,Published model,Particle tracking,gwf6 prt6,tdis ims dis ic npf rch riv drn chd wel obs oc prt-dis prt-mip prt-prp prt-fmi prt-oc ems,4
+PMK01,tasks/published_models,test,Published model,"Wells, streams, lakes, unsaturated zone",GWF,DIS IC NPF STO OC EVT RCH SFR CHD OBS TS IMS TDIS,4
+PMK02,tasks/published_models,test,Published model,"Wells, streams, lakes, unsaturated zone",GWF,DIS IC NPF STO OC EVT RCH SFR CHD OBS TS IMS TDIS,4
+PNV01,tasks/published_models,test,Published model,"Wells, streams, lakes, unsaturated zone",GWF,DIS IC NPF RCH WEL CHD SFR OBS OC IMS,6
+PNV02,tasks/published_models,test,Published model,"Wells, streams, lakes, unsaturated zone",GWF,DIS IC NPF RCH WEL CHD SFR OBS OC IMS,5
+PNV03,tasks/published_models,test,Published model,Particle tracking,GWF PRT,DIS IC NPF RCH WEL CHD SFR OBS OC IMS PRT: DIS MIP PRP FMI OC,5
+PPV01,tasks/published_models,test,Published model,Variable density flow,GWF GWT,DIS IC NPF STO BUY OC OBS SFR MAW WEL RCH EVT TS TAS IMS ADV MST SSM FMI SFT MWT GWF-GWT,5
+PPV02,tasks/published_models,test,Published model,Variable density flow,GWF GWT,DIS IC NPF STO BUY OC OBS SFR MAW WEL RCH EVT TS TAS IMS ADV MST SSM FMI SFT MWT GWF-GWT,5
+PPV03,tasks/published_models,test,Published model,Variable density flow,GWF GWT,DIS IC NPF STO BUY OC OBS SFR MAW WEL RCH EVT TS TAS IMS ADV MST SSM FMI SFT MWT GWF-GWT,5
+PPV04,tasks/published_models,test,Published model,Variable density flow,GWF GWT,DIS IC NPF STO BUY OC OBS SFR MAW WEL RCH EVT TS TAS IMS ADV MST SSM FMI SFT MWT GWF-GWT,4

@@ -1,0 +1,16 @@
+{
+  "mcpp_mw3_20yr_ug_per_L": {
+    "value": -2.3040268841024952e-05,
+    "shift": -228.4952079383891,
+    "rel_shift": -1.0000001008348112,
+    "shift_over_tol": 10.00000100834811,
+    "outside_tol": true
+  },
+  "time_mw3_exceeds_100ug_yr": {
+    "value": NaN,
+    "shift": NaN,
+    "rel_shift": NaN,
+    "shift_over_tol": NaN,
+    "outside_tol": true
+  }
+}

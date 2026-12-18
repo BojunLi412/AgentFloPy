@@ -1,0 +1,41 @@
+{
+ "variant": "k33_default",
+ "trap": "NPF K33 left at its default (= K), i.e. isotropic instead of Kv = Kh/10",
+ "trap_type": "default_values",
+ "keys": {
+  "transmissivity_m2_per_d": {
+   "reference": 359.97228620701804,
+   "trap_value": 285.3258888419259,
+   "abs_shift": -74.64639736509213,
+   "rel_shift": -0.20736706748075434,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "shift_over_tol": 5.184176687018859
+  },
+  "storativity": {
+   "reference": 0.00011964439869374742,
+   "trap_value": 0.00038275645872502763,
+   "abs_shift": 0.0002631120600312802,
+   "rel_shift": 2.199117241625039,
+   "tol": [
+    "rel",
+    0.08
+   ],
+   "shift_over_tol": 27.488965520312984
+  }
+ },
+ "keys_outside_tol": [
+  "transmissivity_m2_per_d",
+  "storativity"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "Kh": 9.51086296139753,
+  "Ss": 1.2758548624167587e-05,
+  "cost": 610743.1387686724,
+  "nfev": 10,
+  "max_abs_resid_mm": 493.7137298649501
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "what": "pumping rate in ML/d used as m3/d",
+ "keys": {
+  "toe_base_m": {
+   "reference": 602.1629,
+   "trap": 602.1629,
+   "shift_in_tol": 0.0
+  },
+  "toe_advance_m": {
+   "reference": 148.6395,
+   "trap": 0.1598,
+   "shift_in_tol": -12.49
+  },
+  "drawdown_ow1_3months_m": {
+   "reference": 0.2572,
+   "trap": 0.0003,
+   "shift_in_tol": -9.989
+  },
+  "fw_head_mw3_m": {
+   "reference": 0.7878,
+   "trap": 0.8201,
+   "shift_in_tol": 1.08
+  },
+  "creek_salinity_change_kgm3": {
+   "reference": 0.2538,
+   "trap": 0.0002,
+   "shift_in_tol": -12.49
+  },
+  "sea_discharge_change_m3d": {
+   "reference": -601.2237,
+   "trap": -0.6053,
+   "shift_in_tol": 19.98
+  }
+ },
+ "max_abs_shift_in_tol": 19.98
+}

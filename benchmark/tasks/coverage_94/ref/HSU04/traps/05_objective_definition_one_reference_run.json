@@ -1,0 +1,29 @@
+{
+ "trap": "drawdown of every set measured against a single no-pumping run (mean parameters) instead of the no-pumping run of the same parameter set",
+ "trap_type": "objective_definition",
+ "answer": {
+  "capture_mean": 0.6256723716381418,
+  "capture_p10": 0.4078239608801956,
+  "capture_p90": 0.882640586797066,
+  "prob_capture_over_70pct": 0.3,
+  "drawdown_n2_mean_m": -0.04459856096289438,
+  "drawdown_n2_p95_m": 0.9255078959241744
+ },
+ "reference": {
+  "capture_mean": 0.6256723716381418,
+  "capture_p10": 0.4078239608801956,
+  "capture_p90": 0.882640586797066,
+  "prob_capture_over_70pct": 0.3,
+  "drawdown_n2_mean_m": 0.3884801991006679,
+  "drawdown_n2_p95_m": 0.6312867287937751
+ },
+ "shift_over_tol": {
+  "capture_mean": 0.0,
+  "capture_p10": 0.0,
+  "capture_p90": 0.0,
+  "prob_capture_over_70pct": 0.0,
+  "drawdown_n2_mean_m": 27.870066548188305,
+  "drawdown_n2_p95_m": 11.651645508712793
+ },
+ "moves_a_key_beyond_tol": true
+}

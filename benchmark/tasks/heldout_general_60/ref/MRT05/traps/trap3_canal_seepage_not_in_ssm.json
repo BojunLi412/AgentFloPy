@@ -1,0 +1,17 @@
+{
+ "override": {
+  "canal_in_ssm": false
+ },
+ "answer": {
+  "tds_drain_outflow_25yr_mg_per_L": 628.89902778493,
+  "tds_obs_well_25yr_mg_per_L": 552.6904510203942
+ },
+ "rel_shift": {
+  "tds_drain_outflow_25yr_mg_per_L": -0.290762690711998,
+  "tds_obs_well_25yr_mg_per_L": -0.5545873098737086
+ },
+ "shift_over_tol": {
+  "tds_drain_outflow_25yr_mg_per_L": 7.26906726779995,
+  "tds_obs_well_25yr_mg_per_L": 13.864682746842716
+ }
+}

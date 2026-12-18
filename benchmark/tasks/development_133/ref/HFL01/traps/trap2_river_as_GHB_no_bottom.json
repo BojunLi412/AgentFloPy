@@ -1,0 +1,15 @@
+{
+  "trap": "trap2_river_as_GHB_no_bottom",
+  "kwargs": {
+    "riv_as_ghb": true
+  },
+  "answer": {
+    "K_m_per_d": 4.190011422315856
+  },
+  "reference": {
+    "K_m_per_d": 3.9951255634791627
+  },
+  "shift": {
+    "K_rel": 0.04878090957095638
+  }
+}

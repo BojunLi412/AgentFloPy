@@ -1,0 +1,99 @@
+{
+ "halved_perturbation_factor_1.01": {
+  "answer": {
+   "peak_pw2_ugL": 135.37350481257,
+   "sd_prior_ugL": 74.29317310190447,
+   "s_peak_porosity_ugL": -295.59855878027037,
+   "s_peak_halflife_ugL": 336.81270222590047,
+   "sd_post_A_ugL": 74.09159179369787,
+   "sd_post_B_ugL": 54.5367017175543,
+   "sd_post_C_ugL": 28.543615278018184
+  },
+  "change_over_tol": {
+   "peak_pw2_ugL": 0.0,
+   "sd_prior_ugL": 0.06597391419581092,
+   "s_peak_porosity_ugL": 0.12387168043849581,
+   "s_peak_halflife_ugL": 0.011580557243342296,
+   "sd_post_A_ugL": 0.05948377810534008,
+   "sd_post_B_ugL": 0.15249865573545096,
+   "sd_post_C_ugL": 0.2267204149963152
+  }
+ },
+ "perturbation_factor_1.04": {
+  "answer": {
+   "peak_pw2_ugL": 135.37350481257,
+   "sd_prior_ugL": 74.92732893226548,
+   "s_peak_porosity_ugL": -293.6725941406079,
+   "s_peak_halflife_ugL": 337.4718799825472,
+   "sd_post_A_ugL": 74.67596302879612,
+   "sd_post_B_ugL": 55.128872560368166,
+   "sd_post_C_ugL": 29.607220508256496
+  },
+  "change_over_tol": {
+   "peak_pw2_ugL": 0.0,
+   "sd_prior_ugL": 0.07572720930541815,
+   "s_peak_porosity_ugL": 0.014473369192128993,
+   "s_peak_halflife_ugL": 0.02101519174656468,
+   "sd_post_A_ugL": 0.07149950543799592,
+   "sd_post_B_ugL": 0.026815613030735888,
+   "sd_post_C_ugL": 0.13745599300048483
+  }
+ },
+ "time_step_halved": {
+  "answer": {
+   "peak_pw2_ugL": 137.54314190583,
+   "sd_prior_ugL": 75.61196872312337,
+   "s_peak_porosity_ugL": -298.5448614386175,
+   "s_peak_halflife_ugL": 342.93168295889996,
+   "sd_post_A_ugL": 75.39444205860417,
+   "sd_post_B_ugL": 55.3466590894649,
+   "sd_post_C_ugL": 28.216515631189836
+  },
+  "change_over_tol": {
+   "peak_pw2_ugL": 0.3205408763352853,
+   "sd_prior_ugL": 0.22870889442685133,
+   "s_peak_porosity_ugL": 0.2912270558208506,
+   "s_peak_halflife_ugL": 0.29099755319162646,
+   "sd_post_A_ugL": 0.23254224133766285,
+   "sd_post_B_ugL": 0.09276318996062882,
+   "sd_post_C_ugL": 0.33871871196997616
+  }
+ },
+ "posterior_by_full_covariance_update": {
+  "alternative": {
+   "sd_post_A_ugL": 74.3569738175668,
+   "sd_post_B_ugL": 55.040316171196,
+   "sd_post_C_ugL": 29.20576970070115
+  },
+  "reference": {
+   "sd_post_A_ugL": 74.3569738175668,
+   "sd_post_B_ugL": 55.040316171196,
+   "sd_post_C_ugL": 29.20576970070116
+  }
+ },
+ "gwt_cumulative_mass_budget_g": {
+  "STORAGE-AQUEOUS_IN": 2206131.75,
+  "DECAY-AQUEOUS_IN": 0.0,
+  "STORAGE-SORBED_IN": 1607324.5,
+  "DECAY-SORBED_IN": 0.0,
+  "WEL_IN": 0.0,
+  "WEL2_IN": 5844000.0,
+  "RCHA_IN": 0.0,
+  "CHD_IN": 0.0,
+  "MWT_IN": 0.0,
+  "TOTAL_IN": 9657456.0,
+  "STORAGE-AQUEOUS_OUT": 2408031.75,
+  "DECAY-AQUEOUS_OUT": 2373535.75,
+  "STORAGE-SORBED_OUT": 1754423.125,
+  "DECAY-SORBED_OUT": 1729290.375,
+  "WEL_OUT": 224509.21875,
+  "WEL2_OUT": 0.0,
+  "RCHA_OUT": 0.0,
+  "CHD_OUT": 858.5963745117188,
+  "MWT_OUT": 1166807.375,
+  "TOTAL_OUT": 9657456.0,
+  "IN-OUT": -3.538999848728963e-08,
+  "PERCENT_DISCREPANCY": -0.0,
+  "tslen": 7.652490913677826e-42
+ }
+}

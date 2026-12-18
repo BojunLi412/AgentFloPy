@@ -1,0 +1,26 @@
+{
+ "what": "280 mm/yr converted with 365 x 3600 s per year (the factor 24 is lost): the model works in seconds, the loss is 24 times too large",
+ "keys": {
+  "head_p12_ref_m": {
+   "reference": 425.8375,
+   "trap": 425.8375,
+   "shift_in_tol": 0.0
+  },
+  "river_volume_change_1000m3": {
+   "reference": 153.4907,
+   "trap": -733.5041,
+   "shift_in_tol": -115.58
+  },
+  "drawdown_p7_end_m": {
+   "reference": -0.2064,
+   "trap": 0.0725,
+   "shift_in_tol": 19.31
+  },
+  "river_gain_change_Ls": {
+   "reference": 5.9661,
+   "trap": -3.5025,
+   "shift_in_tol": -31.74
+  }
+ },
+ "max_abs_shift_in_tol": 115.58
+}

@@ -1,0 +1,46 @@
+{
+ "trap": "5_mf6_period_block_overwrites_api_rate",
+ "description": "Rate for day d+1 written right after the solve of day d (modflowapi timestep_end style) and the wells also listed in the WEL period block of stress period 3. MF6 re-reads a PERIOD block in prepare_time_step, so on the first day of each new stress period (day 1 and day 31) the API value is overwritten by the file value.",
+ "answer": {
+  "total_pumped_mgal": 380.34636609130547,
+  "q_day61_gpm": 2379.3557841706443,
+  "q_day120_gpm": 2734.4474087500507,
+  "max_h_pz1_days31_60_ft": 88.66060314504021,
+  "pond_seepage_day120_gpm": 258.7903692978474
+ },
+ "shifts": {
+  "total_pumped_mgal": {
+   "value": 380.34636609130547,
+   "reference": 380.346328437333,
+   "shift": 9.899917431699809e-08,
+   "shift_over_tol": 4.949958715849905e-06
+  },
+  "q_day61_gpm": {
+   "value": 2379.3557841706443,
+   "reference": 2379.3589291571943,
+   "shift": 1.321778951266932e-06,
+   "shift_over_tol": 6.60889475633466e-05
+  },
+  "q_day120_gpm": {
+   "value": 2734.4474087500507,
+   "reference": 2734.4474775739636,
+   "shift": 2.5169221007932268e-08,
+   "shift_over_tol": 1.2584610503966133e-06
+  },
+  "max_h_pz1_days31_60_ft": {
+   "value": 88.66060314504021,
+   "reference": 83.69665690655094,
+   "shift": 4.963946238489271,
+   "shift_over_tol": 49.63946238489271
+  },
+  "pond_seepage_day120_gpm": {
+   "value": 258.7903692978474,
+   "reference": 258.79026696627955,
+   "shift": 3.954227840909142e-07,
+   "shift_over_tol": 7.908455681818282e-06
+  }
+ },
+ "moved_beyond_tol": [
+  "max_h_pz1_days31_60_ft"
+ ]
+}

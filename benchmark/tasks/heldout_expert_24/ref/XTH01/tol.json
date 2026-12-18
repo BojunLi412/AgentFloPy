@@ -1,0 +1,22 @@
+{
+ "influent_tce_end2026_ug_per_L": [
+  "rel",
+  0.05
+ ],
+ "influent_tce_end2030_ug_per_L": [
+  "rel",
+  0.05
+ ],
+ "tce_removed_2026_2030_kg": [
+  "rel",
+  0.05
+ ],
+ "days_to_influent_below_100_ug_per_L": [
+  "rel",
+  0.04
+ ],
+ "tce_remaining_end2030_kg": [
+  "rel",
+  0.06
+ ]
+}

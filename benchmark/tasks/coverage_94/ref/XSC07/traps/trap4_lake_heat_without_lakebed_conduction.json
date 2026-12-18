@@ -1,0 +1,11 @@
+{
+ "what": "heat passing from the lake to the aquifer taken from the LKE budget term GWF alone (the conduction through the lake bed is a separate term, LAKEBED-COND)",
+ "keys": {
+  "lake_heat_to_aquifer_change_GJ": {
+   "reference": 7503.5279,
+   "trap": 5067.546,
+   "shift_in_tol": -6.49
+  }
+ },
+ "max_abs_shift_in_tol": 6.49
+}

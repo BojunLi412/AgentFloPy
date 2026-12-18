@@ -1,0 +1,48 @@
+{
+ "task": "XSS09",
+ "trap": 10,
+ "name": "transient_run_started_from_the_ic_file",
+ "trap_type": "storage_setting",
+ "description": "The mining run is made transient from its first period, starting from the IC file of the delivered model, which holds the starting guess of the steady solver (190 m everywhere) and not the pre-mining heads: the initial state and the reference of the drawdown are wrong. The run needs a steady-state first period (STO: STEADY-STATE in period 1, TRANSIENT in every later period).",
+ "keys": {
+  "sump_volume_ML": {
+   "ref": 3721.9391745474773,
+   "value": 3280.4473884430868,
+   "shift": -441.4917861043905,
+   "tol_abs": 111.65817523642431,
+   "ratio": 3.9539584555235527
+  },
+  "creek_flow_gauge_end_of_pumping_ML_per_d": {
+   "ref": 4.697765675998678,
+   "value": 4.5141147074110215,
+   "shift": -0.1836509685876564,
+   "tol_abs": 0.09395531351997356,
+   "ratio": 1.9546629318480728
+  },
+  "creek_flow_gauge_2046_ML_per_d": {
+   "ref": 3.16010002721252,
+   "value": 3.118457778241173,
+   "shift": -0.04164224897134705,
+   "tol_abs": 0.0632020005442504,
+   "ratio": 0.6588754883192589
+  },
+  "drawdown_mb3_end_of_pumping_m": {
+   "ref": 22.59612364502246,
+   "value": 21.455488554413478,
+   "shift": -1.1406350906089813,
+   "tol_abs": 0.6778837093506738,
+   "ratio": 1.6826412478647177
+  },
+  "pit_lake_days_to_165m": {
+   "ref": 1202.0801712711232,
+   "value": 1325.507125429337,
+   "shift": 123.4269541582139,
+   "tol_abs": 60.104008563556164,
+   "ratio": 2.0535561122798947
+  }
+ },
+ "max_shift_over_tol": 3.9539584555235527,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'no_steady_start': True}; non-converged steps 0; TVS 'Setting' lines 730; largest step discrepancy 0.00 %"
+}

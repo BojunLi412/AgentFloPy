@@ -1,0 +1,6 @@
+unit,top_ft_amsl,bottom_ft_amsl,interbed_type,number_of_beds,thickness_each_ft,total_thickness_ft,Skv_per_ft,Ske_per_ft,Kv_ft_per_d,porosity
+confining_clay,20.0,-40.0,aquitard (model layers),1.0,60.0,60.0,0.00015,1e-05,2e-05,0.4
+lower_upper_nodelay,-40.0,-400.0,no-delay,,,72.0,0.0002,8e-06,,0.4
+lower_upper_delay,-40.0,-400.0,delay,4.0,25.0,100.0,0.0002,8e-06,1e-05,0.4
+lower_lower_nodelay,-400.0,-520.0,no-delay,,,24.0,0.0002,8e-06,,0.4
+lower_lower_delay,-400.0,-520.0,delay,1.0,25.0,25.0,0.0002,8e-06,1e-05,0.4

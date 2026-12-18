@@ -1,0 +1,20 @@
+{
+ "ref": {
+  "produced_temp_1yr_C": 16.236353793435445,
+  "produced_temp_3yr_C": 17.666141048587694
+ },
+ "dt2.5": {
+  "produced_temp_1yr_C": 16.241958316801128,
+  "produced_temp_3yr_C": 17.66770902532426
+ },
+ "upstream": {
+  "produced_temp_1yr_C": 16.24095873771916,
+  "produced_temp_3yr_C": 17.66012129543428
+ },
+ "dx1.667": {
+  "produced_temp_1yr_C": 16.24245029785868,
+  "produced_temp_3yr_C": 17.673932071546975
+ },
+ "flow_weighted_cells_3yr_C": 17.666142510508212,
+ "mwe_3yr_C": 17.666141048587694
+}

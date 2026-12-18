@@ -1,0 +1,7 @@
+ATS, DT0 = 0.05 h, DTADJ = 2; the boundary head rises 20 ft between hour 10 and 12 and is back by hour 16
+(a) DTMAX = 0.1 h : 481 steps, peak head 300 ft from the boundary 24.819 ft at hour 12.25
+(b) DTMAX = 48 h  : 10 steps (NSTP = 480 in TDIS is ignored), step lengths (h): 0.05, 0.10, 0.20, 0.40, 0.80, 1.60, 3.20, 6.40, 12.80, 22.45
+    end times of the steps (h): 0.05, 0.15, 0.35, 0.75, 1.55, 3.15, 6.35, 12.75, 25.55, 48.00
+    peak head 24.272 ft at hour 12.75
+-> in (b) the step keeps doubling right through the flood wave (no step is shortened because the boundary
+   changes); the run ends with 'Normal termination' and the peak is 0.55 ft too low.

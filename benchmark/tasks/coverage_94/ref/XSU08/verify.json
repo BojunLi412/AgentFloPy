@@ -1,0 +1,43 @@
+{
+ "recovered_heat_from_mwe_energy_rate": {
+  "largest_relative_difference": 4.688501273833787e-12,
+  "set1_MWh": [
+   715.55338559386,
+   715.5533855941667
+  ],
+  "injected_heat_MWh_all_sets": [
+   1086.8,
+   1086.8
+  ],
+  "analytic_injected_heat_MWh": 1086.8,
+  "largest_rate_in_rest_phase_m3d": 0.0
+ },
+ "time_step_halved": {
+  "answer": {
+   "heat_recovered_mean_MWh": 615.4394787199029,
+   "efficiency_p10": 0.35339830567096153,
+   "prob_efficiency_below_40pct": 0.20833333333333334,
+   "cooling_delivered_mean_MWh": 225.4949543403723
+  },
+  "change_over_tol": {
+   "heat_recovered_mean_MWh": 0.3922700518060434,
+   "efficiency_p10": 0.27048082891846015,
+   "prob_efficiency_below_40pct": 0.0,
+   "cooling_delivered_mean_MWh": 0.4170675966299242
+  }
+ },
+ "exchange_advection_upstream_models_tvd": {
+  "answer": {
+   "heat_recovered_mean_MWh": 601.2715800754024,
+   "efficiency_p10": 0.346636254208077,
+   "prob_efficiency_below_40pct": 0.20833333333333334,
+   "cooling_delivered_mean_MWh": 216.4625426005966
+  },
+  "change_over_tol": {
+   "heat_recovered_mean_MWh": 0.00044002736043499436,
+   "efficiency_p10": 1.2295969220588177e-06,
+   "prob_efficiency_below_40pct": 0.0,
+   "cooling_delivered_mean_MWh": 0.0001978092816040245
+  }
+ }
+}

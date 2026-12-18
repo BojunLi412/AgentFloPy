@@ -1,0 +1,7 @@
+exact: exp(-1) x 100 = 36.788;  decay of the dissolved phase only, R = 2.7: 100 exp(-1/2.7) = 69.048
+  decay 0.01 with FIRST_ORDER_DECAY          c(100 d) =   36.806   
+  decay 0.01 without the option              c(100 d) =  100.000   1. First- or zero-order decay is not active but decay was specified.  DECAY will have no affect on simulation results.
+  sorption + decay, DECAY_SORBED missing     c(100 d) = stopped   1. DECAY_SORBED not provided in GRIDDATA block but decay and sorption are active.  Specify DECAY_SORBED in GRIDDATA bloc
+  sorption + decay, DECAY_SORBED = DECAY     c(100 d) =   36.806   
+  sorption + decay, DECAY_SORBED = 0         c(100 d) =   69.053   
+  Kd and bulk density without SORPTION       c(100 d) =   36.806   1. Sorption is not active but BULK_DENSITY was specified.  BULK_DENSITY will have no affect on simulation results. 2. Sorption is not active

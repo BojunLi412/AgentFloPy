@@ -1,0 +1,18 @@
+{
+  "T1_no_time_conversion": {
+    "net_channel_to_aquifer_volume_0_10d_m3": 2529.63,
+    "max_head_rise_obs_well_m": 11532.8
+  },
+  "T2_cfact_area": {
+    "net_channel_to_aquifer_volume_0_10d_m3": 24.4,
+    "max_head_rise_obs_well_m": 34.52
+  },
+  "T3_gwf_confined_storage": {
+    "net_channel_to_aquifer_volume_0_10d_m3": 5.52,
+    "max_head_rise_obs_well_m": 216.99
+  },
+  "T4_no_steady_spinup": {
+    "net_channel_to_aquifer_volume_0_10d_m3": 4.21,
+    "max_head_rise_obs_well_m": 7.83
+  }
+}

@@ -1,0 +1,29 @@
+{
+ "primary": {
+  "pond_depth_day1_m": 1.3680698598368202,
+  "time_depth_below_0p10m_d": 3.204904038002712,
+  "pond_depth_day3_m": 0.1275026974210479,
+  "pond_empty_time_d": null,
+  "max_depth_m": 1.3680698598368202,
+  "pond_depth_day6_m": 0.0036277388778441044,
+  "gw_return_m3": -0.0
+ },
+ "dt_0.025": {
+  "pond_depth_day1_m": 1.3600039171837606,
+  "time_depth_below_0p10m_d": 3.2329823864938025,
+  "pond_depth_day3_m": 0.13129072838710434,
+  "pond_empty_time_d": null,
+  "max_depth_m": 1.3600039171837606,
+  "pond_depth_day6_m": 0.003937992688757927,
+  "gw_return_m3": -0.0
+ },
+ "dt_0.0125": {
+  "pond_depth_day1_m": 1.3560096591427644,
+  "time_depth_below_0p10m_d": 3.2468181810292056,
+  "pond_depth_day3_m": 0.13316005147549798,
+  "pond_empty_time_d": null,
+  "max_depth_m": 1.3560096591427668,
+  "pond_depth_day6_m": 0.004097705203628221,
+  "gw_return_m3": -0.0
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "trap": "drawdown and depletion of the perturbed runs measured against the pre-pumping state of the unperturbed run",
+ "trap_type": "objective_definition",
+ "answer": {
+  "drawdown_ow7_m": 0.9913576477821806,
+  "depletion_Ls": 7.358665293142781,
+  "css_drawdown_kchannel_m": -0.27207857316895456,
+  "css_drawdown_kvaquitard_m": -0.33434131785696763,
+  "css_depletion_sy_Ls": -5.411256361399985,
+  "css_depletion_criv_Ls": 4.012263972920493
+ },
+ "reference": {
+  "drawdown_ow7_m": 0.9913576477821806,
+  "depletion_Ls": 7.358665293142781,
+  "css_drawdown_kchannel_m": -0.25278787458589136,
+  "css_drawdown_kvaquitard_m": -0.5928344231755034,
+  "css_depletion_sy_Ls": -5.411256361399985,
+  "css_depletion_criv_Ls": 4.012264040938884
+ },
+ "shift_over_tol": {
+  "drawdown_ow7_m": 0.0,
+  "depletion_Ls": 0.0,
+  "css_drawdown_kchannel_m": 1.2718633897205038,
+  "css_drawdown_kvaquitard_m": 7.267152941117567,
+  "css_depletion_sy_Ls": 0.0,
+  "css_depletion_criv_Ls": 2.1190776026207286e-07
+ },
+ "moves_a_key_beyond_tol": true
+}

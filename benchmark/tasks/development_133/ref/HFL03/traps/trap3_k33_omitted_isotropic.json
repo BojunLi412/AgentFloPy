@@ -1,0 +1,16 @@
+{
+  "trap": "trap3_k33_omitted_isotropic",
+  "kwargs": {
+    "isotropic": true
+  },
+  "answer": {
+    "Sy": 0.15855712890625
+  },
+  "reference": {
+    "Sy": 0.07487548828125
+  },
+  "shift": {
+    "Sy_abs": 0.08368164062500001,
+    "Sy_rel": 1.1176106165835211
+  }
+}

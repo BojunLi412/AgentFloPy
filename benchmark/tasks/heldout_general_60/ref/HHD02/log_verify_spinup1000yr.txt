@@ -1,0 +1,12 @@
+srun: job 13827139 queued and waiting for resources
+srun: job 13827139 has been allocated resources
+---------------------------------------
+Begin Slurm Prolog: Oct-03-2026 11:59:53
+Job ID:    13827139
+User ID:   user
+Account:   SLURM_ACCOUNT
+Job name:  bash
+Partition: cpu-small
+QOS:       embers
+---------------------------------------
+verify_spinup1000yr {'time_to_250mgL_Cl_yr': 13.61780132125745, 'pumped_Cl_20yr_mg_per_L': 790.7205910669003, 'cell_layer1_time_yr': 25.817790893355003, 'cell_layer2_time_yr': 15.411537552800533, 'cell_layer3_time_yr': 12.992611691556073, 'cell_layer4_time_yr': 12.230670505033132}

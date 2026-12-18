@@ -1,0 +1,63 @@
+{
+ "trap": "T3_release_fill_forward",
+ "trap_type": "mf6_behavior",
+ "description": "Release scheduled with a PRP PERIOD block (FIRST in the first transient period). PRP period settings fill forward, so a particle is released from every point at the start of every later stress period (the dfn says the block applies only to that period); fractions are then computed over ~119k particles.",
+ "options": {
+  "release": "period_first"
+ },
+ "answer": {
+  "frac_pw1_by_end_2024": 0.0287,
+  "frac_pw1_ultimate": 0.2404,
+  "median_tt_pw1_yr": 9.202,
+  "frac_river_ultimate": 0.1365,
+  "area_10yr_pw1_acres": 10983.83
+ },
+ "shifts": {
+  "frac_pw1_by_end_2024": {
+   "ref": 0.1259,
+   "value": 0.0287,
+   "shift": 0.0972,
+   "shift_over_tol": 6.48,
+   "beyond_tol": true
+  },
+  "frac_pw1_ultimate": {
+   "ref": 0.2244,
+   "value": 0.2404,
+   "shift": 0.016,
+   "shift_over_tol": 1.067,
+   "beyond_tol": true
+  },
+  "median_tt_pw1_yr": {
+   "ref": 9.634,
+   "value": 9.202,
+   "shift": 0.044841,
+   "shift_over_tol": 0.897,
+   "beyond_tol": false
+  },
+  "frac_river_ultimate": {
+   "ref": 0.1726,
+   "value": 0.1365,
+   "shift": 0.0361,
+   "shift_over_tol": 1.203,
+   "beyond_tol": true
+  },
+  "area_10yr_pw1_acres": {
+   "ref": 76.6,
+   "value": 10983.83,
+   "shift": 142.392037,
+   "shift_over_tol": 1779.9,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "n_released": 119185,
+  "status_counts": {
+   "5": 102898,
+   "2": 16266,
+   "3": 21
+  },
+  "n_pw1": 28657,
+  "n_river": 16266
+ }
+}

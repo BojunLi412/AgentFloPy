@@ -1,0 +1,35 @@
+{
+ "trap": "MT3D habit: horizontal transverse dispersivity to ATH1 and vertical transverse to ATV; MF6 ATH2 (vertical spreading of horizontal flow) is left out and defaults to ATH1 = 0.3 m",
+ "trap_type": "mf6_behavior",
+ "answer": {
+  "t250_d": 5942.82897947711,
+  "c30_mgL": 295.167917433,
+  "s_t250_ksand_d": -9771.796466692691,
+  "s_t250_porosity_d": 13890.508982516816,
+  "s_c30_atv_mgL": -0.30200687519862374,
+  "s_c30_leach_mgL": 582.6505163755838,
+  "sd_t250_d": 1592.4992988212205,
+  "sd_c30_mgL": 78.4379422478057
+ },
+ "reference": {
+  "t250_d": 5345.750885345209,
+  "c30_mgL": 354.174146305,
+  "s_t250_ksand_d": -10995.095770449883,
+  "s_t250_porosity_d": 12444.680992616519,
+  "s_c30_atv_mgL": -107.99056875963382,
+  "s_c30_leach_mgL": 715.4981142641664,
+  "sd_t250_d": 1598.8552830497947,
+  "sd_c30_mgL": 100.29072680865072
+ },
+ "shift_over_tol": {
+  "t250_d": 2.792302273983273,
+  "c30_mgL": 4.1650576056719215,
+  "s_t250_ksand_d": 1.390732888208325,
+  "s_t250_porosity_d": 1.4522549741914972,
+  "s_c30_atv_mgL": 6.6480226388490875,
+  "s_c30_leach_mgL": 2.320893571208183,
+  "sd_t250_d": 0.049691678602474025,
+  "sd_c30_mgL": 2.723679603317034
+ },
+ "moves_a_key_beyond_tol": true
+}

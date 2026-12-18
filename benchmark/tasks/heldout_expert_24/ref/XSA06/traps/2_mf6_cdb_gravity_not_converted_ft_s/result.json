@@ -1,0 +1,46 @@
+{
+ "trap": "2_mf6_cdb_gravity_not_converted_ft_s",
+ "description": "Model in ft and seconds with the documented CDB width (23 ft). CDB hard-wires g = 9.80665 and ignores the DFW conversions, so in feet the brink discharge for a given depth is ~1.8x too small.",
+ "answer": {
+  "headgate_volume_acft": 202.37465494441176,
+  "seepage_volume_acft": 29.68730898235352,
+  "headgate_q_hour72_cfs": 34.406541100320645,
+  "gauge_depth_hour72_ft": 2.177291524491409,
+  "tail_depth_hour72_ft": 1.0713041880744356
+ },
+ "shifts": {
+  "headgate_volume_acft": {
+   "value": 202.37465494441176,
+   "reference": 202.00925719932994,
+   "shift": 0.0018088168341774081,
+   "shift_over_tol": 0.060293894472580274
+  },
+  "seepage_volume_acft": {
+   "value": 29.68730898235352,
+   "reference": 29.418410465891448,
+   "shift": 0.009140484213919099,
+   "shift_over_tol": 0.07031141703014691
+  },
+  "headgate_q_hour72_cfs": {
+   "value": 34.406541100320645,
+   "reference": 34.37121221735779,
+   "shift": 0.0010278625827754998,
+   "shift_over_tol": 0.05139312913877499
+  },
+  "gauge_depth_hour72_ft": {
+   "value": 2.177291524491409,
+   "reference": 2.1731977631422694,
+   "shift": 0.0018837500289067863,
+   "shift_over_tol": 0.06279166763022621
+  },
+  "tail_depth_hour72_ft": {
+   "value": 1.0713041880744356,
+   "reference": 0.7341147512842241,
+   "shift": 0.45931434588441244,
+   "shift_over_tol": 15.310478196147082
+  }
+ },
+ "moved_beyond_tol": [
+  "tail_depth_hour72_ft"
+ ]
+}

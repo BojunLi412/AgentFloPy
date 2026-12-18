@@ -1,0 +1,32 @@
+{
+ "trap": "the parameter is the half-life; multiplying the decay rate by 1.02 instead (a 2 % shorter half-life) flips the sign of the half-life sensitivity",
+ "trap_type": "objective_definition",
+ "answer": {
+  "peak_pw2_ugL": 135.37350481257,
+  "sd_prior_ugL": 74.5438664857336,
+  "s_peak_porosity_ugL": -293.4177895009088,
+  "s_peak_halflife_ugL": -336.05962922368116,
+  "sd_post_A_ugL": 74.3122749878852,
+  "sd_post_B_ugL": 55.01855096468132,
+  "sd_post_C_ugL": 29.195000776531476
+ },
+ "reference": {
+  "peak_pw2_ugL": 135.37350481257,
+  "sd_prior_ugL": 74.58842652901401,
+  "s_peak_porosity_ugL": -293.4177895009088,
+  "s_peak_halflife_ugL": 337.04689367665526,
+  "sd_post_A_ugL": 74.3569738175668,
+  "sd_post_B_ugL": 55.040316171196,
+  "sd_post_C_ugL": 29.20576970070116
+ },
+ "shift_over_tol": {
+  "peak_pw2_ugL": 0.0,
+  "sd_prior_ugL": 0.00995687162964874,
+  "s_peak_porosity_ugL": 0.0,
+  "s_peak_halflife_ugL": 33.284513991401184,
+  "sd_post_A_ugL": 0.010018972753262013,
+  "sd_post_B_ugL": 0.0065906860124681,
+  "sd_post_C_ugL": 0.003687259154627518
+ },
+ "moves_a_key_beyond_tol": true
+}

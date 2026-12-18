@@ -1,0 +1,270 @@
+{
+ "reference": {
+  "pw3_level_ft": 48.379,
+  "pw3_upper_sand_pct": 26.331,
+  "mw1_drawdown_ft": 4.4373,
+  "mw2_drawdown_ft": 7.5144
+ },
+ "tol": {
+  "pw3_level_ft": [
+   "abs",
+   1.0
+  ],
+  "pw3_upper_sand_pct": [
+   "abs",
+   2.0
+  ],
+  "mw1_drawdown_ft": [
+   "rel",
+   0.05
+  ],
+  "mw2_drawdown_ft": [
+   "rel",
+   0.05
+  ]
+ },
+ "traps": {
+  "T1_maw_cumulative_partial_screen": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "pw3_eqn": "CUMULATIVE"
+   },
+   "description": "PW-3 MAW with CONDEQN CUMULATIVE (HK_SKIN 12, RADIUS_SKIN 1.0) and SCRN_TOP/SCRN_BOT = screen limits: MF6 silently resets the screen to the full cell (25 ft / 100 ft), so the skin acts over the layer thickness instead of the 12-ft / 30-ft screened length (connection conductances 1.7x / 2.0x too large).",
+   "keys": {
+    "pw3_level_ft": {
+     "value": 70.212,
+     "shift": 21.833,
+     "shift_over_tol": 21.833
+    },
+    "pw3_upper_sand_pct": {
+     "value": 28.665,
+     "shift": 2.334,
+     "shift_over_tol": 1.167
+    },
+    "mw1_drawdown_ft": {
+     "value": 4.4808,
+     "shift": 0.0435,
+     "shift_over_tol": 0.196
+    },
+    "mw2_drawdown_ft": {
+     "value": 7.3665,
+     "shift": -0.1479,
+     "shift_over_tol": 0.394
+    }
+   },
+   "max_shift_over_tol": 21.833
+  },
+  "T2_maw_no_flow_correction": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "flow_correction": false
+   },
+   "description": "MAW without FLOW_CORRECTION (MF6 default): once the well level is below the Upper Sand screen bottom, the inflow from that screen is still driven by (h_aquifer - h_well) instead of (h_aquifer - 60 ft).",
+   "keys": {
+    "pw3_level_ft": {
+     "value": 51.826,
+     "shift": 3.447,
+     "shift_over_tol": 3.447
+    },
+    "pw3_upper_sand_pct": {
+     "value": 30.42,
+     "shift": 4.089,
+     "shift_over_tol": 2.045
+    },
+    "mw1_drawdown_ft": {
+     "value": 4.7607,
+     "shift": 0.3234,
+     "shift_over_tol": 1.458
+    },
+    "mw2_drawdown_ft": {
+     "value": 7.1467,
+     "shift": -0.3677,
+     "shift_over_tol": 0.979
+    }
+   },
+   "max_shift_over_tol": 3.447
+  },
+  "T3_maw_pw1_not_listed_after_shutdown": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "pw1_list_zero": false
+   },
+   "description": "MAW PERIOD blocks are incremental: PW-1 omitted from the blocks after Aug 15 keeps pumping 500 gpm.",
+   "keys": {
+    "pw3_level_ft": {
+     "value": 43.141,
+     "shift": -5.238,
+     "shift_over_tol": 5.238
+    },
+    "pw3_upper_sand_pct": {
+     "value": 26.188,
+     "shift": -0.143,
+     "shift_over_tol": 0.072
+    },
+    "mw1_drawdown_ft": {
+     "value": 4.6237,
+     "shift": 0.1864,
+     "shift_over_tol": 0.84
+    },
+    "mw2_drawdown_ft": {
+     "value": 13.1731,
+     "shift": 5.6587,
+     "shift_over_tol": 15.061
+    }
+   },
+   "max_shift_over_tol": 15.061
+  },
+  "T4_sto_period1_default_transient": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "ss_first": false,
+    "strt": 120.0
+   },
+   "description": "STO with only TRANSIENT from period 2 (or no PERIOD block): MF6 makes period 1 TRANSIENT, so the 'pre-pumping steady state' is a 1-day transient from STRT = 120 ft.",
+   "keys": {
+    "pw3_level_ft": {
+     "value": 51.025,
+     "shift": 2.646,
+     "shift_over_tol": 2.646
+    },
+    "pw3_upper_sand_pct": {
+     "value": 28.377,
+     "shift": 2.046,
+     "shift_over_tol": 1.023
+    },
+    "mw1_drawdown_ft": {
+     "value": 5.8288,
+     "shift": 1.3915,
+     "shift_over_tol": 6.272
+    },
+    "mw2_drawdown_ft": {
+     "value": 11.4787,
+     "shift": 3.9643,
+     "shift_over_tol": 10.551
+    }
+   },
+   "max_shift_over_tol": 10.551
+  },
+  "T5_obs_drawdown_type": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "obs_drawdown": true,
+    "strt": 120.0
+   },
+   "description": "Drawdowns read from the MF6 OBS 'drawdown' type, which is STRT - h (here 120 ft - h), not h_ss - h.",
+   "keys": {
+    "pw3_level_ft": {
+     "value": 48.379,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "pw3_upper_sand_pct": {
+     "value": 26.331,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "mw1_drawdown_ft": {
+     "value": 8.6472,
+     "shift": 4.2099,
+     "shift_over_tol": 18.975
+    },
+    "mw2_drawdown_ft": {
+     "value": 16.0736,
+     "shift": 8.5592,
+     "shift_over_tol": 22.781
+    }
+   },
+   "max_shift_over_tol": 22.781
+  },
+  "T6_mw2_screen_depths_used_as_elevations": {
+   "trap_type": "data_issue",
+   "cfg": {
+    "fix_mw2": false
+   },
+   "description": "MW-2 screen 100/110 (depths below land surface, unit 'Lower Sand') used as elevations: MW-2 is placed in the water-table unit (layer 1) instead of the Lower Sand (layer 4).",
+   "keys": {
+    "pw3_level_ft": {
+     "value": 48.379,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "pw3_upper_sand_pct": {
+     "value": 26.331,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "mw1_drawdown_ft": {
+     "value": 4.4373,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "mw2_drawdown_ft": {
+     "value": 2.4557,
+     "shift": -5.0587,
+     "shift_over_tol": 13.464
+    }
+   },
+   "max_shift_over_tol": 13.464
+  },
+  "T8_clay_kv_cm_s_without_cm_to_ft": {
+   "trap_type": "unit_conversion",
+   "cfg": {
+    "clay_kv_factor": 86400.0
+   },
+   "description": "Blue Clay Kv 7.0e-7 cm/s converted with x86400 only (cm/d used as ft/d), Kv 30x too high.",
+   "keys": {
+    "pw3_level_ft": {
+     "value": 50.168,
+     "shift": 1.789,
+     "shift_over_tol": 1.789
+    },
+    "pw3_upper_sand_pct": {
+     "value": 23.602,
+     "shift": -2.729,
+     "shift_over_tol": 1.364
+    },
+    "mw1_drawdown_ft": {
+     "value": 6.4188,
+     "shift": 1.9815,
+     "shift_over_tol": 8.931
+    },
+    "mw2_drawdown_ft": {
+     "value": 5.2397,
+     "shift": -2.2747,
+     "shift_over_tol": 6.054
+    }
+   },
+   "max_shift_over_tol": 8.931
+  },
+  "T9_cell_head_as_well_level": {
+   "trap_type": "cell_vs_wellbore",
+   "cfg": {
+    "report_cell_head": true
+   },
+   "description": "PW-3 water level reported as the head of its Upper Sand model cell instead of the MAW wellbore head.",
+   "keys": {
+    "pw3_level_ft": {
+     "value": 99.249,
+     "shift": 50.87,
+     "shift_over_tol": 50.87
+    },
+    "pw3_upper_sand_pct": {
+     "value": 26.331,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "mw1_drawdown_ft": {
+     "value": 4.4373,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "mw2_drawdown_ft": {
+     "value": 7.5144,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    }
+   },
+   "max_shift_over_tol": 50.87
+  }
+ }
+}

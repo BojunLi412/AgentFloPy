@@ -1,0 +1,18 @@
+{
+  "reference": {
+    "outlet_flow_m3_per_s": 0.17780371806486403,
+    "head_east_mid_m": 24.02971790400251,
+    "_stream_cell_head_mid": 19.493177467280624,
+    "_recharge_m3_s": 0.03621948437143509,
+    "_qin_m3_s": 0.14158423296000003
+  },
+  "dx25": {
+    "outlet_flow_m3_per_s": 0.17780371764144096,
+    "head_east_mid_m": 24.110607551928176,
+    "_stream_cell_head_mid": 19.487052802708572,
+    "_recharge_m3_s": 0.03621948437143509,
+    "_qin_m3_s": 0.14158423296000003
+  },
+  "mass_balance_outlet_m3_s": 0.17780371733143513,
+  "dupuit_head_east_mid_m": 24.051572710281846
+}

@@ -1,0 +1,94 @@
+{
+ "base": {
+  "seepage_nitrate_fw_mgN_per_L": 10.419620431856279,
+  "creek_inflow_nitrate_fw_mgN_per_L": 5.67327387734474,
+  "pw1_nitrate_mgN_per_L": 13.65345846364066,
+  "denitrification_kgN_per_yr": 3348.651000474967
+ },
+ "nyears600": {
+  "seepage_nitrate_fw_mgN_per_L": 10.419620431956407,
+  "creek_inflow_nitrate_fw_mgN_per_L": 5.673273877479274,
+  "pw1_nitrate_mgN_per_L": 13.65345846402162,
+  "denitrification_kgN_per_yr": 3348.651000514442,
+  "_rel_change": {
+   "seepage_nitrate_fw_mgN_per_L": 9.609554073615703e-12,
+   "creek_inflow_nitrate_fw_mgN_per_L": 2.3713673003881728e-11,
+   "pw1_nitrate_mgN_per_L": 2.790203413656083e-11,
+   "denitrification_kgN_per_yr": 1.1788268928428601e-11
+  }
+ },
+ "nstp12": {
+  "seepage_nitrate_fw_mgN_per_L": 10.419620431951168,
+  "creek_inflow_nitrate_fw_mgN_per_L": 5.6732738774998435,
+  "pw1_nitrate_mgN_per_L": 13.65345846416409,
+  "denitrification_kgN_per_yr": 3348.651000527491,
+  "_rel_change": {
+   "seepage_nitrate_fw_mgN_per_L": 9.106802907807825e-12,
+   "creek_inflow_nitrate_fw_mgN_per_L": 2.7339326280374392e-11,
+   "pw1_nitrate_mgN_per_L": 3.8336820628690986e-11,
+   "denitrification_kgN_per_yr": 1.568505459878847e-11
+  }
+ },
+ "refine2": {
+  "seepage_nitrate_fw_mgN_per_L": 10.426361112232014,
+  "creek_inflow_nitrate_fw_mgN_per_L": 5.621436702834622,
+  "pw1_nitrate_mgN_per_L": 13.42382404381583,
+  "denitrification_kgN_per_yr": 3372.6378424822647,
+  "_rel_change": {
+   "seepage_nitrate_fw_mgN_per_L": 0.0006469218739606415,
+   "creek_inflow_nitrate_fw_mgN_per_L": 0.009137083037207363,
+   "pw1_nitrate_mgN_per_L": 0.016818773092279103,
+   "denitrification_kgN_per_yr": 0.007163135843029127
+  }
+ },
+ "xt3d_on": {
+  "seepage_nitrate_fw_mgN_per_L": 10.550248552413073,
+  "creek_inflow_nitrate_fw_mgN_per_L": 5.594530720458277,
+  "pw1_nitrate_mgN_per_L": 13.79696039556301,
+  "denitrification_kgN_per_yr": 3308.487587108955,
+  "_rel_change": {
+   "seepage_nitrate_fw_mgN_per_L": 0.012536744635862213,
+   "creek_inflow_nitrate_fw_mgN_per_L": 0.013879667823002631,
+   "pw1_nitrate_mgN_per_L": 0.010510299079496755,
+   "denitrification_kgN_per_yr": 0.011993908400820376
+  }
+ },
+ "upstream": {
+  "seepage_nitrate_fw_mgN_per_L": 10.35595229103581,
+  "creek_inflow_nitrate_fw_mgN_per_L": 5.781768360007409,
+  "pw1_nitrate_mgN_per_L": 13.51295317676222,
+  "denitrification_kgN_per_yr": 3370.498724814975,
+  "_rel_change": {
+   "seepage_nitrate_fw_mgN_per_L": 0.006110408842323385,
+   "creek_inflow_nitrate_fw_mgN_per_L": 0.019123787253762528,
+   "pw1_nitrate_mgN_per_L": 0.010290820252803173,
+   "denitrification_kgN_per_yr": 0.00652433601976113
+  }
+ },
+ "mass_balance": {
+  "inputs_kgN_yr": 9285.075004268072,
+  "boundary_outputs_kgN_yr": 5936.42400374733,
+  "denitrification_kgN_yr": 3348.651000474967,
+  "storage_change_kgN_yr": 6.785733080771907e-09,
+  "closure_rel": 4.199117964808655e-12,
+  "columns": [
+   "STORAGE-AQUEOUS(MST)_IN",
+   "DECAY-AQUEOUS(MST)_IN",
+   "WEL(SSM_LAGOON)_IN",
+   "RIV(SSM_RIV-1)_IN",
+   "GHB(SSM_GHB-1)_IN",
+   "UZF CELLS(SSM_UZF-1)_IN",
+   "MWT(MWT-1)_IN",
+   "STORAGE-AQUEOUS(MST)_OUT",
+   "DECAY-AQUEOUS(MST)_OUT",
+   "WEL(SSM_LAGOON)_OUT",
+   "RIV(SSM_RIV-1)_OUT",
+   "GHB(SSM_GHB-1)_OUT",
+   "UZF CELLS(SSM_UZF-1)_OUT",
+   "MWT(MWT-1)_OUT",
+   "TOTAL_IN",
+   "TOTAL_OUT",
+   "PERCENT_DIFFERENCE"
+  ]
+ }
+}

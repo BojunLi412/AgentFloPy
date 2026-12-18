@@ -1,0 +1,48 @@
+{
+ "trap": "4_exchange_cfact_area",
+ "description": "CHF-GWF CFACT entered as reach length x channel width (RIV-style area); MF6 multiplies CFACT by the wetted perimeter itself.",
+ "answer": {
+  "depletion_day120_cfs": 2.630261158567887,
+  "depletion_volume_acft": 478.2062819479147,
+  "depth_gauge_ft": 0.7617215106674848,
+  "depth_outlet_ft": 0.78220625346421,
+  "creek_gain_day120_cfs": 0.4804001113435463
+ },
+ "shifts": {
+  "depletion_day120_cfs": {
+   "value": 2.630261158567887,
+   "reference": 1.9621899219354013,
+   "shift": 0.34047225967481015,
+   "shift_over_tol": 5.674537661246836
+  },
+  "depletion_volume_acft": {
+   "value": 478.2062819479147,
+   "reference": 316.16986921750913,
+   "shift": 0.5124979591870362,
+   "shift_over_tol": 6.406224489837952
+  },
+  "depth_gauge_ft": {
+   "value": 0.7617215106674848,
+   "reference": 0.7769774389271333,
+   "shift": 0.01963496942808816,
+   "shift_over_tol": 0.654498980936272
+  },
+  "depth_outlet_ft": {
+   "value": 0.78220625346421,
+   "reference": 0.7924991441450402,
+   "shift": 0.012987888702308053,
+   "shift_over_tol": 0.43292962341026847
+  },
+  "creek_gain_day120_cfs": {
+   "value": 0.4804001113435463,
+   "reference": 0.8289046740972781,
+   "shift": 0.4204398571322716,
+   "shift_over_tol": 3.23415274717132
+  }
+ },
+ "moved_beyond_tol": [
+  "depletion_day120_cfs",
+  "depletion_volume_acft",
+  "creek_gain_day120_cfs"
+ ]
+}

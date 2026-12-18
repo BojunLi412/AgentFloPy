@@ -1,0 +1,22 @@
+{
+ "reference": {
+  "drawdown_river_side_m": 1.0554033146055772,
+  "drawdown_land_side_m": 1.7778660294661464
+ },
+ "series_solution": {
+  "drawdown_river_side_m": 1.050810173937436,
+  "drawdown_land_side_m": 1.7728719052604323
+ },
+ "max_rel_diff_series": 0.004352024107350583,
+ "image_well_half_plane_for_orientation": {
+  "drawdown_river_side_m": 0.8742478814151496,
+  "drawdown_land_side_m": 1.2807499968169405
+ },
+ "refined_x3": {
+  "drawdown_river_side_m": 1.0512414309438505,
+  "drawdown_land_side_m": 1.773347103959395
+ },
+ "max_rel_diff_refined_x3": 0.003943405903819919,
+ "max_rel_diff_default_solver": 4.428005395673562e-05,
+ "max_rel_diff_convertible_cells": 0.0
+}

@@ -1,0 +1,9 @@
+We ran a 2-day constant-rate pumping test next to a mapped fault and want to back-calculate the hydraulic conductivity of the clay gouge in the fault core from the drawdown on the far side. Model set-up (please use exactly this grid): a single confined layer, 25 m thick (top 0 m, bottom -25 m), K = 15 m/d, storativity 4.0e-4; regular 20 m x 20 m cells over 0 <= x <= 2000 m, 0 <= y <= 1500 m (75 rows x 100 columns, x east, y north). Before the test there is steady regional flow between fixed heads of 52.0 m on the westernmost column and 48.0 m on the easternmost column (north and south edges no-flow). The fault is vertical and runs north-south along the line x = 1000 m, i.e. on the faces between the columns centred at x = 990 m and x = 1010 m, but it only extends from y = 300 m to y = 1200 m (rows whose centres lie between those values); beyond its tips the aquifer is unfaulted. Its gouge zone is 30 cm wide. The test well, in the cell centred at (1310, 750) m, pumped 400 US gal/min for 2 days. At the end of the test the drawdown in observation well OBS-W, in the cell centred at (690, 750) m on the other side of the fault, was 0.721 m relative to its pre-test level. Use time steps fine enough that the computed drawdown is converged to about 1 mm (e.g. 200 equal steps of 0.01 d). The gouge K lies between 1e-4 and 1 m/d, and in that range the simulated OBS-W drawdown increases monotonically with it. Find the gouge hydraulic conductivity that reproduces the observed drawdown and report it in m/d (key K_gouge_m_per_d), to about 2%.
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `K_gouge_m_per_d`
+
+Compute every value from MODFLOW 6 output written by your own model run.

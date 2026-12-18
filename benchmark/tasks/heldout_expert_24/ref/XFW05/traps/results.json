@@ -1,0 +1,175 @@
+{
+ "reference": {
+  "pz1_dh_ss_ft": 1.3721,
+  "pz1_dd_90d_ft": 8.5467,
+  "pz1_dd_2yr_ft": 12.7223,
+  "_leakage_2yr_cfs": 2.0696
+ },
+ "tol": {
+  "pz1_dh_ss_ft": [
+   "abs",
+   0.1
+  ],
+  "pz1_dd_90d_ft": [
+   "rel",
+   0.05
+  ],
+  "pz1_dd_2yr_ft": [
+   "rel",
+   0.03
+  ]
+ },
+ "traps": {
+  "T1_no_variablecv": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "variablecv": "False"
+   },
+   "description": "NPF without VARIABLECV: MF6 computes the vertical conductance once from the FULL thickness of the water-table cell (MODFLOW-2005/USG LPF CONSTANTCV behaviour), not from its saturated thickness.",
+   "keys": {
+    "pz1_dh_ss_ft": {
+     "value": 3.3972,
+     "shift": 2.0251,
+     "shift_over_tol": 20.251
+    },
+    "pz1_dd_90d_ft": {
+     "value": 5.1303,
+     "shift": -3.4164,
+     "shift_over_tol": 7.995
+    },
+    "pz1_dd_2yr_ft": {
+     "value": 11.4562,
+     "shift": -1.2661,
+     "shift_over_tol": 3.317
+    }
+   },
+   "max_shift_over_tol": 20.251
+  },
+  "T2_no_ss_confined_only": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "ss_confined_only": "False"
+   },
+   "description": "STO without SS_CONFINED_ONLY: MF6 also releases specific storage (Ss x saturated thickness) from water-table cells, unlike LPF where only Sy acts under unconfined conditions.",
+   "keys": {
+    "pz1_dh_ss_ft": {
+     "value": 1.3721,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "pz1_dd_90d_ft": {
+     "value": 6.6359,
+     "shift": -1.9108,
+     "shift_over_tol": 4.471
+    },
+    "pz1_dd_2yr_ft": {
+     "value": 12.6418,
+     "shift": -0.0805,
+     "shift_over_tol": 0.211
+    }
+   },
+   "max_shift_over_tol": 4.471
+  },
+  "T3_sto_period1_default_transient": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "ss_first": "False"
+   },
+   "description": "STO with only TRANSIENT from period 2: MF6 makes the pre-pumping period transient (1 day from STRT).",
+   "keys": {
+    "pz1_dh_ss_ft": {
+     "value": 0.5027,
+     "shift": -0.8694,
+     "shift_over_tol": 8.694
+    },
+    "pz1_dd_90d_ft": {
+     "value": 7.5035,
+     "shift": -1.0432,
+     "shift_over_tol": 2.441
+    },
+    "pz1_dd_2yr_ft": {
+     "value": 10.5832,
+     "shift": -2.1391,
+     "shift_over_tol": 5.605
+    }
+   },
+   "max_shift_over_tol": 8.694
+  },
+  "T4_obs_drawdown_type": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "obs_drawdown": "True"
+   },
+   "description": "PZ-1 drawdown read from the MF6 OBS 'drawdown' type = STRT (962 ft) - h, not h_steady - h.",
+   "keys": {
+    "pz1_dh_ss_ft": {
+     "value": 1.3721,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "pz1_dd_90d_ft": {
+     "value": 6.3854,
+     "shift": -2.1613,
+     "shift_over_tol": 5.058
+    },
+    "pz1_dd_2yr_ft": {
+     "value": 10.5611,
+     "shift": -2.1612,
+     "shift_over_tol": 5.662
+    }
+   },
+   "max_shift_over_tol": 5.662
+  },
+  "T5_vka_ratio_inverted": {
+   "trap_type": "unit_conversion",
+   "cfg": {
+    "vka_ratio": "False"
+   },
+   "description": "LPF VKA (LAYVKA = 1, a Kh/Kv ratio) treated as Kv/Kh (MF6 K33OVERK convention): Kv = HK x VKA.",
+   "keys": {
+    "pz1_dh_ss_ft": {
+     "value": 0.0001,
+     "shift": -1.372,
+     "shift_over_tol": 13.72
+    },
+    "pz1_dd_90d_ft": {
+     "value": 10.1295,
+     "shift": 1.5828,
+     "shift_over_tol": 3.704
+    },
+    "pz1_dd_2yr_ft": {
+     "value": 12.0869,
+     "shift": -0.6354,
+     "shift_over_tol": 1.665
+    }
+   },
+   "max_shift_over_tol": 13.72
+  },
+  "T6_one_step_first_90_days": {
+   "trap_type": "time_discretization",
+   "cfg": {
+    "nstp": "(1, 30)",
+    "tsmult": "(1.0, 1.05)"
+   },
+   "description": "The 90-day first pumping period solved with a single time step.",
+   "keys": {
+    "pz1_dh_ss_ft": {
+     "value": 1.3721,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "pz1_dd_90d_ft": {
+     "value": 6.9672,
+     "shift": -1.5795,
+     "shift_over_tol": 3.696
+    },
+    "pz1_dd_2yr_ft": {
+     "value": 12.7192,
+     "shift": -0.0031,
+     "shift_over_tol": 0.008
+    }
+   },
+   "max_shift_over_tol": 3.696
+  }
+ }
+}

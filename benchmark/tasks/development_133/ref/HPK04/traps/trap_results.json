@@ -1,0 +1,58 @@
+{
+ "grain_density": {
+  "description": "bulk density taken as the 2.65 g/cm3 grain density instead of (1-n)*2.65 = 1.80 g/cm3",
+  "normal_termination": true,
+  "cum_mass_to_creek_1975_2030_kg": {
+   "answer": 262.74063091876843,
+   "shift": -0.2492996139397578,
+   "shift_over_tol": 4.15499356566263
+  },
+  "peak_conc_gauge_ug_per_L": {
+   "answer": 6.6823034641455825,
+   "shift": -0.1586967487352593,
+   "shift_over_tol": 2.644945812254322
+  }
+ },
+ "decay_sorbed": {
+  "description": "decay applied to the sorbed phase too (decay_sorbed = decay)",
+  "normal_termination": true,
+  "cum_mass_to_creek_1975_2030_kg": {
+   "answer": 97.92816645594924,
+   "shift": -0.7202004421334388,
+   "shift_over_tol": 12.00334070222398
+  },
+  "peak_conc_gauge_ug_per_L": {
+   "answer": 2.2725088398012137,
+   "shift": -0.7138907136272834,
+   "shift_over_tol": 11.898178560454724
+  }
+ },
+ "lagoon_no_ssm": {
+  "description": "lagoon leachate recharge concentration not listed in SSM",
+  "normal_termination": true,
+  "cum_mass_to_creek_1975_2030_kg": {
+   "answer": 0.0,
+   "shift": -1.0,
+   "shift_over_tol": 16.666666666666668
+  },
+  "peak_conc_gauge_ug_per_L": {
+   "answer": 0.0,
+   "shift": -1.0,
+   "shift_over_tol": 16.666666666666668
+  }
+ },
+ "no_time_conv": {
+  "description": "SFR TIME_CONVERSION not set (Manning n in SI seconds, model in days)",
+  "normal_termination": true,
+  "cum_mass_to_creek_1975_2030_kg": {
+   "answer": 4.625031932774877e-11,
+   "shift": -0.9999999999998678,
+   "shift_over_tol": 16.666666666664465
+  },
+  "peak_conc_gauge_ug_per_L": {
+   "answer": 1.0238644058627335e-11,
+   "shift": -0.9999999999987109,
+   "shift_over_tol": 16.66666666664518
+  }
+ }
+}

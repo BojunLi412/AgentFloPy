@@ -1,0 +1,70 @@
+{
+ "variant": "ghb_leakance",
+ "trap": "lake GHB conductance set to the lakebed leakance (K/b) without multiplying by the 2500 m2 cell area",
+ "trap_type": "package_geometry",
+ "keys": {
+  "q_gauge_with_pumping_m3_per_s": {
+   "reference": 0.8060562143898845,
+   "trap_value": 0.8472981069372746,
+   "abs_shift": 0.04124189254739008,
+   "rel_shift": 0.05116503267530374,
+   "tol": [
+    "rel",
+    0.01
+   ],
+   "shift_over_tol": 5.1165032675303745
+  },
+  "stream_gain_with_pumping_L_per_s": {
+   "reference": 6.056214389884489,
+   "trap_value": 47.29810693727363,
+   "abs_shift": 41.24189254738914,
+   "rel_shift": 6.809846860156441,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "shift_over_tol": 170.246171503911
+  },
+  "streamflow_depletion_L_per_s": {
+   "reference": 6.10089158291329,
+   "trap_value": 33.100818239317285,
+   "abs_shift": 26.999926656403993,
+   "rel_shift": 4.425570638236293,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "shift_over_tol": 110.63926595590732
+  }
+ },
+ "keys_outside_tol": [
+  "q_gauge_with_pumping_m3_per_s",
+  "stream_gain_with_pumping_L_per_s",
+  "streamflow_depletion_L_per_s"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "_pump": {
+   "q_gauge_m3_per_d": 73206.55643938053,
+   "sfr_gw_net_m3_per_d": 4086.556439380442,
+   "nreach": 115,
+   "stage_mid": 21.321846748687655,
+   "depth_mid": 0.3322634153543227,
+   "h_min": 19.272161400037593,
+   "h_max": 25.693806436790698,
+   "Lstream": 4436.935879635856,
+   "sum_rlen": 4436.935879635856
+  },
+  "_nopump": {
+   "q_gauge_m3_per_d": 76066.46713525754,
+   "sfr_gw_net_m3_per_d": 6946.467135257578,
+   "nreach": 115,
+   "stage_mid": 21.325319407026704,
+   "depth_mid": 0.3357360736933721,
+   "h_min": 25.851199939240256,
+   "h_max": 28.226806322686716,
+   "Lstream": 4436.935879635856,
+   "sum_rlen": 4436.935879635856
+  }
+ }
+}

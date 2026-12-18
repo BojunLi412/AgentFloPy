@@ -1,0 +1,10 @@
+At a former dry cleaner a TCE source zone sat on top of a clay aquitard for 20 years and was then excavated. We want to know how long back-diffusion from the clay keeps a downgradient monitoring well above the 5 ug/L MCL. Use MODFLOW 6 (GWF + GWT) through FloPy. Build a 2-D vertical cross-section 200 m long, 1 m wide, 2 m columns. Sand aquifer from 9.0 m to 4.0 m elevation as 10 layers of 0.5 m; clay from 4.0 m down to 0.0 m as 20 layers of 0.05 m (4.0-3.0 m) and 12 layers of 0.25 m (3.0-0.0 m). Sand: K = 15 m/d, porosity 0.30, dry bulk density 1800 kg/m3, Kd = 0.05 L/kg, tortuosity factor 0.7. Clay: K = 1e-5 m/d, porosity 0.40, bulk density 1600 kg/m3, Kd = 0.4 L/kg, tortuosity factor 0.2. TCE free-solution diffusion coefficient 1.0e-9 m2/s; the effective diffusion coefficient is tortuosity factor x free-solution value. Dispersivities: longitudinal 1.0 m, transverse 0.01 m (all transverse directions). Flow: constant heads in the sand layers only, 10.6 m at the upgradient column and 10.0 m at the downgradient column, entering water TCE-free; treat layers as confined. Source: during years 0-20 the sand cells of the first five columns (x = 0-10 m) are held at 1.1 mg/L TCE; at the end of year 20 the source is removed and those cells are free to change. Run 20 years of loading followed by 60 years with TVD advection and 10-day steps. Use years of 365.25 days. The monitoring well is at x = 100 m, screened in the lowest 0.5 m of the sand (just above the clay); interpolate linearly in x between cell centres. How many years after the source removal does TCE at the well drop below 5 ug/L (linear interpolation between steps), and what is TCE at the well 5 years after the removal? Report answer.json with keys years_after_removal_to_5ug (years after removal) and tce_5yr_after_removal_ug_per_L (ug/L).
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `years_after_removal_to_5ug`
+- `tce_5yr_after_removal_ug_per_L`
+
+Compute every value from MODFLOW 6 output written by your own model run.

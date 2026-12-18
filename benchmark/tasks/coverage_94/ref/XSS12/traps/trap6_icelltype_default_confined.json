@@ -1,0 +1,41 @@
+{
+ "task": "XSS12",
+ "trap": 6,
+ "name": "icelltype_default_confined",
+ "trap_type": "default_values",
+ "description": "ICELLTYPE left at 0: layer 1 is confined with its full 40 m (75 to 35 m) instead of the 18 to 26 m below the water table: about twice the transmissivity and water volume.",
+ "keys": {
+  "median_travel_time_yr": {
+   "ref": 26.03153201557977,
+   "value": 36.15326558463485,
+   "shift": 10.121733569055081,
+   "tol_abs": 1.5618919209347861,
+   "ratio": 6.4804314776129095
+  },
+  "fraction_older_50yr": {
+   "ref": 0.26397919375812745,
+   "value": 0.38166449934980495,
+   "shift": 0.1176853055916775,
+   "tol_abs": 0.012,
+   "ratio": 9.807108799306459
+  },
+  "wellfield_capture_fraction": {
+   "ref": 0.3842652795838752,
+   "value": 0.3140442132639792,
+   "shift": -0.070221066319896,
+   "tol_abs": 0.03,
+   "ratio": 2.3407022106632
+  },
+  "river_net_gain_m3_per_d": {
+   "ref": 3498.5910760507545,
+   "value": 3158.5060367115066,
+   "shift": -340.08503933924794,
+   "tol_abs": 104.95773228152264,
+   "ratio": 3.240209481918451
+  }
+ },
+ "max_shift_over_tol": 9.807108799306459,
+ "proven": true,
+ "comfortable": true,
+ "note": "water table 53.52-60.65 m"
+}

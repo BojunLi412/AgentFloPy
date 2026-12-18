@@ -1,0 +1,12 @@
+srun: job 13827144 queued and waiting for resources
+srun: job 13827144 has been allocated resources
+---------------------------------------
+Begin Slurm Prolog: Oct-03-2026 11:59:53
+Job ID:    13827144
+User ID:   user
+Account:   SLURM_ACCOUNT
+Job name:  bash
+Partition: cpu-small
+QOS:       embers
+---------------------------------------
+trap4_density_slope_tds_with_chloride {'time_to_250mgL_Cl_yr': nan, 'pumped_Cl_20yr_mg_per_L': 0.008529365192252234, 'cell_layer1_time_yr': nan, 'cell_layer2_time_yr': nan, 'cell_layer3_time_yr': nan, 'cell_layer4_time_yr': nan}

@@ -1,0 +1,18 @@
+{
+ "override": {
+  "rhob": 1.75,
+  "kd": 0.0006
+ },
+ "answer": {
+  "conc_well_20yr_ug_per_L": 46.07743728228941,
+  "time_well_10ug_per_L_yr": 0.9810643187875668
+ },
+ "rel_shift": {
+  "conc_well_20yr_ug_per_L": 1.92235543460263,
+  "time_well_10ug_per_L_yr": -0.8240859094376026
+ },
+ "shift_over_tol": {
+  "conc_well_20yr_ug_per_L": 64.07851448675433,
+  "time_well_10ug_per_L_yr": 27.469530314586756
+ }
+}

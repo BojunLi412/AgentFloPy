@@ -1,0 +1,65 @@
+{
+ "trap": "T3_sorption_keyword_missing",
+ "trap_type": "mf6_behavior",
+ "description": "BULK_DENSITY and DISTCOEF given but no SORPTION keyword (MST and IST): MF6 only warns and runs without sorption",
+ "variant": {
+  "no_sorption_kw": true
+ },
+ "keys": {
+  "influent_tce_end2026_ug_per_L": {
+   "value": 353.2292952090844,
+   "shift": -129.26058112621354,
+   "shift_over_tol": 5.358063970502301
+  },
+  "influent_tce_end2030_ug_per_L": {
+   "value": 42.13806753942774,
+   "shift": -95.62058909006689,
+   "shift_over_tol": 13.88233471922434
+  },
+  "tce_removed_2026_2030_kg": {
+   "value": 115.59568794502768,
+   "shift": -59.62779080740229,
+   "shift_over_tol": 6.805913366398724
+  },
+  "days_to_influent_below_100_ug_per_L": {
+   "value": 1203.6043454681255,
+   "shift": -1051.8469413677174,
+   "shift_over_tol": 11.658941023321171
+  },
+  "tce_remaining_end2030_kg": {
+   "value": 14.066342354321115,
+   "shift": -68.03796538491918,
+   "shift_over_tol": 13.811286167226207
+  }
+ },
+ "keys_beyond_tol": [
+  "influent_tce_end2026_ug_per_L",
+  "influent_tce_end2030_ug_per_L",
+  "tce_removed_2026_2030_kg",
+  "days_to_influent_below_100_ug_per_L",
+  "tce_remaining_end2030_kg"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "influent_tce_end2026_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "influent_tce_end2030_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "tce_removed_2026_2030_kg": [
+   "rel",
+   0.05
+  ],
+  "days_to_influent_below_100_ug_per_L": [
+   "rel",
+   0.04
+  ],
+  "tce_remaining_end2030_kg": [
+   "rel",
+   0.06
+  ]
+ }
+}

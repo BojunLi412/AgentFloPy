@@ -1,0 +1,51 @@
+{
+ "variant": "iconvert0",
+ "trap": "STO ICONVERT left at 0 for the water-table sand (specific yield ignored)",
+ "trap_type": "storage_setting",
+ "keys": {
+  "t_depletion_40pct_d": {
+   "reference": 61.650006817999284,
+   "trap_value": 0.14806795368402598,
+   "abs_shift": -61.50193886431526,
+   "rel_shift": -0.9975982491920699,
+   "tol": [
+    "rel",
+    0.05
+   ],
+   "shift_over_tol": 19.951964983841396
+  },
+  "depletion_150d_L_per_s": {
+   "reference": 13.007150899390867,
+   "trap_value": 18.989583537199987,
+   "abs_shift": 5.98243263780912,
+   "rel_shift": 0.4599341303935577,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 15.331137679785257
+  },
+  "q_gauge_150d_m3_per_s": {
+   "reference": 0.5025326040401419,
+   "trap_value": 0.46190605439449367,
+   "abs_shift": -0.04062654964564821,
+   "rel_shift": -0.08084360958677818,
+   "tol": [
+    "rel",
+    0.02
+   ],
+   "shift_over_tol": 4.042180479338909
+  }
+ },
+ "keys_outside_tol": [
+  "t_depletion_40pct_d",
+  "depletion_150d_L_per_s",
+  "q_gauge_150d_m3_per_s"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "q_gauge_steady_m3_per_s": 0.5476451729541735,
+  "h1min_end": 20.98233078878272,
+  "h1_well_end": 21.319525401981316
+ }
+}

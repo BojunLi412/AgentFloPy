@@ -1,0 +1,31 @@
+{
+ "trap": "pit connected to the aquifer through its floor only (no wall connections)",
+ "kwargs": {
+  "walls": false
+ },
+ "keys": {
+  "pit_temp_180d_C": {
+   "value": 57.52042285084986,
+   "ref": 43.94448110229439,
+   "shift": 13.575941748555472,
+   "tol": [
+    "abs",
+    1.0
+   ],
+   "tol_abs": 1.0,
+   "shift_over_tol": 13.575941748555472
+  },
+  "ground_temp_3m_below_floor_180d_C": {
+   "value": 37.19760223451006,
+   "ref": 30.908815448557093,
+   "shift": 6.288786785952965,
+   "tol": [
+    "abs",
+    1.0
+   ],
+   "tol_abs": 1.0,
+   "shift_over_tol": 6.288786785952965
+  }
+ },
+ "any_key_outside_tol": true
+}

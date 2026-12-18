@@ -1,0 +1,41 @@
+{
+ "what": "winter-only flow of the table in L/s divided by the area without the factor 86.4 (L/s taken as m3/d)",
+ "keys": {
+  "temp_mw1_permit_C": {
+   "reference": 15.1587,
+   "trap": 15.1587,
+   "shift_in_tol": 0.0
+  },
+  "temp_change_mw1_C": {
+   "reference": -2.0143,
+   "trap": -4.1584,
+   "shift_in_tol": -21.44
+  },
+  "infiltrated_winter_1000m3": {
+   "reference": 547.5,
+   "trap": 8.2125,
+   "shift_in_tol": -32.83
+  },
+  "heat_delivered_change_MWh": {
+   "reference": -2692.0437,
+   "trap": -5094.6694,
+   "shift_in_tol": -29.75
+  },
+  "head_change_basin_march_m": {
+   "reference": 1.4998,
+   "trap": -3.1634,
+   "shift_in_tol": -77.72
+  },
+  "river_volume_change_1000m3": {
+   "reference": -28.2713,
+   "trap": -231.1069,
+   "shift_in_tol": -119.58
+  },
+  "heat_stored_site_change_MWh": {
+   "reference": -5564.4333,
+   "trap": -11966.5779,
+   "shift_in_tol": -23.01
+  }
+ },
+ "max_abs_shift_in_tol": 119.58
+}

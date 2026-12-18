@@ -1,0 +1,16 @@
+{
+  "recovery_days_to_250mg_L": {
+    "value": 35.41771204611071,
+    "shift": -26.117258596521864,
+    "rel_shift": -0.4244295288316485,
+    "shift_over_tol": 7.073825480527475,
+    "outside_tol": true
+  },
+  "mean_cl_recovered_mg_per_L": {
+    "value": 126.50132208919328,
+    "shift": 20.647259049435164,
+    "rel_shift": 0.19505400602034692,
+    "shift_over_tol": 2.4381750752543363,
+    "outside_tol": true
+  }
+}

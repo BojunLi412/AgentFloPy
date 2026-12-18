@@ -1,0 +1,48 @@
+{
+ "task": "XSS09",
+ "trap": 1,
+ "name": "tvs_skipped_without_sto_period_blocks",
+ "trap_type": "mf6_behavior",
+ "description": "The STO file keeps its STEADY-STATE block for period 1 and gets one TRANSIENT block for period 2 only: MF6 6.8.1 reads TVS data only in periods for which STO has its own PERIOD block, so the void of stages 2 and 3 keeps the storage of rock without any message and the pit lake rises far too fast.",
+ "keys": {
+  "sump_volume_ML": {
+   "ref": 3721.9391745474773,
+   "value": 3734.726575528114,
+   "shift": 12.787400980636903,
+   "tol_abs": 111.65817523642431,
+   "ratio": 0.11452274724677294
+  },
+  "creek_flow_gauge_end_of_pumping_ML_per_d": {
+   "ref": 4.697765675998678,
+   "value": 4.694742463621461,
+   "shift": -0.0030232123772169217,
+   "tol_abs": 0.09395531351997356,
+   "ratio": 0.03217713042460584
+  },
+  "creek_flow_gauge_2046_ML_per_d": {
+   "ref": 3.16010002721252,
+   "value": 3.608587225561036,
+   "shift": 0.4484871983485159,
+   "tol_abs": 0.0632020005442504,
+   "ratio": 7.096091808589366
+  },
+  "drawdown_mb3_end_of_pumping_m": {
+   "ref": 22.59612364502246,
+   "value": 22.59692371101761,
+   "shift": 0.0008000659951505895,
+   "tol_abs": 0.6778837093506738,
+   "ratio": 0.001180240775983466
+  },
+  "pit_lake_days_to_165m": {
+   "ref": 1202.0801712711232,
+   "value": 50.44204617825517,
+   "shift": -1151.638125092868,
+   "tol_abs": 60.104008563556164,
+   "ratio": 19.160754043136475
+  }
+ },
+ "max_shift_over_tol": 19.160754043136475,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'tvs': 'skip'}; non-converged steps 0; TVS 'Setting' lines 156; largest step discrepancy 0.00 %"
+}

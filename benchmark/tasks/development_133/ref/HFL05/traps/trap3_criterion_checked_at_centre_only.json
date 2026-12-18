@@ -1,0 +1,15 @@
+{
+  "trap": "trap3_criterion_checked_at_centre_only",
+  "kwargs": {
+    "center_only": true
+  },
+  "answer": {
+    "Q_total_gpm": 601.3870239257812
+  },
+  "reference": {
+    "Q_total_gpm": 674.1256713867188
+  },
+  "shift": {
+    "Q_rel": -0.10790072318609312
+  }
+}

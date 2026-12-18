@@ -1,0 +1,85 @@
+{
+ "reference": {
+  "frac_captured": 0.56,
+  "median_travel_time_yr": 25.81676320947817
+ },
+ "dx10": {
+  "answer": {
+   "frac_captured": 0.54,
+   "median_travel_time_yr": 26.058444705969862
+  },
+  "info": {
+   "status": {
+    "3": 216,
+    "5": 184
+   },
+   "term_layers": {
+    "3": 400
+   }
+  },
+  "diff": {
+   "frac_captured": 0.020000000000000018,
+   "median_travel_time_yr": 0.24168149649169024
+  }
+ },
+ "no_newton": {
+  "answer": {
+   "frac_captured": 0.56,
+   "median_travel_time_yr": 25.82792131415046
+  },
+  "info": {
+   "status": {
+    "3": 224,
+    "5": 176
+   },
+   "term_layers": {
+    "3": 398,
+    "4": 2
+   }
+  },
+  "diff": {
+   "frac_captured": 0.0,
+   "median_travel_time_yr": 0.01115810467228684
+  }
+ },
+ "lattice_40x40": {
+  "answer": {
+   "frac_captured": 0.56875,
+   "median_travel_time_yr": 25.81987539231669
+  },
+  "info": {
+   "status": {
+    "3": 910,
+    "5": 690
+   },
+   "term_layers": {
+    "3": 1599,
+    "4": 1
+   }
+  },
+  "diff": {
+   "frac_captured": 0.008749999999999925,
+   "median_travel_time_yr": 0.003112182838517441
+  }
+ },
+ "wel_equal_split_instead_of_maw": {
+  "answer": {
+   "frac_captured": 0.5525,
+   "median_travel_time_yr": 25.829558349083822
+  },
+  "info": {
+   "status": {
+    "5": 243,
+    "3": 157
+   },
+   "term_layers": {
+    "3": 331,
+    "4": 69
+   }
+  },
+  "diff": {
+   "frac_captured": 0.007500000000000062,
+   "median_travel_time_yr": 0.012795139605650263
+  }
+ }
+}

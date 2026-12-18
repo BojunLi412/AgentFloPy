@@ -1,0 +1,48 @@
+{
+ "task": "XSS15",
+ "trap": 8,
+ "name": "ntrailwaves_default",
+ "trap_type": "default_values",
+ "description": "NTRAILWAVES left at the default 7: root-zone drainage and ET are not converged (15 or more are needed).",
+ "keys": {
+  "recharge_plot_mm": {
+   "ref": 809.1710036470287,
+   "value": 830.0693065879123,
+   "shift": 20.898302940883582,
+   "tol_abs": 24.27513010941086,
+   "ratio": 0.8608935501763524
+  },
+  "head_ow1_m": {
+   "ref": 4.966688764099746,
+   "value": 4.9632728113143685,
+   "shift": -0.0034159527853772076,
+   "tol_abs": 0.02,
+   "ratio": 0.17079763926886038
+  },
+  "bromide_cup_mg_per_L": {
+   "ref": 29.931573624096263,
+   "value": 27.733320199737655,
+   "shift": -2.198253424358608,
+   "tol_abs": 1.1972629449638506,
+   "ratio": 1.8360656976859673
+  },
+  "bromide_ow1_mg_per_L": {
+   "ref": 6.668066287951361,
+   "value": 6.605282623134857,
+   "shift": -0.06278366481650366,
+   "tol_abs": 0.3334033143975681,
+   "ratio": 0.18831145974043026
+  },
+  "t_exceed_d": {
+   "ref": 307.92830927928384,
+   "value": 313.74979713813235,
+   "shift": 5.8214878588485135,
+   "tol_abs": 10.0,
+   "ratio": 0.5821487858848513
+  }
+ },
+ "max_shift_over_tol": 1.8360656976859673,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

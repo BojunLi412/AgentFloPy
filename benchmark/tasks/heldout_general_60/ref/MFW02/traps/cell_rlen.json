@@ -1,0 +1,69 @@
+{
+ "variant": "cell_rlen",
+ "trap": "reach length set to the 50 m cell size instead of the length of channel inside each cell",
+ "trap_type": "package_geometry",
+ "keys": {
+  "q_gauge_with_pumping_m3_per_s": {
+   "reference": 0.8060562143898845,
+   "trap_value": 0.8068742235537071,
+   "abs_shift": 0.000818009163822575,
+   "rel_shift": 0.0010148289278332006,
+   "tol": [
+    "rel",
+    0.01
+   ],
+   "shift_over_tol": 0.10148289278332007
+  },
+  "stream_gain_with_pumping_L_per_s": {
+   "reference": 6.056214389884489,
+   "trap_value": 6.874223553707386,
+   "abs_shift": 0.8180091638228975,
+   "rel_shift": 0.13506938677553973,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "shift_over_tol": 3.376734669388493
+  },
+  "streamflow_depletion_L_per_s": {
+   "reference": 6.10089158291329,
+   "trap_value": 6.89702101168509,
+   "abs_shift": 0.7961294287717999,
+   "rel_shift": 0.1304939479668041,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "shift_over_tol": 3.2623486991701025
+  }
+ },
+ "keys_outside_tol": [
+  "stream_gain_with_pumping_L_per_s",
+  "streamflow_depletion_L_per_s"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "_pump": {
+   "q_gauge_m3_per_d": 69713.93291504029,
+   "sfr_gw_net_m3_per_d": 593.9329150403182,
+   "nreach": 115,
+   "stage_mid": 21.317433798704307,
+   "depth_mid": 0.3278504653709753,
+   "h_min": 13.512871328207927,
+   "h_max": 23.126653677630912,
+   "Lstream": 4436.935879635856,
+   "sum_rlen": 5750.0
+  },
+  "_nopump": {
+   "q_gauge_m3_per_d": 70309.83553044988,
+   "sfr_gw_net_m3_per_d": 1189.8355304498455,
+   "nreach": 115,
+   "stage_mid": 21.3181077072119,
+   "depth_mid": 0.3285243738785688,
+   "h_min": 18.004047069324447,
+   "h_max": 23.361592871902737,
+   "Lstream": 4436.935879635856,
+   "sum_rlen": 5750.0
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "scan_captured_by_gpm_0_to_40": [
+  0,
+  14,
+  34,
+  48,
+  63,
+  76,
+  93,
+  96,
+  96,
+  102,
+  108,
+  116,
+  140,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144,
+  144
+ ],
+ "scan_monotone": true,
+ "scan_first_full": 13,
+ "scan_min_head_layer1_ft_at_40gpm": 90.53939274794647,
+ "scan_well_cell_head_ft": {
+  "0": 95.85,
+  "6": 94.55,
+  "13": 93.01,
+  "20": 91.44,
+  "40": 86.74
+ },
+ "scan_lowest_well_cell_head_ft_1_to_40gpm": 86.73593153811032,
+ "scan_fates_6gpm": {
+  "captured": 93,
+  "drain": 51,
+  "east": 0,
+  "other": 0,
+  "status_counts": {
+   "2": 51,
+   "5": 93
+  }
+ },
+ "scan_fates_0gpm": {
+  "captured": 0,
+  "drain": 68,
+  "east": 76,
+  "other": 0,
+  "status_counts": {
+   "2": 144
+  }
+ },
+ "reference": {
+  "q_min_gpm": 13,
+  "capture_fraction_6gpm": 0.6458333333333334,
+  "median_travel_time_20gpm_yr": 7.017420790245043,
+  "_captured_20gpm": 144,
+  "_drain_6gpm": 51,
+  "_n_runs": 8
+ },
+ "grid_10ft_cells": {
+  "q_min_gpm": 12,
+  "capture_fraction_6gpm": 0.6666666666666666,
+  "median_travel_time_20gpm_yr": 7.059065547649562,
+  "_captured_20gpm": 144,
+  "_drain_6gpm": 48,
+  "_n_runs": 8,
+  "change": {
+   "q_min_gpm": -1,
+   "capture_fraction_6gpm": 0.02083333333333326,
+   "median_travel_time_20gpm_yr": 0.04164475740451845
+  }
+ },
+ "alt_prt_in_second_simulation_via_fmi": {
+  "q_min_gpm": 13,
+  "capture_fraction_6gpm": 0.6458333333333334,
+  "median_travel_time_20gpm_yr": 7.017420790245043,
+  "_captured_20gpm": 144,
+  "_drain_6gpm": 51,
+  "_n_runs": 8,
+  "change": {
+   "q_min_gpm": 0,
+   "capture_fraction_6gpm": 0.0,
+   "median_travel_time_20gpm_yr": 0.0
+  }
+ },
+ "open_newton_off": {
+  "q_min_gpm": 13,
+  "capture_fraction_6gpm": 0.6388888888888888,
+  "median_travel_time_20gpm_yr": 7.039596667287112,
+  "_captured_20gpm": 144,
+  "_drain_6gpm": 52,
+  "_n_runs": 8,
+  "change": {
+   "q_min_gpm": 0,
+   "capture_fraction_6gpm": -0.006944444444444531,
+   "median_travel_time_20gpm_yr": 0.022175877042069025
+  }
+ },
+ "open_recharge_as_distributed_source": {
+  "q_min_gpm": 14,
+  "capture_fraction_6gpm": 0.6319444444444444,
+  "median_travel_time_20gpm_yr": 7.056363130005367,
+  "_captured_20gpm": 144,
+  "_drain_6gpm": 53,
+  "_n_runs": 9,
+  "change": {
+   "q_min_gpm": 1,
+   "capture_fraction_6gpm": -0.01388888888888895,
+   "median_travel_time_20gpm_yr": 0.03894233976032346
+  }
+ },
+ "open_solver_tolerance_1e-5": {
+  "q_min_gpm": 13,
+  "capture_fraction_6gpm": 0.6458333333333334,
+  "median_travel_time_20gpm_yr": 7.01742135688724,
+  "_captured_20gpm": 144,
+  "_drain_6gpm": 51,
+  "_n_runs": 8,
+  "change": {
+   "q_min_gpm": 0,
+   "capture_fraction_6gpm": 0.0,
+   "median_travel_time_20gpm_yr": 5.666421971639579e-07
+  }
+ }
+}

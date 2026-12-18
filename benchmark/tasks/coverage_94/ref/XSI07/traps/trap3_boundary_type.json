@@ -1,0 +1,50 @@
+{
+ "trap": "trap3_boundary_type",
+ "wrong_setup": "canal as a fixed inflow (0.4059 m3/d per m, today's inflow) instead of a fixed head",
+ "options": {
+  "inland": "flux",
+  "q_inland": "0.4059345592493659"
+ },
+ "answer": {
+  "toe_2025_m": 110.9063,
+  "toe_advance_2100_m": 0.0007,
+  "year_w12_exceeds": null,
+  "head_range_p1_2024_m": 0.2076,
+  "fw_head_w12_2100_m": 1.044
+ },
+ "reference": {
+  "toe_2025_m": 104.0012,
+  "toe_advance_2100_m": 85.3921,
+  "year_w12_exceeds": 2078.9688,
+  "head_range_p1_2024_m": 0.1865,
+  "fw_head_w12_2100_m": 0.9909
+ },
+ "shift_in_units_of_tol": {
+  "toe_2025_m": 0.66,
+  "toe_advance_2100_m": -10.0,
+  "year_w12_exceeds": "undefined (no crossing)",
+  "head_range_p1_2024_m": 2.27,
+  "fw_head_w12_2100_m": 1.77
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 92.8,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": 0.614107132883922,
+  "head_max_m": 1.9088723749568823,
+  "canal_inflow_2024_m3d": null,
+  "w12_tds_2025_gL": 0.00198354780748,
+  "w12_tds_2100_gL": 0.00198501844549,
+  "toe_2100_m": 110.9069839543498,
+  "w12_mf6_head_2100_m": 1.04396110149,
+  "toe_10yr_before_2025_m": 110.90152689360929,
+  "toe_every_15yr_from_2025": [
+   110.9,
+   110.9,
+   110.9,
+   110.9,
+   110.9,
+   110.9
+  ]
+ }
+}

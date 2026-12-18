@@ -1,0 +1,47 @@
+{
+ "trap": "6_time_weather_one_day_late",
+ "description": "Daily weather of date d applied over day d+1 (time-series times taken as interval ends).",
+ "answer": {
+  "inlet_m3": 1646.085419053341,
+  "net_drainage_m3": 980.0303915454956,
+  "h_mw_max_m": -0.3424582541925651,
+  "h_mw_min_m": -0.7792051964031973,
+  "weir_level_day122_m": -0.4955016085725538
+ },
+ "shifts": {
+  "inlet_m3": {
+   "value": 1646.085419053341,
+   "reference": 1839.893567441761,
+   "shift": 0.10533660849627093,
+   "shift_over_tol": 0.5266830424813546
+  },
+  "net_drainage_m3": {
+   "value": 980.0303915454956,
+   "reference": 829.5870461429392,
+   "shift": 0.18134726922512084,
+   "shift_over_tol": 2.417963589668278
+  },
+  "h_mw_max_m": {
+   "value": -0.3424582541925651,
+   "reference": -0.34246525507580755,
+   "shift": 7.0008832424584e-06,
+   "shift_over_tol": 0.00023336277474861333
+  },
+  "h_mw_min_m": {
+   "value": -0.7792051964031973,
+   "reference": -0.7792051964031973,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "weir_level_day122_m": {
+   "value": -0.4955016085725538,
+   "reference": -0.4747381320785329,
+   "shift": 0.020763476494020938,
+   "shift_over_tol": 2.0763476494020936
+  }
+ },
+ "moved_beyond_tol": [
+  "net_drainage_m3",
+  "weir_level_day122_m"
+ ]
+}

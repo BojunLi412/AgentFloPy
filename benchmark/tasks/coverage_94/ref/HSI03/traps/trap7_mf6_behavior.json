@@ -1,0 +1,27 @@
+{
+ "trap": "trap7_mf6_behavior",
+ "wrong_setup": "DSP with XT3D_OFF (copied from many example scripts): the simplified dispersion formulation instead of the full tensor that MF6 uses by default and the request names",
+ "options": {
+  "xt3d_off": "True"
+ },
+ "answer": {
+  "toe_stage1_m": 187.002,
+  "q_max_m3d_per_km": 145.0,
+  "toe_at_q_max_m": 311.553,
+  "tds_at_150_gL": 0.508
+ },
+ "reference": {
+  "toe_stage1_m": 215.314,
+  "q_max_m3d_per_km": 130.0,
+  "toe_at_q_max_m": 335.607,
+  "tds_at_150_gL": 0.766
+ },
+ "shift_in_units_of_tol": {
+  "toe_stage1_m": -1.88,
+  "q_max_m3d_per_km": 1.0,
+  "toe_at_q_max_m": -1.19,
+  "tds_at_150_gL": -1.35
+ },
+ "mf6_error": null,
+ "max_flow_pct_discrepancy": 0.0
+}

@@ -1,0 +1,12 @@
+{
+ "answer": {
+  "stage_15may_ft": 5223.742746220956,
+  "stage_30sep_ft": 5218.575496134972,
+  "seepage_jul_sep_acft": 80.82547480100872,
+  "toe_drain_peak_gpm": 566.9995960027082,
+  "head_pzn2_31aug_ft": 5208.277273540946
+ },
+ "verification": "Reference = delivered model edited as requested, run through the MF6 API so that the lake conductance of the lined cells follows the liner (LAK does not update it after a TVK change; evidence/evidence.py). Shifts are given as a fraction of the tolerance, largest key. Time step 0.5 d / 0.25 d against the prescribed 1 d: 0.14 / 0.24. Grid refined once (every cell split in four, same K zones, 8164 cells per layer): 0.34. Alternative formulations of the liner: restart at 1 July 0.0000, equivalent K33 in TVK without the API 0.0036. Open choices (closure exactly at the stated limits, daily stress periods, weir constant): at most 0.043. Independent checks: stage of 15 May and 30 September from the reservoir water balance integrated outside MF6 with the geometry of the model files 5223.743 and 5218.575 ft (reference 5223.743 and 5218.575); weir discharge by hand over MF6 on the 12 days with overflow 1.00000; seepage 1 July to 30 September by Darcy through the 2-ft floor layer from the layer-2 heads 80.74 acre-ft (reference 80.83; lined part 23.99 against 23.99); toe-drain peak from heads and drain conductances 567.00 gpm on day 76 (reference 567.00); piezometer head in the restarted run 5208.2773 ft and on the refined grid 5208.2663 ft (reference 5208.2773). Rebuild from the text and the text files alone (selfcheck.py, text editing, plain mf6): largest difference 0.0037 of the tolerance. State of the reference: stage 5204.96 to 5230.30 ft, releases fully delivered, no dry cell (smallest saturated thickness of layer 1 outside the floor 2.0 ft), water table on the land at most 5211.4 ft (ground 5214 ft), budget discrepancy 0.00 %. Traps (max shift / tol): tvk_k_only 112.8, lak_conductance_not_updated 5.7, start_stage_flat_floor 11.5, delivered_solver_settings 2.4, cellid_file_numbers_in_flopy 7.4, weir_without_unit_conversion 24.8, drn_record_only 18.3.",
+ "runtime_s": 14,
+ "reference_script": "ref/XSS11/model.py"
+}

@@ -1,0 +1,9 @@
+{
+  "reference": 48.13891317250735,
+  "analytical_third_type": 48.229575506629274,
+  "analytical_first_type": 63.0614111485055,
+  "fine_dx0.05_dt0.025": 48.18307559070123,
+  "coarse_dx0.2_dt0.1": 48.05850434318084,
+  "rel_err_vs_analytical": -0.0018798078392678634,
+  "rel_change_fine": 0.0009173954143006995
+}

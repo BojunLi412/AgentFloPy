@@ -1,0 +1,34 @@
+{
+ "task": "MSS01",
+ "trap": 1,
+ "name": "rates_not_converted",
+ "trap_type": "unit_conversion",
+ "description": "Model built in metres and days (K multiplied by 86400) but the well rate 6.5 L/s entered as 0.0065 (m3/s) without converting it to m3/d: the wells take 86400 times too little.",
+ "keys": {
+  "water_table_upper_sand_at_house_m": {
+   "ref": -2.886005670588258,
+   "value": -2.554285631788361,
+   "shift": 0.3317200387998973,
+   "tol_abs": 0.05,
+   "ratio": 6.634400775997946
+  },
+  "water_level_pit_centre_m": {
+   "ref": -18.735667225008573,
+   "value": -6.057853469824753,
+   "shift": 12.67781375518382,
+   "tol_abs": 0.35,
+   "ratio": 36.22232501481091
+  },
+  "leakage_through_silt_L_per_s": {
+   "ref": 23.3753211576581,
+   "value": 20.23801585107855,
+   "shift": -3.137305306579549,
+   "tol_abs": 0.467506423153162,
+   "ratio": 6.710721288960176
+  }
+ },
+ "max_shift_over_tol": 36.22232501481091,
+ "proven": true,
+ "comfortable": true,
+ "note": " | state: dry cells outside ring by layer [0, 0, 0, 0], min saturated thickness upper sand outside ring 3.40 m"
+}

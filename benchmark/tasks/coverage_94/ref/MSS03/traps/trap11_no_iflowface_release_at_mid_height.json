@@ -1,0 +1,34 @@
+{
+ "task": "MSS03",
+ "trap": 11,
+ "name": "no_iflowface_release_at_mid_height",
+ "trap_type": "mf6_behavior",
+ "description": "Recharge without IFLOWFACE and particles released at mid-height of the saturated top cell.",
+ "keys": {
+  "median_travel_time_well_yr": {
+   "ref": 42.611980477241154,
+   "value": 36.746962226936944,
+   "shift": -5.86501825030421,
+   "tol_abs": 1.7044792190896463,
+   "ratio": 3.440944415524577
+  },
+  "median_travel_time_brook_yr": {
+   "ref": 50.6343954783618,
+   "value": 45.71765612817881,
+   "shift": -4.9167393501829935,
+   "tol_abs": 2.025375819134472,
+   "ratio": 2.427568900414799
+  },
+  "travel_time_site_a_yr": {
+   "ref": 49.52505325221026,
+   "value": 43.672735802987106,
+   "shift": -5.8523174492231576,
+   "tol_abs": 1.9810021300884106,
+   "ratio": 2.9542206746450965
+  }
+ },
+ "max_shift_over_tol": 3.440944415524577,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant of trap 1 | particles: 564 to the well, 940 to the brook, 0 to neither; PRT status counts {5: 1504}; site A ends at the well"
+}

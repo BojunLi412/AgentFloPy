@@ -1,0 +1,227 @@
+{
+ "reference": {
+  "phi_min": 11.33712091179806,
+  "kmax_sandstone_m_per_d": 10.017446669974136,
+  "recharge_factor": 1.1070729950651084,
+  "head_s07_pred_m": 120.87013570024,
+  "spring_flow_drought_L_per_s": 10.580570940847725,
+  "max_rate_average_L_per_s": 24.267578125,
+  "max_rate_drought_L_per_s": null
+ },
+ "identifiability": {
+  "sd_transformed": [
+   0.09889663034197557,
+   0.02426236521135815,
+   0.019654634862140644
+  ],
+  "corr": [
+   [
+    1.0000000000000002,
+    0.5662109062833234,
+    0.7154138137223205
+   ],
+   [
+    0.5662109062833277,
+    1.0,
+    0.9763195385678667
+   ],
+   [
+    0.7154138137223239,
+    0.9763195385678657,
+    1.0000000000000002
+   ]
+  ],
+  "cond_JTJ": 4915.63603354345
+ },
+ "extra": {
+  "nfev": 59,
+  "nobs": 19,
+  "k_alluvium_m_per_d": 26.71417162504718,
+  "spring_cal_L_per_s": 26.59987421233221,
+  "head_s07_cal_m": 121.53157069007,
+  "search_average": {
+   "spring_at_0": 26.59987421233221,
+   "spring_at_40": 15.724723498945728
+  },
+  "search_drought": {
+   "spring_at_0": 10.580570940847725,
+   "spring_at_40": 2.1357615819377114
+  }
+ },
+ "multistart": [
+  {
+   "start": [
+    2.5,
+    1.2,
+    0.35
+   ],
+   "phi_min": 11.337120599061931,
+   "kmax_sandstone_m_per_d": 10.017090869139905,
+   "recharge_factor": 1.1070348338515237,
+   "head_s07_pred_m": 120.8701226381,
+   "spring_flow_drought_L_per_s": 10.580375686155447,
+   "max_rate_average_L_per_s": 24.267578125,
+   "max_rate_drought_L_per_s": null
+  },
+  {
+   "start": [
+    180.0,
+    45.0,
+    1.9
+   ],
+   "phi_min": 11.337121076643811,
+   "kmax_sandstone_m_per_d": 10.017504116277959,
+   "recharge_factor": 1.107079159416049,
+   "head_s07_pred_m": 120.87013778482,
+   "spring_flow_drought_L_per_s": 10.580602396784577,
+   "max_rate_average_L_per_s": 24.267578125,
+   "max_rate_drought_L_per_s": null
+  },
+  {
+   "start": [
+    3.0,
+    40.0,
+    1.8
+   ],
+   "phi_min": 11.33712104565734,
+   "kmax_sandstone_m_per_d": 10.017490973104724,
+   "recharge_factor": 1.1070777280575828,
+   "head_s07_pred_m": 120.87013739708,
+   "spring_flow_drought_L_per_s": 10.580595581211414,
+   "max_rate_average_L_per_s": 24.267578125,
+   "max_rate_drought_L_per_s": null
+  },
+  {
+   "start": [
+    150.0,
+    1.5,
+    0.4
+   ],
+   "phi_min": 11.337120690673565,
+   "kmax_sandstone_m_per_d": 10.017342421977414,
+   "recharge_factor": 1.1070621700662058,
+   "head_s07_pred_m": 120.87013062611,
+   "spring_flow_drought_L_per_s": 10.580509831928861,
+   "max_rate_average_L_per_s": 24.267578125,
+   "max_rate_drought_L_per_s": null
+  },
+  {
+   "start": [
+    60.0,
+    15.0,
+    0.7
+   ],
+   "phi_min": 11.337120572903983,
+   "kmax_sandstone_m_per_d": 10.0172454161162,
+   "recharge_factor": 1.107052398855364,
+   "head_s07_pred_m": 120.87012455809,
+   "spring_flow_drought_L_per_s": 10.580448233944042,
+   "max_rate_average_L_per_s": 24.267578125,
+   "max_rate_drought_L_per_s": null
+  },
+  {
+   "start": [
+    8.0,
+    8.0,
+    1.5
+   ],
+   "phi_min": 11.337120766522089,
+   "kmax_sandstone_m_per_d": 10.017384672218132,
+   "recharge_factor": 1.107066596101251,
+   "head_s07_pred_m": 120.870132536,
+   "spring_flow_drought_L_per_s": 10.58053415966983,
+   "max_rate_average_L_per_s": 24.267578125,
+   "max_rate_drought_L_per_s": null
+  },
+  {
+   "start": "stated, Nelder-Mead",
+   "phi_min": 11.337120196408724,
+   "kmax_sandstone_m_per_d": 10.016899169009696,
+   "recharge_factor": 1.1070232460819631,
+   "head_s07_pred_m": 120.87008770482,
+   "spring_flow_drought_L_per_s": 10.580187379658346,
+   "max_rate_average_L_per_s": 24.267578125,
+   "max_rate_drought_L_per_s": null,
+   "nfev": 373
+  }
+ ],
+ "all_runs_infeasible_in_drought": true,
+ "optimiser_spread": {
+  "phi_min": 7.15389335326222e-07,
+  "kmax_sandstone_m_per_d": 0.0005475009644406725,
+  "recharge_factor": 4.9748983145248005e-05,
+  "head_s07_pred_m": 4.7995420004554035e-05,
+  "spring_flow_drought_L_per_s": 0.00038356118937876715,
+  "max_rate_average_L_per_s": 0.0
+ },
+ "optimiser_spread_over_tol": {
+  "phi_min": 1.5775375002434407e-06,
+  "kmax_sandstone_m_per_d": 0.0018218247373079889,
+  "recharge_factor": 0.0022468700513430103,
+  "head_s07_pred_m": 0.0009599084000910807,
+  "spring_flow_drought_L_per_s": 0.001208382142208657,
+  "max_rate_average_L_per_s": 0.0
+ },
+ "spring_discharge_vs_rate_L_per_s": {
+  "rates": [
+   0.0,
+   10.0,
+   20.0,
+   30.0,
+   40.0
+  ],
+  "average": [
+   26.59987421233221,
+   23.881086534004226,
+   21.162298856926792,
+   18.443511178573623,
+   15.724723498945728
+  ],
+  "drought": [
+   10.580570940847725,
+   7.861783260221155,
+   5.142995584668217,
+   3.411450616065816,
+   2.1357615819377114
+  ]
+ },
+ "monotone_decreasing": true,
+ "drought_shortfall_at_zero_pumping_L_per_s": 9.419429059152275,
+ "drought_shortfall_relative": 0.4709714529576138,
+ "max_rate_average_from_linear_response": 24.27506298081283,
+ "budget_m3_per_d": {
+  "WEL": -3456.0,
+  "DRN": -2298.2291319455035,
+  "RIV": -16076.240873258226,
+  "GHB": -9191.215679692192,
+  "RCHA": 31021.685684840002
+ },
+ "budget_residual_m3_per_d": -5.591937224380672e-08,
+ "recharge_from_areas_m3_per_d": 31021.685667056452,
+ "spring_from_budget_L_per_s": 26.599874212332214,
+ "head_above_spring_outlet_m": {
+  "Kettle-1": 2.51095384764929,
+  "Kettle-2": 2.0855044162417187
+ },
+ "min_head_above_river_bottom_m": 1.6447732838766882,
+ "head_range_m": {
+  "alluvium": [
+   112.0480463784192,
+   121.86817472103755
+  ],
+  "sandstone": [
+   114.12583731657139,
+   134.81238918596614
+  ]
+ },
+ "refine2_fixed_parameters": {
+  "change": {
+   "head_s07_pred_m": -0.06663080068001648,
+   "spring_flow_drought_L_per_s": 0.10826497770296939
+  },
+  "shift_over_tol": {
+   "head_s07_pred_m": 1.3326160136003296,
+   "spring_flow_drought_L_per_s": 0.3410810825119648
+  }
+ }
+}

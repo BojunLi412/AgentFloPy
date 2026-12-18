@@ -1,0 +1,17 @@
+{
+  "analytical": {
+    "depth_gauge_m": 0.9442691276789948,
+    "stage_gauge_m": 152.944269127679,
+    "velocity_gauge_m_per_s": 0.6149136755399575
+  },
+  "reference": {
+    "depth_gauge_m": 0.9442691276790072,
+    "stage_gauge_m": 152.944269127679,
+    "velocity_gauge_m_per_s": 0.6149136755399495
+  },
+  "dx100": {
+    "depth_gauge_m": 0.9442691276790072,
+    "stage_gauge_m": 152.944269127679,
+    "velocity_gauge_m_per_s": 0.6149136755399495
+  }
+}

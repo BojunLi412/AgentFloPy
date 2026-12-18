@@ -1,0 +1,196 @@
+{
+ "E1_bound_vs_named_arrays_last_step": {
+  "none": {
+   "WEL": -100.0,
+   "CHD": -66.5653,
+   "GHB": 7.4453,
+   "RIV": 10.9973,
+   "DRN": -88.9932,
+   "RCHA": 240.0,
+   "h22": 5.3226
+  },
+  "WEL/BOUND=-500": {
+   "WEL": -100.0,
+   "CHD": -66.5653,
+   "GHB": 7.4453,
+   "RIV": 10.9973,
+   "DRN": -88.9932,
+   "RCHA": 240.0,
+   "h22": 5.3226
+  },
+  "WEL/Q=-500": {
+   "WEL": -500.0,
+   "CHD": 91.4988,
+   "GHB": 76.6149,
+   "RIV": 104.553,
+   "DRN": -16.2322,
+   "RCHA": 240.0,
+   "h22": 2.7314
+  },
+  "GHB/BOUND=9": {
+   "WEL": -100.0,
+   "CHD": -66.5653,
+   "GHB": 7.4453,
+   "RIV": 10.9973,
+   "DRN": -88.9932,
+   "RCHA": 240.0,
+   "h22": 5.3226
+  },
+  "GHB/BHEAD=9": {
+   "WEL": -100.0,
+   "CHD": -110.9441,
+   "GHB": 136.6423,
+   "RIV": -41.6838,
+   "DRN": -118.3297,
+   "RCHA": 240.0,
+   "h22": 5.8414
+  },
+  "RIV/BOUND=9": {
+   "WEL": -100.0,
+   "CHD": -66.5653,
+   "GHB": 7.4453,
+   "RIV": 10.9973,
+   "DRN": -88.9932,
+   "RCHA": 240.0,
+   "h22": 5.3226
+  },
+  "RIV/STAGE=9": {
+   "WEL": -100.0,
+   "CHD": -130.83,
+   "GHB": -45.2358,
+   "RIV": 159.502,
+   "DRN": -117.0991,
+   "RCHA": 240.0,
+   "h22": 6.0243
+  },
+  "DRN/BOUND=0": {
+   "WEL": -100.0,
+   "CHD": -66.5653,
+   "GHB": 7.4453,
+   "RIV": 10.9973,
+   "DRN": -88.9932,
+   "RCHA": 240.0,
+   "h22": 5.3226
+  },
+  "DRN/ELEV=0": {
+   "WEL": -100.0,
+   "CHD": 18.8943,
+   "GHB": 46.5606,
+   "RIV": 48.4719,
+   "DRN": -254.8879,
+   "RCHA": 240.0,
+   "h22": 4.595
+  },
+  "RCHA/BOUND=0.01": {
+   "WEL": -100.0,
+   "CHD": -66.5653,
+   "GHB": 7.4453,
+   "RIV": 10.9973,
+   "DRN": -88.9932,
+   "RCHA": 240.0,
+   "h22": 5.3226
+  },
+  "RCHA/RECHARGE=0.01": {
+   "WEL": -100.0,
+   "CHD": -887.6511,
+   "GHB": -398.7361,
+   "RIV": -472.3165,
+   "DRN": -508.0534,
+   "RCHA": 2400.0,
+   "h22": 12.0322
+  },
+  "CHD/BOUND=8": {
+   "WEL": -100.0,
+   "CHD": -66.5653,
+   "GHB": 7.4453,
+   "RIV": 10.9973,
+   "DRN": -88.9932,
+   "RCHA": 240.0,
+   "h22": 5.3226
+  },
+  "CHD/HEAD=8": {
+   "WEL": -100.0,
+   "CHD": 131.542,
+   "GHB": -30.1259,
+   "RIV": -44.2815,
+   "DRN": -145.1992,
+   "RCHA": 240.0,
+   "h22": 6.3718
+  },
+  "NPF/K11=K22=K33=1": {
+   "WEL": -100.0,
+   "CHD": -66.5653,
+   "GHB": 7.4453,
+   "RIV": 10.9973,
+   "DRN": -88.9932,
+   "RCHA": 240.0,
+   "h22": 5.3226
+  }
+ },
+ "E2_wel_q_per_step_after_one_api_write_in_step1": {
+  "no_new_period_block": [
+   -500.0,
+   -500.0,
+   -500.0,
+   -500.0,
+   -500.0,
+   -500.0
+  ],
+  "period_block_in_SP2": [
+   -500.0,
+   -500.0,
+   -100.0,
+   -100.0,
+   -100.0,
+   -100.0
+  ],
+  "time_series_linked": [
+   -500.0,
+   -100.0,
+   -100.0,
+   -100.0,
+   -100.0,
+   -100.0
+  ]
+ },
+ "E3_chd_timing": {
+  "CHD_HEAD=9_written_pre_prepare_solve_in_step2_head_chd_cell": [
+   5.0,
+   9.0,
+   9.0,
+   9.0
+  ],
+  "CHD_HEAD=9_written_post_prepare_solve_in_step2_head_chd_cell": [
+   5.0,
+   5.0,
+   9.0,
+   9.0
+  ]
+ },
+ "E4_get_current_time_after_prepare_time_step_for_steps_0-1_1-2_2-3": [
+  1.0,
+  2.0,
+  3.0
+ ],
+ "E5_tvk_k_does_not_change_k33": {
+  "K33_omitted": {
+   "vertical_flow_SP1": 5.0,
+   "vertical_flow_SP2_after_TVK_K_1_in_layer2": 5.0,
+   "expected_SP2_if_K33_followed_K": 0.9091
+  },
+  "K33_absolute": {
+   "vertical_flow_SP1": 0.5,
+   "vertical_flow_SP2_after_TVK_K_1_in_layer2": 0.5,
+   "expected_SP2_if_K33_followed_K": 0.0909
+  },
+  "K33OVERK_ratio": {
+   "vertical_flow_SP1": 0.5,
+   "vertical_flow_SP2_after_TVK_K_1_in_layer2": 0.5,
+   "expected_SP2_if_K33_followed_K": 0.0909
+  }
+ },
+ "E6_head_far_cell_after_10d_recharge_sy0.2_icelltype1": {
+  "ICONVERT=0": 10.0085,
+  "ICONVERT=1": 5.4992
+ }
+}

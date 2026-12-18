@@ -1,0 +1,40 @@
+{
+ "trap": "5_default_values_sgm_sgs",
+ "description": "SGM and SGS left at the CSUB defaults 1.7 and 2.0 instead of 16.5/9.81 and 18.6/9.81",
+ "changed": {
+  "sg": "default"
+ },
+ "keys": {
+  "compaction_l2_2025_mm": {
+   "reference": 23.01452187820897,
+   "trap": 21.41331487185667,
+   "shift_over_tol": 2.78
+  },
+  "compaction_l3_2025_mm": {
+   "reference": 95.25126776322226,
+   "trap": 87.60039150769111,
+   "shift_over_tol": 2.68
+  },
+  "days_to_100mm": {
+   "reference": 4088.5083417422297,
+   "trap": 4265.712602688617,
+   "shift_over_tol": 1.44
+  },
+  "residual_subsidence_2080_mm": {
+   "reference": 88.77638766922362,
+   "trap": 82.59626039593569,
+   "shift_over_tol": 2.78
+  },
+  "days_after_shutdown_back_to_50mm": {
+   "reference": null,
+   "trap": null,
+   "wrong": false
+  }
+ },
+ "minimum_subsidence_after_shutdown_mm": {
+  "reference": 88.77638766922362,
+  "trap": 82.59626039593569
+ },
+ "note": "shift_over_tol null = 100 mm is never reached in the trap run; 'wrong' = the trap run returns a number for the key whose correct answer is null",
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,12 @@
+{
+ "A_remaining_after_100_d_decay_in_both_phases": 0.5003001168434632,
+ "A_remaining_decay_in_dissolved_phase_only": 0.7072129577886123,
+ "A_theory_both": 0.5,
+ "A_theory_dissolved_only_R2": 0.7071067811865476,
+ "B_cell_concentrations_layer1_layer2": [
+  1.0,
+  5.0
+ ],
+ "B_mwt_well_concentration": 3.917730209,
+ "B_flow_weighted_mix_10_to_30": 4.0
+}

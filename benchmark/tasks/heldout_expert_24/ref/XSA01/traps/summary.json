@@ -1,0 +1,32 @@
+{
+ "1_mf6_wel_bound_ignored": [
+  "total_pumped_mgal",
+  "q_day61_gpm",
+  "q_day120_gpm",
+  "max_h_pz1_days31_60_ft",
+  "pond_seepage_day120_gpm"
+ ],
+ "2_mf6_tvk_k_only": [
+  "total_pumped_mgal",
+  "q_day61_gpm",
+  "q_day120_gpm",
+  "max_h_pz1_days31_60_ft",
+  "pond_seepage_day120_gpm"
+ ],
+ "3_api_deep_target_one_day_early": [
+  "q_day61_gpm"
+ ],
+ "4_units_gain_not_converted": [
+  "total_pumped_mgal",
+  "q_day61_gpm",
+  "q_day120_gpm",
+  "max_h_pz1_days31_60_ft",
+  "pond_seepage_day120_gpm"
+ ],
+ "5_mf6_period_block_overwrites_api_rate": [
+  "max_h_pz1_days31_60_ft"
+ ],
+ "6_output_q61_reported_off_by_one": [
+  "q_day61_gpm"
+ ]
+}

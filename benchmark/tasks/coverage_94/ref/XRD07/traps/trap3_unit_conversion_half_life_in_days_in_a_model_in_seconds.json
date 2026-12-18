@@ -1,0 +1,25 @@
+{
+ "what": "Decay rate computed with the half-life in days (ln2 / 1095.75) in a model whose time unit is seconds.",
+ "options": {
+  "half_life_s": 1095.75
+ },
+ "answer": {
+  "c_mwa_30yr_ug_L": -1.6180468086207584e-07,
+  "c_mwc_2yr_ug_L": -2.3316699361726764e-06,
+  "t_mwb_below_10_yr": 0.0,
+  "mass_degraded_kg": 56.75877189679928
+ },
+ "reference": {
+  "c_mwa_30yr_ug_L": 4.311,
+  "c_mwc_2yr_ug_L": 5.4822,
+  "t_mwb_below_10_yr": 10.7371,
+  "mass_degraded_kg": 55.7129
+ },
+ "shift_in_units_of_tol": {
+  "c_mwa_30yr_ug_L": 10.0,
+  "c_mwc_2yr_ug_L": 10.0,
+  "t_mwb_below_10_yr": 20.0,
+  "mass_degraded_kg": 0.63
+ },
+ "fails": true
+}

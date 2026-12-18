@@ -1,0 +1,91 @@
+{
+ "base": {
+  "vc_pw4_2030_ug_per_L": 6.73871096561914,
+  "cdce_pw4_2030_ug_per_L": 24.79323977900454,
+  "vc_pw4_peak_ug_per_L": 25.02136672565968,
+  "year_vc_pw4_first_exceeds_10_ug_per_L": 1998.11268310553
+ },
+ "nsub2": {
+  "vc_pw4_2030_ug_per_L": 6.673057488875425,
+  "cdce_pw4_2030_ug_per_L": 24.5444209496086,
+  "vc_pw4_peak_ug_per_L": 25.32866620976706,
+  "year_vc_pw4_first_exceeds_10_ug_per_L": 1998.1700387955166,
+  "_change": {
+   "vc_pw4_2030_ug_per_L": -0.0656534767437158,
+   "cdce_pw4_2030_ug_per_L": -0.24881882939594036,
+   "vc_pw4_peak_ug_per_L": 0.30729948410738217,
+   "year_vc_pw4_first_exceeds_10_ug_per_L": 0.057355689986479774
+  },
+  "_rel_change": {
+   "vc_pw4_2030_ug_per_L": 0.009742735232105875,
+   "cdce_pw4_2030_ug_per_L": 0.010035752955797474,
+   "vc_pw4_peak_ug_per_L": 0.012281482761381027,
+   "year_vc_pw4_first_exceeds_10_ug_per_L": 2.8704932645408038e-05
+  }
+ },
+ "refine2": {
+  "vc_pw4_2030_ug_per_L": 6.810456687798954,
+  "cdce_pw4_2030_ug_per_L": 24.9814485717141,
+  "vc_pw4_peak_ug_per_L": 25.33448100431441,
+  "year_vc_pw4_first_exceeds_10_ug_per_L": 1998.1568816227793,
+  "_change": {
+   "vc_pw4_2030_ug_per_L": 0.07174572217981368,
+   "cdce_pw4_2030_ug_per_L": 0.1882087927095597,
+   "vc_pw4_peak_ug_per_L": 0.31311427865473007,
+   "year_vc_pw4_first_exceeds_10_ug_per_L": 0.044198517249242286
+  },
+  "_rel_change": {
+   "vc_pw4_2030_ug_per_L": 0.010646802117772951,
+   "cdce_pw4_2030_ug_per_L": 0.007591133485868153,
+   "vc_pw4_peak_ug_per_L": 0.012513875924036877,
+   "year_vc_pw4_first_exceeds_10_ug_per_L": 2.2120132474484648e-05
+  }
+ },
+ "atv_0.8": {
+  "vc_pw4_2030_ug_per_L": 6.728665004282578,
+  "cdce_pw4_2030_ug_per_L": 24.78313388251345,
+  "vc_pw4_peak_ug_per_L": 25.02560432385031,
+  "year_vc_pw4_first_exceeds_10_ug_per_L": 1998.108487845845,
+  "_change": {
+   "vc_pw4_2030_ug_per_L": -0.010045961336562215,
+   "cdce_pw4_2030_ug_per_L": -0.010105896491090505,
+   "vc_pw4_peak_ug_per_L": 0.004237598190631076,
+   "year_vc_pw4_first_exceeds_10_ug_per_L": -0.0041952596850478585
+  },
+  "_rel_change": {
+   "vc_pw4_2030_ug_per_L": 0.0014907838291056915,
+   "cdce_pw4_2030_ug_per_L": 0.00040760693564736945,
+   "vc_pw4_peak_ug_per_L": 0.00016935918157841368,
+   "year_vc_pw4_first_exceeds_10_ug_per_L": 2.0996111583293957e-06
+  }
+ },
+ "offline": {
+  "vc_pw4_2030_ug_per_L": 6.738710972991452,
+  "cdce_pw4_2030_ug_per_L": 24.79323982328904,
+  "vc_pw4_peak_ug_per_L": 25.02136669670205,
+  "year_vc_pw4_first_exceeds_10_ug_per_L": 1998.1126830844,
+  "_change": {
+   "vc_pw4_2030_ug_per_L": 7.372311650044594e-09,
+   "cdce_pw4_2030_ug_per_L": 4.428449784654731e-08,
+   "vc_pw4_peak_ug_per_L": -2.8957629183423705e-08,
+   "year_vc_pw4_first_exceeds_10_ug_per_L": -2.1130063032615e-08
+  },
+  "_rel_change": {
+   "vc_pw4_2030_ug_per_L": 1.0940240184893046e-09,
+   "cdce_pw4_2030_ug_per_L": 1.7861521221622836e-09,
+   "vc_pw4_peak_ug_per_L": 1.1573160451594096e-09,
+   "year_vc_pw4_first_exceeds_10_ug_per_L": 1.0575010714497836e-11
+  }
+ },
+ "batch_bateman": {
+  "max_rel_err_vs_analytical_by_species": {
+   "PCE": 0.0035297330475357047,
+   "TCE": 0.010198012919221247,
+   "DCE": 0.008053835343434875,
+   "VC": 0.007552451989173746
+  },
+  "note": "single cell, implicit Euler, dt = 30 d; errors are the first-order time-stepping error",
+  "vc_peak_mf6": 79.72090903287925,
+  "vc_peak_exact": 79.70592107178248
+ }
+}

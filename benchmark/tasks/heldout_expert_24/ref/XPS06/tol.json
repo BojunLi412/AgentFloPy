@@ -1,0 +1,6 @@
+{
+ "tds_pumped_10yr_mgL": ["rel", 0.08],
+ "brine_inflow_10yr_m3d": ["rel", 0.09],
+ "years_to_500_mgL": ["abs", 0.5],
+ "z_1gL_below_well_10yr_m": ["abs", 1.0]
+}

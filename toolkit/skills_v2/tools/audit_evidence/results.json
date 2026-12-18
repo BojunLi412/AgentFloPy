@@ -1,0 +1,456 @@
+{
+ "buy_vsc": {
+  "buy_aux_mismatch": {
+   "ghb_inflow": 0.0,
+   "toe_m": 0.025
+  },
+  "buy_model_mismatch": {
+   "message": "ERROR REPORT: | 1. Buoyancy Package does not have a concentration set for species 1. One or | more model names may be specified incorrectly in the PACKAGEDATA block | or a gwf-gwt exchange may need to be activated. | UNIT ERROR REPORT: | 1. ERROR OCCURRED WHILE READING FILE 'flow.buy'",
+   "mf6": "ERROR"
+  },
+  "buy_ok": {
+   "ghb_inflow": 1.7637,
+   "toe_m": 1.4045
+  },
+  "vsc_model_mismatch": {
+   "message": "ERROR REPORT: | 1. Viscosity Package does not have a concentration set for species 1. One | or more model names may be specified incorrectly in the PACKAGEDATA | block or a GWF-GWT exchange may need to be activated. | UNIT ERROR REPORT: | 1. ERROR OCCURRED WHILE READING FILE 'flow.vsc'",
+   "mf6": "ERROR"
+  },
+  "vsc_no_tsname": {
+   "flow_m3d": 0.37622
+  },
+  "vsc_novsc": {
+   "flow_m3d": 0.20408
+  },
+  "vsc_ok": {
+   "flow_m3d": 0.37622
+  }
+ },
+ "csub": {
+  "hb_pcs0_neg": {
+   "compaction_m": 0.39503066,
+   "head_end": -24.336486
+  },
+  "hb_pcs0_pos": {
+   "compaction_m": 0.39639212,
+   "head_end": -19.526706
+  },
+  "hb_pcs0_zero": {
+   "compaction_m": 0.39639212,
+   "head_end": -19.526706
+  },
+  "sto_ss": {
+   "message": "ERROR REPORT: | 1. Specific storage values in the storage (STO) package must be zero in all | active cells when using the CSUB package. | UNIT ERROR REPORT: | 1. ERROR OCCURRED WHILE READING FILE 'gwf.csub' | MODFLOW 6",
+   "mf6": "ERROR"
+  }
+ },
+ "dsp_ath2": {
+  "gwe_ath2": {
+   "c_5m_above": 0.89125,
+   "c_centre": 4.6688,
+   "sigma_z_m": 3.2629
+  },
+  "gwe_ath2_set1": {
+   "c_5m_above": 3.6058,
+   "c_centre": 3.9485,
+   "sigma_z_m": 5.625
+  },
+  "gwe_atv_only": {
+   "c_5m_above": 3.6058,
+   "c_centre": 3.9485,
+   "sigma_z_m": 5.625
+  },
+  "gwt_ath1_small": {
+   "c_5m_above": 0.14966,
+   "c_centre": 0.18882,
+   "sigma_z_m": 5.3705
+  },
+  "gwt_ath2": {
+   "c_5m_above": 0.14966,
+   "c_centre": 0.18882,
+   "sigma_z_m": 5.3705
+  },
+  "gwt_ath2_atv1": {
+   "c_5m_above": 0.14966,
+   "c_centre": 0.18882,
+   "sigma_z_m": 5.3705
+  },
+  "gwt_ath2_noatv": {
+   "c_5m_above": 0.14966,
+   "c_centre": 0.18882,
+   "sigma_z_m": 5.3705
+  },
+  "gwt_ath2_set1": {
+   "c_5m_above": 0.32374,
+   "c_centre": 0.32374,
+   "sigma_z_m": 5.7663
+  },
+  "gwt_atv_only": {
+   "c_5m_above": 0.32374,
+   "c_centre": 0.32374,
+   "sigma_z_m": 5.7663
+  }
+ },
+ "lak_sfr_units": {
+  "lak_ft_tc86400": {
+   "depth_over_weir": 0.10615,
+   "inflow": 70627.0,
+   "outflow": 70627.0,
+   "stage": 60.145,
+   "weir_hand_at_stage": 127950.0
+  },
+  "lak_ft_tc86400_lc": {
+   "depth_over_weir": 0.07144,
+   "inflow": 70627.0,
+   "outflow": 70627.0,
+   "stage": 60.11,
+   "weir_hand_at_stage": 70639.0
+  },
+  "lak_m_none": {
+   "depth_over_weir": 3.9832,
+   "inflow": 2000.0,
+   "outflow": 57.269,
+   "stage": 22.283,
+   "weir_hand_at_stage": 4948900.0
+  },
+  "lak_m_tc86400": {
+   "depth_over_weir": 0.021775,
+   "inflow": 2000.0,
+   "outflow": 2000.0,
+   "stage": 18.322,
+   "weir_hand_at_stage": 2000.3
+  },
+  "sfr_ft_tc86400": {
+   "depth_reach5": 1.0126,
+   "manning_hand": 0.79843
+  },
+  "sfr_ft_tc86400_lc": {
+   "depth_reach5": 0.79846,
+   "manning_hand": 0.79843
+  },
+  "sfr_m_none": {
+   "depth_reach5": 222.94,
+   "manning_hand": 0.24337
+  },
+  "sfr_m_tc86400": {
+   "depth_reach5": 0.24337,
+   "manning_hand": 0.24337
+  }
+ },
+ "mst_ist": {
+  "decay": {
+   "c_x59_200d": 0.2783,
+   "c_x59_end": 0.41215
+  },
+  "decay_nokeyword": {
+   "c_x59_200d": 0.63728,
+   "c_x59_end": 1.0
+  },
+  "ist_cim10": {
+   "c_immobile_end": 10.0,
+   "c_mobile_end": 10.0,
+   "mass_end": 3000.0,
+   "mass_start": 3000.0
+  },
+  "ist_cim_unset": {
+   "c_immobile_end": 8.0,
+   "c_mobile_end": 8.0,
+   "mass_end": 2400.0,
+   "mass_start": 2400.0
+  },
+  "kd_linear": {
+   "c_x59_200d": 8.3502e-11,
+   "c_x59_end": 1.0
+  },
+  "kd_nosorption": {
+   "c_x59_200d": 0.63728,
+   "c_x59_end": 1.0
+  },
+  "plain": {
+   "c_x59_200d": 0.63728,
+   "c_x59_end": 1.0
+  },
+  "sorb_decay_ds": {
+   "c_x59_200d": -1.6608e-11,
+   "c_x59_end": 0.0053375
+  },
+  "sorb_decay_ds0": {
+   "c_x59_200d": 4.2492e-11,
+   "c_x59_end": 0.41215
+  },
+  "sorb_decay_nods": {
+   "message": "ERROR REPORT: | 1. DECAY_SORBED not provided in GRIDDATA block but decay and sorption are | active.  Specify DECAY_SORBED in GRIDDATA block. | UNIT ERROR REPORT: | 1. ERROR OCCURRED WHILE READING FILE 't.mst' | MODFLOW 6",
+   "mf6": "ERROR"
+  }
+ },
+ "oc": {
+  "gwt_nosave": {
+   "cbc_exists": true,
+   "head_times": [
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0,
+    22.0,
+    24.0,
+    26.0,
+    28.0,
+    30.0
+   ],
+   "ucn_bytes": 0
+  },
+  "head_all_budget": {
+   "cbc_exists": true,
+   "head_times": [
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0,
+    22.0,
+    24.0,
+    26.0,
+    28.0,
+    30.0
+   ],
+   "ucn_bytes": 3780
+  },
+  "head_last": {
+   "cbc_exists": false,
+   "head_times": [
+    10.0,
+    20.0,
+    30.0
+   ],
+   "ucn_bytes": 3780
+  }
+ },
+ "prt_iflowface": {
+  "rch_1layer_iflowface_z0.5": {
+   "median_travel_d": 12506.0,
+   "n_end": 29,
+   "n_in_well": 29
+  },
+  "rch_1layer_iflowface_z1": {
+   "median_travel_d": 12506.0,
+   "n_end": 29,
+   "n_in_well": 29
+  },
+  "rch_1layer_none_z0.5": {
+   "median_travel_d": 12506.0,
+   "n_end": 29,
+   "n_in_well": 29
+  },
+  "rch_1layer_none_z1": {
+   "median_travel_d": 12506.0,
+   "n_end": 29,
+   "n_in_well": 29
+  },
+  "rch_iflowface_z0.5": {
+   "median_travel_d": 12480.0,
+   "n_end": 29,
+   "n_in_well": 29
+  },
+  "rch_iflowface_z0.99": {
+   "median_travel_d": 12525.0,
+   "n_end": 29,
+   "n_in_well": 29
+  },
+  "rch_iflowface_z1": {
+   "median_travel_d": 12526.0,
+   "n_end": 29,
+   "n_in_well": 29
+  },
+  "rch_none_z0.5": {
+   "median_travel_d": 12498.0,
+   "n_end": 29,
+   "n_in_well": 29
+  },
+  "rch_none_z0.99": {
+   "median_travel_d": 31482.0,
+   "n_end": 29,
+   "n_in_well": 10
+  },
+  "rch_none_z1": {
+   "median_travel_d": 36482.0,
+   "n_end": 29,
+   "n_in_well": 0
+  },
+  "riv_iflowface_z0.5": {
+   "median_travel_d": 5146.7,
+   "n_end": 29,
+   "n_in_well": 2
+  },
+  "riv_iflowface_z0.99": {
+   "median_travel_d": 5029.5,
+   "n_end": 29,
+   "n_in_well": 3
+  },
+  "riv_iflowface_z1": {
+   "median_travel_d": 5029.5,
+   "n_end": 29,
+   "n_in_well": 3
+  },
+  "riv_none_z0.5": {
+   "median_travel_d": 5029.5,
+   "n_end": 29,
+   "n_in_well": 3
+  },
+  "riv_none_z0.99": {
+   "median_travel_d": 5263.7,
+   "n_end": 29,
+   "n_in_well": 2
+  },
+  "riv_none_z1": {
+   "median_travel_d": 5378.5,
+   "n_end": 29,
+   "n_in_well": 0
+  }
+ },
+ "ssm": {
+  "gwe_all": {
+   "rch_in_rate": 40166000.0,
+   "value_min": 10.008,
+   "value_x81m": 10.09
+  },
+  "gwe_no_rch": {
+   "rch_in_rate": 0.0,
+   "value_min": 5.5476,
+   "value_x81m": 5.6231
+  },
+  "gwe_none": {
+   "rch_in_rate": 0.0,
+   "value_min": 0.007912,
+   "value_x81m": 5.4436
+  },
+  "gwt_all": {
+   "rch_in_rate": 4.8,
+   "value_min": 1.0503,
+   "value_x81m": 3.3716
+  },
+  "gwt_no_rch": {
+   "rch_in_rate": 0.0,
+   "value_min": 0.32602,
+   "value_x81m": 0.3912
+  },
+  "gwt_none": {
+   "rch_in_rate": 0.0,
+   "value_min": 0.0,
+   "value_x81m": 0.0
+  }
+ },
+ "sto": {
+  "A_icelltype0": {
+   "dd_r100_day1": 0.012294,
+   "dd_r100_day30": 0.39473,
+   "dd_wellcell_day30": 1.5704,
+   "sto_period_lines": [
+    "BEGIN period  1",
+    "TRANSIENT",
+    "END period  1"
+   ]
+  },
+  "A_iconvert0": {
+   "dd_r100_day1": 0.87715,
+   "dd_r100_day30": 0.92568,
+   "dd_wellcell_day30": 2.7384,
+   "sto_period_lines": [
+    "BEGIN period  1",
+    "TRANSIENT",
+    "END period  1"
+   ]
+  },
+  "A_no_period": {
+   "dd_r100_day1": 0.009608,
+   "dd_r100_day30": 0.45927,
+   "dd_wellcell_day30": 2.1679,
+   "sto_period_lines": []
+  },
+  "A_no_sto": {
+   "dd_r100_day1": 0.92494,
+   "dd_r100_day30": 0.92568,
+   "dd_wellcell_day30": 2.7384,
+   "sto_period_lines": []
+  },
+  "A_ok": {
+   "dd_r100_day1": 0.009608,
+   "dd_r100_day30": 0.45927,
+   "dd_wellcell_day30": 2.1679,
+   "sto_period_lines": [
+    "BEGIN period  1",
+    "TRANSIENT",
+    "END period  1"
+   ]
+  },
+  "A_p2_transient": {
+   "dd_r100_day1": 0.009608,
+   "dd_r100_day30": 0.45927,
+   "dd_wellcell_day30": 2.1679,
+   "sto_period_lines": [
+    "BEGIN period  2",
+    "TRANSIENT",
+    "END period  2"
+   ]
+  },
+  "A_steady_false": {
+   "dd_r100_day1": 0.009608,
+   "dd_r100_day30": 0.45927,
+   "dd_wellcell_day30": 2.1679,
+   "sto_period_lines": [
+    "BEGIN period  1",
+    "END period  1"
+   ]
+  },
+  "A_steady_state": {
+   "dd_r100_day1": 0.92494,
+   "dd_r100_day30": 0.92568,
+   "dd_wellcell_day30": 2.7384,
+   "sto_period_lines": [
+    "BEGIN period  1",
+    "STEADY-STATE",
+    "END period  1"
+   ]
+  },
+  "A_transient_false": {
+   "dd_r100_day1": 0.009608,
+   "dd_r100_day30": 0.45927,
+   "dd_wellcell_day30": 2.1679,
+   "sto_period_lines": [
+    "BEGIN period  1",
+    "END period  1"
+   ]
+  },
+  "B_ss_S_over_b": {
+   "r_m": 85.0,
+   "s_10d": 2.8599,
+   "s_1d": 2.0401,
+   "theis_10d": 2.81,
+   "theis_1d": 2.0406
+  },
+  "B_ss_equals_S": {
+   "r_m": 85.0,
+   "s_10d": 1.7417,
+   "s_1d": 0.97699,
+   "theis_10d": 2.81,
+   "theis_1d": 2.0406
+  },
+  "B_storagecoefficient_S": {
+   "r_m": 85.0,
+   "s_10d": 2.8599,
+   "s_1d": 2.0401,
+   "theis_10d": 2.81,
+   "theis_1d": 2.0406
+  }
+ }
+}

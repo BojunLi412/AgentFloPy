@@ -1,0 +1,47 @@
+{
+ "trap": "3_mf6_no_conversion_ft_s",
+ "description": "Model in ft and seconds, LENGTH_CONVERSION/TIME_CONVERSION omitted on the assumption that LENGTH_UNITS FEET/TIME_UNITS make MF6 convert Manning's n; DFW defaults to SI (factor 1).",
+ "answer": {
+  "depletion_day120_cfs": 1.9687715851905523,
+  "depletion_volume_acft": 320.06317017309385,
+  "depth_gauge_ft": 0.9798567869393082,
+  "depth_outlet_ft": 1.0008964066537374,
+  "creek_gain_day120_cfs": 0.9286947757968038
+ },
+ "shifts": {
+  "depletion_day120_cfs": {
+   "value": 1.9687715851905523,
+   "reference": 1.9621899219354013,
+   "shift": 0.0033542437363347395,
+   "shift_over_tol": 0.05590406227224566
+  },
+  "depletion_volume_acft": {
+   "value": 320.06317017309385,
+   "reference": 316.16986921750913,
+   "shift": 0.012313953145567845,
+   "shift_over_tol": 0.15392441431959805
+  },
+  "depth_gauge_ft": {
+   "value": 0.9798567869393082,
+   "reference": 0.7769774389271333,
+   "shift": 0.261113563724984,
+   "shift_over_tol": 8.703785457499468
+  },
+  "depth_outlet_ft": {
+   "value": 1.0008964066537374,
+   "reference": 0.7924991441450402,
+   "shift": 0.26296212942099667,
+   "shift_over_tol": 8.765404314033223
+  },
+  "creek_gain_day120_cfs": {
+   "value": 0.9286947757968038,
+   "reference": 0.8289046740972781,
+   "shift": 0.12038791047740506,
+   "shift_over_tol": 0.9260608498261927
+  }
+ },
+ "moved_beyond_tol": [
+  "depth_gauge_ft",
+  "depth_outlet_ft"
+ ]
+}

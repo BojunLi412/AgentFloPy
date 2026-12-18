@@ -1,0 +1,25 @@
+{
+ "what": "Rates of operation.csv (m3/h) entered as m3/d.",
+ "options": {
+  "m3h": 1.0
+ },
+ "answer": {
+  "mass_removed_kg": 0.5337413747091904,
+  "c_ew1_15yr_ug_L": 32.913199686499745,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": null
+ },
+ "reference": {
+  "mass_removed_kg": 6.4943,
+  "c_ew1_15yr_ug_L": 15.5581,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": 11.0
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 11.47,
+  "c_ew1_15yr_ug_L": 13.94,
+  "fraction_to_fw2": 0.0,
+  "q_min_m3_per_h": "not computed in this run"
+ },
+ "fails": true
+}

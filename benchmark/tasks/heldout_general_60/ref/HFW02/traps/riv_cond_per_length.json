@@ -1,0 +1,36 @@
+{
+ "variant": "riv_cond_per_length",
+ "trap": "river conductance per metre of river entered as the cell conductance (not multiplied by 50 m)",
+ "trap_type": "package_geometry",
+ "keys": {
+  "K_sand_m_per_d": {
+   "reference": 14.073654719505726,
+   "trap_value": 20.75976899254059,
+   "abs_shift": 6.686114273034864,
+   "rel_shift": 0.4750801697421268,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "shift_over_tol": 11.87700424355317
+  },
+  "recharge_mm_per_yr": {
+   "reference": 280.5916118429081,
+   "trap_value": 272.2398809432065,
+   "abs_shift": -8.351730899701579,
+   "rel_shift": -0.02976472049484279,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 0.992157349828093
+  }
+ },
+ "keys_outside_tol": [
+  "K_sand_m_per_d"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "fit_cost": 211.2133587459464
+ }
+}

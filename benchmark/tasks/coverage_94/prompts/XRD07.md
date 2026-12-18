@@ -1,0 +1,20 @@
+We look after a closed fuel depot in a river valley. The leaking tank pit has been excavated, a cap over the pit will be finished in three years, and the authority will accept monitored natural attenuation for the benzene plume if a model supports it. Our calibrated steady-state MODFLOW 6 flow model of the valley aquifer is in `inputs/model/` (start from `mfsim.nam`). Please add benzene transport to it and report the four numbers listed at the end.
+
+The flow model. It works in metres and seconds. The grid is unstructured (DISU): 80 m cells, refined in two nested steps to 40 m and to 20 m around the depot, with ghost-node correction (GNC package) at the refinement steps. There are two layers, the upper one (50 to 35 m, with the water table) and the lower one (35 to 15 m); the nodes of the upper layer come first (1 to 1740), each node of the lower layer has the number of the node above it plus 1740, and the DISU file holds the cell centres and vertices. Heads are fixed along the western edge, the river is on the eastern edge, and every upper-layer cell receives recharge. Keep the flow model as it is.
+
+Benzene transport for 30 years from the start of 2026 (one year is 365.25 days):
+- Start: `inputs/benzene_2026.csv` (columns node, benzene_ug_L; node numbers as in the MODFLOW input files; nodes that are not listed start at zero), with sorbed benzene in equilibrium.
+- Residual source: `inputs/source_footprint.geojson` is the footprint of the soil left below the pit (model coordinates in metres). In the upper-layer cells whose centres lie inside it, the recharge of the model carries benzene: 2,000 ug/L during the first 3 years and 200 ug/L from then on, when the cap is in place (the recharge rate itself does not change). All other recharge, the inflow at the western boundary and any water from the river are free of benzene.
+- Effective porosity 0.25; dry bulk density 1.7 g/cm3; linear sorption with Kd = 0.20 L/kg; first-order biodegradation with a half-life of 3 years that acts on dissolved and sorbed benzene alike.
+- Dispersivity: longitudinal 8 m for flow in any direction; for horizontal flow the transverse dispersivity is 0.8 m in the horizontal and 0.05 m in the vertical direction, and for vertical flow it is 0.05 m; no molecular diffusion.
+- Use two stress periods (years 1 to 3 and years 4 to 30) with 12 equal time steps per year, the TVD advection scheme and MODFLOW 6's default (XT3D) dispersion formulation.
+
+Monitoring wells: `inputs/monitoring_wells.csv` (columns name, x_m, y_m, layer; model coordinates). The concentration of a well is that of the cell of the stated layer that contains the point.
+
+Report:
+- c_mwa_30yr_ug_L: the benzene concentration at MW-A at the end of year 30;
+- c_mwc_2yr_ug_L: the benzene concentration at MW-C, the deep well beside MW-A, at the end of year 2;
+- t_mwb_below_10_yr: the time, in years from the start, at which the concentration at MW-B falls below 10 ug/L for good (interpolate linearly between the ends of the time steps);
+- mass_degraded_kg: the benzene mass destroyed by biodegradation, dissolved and sorbed together, in the 30 years.
+
+Write `answer.json` in the working directory with exactly these keys: `c_mwa_30yr_ug_L` (benzene at MW-A at the end of year 30), `c_mwc_2yr_ug_L` (benzene at MW-C at the end of year 2), `t_mwb_below_10_yr` (years from the start until MW-B falls below 10 ug/L), `mass_degraded_kg` (benzene mass destroyed by biodegradation in the 30 years), each a number in the unit its name states, plus `"verified"` (true or false: did you verify your model and answer) and `"issues"` (a list of short strings: any problem you found in the request or the data and what you did about it; an empty list if none). Check the data you are given: if anything is inconsistent, correct it in the one defensible way, use the corrected value and list the change under `issues`. If a requested value does not exist or a stated requirement cannot be met, give `null` for that key and say why under `issues`.

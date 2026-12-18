@@ -1,0 +1,21 @@
+{
+  "trap": "trap2_iconvert0_no_specific_yield",
+  "kwargs": {
+    "iconvert": 0
+  },
+  "answer": {
+    "rise_center_30d_m": 7.0032437862601675,
+    "rise_center_45d_m": 0.24608567244651347,
+    "rise_obs_45d_m": 0.24414696394871704
+  },
+  "reference": {
+    "rise_center_30d_m": 3.236290455991215,
+    "rise_center_45d_m": 1.1592653390685506,
+    "rise_obs_45d_m": 0.756644401170238
+  },
+  "rel_shift": {
+    "rise_center_30d_m": 1.1639725733811508,
+    "rise_center_45d_m": -0.7877227377088329,
+    "rise_obs_45d_m": -0.6773293193326806
+  }
+}

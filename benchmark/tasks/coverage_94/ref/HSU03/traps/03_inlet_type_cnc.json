@@ -1,0 +1,35 @@
+{
+ "trap": "leachate entered as a fixed concentration of 3,000 mg/L in the top cells under the landfill instead of the concentration of the infiltrating water",
+ "trap_type": "inlet_type",
+ "answer": {
+  "t250_d": 4215.656323862883,
+  "c30_mgL": 730.771900547,
+  "s_t250_ksand_d": -10761.852029781541,
+  "s_t250_porosity_d": 9832.625196721014,
+  "s_c30_atv_mgL": 152.3915084816684,
+  "s_c30_leach_mgL": 437.162910937221,
+  "sd_t250_d": 1503.7380555076252,
+  "sd_c30_mgL": 94.3227898147313
+ },
+ "reference": {
+  "t250_d": 5345.750885345209,
+  "c30_mgL": 354.174146305,
+  "s_t250_ksand_d": -10995.095770449883,
+  "s_t250_porosity_d": 12444.680992616519,
+  "s_c30_atv_mgL": -107.99056875963382,
+  "s_c30_leach_mgL": 715.4981142641664,
+  "sd_t250_d": 1598.8552830497947,
+  "sd_c30_mgL": 100.29072680865072
+ },
+ "shift_over_tol": {
+  "t250_d": 5.285013208248987,
+  "c30_mgL": 26.58280948587998,
+  "s_t250_ksand_d": 0.26516792752183377,
+  "s_t250_porosity_d": 2.6236668877302365,
+  "s_c30_atv_mgL": 16.074371446322782,
+  "s_c30_leach_mgL": 4.862612454492477,
+  "sd_t250_d": 0.7436353726831261,
+  "sd_c30_mgL": 0.7438296121467346
+ },
+ "moves_a_key_beyond_tol": true
+}

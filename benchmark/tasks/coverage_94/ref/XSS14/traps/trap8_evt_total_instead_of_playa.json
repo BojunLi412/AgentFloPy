@@ -1,0 +1,48 @@
+{
+ "task": "XSS14",
+ "trap": 8,
+ "name": "evt_total_instead_of_playa",
+ "trap_type": "output_extraction",
+ "description": "Playa ET read as the EVT total of the flow budget (listing or all EVT cells): the EVT package also holds the 46 phreatophyte cells; the playa is the 60 cells with the boundname playa.",
+ "keys": {
+  "age_mw3_yr": {
+   "ref": 10114.426561443213,
+   "value": 10114.426561443213,
+   "shift": 0.0,
+   "tol_abs": 303.4327968432964,
+   "ratio": 0.0
+  },
+  "age_mw9_yr": {
+   "ref": 74879.02991395428,
+   "value": 74879.02991395428,
+   "shift": 0.0,
+   "tol_abs": 2246.3708974186284,
+   "ratio": 0.0
+  },
+  "age_mw10_yr": {
+   "ref": 7432.798149119776,
+   "value": 7432.798149119776,
+   "shift": 0.0,
+   "tol_abs": 222.98394447359328,
+   "ratio": 0.0
+  },
+  "mean_age_warm_springs_yr": {
+   "ref": 7026.75191555876,
+   "value": 7026.75191555876,
+   "shift": 0.0,
+   "tol_abs": 210.80255746676278,
+   "ratio": 0.0
+  },
+  "playa_et_m3_per_yr": {
+   "ref": 3713794.903818965,
+   "value": 6844964.1829632595,
+   "shift": 3131169.2791442946,
+   "tol_abs": 74275.89807637931,
+   "ratio": 42.15592621881804
+  }
+ },
+ "max_shift_over_tol": 42.15592621881804,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

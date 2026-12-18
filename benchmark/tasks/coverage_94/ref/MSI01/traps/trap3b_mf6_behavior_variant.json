@@ -1,0 +1,31 @@
+{
+ "trap": "trap3b_mf6_behavior_variant",
+ "wrong_setup": "equivalent freshwater heads entered as GHB stage together with DENSITY 1025 (double counting of the density correction)",
+ "options": {
+  "sea": "efh_plus_density"
+ },
+ "answer": {
+  "toe_year40_m": 167.95,
+  "toe_year50_m": 215.796,
+  "cl_mw_year50_mgL": 15742.659
+ },
+ "reference": {
+  "toe_year40_m": 131.528,
+  "toe_year50_m": 176.809,
+  "cl_mw_year50_mgL": 12271.284
+ },
+ "shift_in_units_of_tol": {
+  "toe_year40_m": 5.54,
+  "toe_year50_m": 4.41,
+  "cl_mw_year50_mgL": 2.83
+ },
+ "normal_termination": true,
+ "diag": {
+  "mf6_seconds": 7.8,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": 0.2437914362648959,
+  "head_max_m": 1.3267506325496832,
+  "conc_min": 1.2188305782227686e-31,
+  "conc_max": 18992.338438592153
+ }
+}

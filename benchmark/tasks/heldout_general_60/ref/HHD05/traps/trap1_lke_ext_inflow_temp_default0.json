@@ -1,0 +1,11 @@
+{
+  "pond_temp_3yr_C": -9.284614081656708,
+  "well_temp_3yr_C": 0.4487069079353621,
+  "evap_heat_loss_MW": 15.334375,
+  "lakebed_conduction_MW": -0.0380414906485088,
+  "seepage_advective_energy_MW": -2.330252301918087,
+  "stage_m": 101.92899633085506,
+  "seepage_m3d": 5182.760682228475,
+  "weir_outflow_m3d": 28837.23931777252,
+  "npond_cells": 192
+}

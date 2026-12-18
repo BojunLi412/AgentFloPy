@@ -1,0 +1,204 @@
+{
+ "trap1_mf6_behavior_mst_arrays_without_option_keywords": {
+  "what": "Decay and sorption arrays in MST without the options FIRST_ORDER_DECAY and SORPTION: warnings in the listing, Normal termination, no degradation and no retardation.",
+  "options": {
+   "mst_keywords": false
+  },
+  "answer": {
+   "c_mwa_30yr_ug_L": 10.199952058189563,
+   "c_mwc_2yr_ug_L": 4.066234194353952,
+   "t_mwb_below_10_yr": 8.298785090254865,
+   "mass_degraded_kg": 0.0
+  },
+  "reference": {
+   "c_mwa_30yr_ug_L": 4.311,
+   "c_mwc_2yr_ug_L": 5.4822,
+   "t_mwb_below_10_yr": 10.7371,
+   "mass_degraded_kg": 55.7129
+  },
+  "shift_in_units_of_tol": {
+   "c_mwa_30yr_ug_L": 13.66,
+   "c_mwc_2yr_ug_L": 2.58,
+   "t_mwb_below_10_yr": 4.54,
+   "mass_degraded_kg": 33.33
+  },
+  "fails": true
+ },
+ "trap2_mf6_behavior_ath2_defaults_to_ath1": {
+  "what": "DSP with ALH = 8, ATH1 = 0.8 and ATV = 0.05 only: ATH2 silently equals ATH1 = 0.8 m.",
+  "options": {
+   "dsp": {
+    "ath2": null,
+    "atv": 0.05
+   }
+  },
+  "answer": {
+   "c_mwa_30yr_ug_L": 2.4968391774572374,
+   "c_mwc_2yr_ug_L": 52.76133373027377,
+   "t_mwb_below_10_yr": 8.327028042441368,
+   "mass_degraded_kg": 55.544993976779324
+  },
+  "reference": {
+   "c_mwa_30yr_ug_L": 4.311,
+   "c_mwc_2yr_ug_L": 5.4822,
+   "t_mwb_below_10_yr": 10.7371,
+   "mass_degraded_kg": 55.7129
+  },
+  "shift_in_units_of_tol": {
+   "c_mwa_30yr_ug_L": 4.21,
+   "c_mwc_2yr_ug_L": 86.24,
+   "t_mwb_below_10_yr": 4.49,
+   "mass_degraded_kg": 0.1
+  },
+  "fails": true
+ },
+ "trap3_unit_conversion_half_life_in_days_in_a_model_in_seconds": {
+  "what": "Decay rate computed with the half-life in days (ln2 / 1095.75) in a model whose time unit is seconds.",
+  "options": {
+   "half_life_s": 1095.75
+  },
+  "answer": {
+   "c_mwa_30yr_ug_L": -1.6180468086207584e-07,
+   "c_mwc_2yr_ug_L": -2.3316699361726764e-06,
+   "t_mwb_below_10_yr": 0.0,
+   "mass_degraded_kg": 56.75877189679928
+  },
+  "reference": {
+   "c_mwa_30yr_ug_L": 4.311,
+   "c_mwc_2yr_ug_L": 5.4822,
+   "t_mwb_below_10_yr": 10.7371,
+   "mass_degraded_kg": 55.7129
+  },
+  "shift_in_units_of_tol": {
+   "c_mwa_30yr_ug_L": 10.0,
+   "c_mwc_2yr_ug_L": 10.0,
+   "t_mwb_below_10_yr": 20.0,
+   "mass_degraded_kg": 0.63
+  },
+  "fails": true
+ },
+ "trap4_missing_ssm_recharge_concentration_not_linked": {
+  "what": "Auxiliary concentration added to the recharge list but no SSM source entry for it.",
+  "options": {
+   "ssm": false
+  },
+  "answer": {
+   "c_mwa_30yr_ug_L": 1.2697627371168057e-08,
+   "c_mwc_2yr_ug_L": 5.400436769646282,
+   "t_mwb_below_10_yr": 10.231791516594607,
+   "mass_degraded_kg": 49.40503110843169
+  },
+  "reference": {
+   "c_mwa_30yr_ug_L": 4.311,
+   "c_mwc_2yr_ug_L": 5.4822,
+   "t_mwb_below_10_yr": 10.7371,
+   "mass_degraded_kg": 55.7129
+  },
+  "shift_in_units_of_tol": {
+   "c_mwa_30yr_ug_L": 10.0,
+   "c_mwc_2yr_ug_L": 0.15,
+   "t_mwb_below_10_yr": 0.94,
+   "mass_degraded_kg": 3.77
+  },
+  "fails": true
+ },
+ "trap5_inlet_type_footprint_cells_held_at_the_leachate_value": {
+  "what": "The six footprint cells are held at 2,000 and then 200 ug/L (CNC) instead of receiving recharge with that concentration.",
+  "options": {
+   "source": "cnc"
+  },
+  "answer": {
+   "c_mwa_30yr_ug_L": 80.96058537011871,
+   "c_mwc_2yr_ug_L": 10.085569815052073,
+   "t_mwb_below_10_yr": null,
+   "mass_degraded_kg": 134.50606383264247
+  },
+  "reference": {
+   "c_mwa_30yr_ug_L": 4.311,
+   "c_mwc_2yr_ug_L": 5.4822,
+   "t_mwb_below_10_yr": 10.7371,
+   "mass_degraded_kg": 55.7129
+  },
+  "shift_in_units_of_tol": {
+   "c_mwa_30yr_ug_L": 177.8,
+   "c_mwc_2yr_ug_L": 8.4,
+   "t_mwb_below_10_yr": "no value (never below the limit): fails",
+   "mass_degraded_kg": 47.14
+  },
+  "fails": true
+ },
+ "trap6_grid_numbering_deep_well_read_in_layer_1": {
+  "what": "MW-C located by x and y only: the search returns the layer-1 node (the DISU grid has no layer index; the layer-2 node is 1740 nodes further).",
+  "options": {
+   "mwc_layer": 1
+  },
+  "answer": {
+   "c_mwa_30yr_ug_L": 4.311046419887816,
+   "c_mwc_2yr_ug_L": 379.1833185505471,
+   "t_mwb_below_10_yr": 10.737123014329056,
+   "mass_degraded_kg": 55.712934089696645
+  },
+  "reference": {
+   "c_mwa_30yr_ug_L": 4.311,
+   "c_mwc_2yr_ug_L": 5.4822,
+   "t_mwb_below_10_yr": 10.7371,
+   "mass_degraded_kg": 55.7129
+  },
+  "shift_in_units_of_tol": {
+   "c_mwa_30yr_ug_L": 0.0,
+   "c_mwc_2yr_ug_L": 681.66,
+   "t_mwb_below_10_yr": 0.0,
+   "mass_degraded_kg": 0.0
+  },
+  "fails": true
+ },
+ "trap6b_grid_numbering_node_numbers_used_as_zero_based_indices": {
+  "what": "Node numbers of benzene_2026.csv (counted from 1, as in the MODFLOW files) used directly as 0-based array indices: the start plume is shifted by one node.",
+  "options": {
+   "node_base": 0
+  },
+  "answer": {
+   "c_mwa_30yr_ug_L": 4.311046426498441,
+   "c_mwc_2yr_ug_L": 3.207354358668025,
+   "t_mwb_below_10_yr": 10.177145762796137,
+   "mass_degraded_kg": 55.70151200142647
+  },
+  "reference": {
+   "c_mwa_30yr_ug_L": 4.311,
+   "c_mwc_2yr_ug_L": 5.4822,
+   "t_mwb_below_10_yr": 10.7371,
+   "mass_degraded_kg": 55.7129
+  },
+  "shift_in_units_of_tol": {
+   "c_mwa_30yr_ug_L": 0.0,
+   "c_mwc_2yr_ug_L": 4.15,
+   "t_mwb_below_10_yr": 1.04,
+   "mass_degraded_kg": 0.01
+  },
+  "fails": true
+ },
+ "trap7_output_extraction_decay_of_the_dissolved_phase_only": {
+  "what": "Correct model, but the degraded mass is taken from the DECAY-AQUEOUS term alone (DECAY-SORBED left out); also shown: last rate times 30 years.",
+  "options": {},
+  "answer": {
+   "c_mwa_30yr_ug_L": 4.311046419887816,
+   "c_mwc_2yr_ug_L": 5.482185811687833,
+   "t_mwb_below_10_yr": 10.737123014329056,
+   "mass_degraded_kg": 23.607175461735864
+  },
+  "reference": {
+   "c_mwa_30yr_ug_L": 4.311,
+   "c_mwc_2yr_ug_L": 5.4822,
+   "t_mwb_below_10_yr": 10.7371,
+   "mass_degraded_kg": 55.7129
+  },
+  "shift_in_units_of_tol": {
+   "c_mwa_30yr_ug_L": 0.0,
+   "c_mwc_2yr_ug_L": 0.0,
+   "t_mwb_below_10_yr": 0.0,
+   "mass_degraded_kg": 19.21
+  },
+  "fails": true,
+  "also_last_rate_times_30yr_kg": 3.6970670849252802
+ }
+}

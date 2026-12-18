@@ -1,0 +1,10 @@
+We need to assess a closed municipal landfill whose leachate contains the herbicide mecoprop (MCPP). Use MODFLOW 6 (GWF + GWT) through FloPy. Build a 2-D vertical cross-section along the flow line, 600 m long and 1 m wide, with 5 m columns and 20 layers of 1 m (aquifer top at 20.0 m, base at 0.0 m; treat all layers as confined with constant thickness). Hydrogeology: depth 0-8 m below the top is fine sand (Kh = 30 m/d); 8-11 m is a silt bed (Kh = 0.05 m/d) except between x = 250 and 300 m, where the silt is missing and the fine sand continues; below 11 m is coarse sand (Kh = 80 m/d). Kv = Kh/10 everywhere. Assign K by cell centre. The two end columns are constant heads over the full thickness: 20.0 m at the west end (x = 0-5 m) and 18.2 m at the east end. Infiltration enters the top layer of all other columns: beneath the landfill (cell centres between x = 80 and 180 m) leachate infiltrates at 150 mm/yr with 3,000 ug/L MCPP; elsewhere clean recharge is 250 mm/yr. Initially the aquifer is MCPP-free. Porosity 0.30, dry bulk density 1750 kg/m3. MCPP sorption follows a Freundlich isotherm from batch tests: K_F = 0.6 (mg/kg)(L/mg)^0.70 with exponent 1/n = 0.70 (S in mg/kg, C in mg/L). No degradation. Dispersivities: longitudinal 5 m, horizontal transverse 0.5 m, vertical transverse 0.01 m; no diffusion. Use TVD advection and 10-day time steps for 30 years. Use years of 365.25 days. Monitoring well MW-3 is at x = 300 m, screened 3-4 m below the aquifer top (layer 4); interpolate linearly in x between cell centres. What is the MCPP concentration at MW-3 after 20 years, and when does MW-3 first exceed 100 ug/L (linear interpolation between time steps)? Report answer.json with keys mcpp_mw3_20yr_ug_per_L (ug/L) and time_mw3_exceeds_100ug_yr (years after leaching began).
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `mcpp_mw3_20yr_ug_per_L`
+- `time_mw3_exceeds_100ug_yr`
+
+Compute every value from MODFLOW 6 output written by your own model run.

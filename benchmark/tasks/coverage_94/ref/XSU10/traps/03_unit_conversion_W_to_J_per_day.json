@@ -1,0 +1,35 @@
+{
+ "trap": "thermal conductivities (streambed, water, solids) in W/m/K typed in without the factor 86,400",
+ "trap_type": "unit_conversion",
+ "answer": {
+  "t_gauge_C": 17.8619162151,
+  "q_gauge_Ls": 165.54531776388887,
+  "excess_heat_GJ": 10012.813534185618,
+  "css_t_streambedk_K": -0.14025265999997316,
+  "css_t_bedconductivity_K": -2.999999892949745e-06,
+  "css_t_irrigationtemp_K": 2.122689029999947,
+  "css_q_streambedk_Ls": 3.156996643517118,
+  "css_excess_inflowtemp_GJ": 74107.44302620369
+ },
+ "reference": {
+  "t_gauge_C": 17.6205298137,
+  "q_gauge_Ls": 165.54531776388887,
+  "excess_heat_GJ": 8558.610420259682,
+  "css_t_streambedk_K": -0.12641621999982533,
+  "css_t_bedconductivity_K": -0.2229231499999429,
+  "css_t_irrigationtemp_K": 2.08678840999994,
+  "css_q_streambedk_Ls": 3.156996643517118,
+  "css_excess_inflowtemp_GJ": 71136.14204490822
+ },
+ "shift_over_tol": {
+  "t_gauge_C": 1.6092426759999987,
+  "q_gauge_Ls": 0.0,
+  "excess_heat_GJ": 2.1238890464093196,
+  "css_t_streambedk_K": 1.0945146121413019,
+  "css_t_bedconductivity_K": 9.999865424479559,
+  "css_t_irrigationtemp_K": 0.21504707801213865,
+  "css_q_streambedk_Ls": 0.0,
+  "css_excess_inflowtemp_GJ": 0.8353843477819441
+ },
+ "moves_a_key_beyond_tol": true
+}

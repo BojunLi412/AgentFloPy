@@ -1,0 +1,15 @@
+{
+  "trap": "trap1_period1_not_steady_state",
+  "kwargs": {
+    "sp1_transient": true
+  },
+  "answer": {
+    "Q_max_L_per_s": 143.524169921875
+  },
+  "reference": {
+    "Q_max_L_per_s": 50.67291259765625
+  },
+  "shift": {
+    "Q_rel": 1.8323647204071185
+  }
+}

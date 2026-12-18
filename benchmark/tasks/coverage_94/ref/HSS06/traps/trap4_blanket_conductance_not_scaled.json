@@ -1,0 +1,55 @@
+{
+ "task": "HSS06",
+ "trap": 4,
+ "name": "blanket_conductance_not_scaled",
+ "trap_type": "package_geometry",
+ "description": "The reservoir-floor conductance of a parent cell (leakance x 3600 m2) used unchanged for the 144 m2 child cells.",
+ "keys": {
+  "reservoir_seepage_L_per_min": {
+   "ref": 4882.908690592356,
+   "value": 6912.589103211752,
+   "shift": 2029.6804126193965,
+   "tol_abs": 146.48726071777068,
+   "ratio": 13.855678662254974
+  },
+  "trench_inflow_north_L_per_min": {
+   "ref": 2493.952945424587,
+   "value": 3544.6023332952864,
+   "shift": 1050.6493878706992,
+   "tol_abs": 74.81858836273761,
+   "ratio": 14.042625113119094
+  },
+  "trench_inflow_south_L_per_min": {
+   "ref": 2388.9557451582,
+   "value": 3367.986769859369,
+   "shift": 979.0310247011689,
+   "tol_abs": 71.668672354746,
+   "ratio": 13.660515711176505
+  },
+  "head_pz_a_m": {
+   "ref": 101.1690319398568,
+   "value": 102.9296309334133,
+   "shift": 1.7605989935565134,
+   "tol_abs": 0.25,
+   "ratio": 7.042395974226054
+  },
+  "head_pz_b_m": {
+   "ref": 111.22819078748991,
+   "value": 117.30662937384675,
+   "shift": 6.078438586356839,
+   "tol_abs": 0.25,
+   "ratio": 24.313754345427355
+  },
+  "head_pz_c_m": {
+   "ref": 108.98382337119507,
+   "value": 111.59699493313195,
+   "shift": 2.6131715619368805,
+   "tol_abs": 0.25,
+   "ratio": 10.452686247747522
+  }
+ },
+ "max_shift_over_tol": 24.313754345427355,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

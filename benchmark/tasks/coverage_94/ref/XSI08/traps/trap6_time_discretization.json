@@ -1,0 +1,67 @@
+{
+ "trap": "trap6_time_discretization",
+ "wrong_setup": "barrier switched on from 1 January 2025 (one stress period) instead of 1 January 2028",
+ "options": {
+  "start_year": "0.0"
+ },
+ "answer": {
+  "toe_2050_no_barrier_ft": 3909.503,
+  "tds_wells_2050_full_capacity_mgL": 831.694,
+  "min_injection_afy": 45.0
+ },
+ "reference": {
+  "toe_2050_no_barrier_ft": 3909.506,
+  "tds_wells_2050_full_capacity_mgL": 1128.889,
+  "min_injection_afy": 50.0
+ },
+ "shift_in_units_of_tol": {
+  "toe_2050_no_barrier_ft": -0.0,
+  "min_injection_afy": -0.5,
+  "tds_wells_2050_full_capacity_mgL": -2.63
+ },
+ "mf6_error": null,
+ "runs": [
+  {
+   "q_afy": 0.0,
+   "toe_2050_ft": 3909.5031667371245,
+   "tds_wells_2050_mgL": 535.6741664461308,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 150.0,
+   "toe_2050_ft": 208.4704359977826,
+   "tds_wells_2050_mgL": 831.6941137075156,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 75.0,
+   "toe_2050_ft": 1365.0251505302301,
+   "tds_wells_2050_mgL": 1423.0282324212367,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 35.0,
+   "toe_2050_ft": 3148.5597403628153,
+   "tds_wells_2050_mgL": 1440.3261734397463,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 55.0,
+   "toe_2050_ft": 2712.9466143129903,
+   "tds_wells_2050_mgL": 1551.0153722837001,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 45.0,
+   "toe_2050_ft": 2957.295761329999,
+   "tds_wells_2050_mgL": 1552.9047802851624,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 40.0,
+   "toe_2050_ft": 3060.4592259052856,
+   "tds_wells_2050_mgL": 1516.7277964992227,
+   "flow_max_pct_discrepancy": 0.0
+  }
+ ]
+}

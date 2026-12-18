@@ -1,0 +1,20 @@
+{
+ "reference": {
+  "flow_m3_per_d": 49.87012984411763,
+  "head_downstream_m": 52.34632034654431
+ },
+ "closed_form": {
+  "flow_m3_per_d": 49.87012987012987,
+  "head_downstream_m": 52.34632034632035
+ },
+ "rel_diff_flow": 5.215996523588728e-10,
+ "abs_diff_head_m": 2.2396307031158358e-10,
+ "default_solver_settings": {
+  "flow_m3_per_d": 49.87904803666112,
+  "head_downstream_m": 52.34633038087862
+ },
+ "convertible_cells": {
+  "flow_m3_per_d": 49.87012984411763,
+  "head_downstream_m": 52.34632034654431
+ }
+}

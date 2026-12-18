@@ -1,0 +1,46 @@
+{
+ "variant": "bedleak_is_K",
+ "trap": "sediment hydraulic conductivity entered as BEDLEAK (not divided by sediment thickness)",
+ "trap_type": "unit_conversion",
+ "keys": {
+  "lake_stage_m": {
+   "reference": 35.22622005580682,
+   "trap_value": 35.225086437616206,
+   "abs_shift": -0.001133618190614527,
+   "rel_shift": -3.218109092654854e-05,
+   "tol": [
+    "abs",
+    0.003
+   ],
+   "shift_over_tol": 0.37787273020484236
+  },
+  "outlet_discharge_L_per_s": {
+   "reference": 30.58611523784563,
+   "trap_value": 28.624136475052236,
+   "abs_shift": -1.9619787627933931,
+   "rel_shift": -0.06414605933236481,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 2.1382019777454935
+  },
+  "net_groundwater_inflow_to_lake_m3_per_d": {
+   "reference": 1352.9964969617158,
+   "trap_value": 1183.4815367061556,
+   "abs_shift": -169.51496025556025,
+   "rel_shift": -0.12528854334525066,
+   "tol": [
+    "rel",
+    0.05
+   ],
+   "shift_over_tol": 2.505770866905013
+  }
+ },
+ "keys_outside_tol": [
+  "outlet_discharge_L_per_s",
+  "net_groundwater_inflow_to_lake_m3_per_d"
+ ],
+ "outside_tol": true,
+ "extra": {}
+}

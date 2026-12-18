@@ -1,0 +1,14 @@
+{
+ "what": "MF6 head of the MW-3 cell (head of the brackish water in the cell) reported as equivalent freshwater head",
+ "keys": {
+  "fw_head_mw3_m": {
+   "reference": 0.7878,
+   "trap": 0.0239,
+   "shift_in_tol": -25.46
+  }
+ },
+ "max_abs_shift_in_tol": 25.46,
+ "note": {
+  "concentration_at_mw3_kgm3": 28.49969787092154
+ }
+}

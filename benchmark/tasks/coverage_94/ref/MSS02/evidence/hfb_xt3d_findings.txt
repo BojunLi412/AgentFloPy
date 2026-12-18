@@ -1,0 +1,29 @@
+Further MF6 6.8.1 behaviour found while building MSS02 (not used as traps of the task; they decided the design).
+
+1. HFB with HYDCHR <= 0 means something else under XT3D.  Standard formulation: HYDCHR = 0 gives a tight barrier and a
+   negative value multiplies the conductance by |HYDCHR| (as documented).  With XT3D: HYDCHR = 0 has no effect at all,
+   HYDCHR = -1 gives a tight barrier, HYDCHR = -0.1 leaves 90 % of the flow.  Positive values (K / thickness) act the
+   same in both.  (Xt3dInterface.f90, xt3d_fhfb: the correction factor is 'term = -condhfb' for condhfb <= 0.)
+2. A positive-HYDCHR barrier next to cells with a ROTATED tensor is not accurate under XT3D: the gradient
+   reconstruction of XT3D reaches across the barrier.  Shown with the MSS02 section when the pile is driven into the
+   dipping unit (contact El. 490, pile toe El. 465, 1 ft cells) against the independent finite-element solution
+   (fem_check.py); the error does not go away with refinement.  With the pile wholly inside the unit whose tensor is
+   not rotated (the MSS02 design) MF6 and the finite-element solution agree.
+
+1. flow through the strip [ft3/d] (no barrier: 6.8966)
+     HYDCHR     standard         XT3D
+      0.001      0.01994      0.01994
+          0      0.00000      6.89655
+         -1      6.89655      0.00000
+       -0.1      5.26316      6.87023
+
+2. MSS02 section, 1 ft cells: seepage [gpm/100 ft], head at P1 [ft], uplift [kip/ft]
+   pile driven into the dipping unit (contact El. 490, toe El. 465)
+      MF6 XT3D + HFB :    31.128    518.595     54.349   (head range 506.0 to 532.0)
+      finite elements:    32.432    520.489     59.142
+   same, bedding horizontal (no rotation)
+      MF6 XT3D + HFB :    46.541    518.542     53.119   (head range 506.0 to 532.0)
+      finite elements:    45.891    518.489     53.668
+   MSS02 design: pile inside the upper unit (contact El. 475, toe El. 480)
+      MF6 XT3D + HFB :    31.238    520.904     59.242   (head range 506.0 to 532.0)
+      finite elements:    30.613    520.813     59.676

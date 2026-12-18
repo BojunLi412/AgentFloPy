@@ -1,0 +1,11 @@
+A power plant discharges its cooling water into a shallow pond that leaks into the alluvial aquifer used by a nearby supply well. Using MODFLOW 6 (GWF with LAK, GWE with LKE), estimate after 3 years the pond temperature, the temperature of the water pumped by the well, and the pond seepage rate.
+
+Aquifer and grid: x = 0-1500 m, y = 0-1000 m, 25-m square cells (60 columns x 40 rows), two layers: (1) silty sand from the land surface at 100 m to 92 m, Kh 2 m/d, Kv 0.2 m/d, convertible, specific yield 0.15; (2) sand 92-60 m, Kh 20 m/d, Kv 2 m/d, confined. Specific storage 1e-5 1/m. Heads are fixed in both layers along the west edge (x = 0 column) at 99.0 m and along the east edge at 96.0 m; water entering there is at 12 °C. Initial head 97.5 m and initial temperature 12 °C everywhere. The supply well pumps 4000 m³/d from layer 2 in the cell centred at (887.5, 487.5) m. Use Newton-Raphson for the unconfined layer.
+
+Pond: occupies the 16 x 12 cells whose centres lie in 400 < x < 800 m and 350 < y < 650 m, sits on the land surface (bottom 100 m) and is connected vertically to the layer-1 cells beneath it. The pond bed is 2 m of silty sand with vertical K = 0.1 m/d. Initial stage 101.9 m. It receives 0.40 m³/s of cooling water at 33 °C, evaporates 4.5 mm/d (no rainfall), and spills over a sharp-crested weir 4 m wide with its crest at 101.8 m; the spill leaves the model. Pond-bed thermal conductivity 1.0 W/m/K over the 2-m bed thickness; initial pond temperature 12 °C.
+
+Aquifer heat: porosity 0.30, grain density 2650 kg/m³, solids specific heat 0.85 kJ/kg/K, thermal conductivity of the solids 2.6 W/m/K and of water 0.6 W/m/K; dispersivities 5 m longitudinal, 0.5 m horizontal transverse, 0.05 m vertical transverse. Water 1000 kg/m³, 4184 J/kg/K; latent heat of vaporization 2.4535 MJ/kg.
+
+Simulate 3 years (365.25-day years) as one transient stress period with daily time steps, TVD advection, metres and days. Report the pond temperature, the temperature of the pumped water, and the pond seepage to the aquifer (m³/d) at the end of the 3 years.
+
+Write answer.json with exactly these keys: "pond_temp_3yr_C", "well_temp_3yr_C", "seepage_m3_per_d", plus "verified": true|false and "issues": [...] (a list of strings; not graded).

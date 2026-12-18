@@ -1,0 +1,31 @@
+{
+ "trap": "recovery-period MAW rate entered as positive (injection) instead of negative",
+ "kwargs": {
+  "recover_sign": 1.0
+ },
+ "keys": {
+  "produced_temp_end_C": {
+   "value": 17.999999999999833,
+   "ref": 13.528930797421753,
+   "shift": 4.4710692025780805,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 14.903564008593602
+  },
+  "recovered_energy_MWh": {
+   "value": 702.9119999999807,
+   "ref": 508.29470522530585,
+   "shift": 194.61729477467486,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "tol_abs": 20.331788209012235,
+   "shift_over_tol": 9.572069744874144
+  }
+ },
+ "any_key_outside_tol": true
+}

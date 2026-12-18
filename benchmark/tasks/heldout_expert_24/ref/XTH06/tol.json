@@ -1,0 +1,18 @@
+{
+ "seepage_nitrate_fw_mgN_per_L": [
+  "rel",
+  0.04
+ ],
+ "creek_inflow_nitrate_fw_mgN_per_L": [
+  "rel",
+  0.05
+ ],
+ "pw1_nitrate_mgN_per_L": [
+  "rel",
+  0.05
+ ],
+ "denitrification_kgN_per_yr": [
+  "rel",
+  0.05
+ ]
+}

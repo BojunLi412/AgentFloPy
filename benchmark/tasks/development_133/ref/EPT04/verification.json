@@ -1,0 +1,14 @@
+{
+ "reference": 0.53,
+ "capture_width_far_upstream_m": 591.7659289756098,
+ "half_width_at_release_line_m": 270.96154488950646,
+ "closed_form_fraction_infinite_aquifer": 0.5419230897790129,
+ "dx10": {
+  "answer": 0.53,
+  "abs_diff": 0.0
+ },
+ "400_particles_dx20": {
+  "answer": 0.53,
+  "abs_diff": 0.0
+ }
+}

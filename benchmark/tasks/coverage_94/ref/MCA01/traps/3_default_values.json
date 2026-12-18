@@ -1,0 +1,39 @@
+{
+ "trap": "3_default_values",
+ "type": "default_values",
+ "what": "NPF ICELLTYPE left at 0 (confined, transmissivity = K x 50 m) instead of unconfined (K x saturated thickness).",
+ "keys": {
+  "phi_min": {
+   "trap": 60.33986355883436,
+   "reference": 13.064694531186076,
+   "shift_over_tol": 90.46
+  },
+  "k_sand_m_per_d": {
+   "trap": 4.16544909689945,
+   "reference": 7.865114115571065,
+   "shift_over_tol": 15.68
+  },
+  "k_gravel_m_per_d": {
+   "trap": 40.17178811937346,
+   "reference": 46.94068989442854,
+   "shift_over_tol": 4.81
+  },
+  "recharge_mm_per_yr": {
+   "trap": 262.17231663212397,
+   "reference": 219.60677411100025,
+   "shift_over_tol": 9.69
+  },
+  "head_b08_pred_m": {
+   "trap": 26.467422273306234,
+   "reference": 26.294671102337905,
+   "shift_over_tol": 5.76
+  },
+  "river_gain_pred_L_per_s": {
+   "trap": 24.05601340027595,
+   "reference": 23.38573347168752,
+   "shift_over_tol": 1.43
+  }
+ },
+ "max_shift_over_tol": 90.46,
+ "moves_a_key_beyond_tol": true
+}

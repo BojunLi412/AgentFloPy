@@ -1,0 +1,49 @@
+{
+ "trap": "check_upstream_scheme",
+ "wrong_setup": "ADV left at its default scheme (UPSTREAM) although TVD is asked for",
+ "options": {
+  "scheme": "UPSTREAM"
+ },
+ "answer": {
+  "toe_2025_m": 97.8141,
+  "toe_advance_2100_m": 83.7043,
+  "year_w12_exceeds": 2080.8692,
+  "head_range_p1_2024_m": 0.1865,
+  "fw_head_w12_2100_m": 0.9866
+ },
+ "reference": {
+  "toe_2025_m": 104.0012,
+  "toe_advance_2100_m": 85.3921,
+  "year_w12_exceeds": 2078.9688,
+  "head_range_p1_2024_m": 0.1865,
+  "fw_head_w12_2100_m": 0.9909
+ },
+ "shift_in_units_of_tol": {
+  "toe_2025_m": -0.59,
+  "toe_advance_2100_m": -0.2,
+  "year_w12_exceeds": 0.32,
+  "head_range_p1_2024_m": -0.0,
+  "fw_head_w12_2100_m": -0.14
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 66.6,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": 0.6104254293893863,
+  "head_max_m": 1.3,
+  "canal_inflow_2024_m3d": 0.40657147317551384,
+  "w12_tds_2025_gL": 0.00272652124209,
+  "w12_tds_2100_gL": 7.41060312971,
+  "toe_2100_m": 181.518407407656,
+  "w12_mf6_head_2100_m": 0.794504302549,
+  "toe_10yr_before_2025_m": 97.82114928364115,
+  "toe_every_15yr_from_2025": [
+   97.8,
+   105.3,
+   119.0,
+   136.1,
+   156.6,
+   181.5
+  ]
+ }
+}

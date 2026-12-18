@@ -1,0 +1,50 @@
+{
+ "trap": "3_mf6_no_conversion_ft_s",
+ "description": "Model in ft and seconds without LENGTH_CONVERSION (assuming LENGTH_UNITS FEET makes MF6 convert Manning's n) and with the documented CDB width.",
+ "answer": {
+  "peak_outflow_cfs": 12.404344836347263,
+  "time_of_peak_min": 67.5,
+  "runoff_depth_in": 0.898283111251529,
+  "infiltration_depth_in": 1.5317831701145472,
+  "max_depth_outlet_in": 1.5319326979310972
+ },
+ "shifts": {
+  "peak_outflow_cfs": {
+   "value": 12.404344836347263,
+   "reference": 17.167404914059517,
+   "shift": 0.27744787878868465,
+   "shift_over_tol": 3.9635411255526374
+  },
+  "time_of_peak_min": {
+   "value": 67.5,
+   "reference": 65.0,
+   "shift": 2.5,
+   "shift_over_tol": 1.25
+  },
+  "runoff_depth_in": {
+   "value": 0.898283111251529,
+   "reference": 0.9516495459808262,
+   "shift": 0.056077822928286634,
+   "shift_over_tol": 1.8692607642762211
+  },
+  "infiltration_depth_in": {
+   "value": 1.5317831701145472,
+   "reference": 1.4784225488507798,
+   "shift": 0.03609294332344033,
+   "shift_over_tol": 1.8046471661720165
+  },
+  "max_depth_outlet_in": {
+   "value": 1.5319326979310972,
+   "reference": 1.2476768569690648,
+   "shift": 0.22782809456974665,
+   "shift_over_tol": 1.8985674547478888
+  }
+ },
+ "moved_beyond_tol": [
+  "peak_outflow_cfs",
+  "time_of_peak_min",
+  "runoff_depth_in",
+  "infiltration_depth_in",
+  "max_depth_outlet_in"
+ ]
+}

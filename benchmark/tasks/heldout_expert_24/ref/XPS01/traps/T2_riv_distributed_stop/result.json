@@ -1,0 +1,63 @@
+{
+ "trap": "T2_riv_distributed_stop",
+ "trap_type": "mf6_behavior",
+ "description": "River outflow not assigned to the river-bed (top) face; with STOP_AT_WEAK_SINK every particle entering a river cell stops (river cells become weak sinks), so particles that should pass beneath the river are counted as river discharge.",
+ "options": {
+  "riv_face": null,
+  "weak_stop": true
+ },
+ "answer": {
+  "frac_pw1_by_end_2024": 0.1259,
+  "frac_pw1_ultimate": 0.2244,
+  "median_tt_pw1_yr": 9.634,
+  "frac_river_ultimate": 0.4457,
+  "area_10yr_pw1_acres": 76.6
+ },
+ "shifts": {
+  "frac_pw1_by_end_2024": {
+   "ref": 0.1259,
+   "value": 0.1259,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "frac_pw1_ultimate": {
+   "ref": 0.2244,
+   "value": 0.2244,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "median_tt_pw1_yr": {
+   "ref": 9.634,
+   "value": 9.634,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "frac_river_ultimate": {
+   "ref": 0.1726,
+   "value": 0.4457,
+   "shift": 0.2731,
+   "shift_over_tol": 9.103,
+   "beyond_tol": true
+  },
+  "area_10yr_pw1_acres": {
+   "ref": 76.6,
+   "value": 76.6,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "n_released": 985,
+  "status_counts": {
+   "5": 546,
+   "3": 439
+  },
+  "n_pw1": 221,
+  "n_river": 439
+ }
+}

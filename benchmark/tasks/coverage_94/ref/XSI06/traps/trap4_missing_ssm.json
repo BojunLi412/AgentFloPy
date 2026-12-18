@@ -1,0 +1,102 @@
+{
+ "trap": "trap4_missing_ssm",
+ "wrong_setup": "creek given its chloride in an aux column but not added to the SSM sources: creek water still enters with no chloride",
+ "options": "{'creek': 'aux_no_ssm'}",
+ "answer": {
+  "pw2_months_to_250": 38.34,
+  "pw2_chloride_dec2034_mgL": 1895.717,
+  "pw1_chloride_dec2034_mgL": 24.445,
+  "blend_chloride_dec2034_mgL": 783.434,
+  "ow5_chloride_dec2034_mgL": 9197.191
+ },
+ "reference": {
+  "pw2_months_to_250": 38.355,
+  "pw2_chloride_dec2034_mgL": 1855.614,
+  "pw1_chloride_dec2034_mgL": 716.688,
+  "blend_chloride_dec2034_mgL": 982.268,
+  "ow5_chloride_dec2034_mgL": 9113.131
+ },
+ "shift_in_units_of_tol": {
+  "pw2_months_to_250": -0.01,
+  "pw2_chloride_dec2034_mgL": 0.43,
+  "pw1_chloride_dec2034_mgL": -9.66,
+  "blend_chloride_dec2034_mgL": -4.05,
+  "ow5_chloride_dec2034_mgL": 0.12
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 8.7,
+  "flow_max_pct_discrepancy": 0.0,
+  "pw2_mass_balance_max_rel_diff (MWT concentration vs sum(q c)/sum(q) of its connections)": 1.2609786599544798e-05,
+  "head_min_m": -1.2394833689815892,
+  "head_max_m": 2.194238816697534,
+  "well_chloride_each_december": {
+   "PW-1": [
+    28.0,
+    27.8,
+    27.6,
+    26.6,
+    25.5,
+    25.0,
+    24.7,
+    24.6,
+    24.5,
+    24.4
+   ],
+   "PW-2": [
+    148.5,
+    169.9,
+    188.2,
+    324.1,
+    457.8,
+    771.7,
+    1127.1,
+    1456.5,
+    1711.7,
+    1895.7
+   ],
+   "PW-3": [
+    8323.3,
+    8443.1,
+    8475.9,
+    9426.0,
+    9800.8,
+    9800.8,
+    9800.8,
+    9800.8,
+    9800.8,
+    9800.8
+   ],
+   "PW-4": [
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0
+   ]
+  },
+  "rates_dec2034_m3d": [
+   -785.5,
+   -1023.4,
+   0.0,
+   -719.5
+  ],
+  "pw4_cell_row_col_1based": [
+   16,
+   28
+  ],
+  "plain_mean_screen_cells_dec2034": {
+   "1": 24.4944253625,
+   "2": 1732.267377725,
+   "3": 11435.843142,
+   "4": 30.0000001075
+  },
+  "blend_plain_mean_of_wells_dec2034": 650.0541802439519,
+  "blend_rate_weighted_of_cell_means_dec2034": 717.2919767275716
+ }
+}

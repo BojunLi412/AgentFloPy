@@ -1,0 +1,43 @@
+{
+ "trap": "1_mf6_behavior_auxmultname",
+ "type": "mf6_behavior",
+ "what": "The RIV package has AUXMULTNAME leak: MF6 multiplies the conductance column (here the bed area) by the auxiliary column leak. Writing leakance x area into the conductance column while the multiplier keeps its old value 0.05 makes the conductance 20 times too small.",
+ "runs": {
+  "cond_column_replaced": {
+   "keys": {
+    "phi_min": {
+     "trap": 1975.76311314637,
+     "reference": 387.3283785281098,
+     "shift_over_tol": 102.53
+    },
+    "riverbed_leakance_per_d": {
+     "trap": 1.9999999999999998,
+     "reference": 0.12032463899163563,
+     "shift_over_tol": 520.72
+    },
+    "specific_storage_per_m": {
+     "trap": 7.03952974985882e-05,
+     "reference": 7.881949168579885e-05,
+     "shift_over_tol": 2.67
+    },
+    "peak_head_pz3_design_m": {
+     "trap": 29.98663659094058,
+     "reference": 30.02026356308102,
+     "shift_over_tol": 3.36
+    },
+    "max_river_inflow_volume_design_m3": {
+     "trap": 15236.574247349798,
+     "reference": 15988.822327793627,
+     "shift_over_tol": 2.35
+    },
+    "peak_ditch_flow_design_L_per_s": {
+     "trap": 20.993092258443923,
+     "reference": 22.02453607238324,
+     "shift_over_tol": 1.56
+    }
+   },
+   "max_shift_over_tol": 520.72
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

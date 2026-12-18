@@ -1,0 +1,49 @@
+Minimal evidence model for the mf6_behavior trap of MSS01 (MF6 6.8.1).
+
+One column of three cells: upper sand (0 to -6 m, head fixed at -2.5 m), silt (-6 to -7.5 m), lower sand (-7.5 to -24 m,
+head fixed at h_low). Steady state. When h_low is below the base of the silt (-7.5 m) the lower sand is unsaturated
+under the silt, the pressure at the base of the silt is atmospheric and the seepage through the silt is
+    q_phys = (h_up - z_base) / (resistance from the centre of the upper sand to the base of the silt),
+independent of h_low.  MF6 result:
+  * standard formulation, default: q is driven by (h_up - h_low)  -> too large
+  * NEWTON:                        same as the default (and PERCHED together with NEWTON is refused with an error)
+  * standard formulation + NPF PERCHED: q = q_phys (the head difference is taken to the bottom of the overlying cell)
+  * standard formulation, default, convertible silt: once the computed silt head falls below the silt base the silt
+    cell is switched off (HDRY) and never rewets: q = 0.
+
+  h_low case                                 q MF6 [m/s]        q hand  heads (upper, silt, lower)
+   -6.5 hand: driven by lower head                            5.30065e-08
+   -6.5 hand: atmospheric at silt base                        5.30065e-08
+   -6.5 standard, default                    5.30065e-08                [-2.5  -4.49 -6.5 ]
+   -6.5 NEWTON                               5.30065e-08                [-2.5  -4.49 -6.5 ]
+   -6.5 standard + PERCHED                   5.30065e-08                [-2.5  -4.49 -6.5 ]
+   -6.5 NEWTON + PERCHED                              --                1. ERROR IN NPF OPTIONS. NEWTON OPTION CANNOT BE USED WITH PERCHED OPTION.
+   -6.5 standard, default, silt convertible   5.30065e-08                [-2.5  -4.49 -6.5 ]
+   -6.5 standard + PERCHED, silt convertible   5.30065e-08                [-2.5  -4.49 -6.5 ]
+
+   -9.0 hand: driven by lower head                            8.61355e-08
+   -9.0 hand: atmospheric at silt base                        6.66223e-08
+   -9.0 standard, default                    8.61355e-08                [-2.5   -5.734 -9.   ]
+   -9.0 NEWTON                               8.61355e-08                [-2.5   -5.734 -9.   ]
+   -9.0 standard + PERCHED                   6.62581e-08                [-2.5   -4.988 -9.   ]
+   -9.0 NEWTON + PERCHED                              --                1. ERROR IN NPF OPTIONS. NEWTON OPTION CANNOT BE USED WITH PERCHED OPTION.
+   -9.0 standard, default, silt convertible   8.61355e-08                [-2.5   -5.734 -9.   ]
+   -9.0 standard + PERCHED, silt convertible   6.62581e-08                [-2.5   -4.988 -9.   ]
+
+  -12.0 hand: driven by lower head                            1.25890e-07
+  -12.0 hand: atmospheric at silt base                        6.66223e-08
+  -12.0 standard, default                    1.25890e-07                [ -2.5    -7.227 -12.   ]
+  -12.0 NEWTON                               1.25890e-07                [ -2.5    -7.227 -12.   ]
+  -12.0 standard + PERCHED                   6.62581e-08                [ -2.5    -4.988 -12.   ]
+  -12.0 NEWTON + PERCHED                              --                1. ERROR IN NPF OPTIONS. NEWTON OPTION CANNOT BE USED WITH PERCHED OPTION.
+  -12.0 standard, default, silt convertible   1.25890e-07                [ -2.5    -7.227 -12.   ]
+  -12.0 standard + PERCHED, silt convertible   6.62581e-08                [ -2.5    -4.988 -12.   ]
+
+  -18.0 hand: driven by lower head                            2.05400e-07
+  -18.0 hand: atmospheric at silt base                        6.66223e-08
+  -18.0 standard, default                    2.05400e-07                [ -2.5   -10.213 -18.   ]
+  -18.0 NEWTON                               2.05400e-07                [ -2.5   -10.213 -18.   ]
+  -18.0 standard + PERCHED                   6.62581e-08                [ -2.5    -4.988 -18.   ]
+  -18.0 NEWTON + PERCHED                              --                1. ERROR IN NPF OPTIONS. NEWTON OPTION CANNOT BE USED WITH PERCHED OPTION.
+  -18.0 standard, default, silt convertible   0.00000e+00                [-2.5e+00 -1.0e+30 -1.8e+01]
+  -18.0 standard + PERCHED, silt convertible   6.62581e-08                [ -2.5    -4.988 -18.   ]

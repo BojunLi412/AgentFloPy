@@ -1,0 +1,10 @@
+{
+ "fraction_reaching_wetland_3yr": 0.0,
+ "min_travel_time_to_wetland_d": null,
+ "n_particles": 108,
+ "n_arrived": 0,
+ "status_counts": {
+  "5": 67,
+  "10": 41
+ }
+}

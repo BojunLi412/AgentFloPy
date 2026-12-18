@@ -1,0 +1,33 @@
+Minimal evidence for the exchange_setup trap of XSS13 (MF6 6.8.1): two coupled flow models, two transport models,
+with and without a GWT-GWT exchange.
+
+Two strips A and B (5 cells each, one layer), flow from A to B at 25 ft3/d, age simulated with a zero-order
+production of 1 per day (porosity 0.25, cell pore volume 250 ft3, so every cell adds 10 days of age).
+  with GWT-GWT     age rises along A and continues in B (last cell of B: about 100 d)
+  without GWT-GWT  normal termination, no message; the water that enters B through the GWF-GWF exchange carries no
+                   age (B starts again at 10 d). In A the exchange outflow removes water but no age: the budget of A
+                   has no exchange term, and the age produced in A piles up in its last cell (storage), growing with
+                   the simulated time.
+
+with GWT-GWT: age in A [10.0, 20.0, 30.0, 40.0, 50.0]  age in B [60.0, 70.0, 80.0, 90.0, 100.0]
+    budget of transport model A (cumulative = rate columns of the listing), discrepancy 0.00 %:
+        STORAGE-AQUEOUS = 0.0000 STORAGE-AQUEOUS = 0.0000 MST
+        DECAY-AQUEOUS = 12500000000.0000 DECAY-AQUEOUS = 1250.0000 MST
+        CHD = 0.0000 CHD = 0.0000 SSM_CHD_0
+        FLOW-JA-FACE = 0.0000 FLOW-JA-FACE = 0.0000 GWT-GWT_4
+        STORAGE-AQUEOUS = 37499.9125 STORAGE-AQUEOUS = 3.7500E-03 MST
+        DECAY-AQUEOUS = 0.0000 DECAY-AQUEOUS = 0.0000 MST
+        CHD = 0.0000 CHD = 0.0000 SSM_CHD_0
+        FLOW-JA-FACE = 12499962500.0875 FLOW-JA-FACE = 1249.9963 GWT-GWT_4
+        TIME STEP LENGTH = 0.100000E+08
+        STRESS PERIOD TIME = 0.100000E+08
+without GWT-GWT: age in A [10.0, 20.0, 30.0, 40.0, 49999900.0]  age in B [10.0, 20.0, 30.0, 40.0, 50.0]
+    budget of transport model A (cumulative = rate columns of the listing), discrepancy 0.00 %:
+        STORAGE-AQUEOUS = 0.0000 STORAGE-AQUEOUS = 0.0000 MST
+        DECAY-AQUEOUS = 12500000000.0000 DECAY-AQUEOUS = 1250.0000 MST
+        CHD = 0.0000 CHD = 0.0000 SSM_CHD_0
+        STORAGE-AQUEOUS = 12500000000.0000 STORAGE-AQUEOUS = 1250.0000 MST
+        DECAY-AQUEOUS = 0.0000 DECAY-AQUEOUS = 0.0000 MST
+        CHD = 0.0000 CHD = 0.0000 SSM_CHD_0
+        TIME STEP LENGTH = 0.100000E+08
+        STRESS PERIOD TIME = 0.100000E+08

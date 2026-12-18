@@ -1,0 +1,12 @@
+srun: job 13827395 queued and waiting for resources
+srun: job 13827395 has been allocated resources
+---------------------------------------
+Begin Slurm Prolog: Oct-03-2026 12:23:44
+Job ID:    13827395
+User ID:   user
+Account:   SLURM_ACCOUNT
+Job name:  bash
+Partition: cpu-small
+QOS:       embers
+---------------------------------------
+reference {'eff_cycle1': 0.6197387246674032, 'tprod_end_cycle1': 36.41516710985899, 'eff_cycle2': 0.6689826899133064, 'tprod_end_cycle2': 41.32943943339023, 'eff_cycle2_ref0C': 0.7351861519306452, 'eff_cycle2_topcell': 0.812326709329458, 'tprod_end_cycle2_topcell': 53.67787322633233, 'eff_cycle2_bottomcell': 0.43191957863402375, 'tprod_end_cycle2_bottomcell': 28.67901240428169}

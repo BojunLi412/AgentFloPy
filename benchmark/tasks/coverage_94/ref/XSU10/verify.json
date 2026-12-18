@@ -1,0 +1,188 @@
+{
+ "halved_perturbation_0.5pct": {
+  "answer": {
+   "t_gauge_C": 17.6205298137,
+   "q_gauge_Ls": 165.54531776388887,
+   "excess_heat_GJ": 8558.610420259682,
+   "css_t_streambedk_K": -0.12695630000010283,
+   "css_t_bedconductivity_K": -0.22301039999987893,
+   "css_t_irrigationtemp_K": 2.0867884200001185,
+   "css_q_streambedk_Ls": 3.1701812499989046,
+   "css_excess_inflowtemp_GJ": 71136.14203295183
+  },
+  "change_over_tol": {
+   "t_gauge_C": 0.0,
+   "q_gauge_Ls": 0.0,
+   "excess_heat_GJ": 0.0,
+   "css_t_streambedk_K": 0.042722365870316706,
+   "css_t_bedconductivity_K": 0.0039139048562725175,
+   "css_t_irrigationtemp_K": 5.990172754917649e-08,
+   "css_q_streambedk_Ls": 0.05220391391950391,
+   "css_excess_inflowtemp_GJ": 3.3615519843461814e-09
+  }
+ },
+ "perturbation_2pct": {
+  "answer": {
+   "t_gauge_C": 17.6205298137,
+   "q_gauge_Ls": 165.54531776388887,
+   "excess_heat_GJ": 8558.610420259682,
+   "css_t_streambedk_K": -0.1253516349999373,
+   "css_t_bedconductivity_K": -0.22274878999990477,
+   "css_t_irrigationtemp_K": 2.086788400000117,
+   "css_q_streambedk_Ls": 3.1309602430553696,
+   "css_excess_inflowtemp_GJ": 71136.14202697172
+  },
+  "change_over_tol": {
+   "t_gauge_C": 0.0,
+   "q_gauge_Ls": 0.0,
+   "excess_heat_GJ": 0.0,
+   "css_t_streambedk_K": 0.08421269041975087,
+   "css_t_bedconductivity_K": 0.007821529528815888,
+   "css_t_irrigationtemp_K": 5.989959945028673e-08,
+   "css_q_streambedk_Ls": 0.10309007025401128,
+   "css_excess_inflowtemp_GJ": 5.04286598063294e-09
+  }
+ },
+ "time_step_5d_flow_closure_1e-3": {
+  "answer": {
+   "t_gauge_C": 17.6207265809,
+   "q_gauge_Ls": 165.54061476967593,
+   "excess_heat_GJ": 8559.428702995303,
+   "css_t_streambedk_K": -0.12629826000001287,
+   "css_t_bedconductivity_K": -0.22293883000017445,
+   "css_t_irrigationtemp_K": 2.086844779999808,
+   "css_q_streambedk_Ls": 3.153895486110514,
+   "css_excess_inflowtemp_GJ": 71136.05644921372
+  },
+  "change_over_tol": {
+   "t_gauge_C": 0.0013117813333470472,
+   "q_gauge_Ls": 0.0014204552192941219,
+   "excess_heat_GJ": 0.0011951162271685919,
+   "css_t_streambedk_K": 0.009331081075879254,
+   "css_t_bedconductivity_K": 0.0007033814223223981,
+   "css_t_irrigationtemp_K": 0.0003376600114186521,
+   "css_q_streambedk_Ls": 0.012278906809152109,
+   "css_excess_inflowtemp_GJ": 2.4065318146575478e-05
+  }
+ },
+ "time_step_2.5d_flow_closure_1e-3": {
+  "answer": {
+   "t_gauge_C": 17.6210891299,
+   "q_gauge_Ls": 165.53602524074074,
+   "excess_heat_GJ": 8556.237600267437,
+   "css_t_streambedk_K": -0.12607371000008527,
+   "css_t_bedconductivity_K": -0.22269311000009395,
+   "css_t_irrigationtemp_K": 2.0869097900000355,
+   "css_q_streambedk_Ls": 3.149053125000023,
+   "css_excess_inflowtemp_GJ": 71127.60673730045
+  },
+  "change_over_tol": {
+   "t_gauge_C": 0.00372877466666921,
+   "q_gauge_Ls": 0.002806640282447219,
+   "excess_heat_GJ": 0.003465545041382337,
+   "css_t_streambedk_K": 0.027093833349908152,
+   "css_t_bedconductivity_K": 0.010319251268834125,
+   "css_t_irrigationtemp_K": 0.0007270741939729734,
+   "css_q_streambedk_Ls": 0.03145203897114945,
+   "css_excess_inflowtemp_GJ": 0.0023997105725484065
+  }
+ },
+ "time_step_1d_flow_closure_1e-3": {
+  "answer": {
+   "t_gauge_C": 17.62142158,
+   "q_gauge_Ls": 165.53065514583332,
+   "excess_heat_GJ": 8555.40346018044,
+   "css_t_streambedk_K": -0.12575874999996017,
+   "css_t_bedconductivity_K": -0.2225516300001118,
+   "css_t_irrigationtemp_K": 2.0869808299998738,
+   "css_q_streambedk_Ls": 3.142188773148291,
+   "css_excess_inflowtemp_GJ": 71122.43616545129
+  },
+  "change_over_tol": {
+   "t_gauge_C": 0.00594510866667027,
+   "q_gauge_Ls": 0.004428581325527327,
+   "excess_heat_GJ": 0.004683821207194106,
+   "css_t_streambedk_K": 0.05200835777767008,
+   "css_t_bedconductivity_K": 0.01666583303847935,
+   "css_t_irrigationtemp_K": 0.0011526084712973855,
+   "css_q_streambedk_Ls": 0.05863116135724652,
+   "css_excess_inflowtemp_GJ": 0.0038534222022551137
+  }
+ },
+ "brook_energy_balance_mixing_calculation": {
+  "budget_terms": [
+   "FLOW-JA-FACE",
+   "GWF",
+   "RAINFALL",
+   "EVAPORATION",
+   "RUNOFF",
+   "EXT-INFLOW",
+   "EXT-OUTFLOW",
+   "STORAGE",
+   "FROM-MVR",
+   "TO-MVR"
+  ],
+  "sfe_temperature_gauge_C": 17.620529813692052,
+  "mixing_calculation_gauge_C": 17.62055153739671,
+  "largest_difference_all_reaches_K": 2.3827503586204557e-05
+ },
+ "energy_budget_of_the_heat_model": {
+  "reference": {
+   "percent_discrepancy_first_step": -0.0,
+   "percent_discrepancy_last_step": -32.220001220703125,
+   "percent_discrepancy_cumulative": -32.290000915527344,
+   "in_minus_out_last_step_J_per_d": -62127435776.0
+  },
+  "no_uze_infiltration_temperature": {
+   "percent_discrepancy_first_step": 0.0,
+   "percent_discrepancy_last_step": 37.43000030517578,
+   "percent_discrepancy_cumulative": 37.41999816894531,
+   "in_minus_out_last_step_J_per_d": 56717111296.0
+  },
+  "expected_J_per_d": "rejected 1,380 m3/d x 4.18e6 J/m3/K x (22 C - soil cell temperature of about 11.2 C) = 6.2e10"
+ },
+ "initial_temperature_under_fields_plus_0.3K": {
+  "answer": {
+   "t_gauge_C": 17.6207428185,
+   "q_gauge_Ls": 165.54531776388887,
+   "excess_heat_GJ": 8559.05401278177,
+   "css_t_streambedk_K": -0.12632752999977015,
+   "css_t_bedconductivity_K": -0.22287770999973588,
+   "css_t_irrigationtemp_K": 2.0867876500002325,
+   "css_q_streambedk_Ls": 3.156996643517118,
+   "css_excess_inflowtemp_GJ": 71136.14450215227
+  },
+  "change_over_tol": {
+   "t_gauge_C": 0.0014200319999938908,
+   "q_gauge_Ls": 0.0,
+   "excess_heat_GJ": 0.0006478746261158891,
+   "css_t_streambedk_K": 0.00701571365251255,
+   "css_t_bedconductivity_K": 0.002038370631628901,
+   "css_t_irrigationtemp_K": 4.552448297880713e-06,
+   "css_q_streambedk_Ls": 0.0,
+   "css_excess_inflowtemp_GJ": 6.908567078788906e-07
+  }
+ },
+ "initial_temperature_under_fields_minus_0.3K": {
+  "answer": {
+   "t_gauge_C": 17.6204499446,
+   "q_gauge_Ls": 165.54531776388887,
+   "excess_heat_GJ": 8558.862511970206,
+   "css_t_streambedk_K": -0.12647639000000765,
+   "css_t_bedconductivity_K": -0.22287098000006722,
+   "css_t_irrigationtemp_K": 2.086274130000021,
+   "css_q_streambedk_Ls": 3.156996643517118,
+   "css_excess_inflowtemp_GJ": 71136.97878739494
+  },
+  "change_over_tol": {
+   "t_gauge_C": 0.0005324606666571678,
+   "q_gauge_Ls": 0.0,
+   "excess_heat_GJ": 0.00036818434615287174,
+   "css_t_streambedk_K": 0.004759674049928703,
+   "css_t_bedconductivity_K": 0.0023402683783934697,
+   "css_t_irrigationtemp_K": 0.0030805710670923307,
+   "css_q_streambedk_Ls": 0.0,
+   "css_excess_inflowtemp_GJ": 0.0002352510166180159
+  }
+ }
+}

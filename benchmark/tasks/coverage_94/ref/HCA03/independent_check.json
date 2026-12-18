@@ -1,0 +1,8 @@
+{
+ "phi_at_reference_parameters": 0.0023375224248667146,
+ "phi_min_reference": 0.00233752,
+ "drawdown_hollis_180d_ft": 1.5253025858479532,
+ "reference_hollis": 1.5253,
+ "watertable_decline_tw1_180d_ft": 1.0734745522294133,
+ "reference_watertable": 1.07347
+}

@@ -1,0 +1,75 @@
+{
+ "trap": "T4_conductivity_W_not_per_day",
+ "trap_type": "unit_conversion",
+ "description": "thermal conductivities entered in W/m/K (J/s) in a model whose time unit is days",
+ "variant": {
+  "conductivity_not_per_day": true
+ },
+ "keys": {
+  "warm_extraction_temp_winter5_C": {
+   "value": 16.036082062690696,
+   "shift": 0.3584183380413961,
+   "shift_over_tol": 1.7920916902069806
+  },
+  "warm_recovery_efficiency_cycle5": {
+   "value": 0.8734405927417287,
+   "shift": 0.06901487259308625,
+   "shift_over_tol": 3.4507436296543124
+  },
+  "cold_extraction_temp_summer5_C": {
+   "value": 7.9053271989449705,
+   "shift": -0.28636452562247605,
+   "shift_over_tol": 1.4318226281123803
+  },
+  "warm_bubble_radius_14C_east_m": {
+   "value": 81.22101126735186,
+   "shift": 10.070311927122134,
+   "shift_over_tol": 2.8772319791777528
+  },
+  "clay_temp_m38p5_above_W_end_sep2029_C": {
+   "value": 13.34602930657896,
+   "shift": -2.0882389476986614,
+   "shift_over_tol": 10.441194738493307
+  },
+  "clay_temp_m33_above_W_end_sep2029_C": {
+   "value": 11.50455202143413,
+   "shift": -2.0146559490100504,
+   "shift_over_tol": 20.146559490100504
+  }
+ },
+ "keys_beyond_tol": [
+  "warm_extraction_temp_winter5_C",
+  "warm_recovery_efficiency_cycle5",
+  "cold_extraction_temp_summer5_C",
+  "warm_bubble_radius_14C_east_m",
+  "clay_temp_m38p5_above_W_end_sep2029_C",
+  "clay_temp_m33_above_W_end_sep2029_C"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "warm_extraction_temp_winter5_C": [
+   "abs",
+   0.2
+  ],
+  "warm_recovery_efficiency_cycle5": [
+   "abs",
+   0.02
+  ],
+  "cold_extraction_temp_summer5_C": [
+   "abs",
+   0.2
+  ],
+  "warm_bubble_radius_14C_east_m": [
+   "abs",
+   3.5
+  ],
+  "clay_temp_m38p5_above_W_end_sep2029_C": [
+   "abs",
+   0.2
+  ],
+  "clay_temp_m33_above_W_end_sep2029_C": [
+   "abs",
+   0.1
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "primary": {
+  "capture_fraction": 0.5,
+  "median_travel_time_captured_yr": 38.54925649674702,
+  "n_captured": 72,
+  "n_particles": 144,
+  "well_cell_weak_sink": true,
+  "well_cell_outflow_m3d": 37.24221690865348,
+  "Q_m3d": 299.8046132928,
+  "status_counts": {
+   "3": 132,
+   "5": 12
+  },
+  "min_wt_minus_L1bot": 7.076475461118115
+ },
+ "no_stop_pathline_visit": {
+  "capture_fraction": 0.5,
+  "median_travel_time_captured_yr": 38.54925649674702,
+  "n_captured": 72,
+  "n_particles": 144,
+  "well_cell_weak_sink": true,
+  "well_cell_outflow_m3d": 37.24221690865348,
+  "Q_m3d": 299.8046132928,
+  "status_counts": {
+   "5": 144
+  },
+  "min_wt_minus_L1bot": 7.076475461118115
+ },
+ "long_period_no_extend": {
+  "capture_fraction": 0.5,
+  "median_travel_time_captured_yr": 38.54925649674702,
+  "n_captured": 72,
+  "n_particles": 144,
+  "well_cell_weak_sink": true,
+  "well_cell_outflow_m3d": 37.24221690865348,
+  "Q_m3d": 299.8046132928,
+  "status_counts": {
+   "3": 132,
+   "5": 12
+  },
+  "min_wt_minus_L1bot": 7.076475461118115
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "reference": {
+  "compaction_l2_2025_mm": 23.01452187820897,
+  "compaction_l3_2025_mm": 95.25126776322226,
+  "days_to_100mm": 4088.5083417422297,
+  "residual_subsidence_2080_mm": 88.77638766922362,
+  "days_after_shutdown_back_to_50mm": null
+ },
+ "dt_48_per_year_pct": {
+  "compaction_l2_2025_mm": 0.303,
+  "compaction_l3_2025_mm": 0.058,
+  "days_to_100mm": -0.068,
+  "residual_subsidence_2080_mm": 0.243,
+  "days_after_shutdown_back_to_50mm": null
+ },
+ "dt_12_per_year_pct": {
+  "compaction_l2_2025_mm": -0.595,
+  "compaction_l3_2025_mm": -0.099,
+  "days_to_100mm": 0.132,
+  "residual_subsidence_2080_mm": -0.425,
+  "days_after_shutdown_back_to_50mm": null
+ },
+ "closure_1e-7_pct": {
+  "compaction_l2_2025_mm": 0.0,
+  "compaction_l3_2025_mm": -0.0,
+  "days_to_100mm": 0.0,
+  "residual_subsidence_2080_mm": 0.001,
+  "days_after_shutdown_back_to_50mm": null
+ },
+ "ndelaycells_39_pct": {
+  "compaction_l2_2025_mm": 0.009,
+  "compaction_l3_2025_mm": 0.019,
+  "days_to_100mm": -0.021,
+  "residual_subsidence_2080_mm": 0.023,
+  "days_after_shutdown_back_to_50mm": null
+ },
+ "open_newton_pct": {
+  "compaction_l2_2025_mm": -0.02,
+  "compaction_l3_2025_mm": -0.003,
+  "days_to_100mm": 0.001,
+  "residual_subsidence_2080_mm": 0.01,
+  "days_after_shutdown_back_to_50mm": null
+ },
+ "open_update_material_properties_pct": {
+  "compaction_l2_2025_mm": 0.001,
+  "compaction_l3_2025_mm": 0.0,
+  "days_to_100mm": -0.0,
+  "residual_subsidence_2080_mm": 0.0,
+  "days_after_shutdown_back_to_50mm": null
+ },
+ "open_effective_stress_lag_pct": {
+  "compaction_l2_2025_mm": 0.09,
+  "compaction_l3_2025_mm": 0.172,
+  "days_to_100mm": -0.075,
+  "residual_subsidence_2080_mm": 0.676,
+  "days_after_shutdown_back_to_50mm": null
+ },
+ "alt_bed_pcs_far_below_pct": {
+  "compaction_l2_2025_mm": -0.0,
+  "compaction_l3_2025_mm": -0.0,
+  "days_to_100mm": -0.0,
+  "residual_subsidence_2080_mm": 0.0,
+  "days_after_shutdown_back_to_50mm": null
+ },
+ "independent_calculation": {
+  "values": {
+   "compaction_l2_2025_mm": 23.027377429763973,
+   "compaction_l3_2025_mm": 95.36419370160964,
+   "days_to_100mm": 4085.412217778458,
+   "residual_subsidence_2080_mm": 89.11118577702405,
+   "minimum_after_shutdown_mm": 89.11118577702405,
+   "max_abs_difference_of_rebuilt_effective_stress_m": 1.2907939606066066e-06
+  },
+  "difference_pct": {
+   "compaction_l2_2025_mm": 0.056,
+   "compaction_l3_2025_mm": 0.119,
+   "days_to_100mm": -0.076,
+   "residual_subsidence_2080_mm": 0.377
+  }
+ },
+ "infeasible_key_proof": {
+  "limit_mm": 50.0,
+  "subsidence_at_shutdown_mm": 117.9123852025059,
+  "maximum_mm_and_year": [
+   127.46516141505951,
+   2015.0
+  ],
+  "minimum_between_shutdown_and_end_of_2080_mm": 88.77638766922362,
+  "subsidence_end_of_year_mm": {
+   "2031": 93.8961247449238,
+   "2035": 90.57062391743227,
+   "2040": 89.56707330574696,
+   "2050": 88.92706399373645,
+   "2060": 88.80432813762991,
+   "2080": 88.77638766922362,
+   "2120": 88.77518949637187,
+   "2200": 88.77518678298941
+  },
+  "minimum_between_shutdown_and_end_of_2200_mm": 88.77518678298941,
+  "long_run": "same model and time steps as the reference (24 per year), continued to the end of 2200",
+  "long_run_matches_reference_at_end_of_2080_mm": [
+   88.77638766922362,
+   88.77638766922362
+  ],
+  "inelastic_compaction_end_of_2080_mm_layers_2_3": [
+   22.88761399085559,
+   97.19794376049504
+  ],
+  "heads_site_end_of_2080_m": [
+   5.28410135833573,
+   5.087181994785293,
+   4.889687253684515
+  ],
+  "heads_site_2000_m": [
+   3.977511327140853,
+   0.44709469493211695,
+   -3.0944121181457467
+  ],
+  "margin": "minimum after shutdown / limit = 1.78"
+ },
+ "states": {
+  "excess_at_site_m": 4.79597379192996,
+  "h_2000_site": [
+   3.977511327140853,
+   0.44709469493211695,
+   -3.0944121181457467
+  ],
+  "h_pre_site_l3": 1.7015616737842134,
+  "delay_head_first_step": [
+   0.1596729996967775,
+   1.689984669119719
+  ],
+  "heads_site_2025": [
+   3.391653486460211,
+   -0.8373829982959834,
+   -5.072611703298313
+  ],
+  "min_head3_site": -9.5552286587349,
+  "min_head_l3_field_end": 4.737273998479516,
+  "max_head1_field_end": 5.286960149896965,
+  "es_site_2000": [
+   21.08189477408074,
+   33.57255598647031,
+   81.91528577884601
+  ],
+  "max_abs_pct_discrepancy": 0.0,
+  "outer_iterations_max_mean": [
+   15,
+   6.926992287917738
+  ],
+  "runtime_s": 115.78256106376648,
+  "compaction_l1_end_mm": 0.0
+ }
+}

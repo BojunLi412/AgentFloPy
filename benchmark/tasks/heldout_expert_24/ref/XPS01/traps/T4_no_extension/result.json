@@ -1,0 +1,63 @@
+{
+ "trap": "T4_no_extension",
+ "trap_type": "default_values",
+ "description": "No tracking beyond the record: by default PRT terminates particles at the end of the final time step (status 10), so 'ultimate' capture equals capture within the record.",
+ "options": {
+  "ultimate": false
+ },
+ "answer": {
+  "frac_pw1_by_end_2024": 0.1259,
+  "frac_pw1_ultimate": 0.1259,
+  "median_tt_pw1_yr": 8.296,
+  "frac_river_ultimate": 0.1726,
+  "area_10yr_pw1_acres": 76.6
+ },
+ "shifts": {
+  "frac_pw1_by_end_2024": {
+   "ref": 0.1259,
+   "value": 0.1259,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "frac_pw1_ultimate": {
+   "ref": 0.2244,
+   "value": 0.1259,
+   "shift": 0.0985,
+   "shift_over_tol": 6.567,
+   "beyond_tol": true
+  },
+  "median_tt_pw1_yr": {
+   "ref": 9.634,
+   "value": 8.296,
+   "shift": 0.138883,
+   "shift_over_tol": 2.778,
+   "beyond_tol": true
+  },
+  "frac_river_ultimate": {
+   "ref": 0.1726,
+   "value": 0.1726,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "area_10yr_pw1_acres": {
+   "ref": 76.6,
+   "value": 76.6,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "n_released": 985,
+  "status_counts": {
+   "10": 526,
+   "5": 289,
+   "2": 170
+  },
+  "n_pw1": 124,
+  "n_river": 170
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "trap": "trap1b_solver_convergence_variant",
+ "wrong_setup": "IMS complexity COMPLEX (head closure 0.1 m)",
+ "options": {
+  "ims": "COMPLEX"
+ },
+ "answer": {
+  "toe_stage1_m": 307.129,
+  "q_max_m3d_per_km": 0.0,
+  "toe_at_q_max_m": 307.129,
+  "tds_at_150_gL": 10.831
+ },
+ "reference": {
+  "toe_stage1_m": 215.314,
+  "q_max_m3d_per_km": 130.0,
+  "toe_at_q_max_m": 335.607,
+  "tds_at_150_gL": 0.766
+ },
+ "shift_in_units_of_tol": {
+  "toe_stage1_m": 6.09,
+  "q_max_m3d_per_km": -8.67,
+  "toe_at_q_max_m": -1.41,
+  "tds_at_150_gL": 52.56
+ },
+ "mf6_error": null,
+ "max_flow_pct_discrepancy": 90.15
+}

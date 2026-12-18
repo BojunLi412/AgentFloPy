@@ -1,0 +1,24 @@
+{
+ "what": "Steady stress period of 1 d without EXTEND_TRACKING.",
+ "options": {
+  "extend": false,
+  "perlen": 1.0
+ },
+ "answer": {
+  "q_min_gpm": null,
+  "capture_fraction_6gpm": 0.0,
+  "median_travel_time_20gpm_yr": null
+ },
+ "reference": {
+  "q_min_gpm": 13,
+  "capture_fraction_6gpm": 0.6458,
+  "median_travel_time_20gpm_yr": 7.0174
+ },
+ "shift_in_units_of_tol": {
+  "q_min_gpm": "no value (no rate up to 40 gpm captures all / no captured particle): fails",
+  "capture_fraction_6gpm": 10.76,
+  "median_travel_time_20gpm_yr": "no value (no rate up to 40 gpm captures all / no captured particle): fails"
+ },
+ "captured_at_20gpm": 0,
+ "fails": true
+}

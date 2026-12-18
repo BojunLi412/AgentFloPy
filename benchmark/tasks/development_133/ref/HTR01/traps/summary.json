@@ -1,0 +1,82 @@
+{
+  "t1_no_molar_mass_yields": {
+    "cis_dce_supply_well_ug_per_L": {
+      "value": 225.3444769477122,
+      "shift": 93.61382759324388,
+      "rel_shift": 0.7106457612711107,
+      "shift_over_tol": 14.212915225422213,
+      "outside_tol": true
+    },
+    "tce_to_creek_kg_per_yr": {
+      "value": 16.016687325,
+      "shift": 3.326368275,
+      "rel_shift": 0.26211856943029344,
+      "shift_over_tol": 5.242371388605869,
+      "outside_tol": true
+    }
+  },
+  "t2_decay_dissolved_phase_only": {
+    "cis_dce_supply_well_ug_per_L": {
+      "value": 41.338292465752545,
+      "shift": -90.39235688871577,
+      "rel_shift": -0.6861907789240671,
+      "shift_over_tol": 13.723815578481341,
+      "outside_tol": true
+    },
+    "tce_to_creek_kg_per_yr": {
+      "value": 25.128396449999997,
+      "shift": 12.438077399999997,
+      "rel_shift": 0.9801233011553006,
+      "shift_over_tol": 19.60246602310601,
+      "outside_tol": true
+    }
+  },
+  "t3_half_life_used_as_rate_constant": {
+    "cis_dce_supply_well_ug_per_L": {
+      "value": 122.59542263624093,
+      "shift": -9.135226718227386,
+      "rel_shift": -0.06934776958129008,
+      "shift_over_tol": 1.3869553916258015,
+      "outside_tol": true
+    },
+    "tce_to_creek_kg_per_yr": {
+      "value": 7.652754525000001,
+      "shift": -5.037564524999999,
+      "rel_shift": -0.3969612194265517,
+      "shift_over_tol": 7.939224388531034,
+      "outside_tol": true
+    }
+  },
+  "t4_well_conc_unweighted_mean_of_screens": {
+    "cis_dce_supply_well_ug_per_L": {
+      "value": 163.76845771219473,
+      "shift": 32.03780835772642,
+      "rel_shift": 0.24320694170053975,
+      "shift_over_tol": 4.864138834010794,
+      "outside_tol": true
+    },
+    "tce_to_creek_kg_per_yr": {
+      "value": 12.69031905,
+      "shift": 0.0,
+      "rel_shift": 0.0,
+      "shift_over_tol": 0.0,
+      "outside_tol": false
+    }
+  },
+  "t5_ath2_defaults_to_ath1": {
+    "cis_dce_supply_well_ug_per_L": {
+      "value": 98.67500572810052,
+      "shift": -33.0556436263678,
+      "rel_shift": -0.2509335814281139,
+      "shift_over_tol": 5.018671628562277,
+      "outside_tol": true
+    },
+    "tce_to_creek_kg_per_yr": {
+      "value": 21.129018525,
+      "shift": 8.438699475,
+      "rel_shift": 0.6649714196901929,
+      "shift_over_tol": 13.299428393803858,
+      "outside_tol": true
+    }
+  }
+}

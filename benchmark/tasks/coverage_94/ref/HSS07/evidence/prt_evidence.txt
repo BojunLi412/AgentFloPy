@@ -1,0 +1,8 @@
+A. strip with recharge: exact end of the path at x = 190 m: z = 1.316 m above the base, t = 5070.4 d
+   A1 IFLOWFACE = -1, EXTEND_TRACKING               ends at x =  190.00 m, z =  1.324 m, layer 2, t =   5070.9 d, istatus 5
+   A2 no IFLOWFACE (default), EXTEND_TRACKING       ends at x =  190.00 m, z = 10.000 m, layer 1, t =   5069.9 d, istatus 5
+   A3 IFLOWFACE = -1, no EXTEND_TRACKING (default)  ends at x =   25.01 m, z =  9.996 m, layer 1, t =      1.0 d, istatus 10
+B. well in layers 2 and 3 (24.2 m3/d each): flow from the layer-2 well cell down to the layer-3 well cell = 6.18 m3/d
+   B1 default                                     t =  4300.2 d, layer 3, istatus 5; t =   977.8 d, layer 3, istatus 5; t =   225.3 d, layer 3, istatus 5
+   B2 STOP_AT_WEAK_SINK                           t =  4300.2 d, layer 3, istatus 5; t =   925.0 d, layer 2, istatus 3; t =   172.6 d, layer 2, istatus 3
+   B3 IZONE = 1 in the well cells, ISTOPZONE = 1  t =  4300.2 d, layer 3, istatus 6; t =   925.0 d, layer 2, istatus 6; t =   172.6 d, layer 2, istatus 6

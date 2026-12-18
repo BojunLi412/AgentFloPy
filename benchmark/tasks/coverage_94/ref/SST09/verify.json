@@ -1,0 +1,18 @@
+{
+ "reference": {
+  "head_basin_centre_m": 21.798903530989044,
+  "head_outside_m": 20.673323324729996
+ },
+ "series_solution": {
+  "head_basin_centre_m": 21.791039295057836,
+  "head_outside_m": 20.673064357776077
+ },
+ "max_abs_diff_series_m": 0.007864235931208441,
+ "refined_x3": {
+  "head_basin_centre_m": 21.79191509888995,
+  "head_outside_m": 20.673091764360287
+ },
+ "max_abs_diff_refined_x3_m": 0.006988432099092279,
+ "max_abs_diff_default_solver_m": 3.1290607701350837e-05,
+ "max_abs_diff_convertible_cells_m": 0.0
+}

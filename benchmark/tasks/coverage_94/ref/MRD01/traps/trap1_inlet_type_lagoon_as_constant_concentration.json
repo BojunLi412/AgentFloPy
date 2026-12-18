@@ -1,0 +1,22 @@
+{
+ "what": "The lagoon cells are held at 20 mg/L (CNC) instead of receiving 12 m3/d of leakage at 20 mg/L.",
+ "options": {
+  "source": "cnc"
+ },
+ "answer": {
+  "mass_removed_kg": 588.2441772363167,
+  "conc_mw4_start_ug_L": 1099.9234179130974,
+  "t_below_limit_yr": 7.500748041786447
+ },
+ "reference": {
+  "mass_removed_kg": 185.9186,
+  "conc_mw4_start_ug_L": 261.1337,
+  "t_below_limit_yr": 5.1215
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 43.28,
+  "conc_mw4_start_ug_L": 64.24,
+  "t_below_limit_yr": 4.65
+ },
+ "fails": true
+}

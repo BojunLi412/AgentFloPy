@@ -1,0 +1,50 @@
+{
+ "trap": "5_sign_cdb_simvals_not_negated",
+ "description": "Tail delivery read from the CDB SIMVALS without changing sign (outflow is negative), so the controller sees a negative delivery and opens the gate to its 60-cfs limit.",
+ "answer": {
+  "headgate_volume_acft": 354.54545454557126,
+  "seepage_volume_acft": 39.05060440566292,
+  "headgate_q_hour72_cfs": 60.0,
+  "gauge_depth_hour72_ft": 2.9096079477552053,
+  "tail_depth_hour72_ft": 1.0703609998000871
+ },
+ "shifts": {
+  "headgate_volume_acft": {
+   "value": 354.54545454557126,
+   "reference": 202.00925719932994,
+   "shift": 0.7550950855471354,
+   "shift_over_tol": 25.169836184904515
+  },
+  "seepage_volume_acft": {
+   "value": 39.05060440566292,
+   "reference": 29.418410465891448,
+   "shift": 0.32742061135285716,
+   "shift_over_tol": 2.5186200873296705
+  },
+  "headgate_q_hour72_cfs": {
+   "value": 60.0,
+   "reference": 34.37121221735779,
+   "shift": 0.7456468983569754,
+   "shift_over_tol": 37.28234491784877
+  },
+  "gauge_depth_hour72_ft": {
+   "value": 2.9096079477552053,
+   "reference": 2.1731977631422694,
+   "shift": 0.3388601797326286,
+   "shift_over_tol": 11.295339324420954
+  },
+  "tail_depth_hour72_ft": {
+   "value": 1.0703609998000871,
+   "reference": 0.7341147512842241,
+   "shift": 0.4580295490965826,
+   "shift_over_tol": 15.267651636552754
+  }
+ },
+ "moved_beyond_tol": [
+  "headgate_volume_acft",
+  "seepage_volume_acft",
+  "headgate_q_hour72_cfs",
+  "gauge_depth_hour72_ft",
+  "tail_depth_hour72_ft"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "trap": "4_unit_conversion",
+ "type": "unit_conversion",
+ "what": "(a) bulk density entered as 1700 kg/m3 together with Kd in L/kg (retardation 1000 times too strong); (b) rate = 1 / half-life instead of ln 2 / half-life.",
+ "runs": {
+  "bulk_density_kg_m3": {
+   "keys": {
+    "phi_min": {
+     "trap": 361.4192934830524,
+     "reference": 0.1637807688973302,
+     "shift_over_tol": 73524.2
+    },
+    "kd_L_per_kg": {
+     "trap": 0.2,
+     "reference": 0.24769180904426505,
+     "shift_over_tol": 6.42
+    },
+    "half_life_yr": {
+     "trap": 5.000000000000001,
+     "reference": 3.1778399651812124,
+     "shift_over_tol": 19.11
+    },
+    "mass_discharge_line_2024_g_per_d": {
+     "trap": -8.383697755494369e-112,
+     "reference": 4.079595846159869,
+     "shift_over_tol": 33.33
+    },
+    "conc_mw2_2030_ug_per_L": {
+     "trap": 9.289690737e-30,
+     "reference": 423.2737638,
+     "shift_over_tol": 16.67
+    }
+   },
+   "max_shift_over_tol": 73524.2
+  },
+  "no_ln2": {
+   "keys": {
+    "phi_min": {
+     "trap": 0.1637807689284046,
+     "reference": 0.1637807688973302,
+     "shift_over_tol": 0.0
+    },
+    "kd_L_per_kg": {
+     "trap": 0.24769175792486028,
+     "reference": 0.24769180904426505,
+     "shift_over_tol": 0.0
+    },
+    "half_life_yr": {
+     "trap": 4.58465195591355,
+     "reference": 3.1778399651812124,
+     "shift_over_tol": 14.76
+    },
+    "mass_discharge_line_2024_g_per_d": {
+     "trap": 4.07959340533554,
+     "reference": 4.079595846159869,
+     "shift_over_tol": 0.0
+    },
+    "conc_mw2_2030_ug_per_L": {
+     "trap": 423.2734409,
+     "reference": 423.2737638,
+     "shift_over_tol": 0.0
+    }
+   },
+   "max_shift_over_tol": 14.76
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

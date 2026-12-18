@@ -1,0 +1,49 @@
+{
+ "trap": "1_mf6_flw_bound_ignored",
+ "description": "Gate flow written to the CHF FLW 'BOUND' array; the develop build keeps FLW rates in the separate 'Q' array and ignores BOUND, so the gate stays at 30 cfs.",
+ "answer": {
+  "headgate_volume_acft": 178.5123967026203,
+  "seepage_volume_acft": 27.78247979602763,
+  "headgate_q_hour72_cfs": 30.000000001412584,
+  "gauge_depth_hour72_ft": 2.018012680509756,
+  "tail_depth_hour72_ft": 0.6675013011549993
+ },
+ "shifts": {
+  "headgate_volume_acft": {
+   "value": 178.5123967026203,
+   "reference": 202.00925719932994,
+   "shift": 0.11631576108180246,
+   "shift_over_tol": 3.877192036060082
+  },
+  "seepage_volume_acft": {
+   "value": 27.78247979602763,
+   "reference": 29.418410465891448,
+   "shift": 0.055609077579516504,
+   "shift_over_tol": 0.42776213522705003
+  },
+  "headgate_q_hour72_cfs": {
+   "value": 30.000000001412584,
+   "reference": 34.37121221735779,
+   "shift": 0.12717655078041443,
+   "shift_over_tol": 6.358827539020721
+  },
+  "gauge_depth_hour72_ft": {
+   "value": 2.018012680509756,
+   "reference": 2.1731977631422694,
+   "shift": 0.0714086335189893,
+   "shift_over_tol": 2.38028778396631
+  },
+  "tail_depth_hour72_ft": {
+   "value": 0.6675013011549993,
+   "reference": 0.7341147512842241,
+   "shift": 0.09073983326543232,
+   "shift_over_tol": 3.024661108847744
+  }
+ },
+ "moved_beyond_tol": [
+  "headgate_volume_acft",
+  "headgate_q_hour72_cfs",
+  "gauge_depth_hour72_ft",
+  "tail_depth_hour72_ft"
+ ]
+}

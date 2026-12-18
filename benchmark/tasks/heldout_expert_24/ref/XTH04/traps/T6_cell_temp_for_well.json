@@ -1,0 +1,70 @@
+{
+ "trap": "T6_cell_temp_for_well",
+ "trap_type": "cell_vs_wellbore",
+ "description": "warm-well extraction temperature taken from the aquifer cell at mid-screen instead of the MAW/MWE well temperature",
+ "variant": {
+  "cell_temp_for_well": true
+ },
+ "keys": {
+  "warm_extraction_temp_winter5_C": {
+   "value": 15.865130569047913,
+   "shift": 0.18746684439861383,
+   "shift_over_tol": 0.9373342219930691
+  },
+  "warm_recovery_efficiency_cycle5": {
+   "value": 0.8405232045918195,
+   "shift": 0.036097484443177064,
+   "shift_over_tol": 1.8048742221588532
+  },
+  "cold_extraction_temp_summer5_C": {
+   "value": 8.191691724567447,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "warm_bubble_radius_14C_east_m": {
+   "value": 71.15069934022972,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "clay_temp_m38p5_above_W_end_sep2029_C": {
+   "value": 15.43426825427762,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "clay_temp_m33_above_W_end_sep2029_C": {
+   "value": 13.51920797044418,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  }
+ },
+ "keys_beyond_tol": [
+  "warm_recovery_efficiency_cycle5"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "warm_extraction_temp_winter5_C": [
+   "abs",
+   0.2
+  ],
+  "warm_recovery_efficiency_cycle5": [
+   "abs",
+   0.02
+  ],
+  "cold_extraction_temp_summer5_C": [
+   "abs",
+   0.2
+  ],
+  "warm_bubble_radius_14C_east_m": [
+   "abs",
+   3.5
+  ],
+  "clay_temp_m38p5_above_W_end_sep2029_C": [
+   "abs",
+   0.2
+  ],
+  "clay_temp_m33_above_W_end_sep2029_C": [
+   "abs",
+   0.1
+  ]
+ }
+}

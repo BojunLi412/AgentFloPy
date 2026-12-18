@@ -1,0 +1,48 @@
+{
+ "trap": "6_objective_definition",
+ "type": "objective_definition",
+ "what": "Unweighted sum of squares (heads in m, spring flow in L/s) instead of dividing by 0.20 m, 0.10 m and 2 L/s.",
+ "runs": {
+  "unweighted": {
+   "keys": {
+    "phi_min": {
+     "trap": 0.3286685204203769,
+     "reference": 11.33712091179806,
+     "shift_over_tol": 24.28
+    },
+    "kmax_sandstone_m_per_d": {
+     "trap": 9.646177362466121,
+     "reference": 10.017446669974136,
+     "shift_over_tol": 1.24
+    },
+    "recharge_factor": {
+     "trap": 1.0668802279617078,
+     "reference": 1.1070729950651084,
+     "shift_over_tol": 1.82
+    },
+    "head_s07_pred_m": {
+     "trap": 120.85817687306,
+     "reference": 120.87013570024,
+     "shift_over_tol": 0.24
+    },
+    "spring_flow_drought_L_per_s": {
+     "trap": 10.381442332263926,
+     "reference": 10.580570940847725,
+     "shift_over_tol": 0.63
+    },
+    "max_rate_average_L_per_s": {
+     "trap": 22.28515625,
+     "reference": 24.267578125,
+     "shift_over_tol": 3.96
+    },
+    "max_rate_drought_L_per_s": {
+     "trap": null,
+     "reference": null,
+     "shift_over_tol": 0.0
+    }
+   },
+   "max_shift_over_tol": 24.28
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

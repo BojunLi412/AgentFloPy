@@ -1,0 +1,14 @@
+{
+  "T1_no_olf_sto": {
+    "peak_outflow_L_per_s": 2.9,
+    "infiltration_volume_0_3h_m3": 10.75
+  },
+  "T2_rain_not_stopped": {
+    "peak_outflow_L_per_s": 4.24,
+    "infiltration_volume_0_3h_m3": 63.11
+  },
+  "T3_gwf_confined_storage": {
+    "peak_outflow_L_per_s": 16.68,
+    "infiltration_volume_0_3h_m3": 25.3
+  }
+}

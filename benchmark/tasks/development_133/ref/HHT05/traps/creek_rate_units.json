@@ -1,0 +1,31 @@
+{
+ "trap": "creek inflow 25 L/s entered as 25 m3/d",
+ "kwargs": {
+  "q_creek": 25.0
+ },
+ "keys": {
+  "lake_temp_45d_C": {
+   "value": 11.11621207240589,
+   "ref": 18.74255473990125,
+   "shift": -7.626342667495361,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 25.42114222498454
+  },
+  "temp_mw_east_layer1_45d_C": {
+   "value": 10.000041283140508,
+   "ref": 10.000225045214243,
+   "shift": -0.00018376207373549391,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 0.0006125402457849798
+  }
+ },
+ "any_key_outside_tol": true
+}

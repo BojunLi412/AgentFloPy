@@ -1,0 +1,23 @@
+{
+ "trap": "parameters of the set written into the local model only; the regional model, which controls the flow through the well field, keeps the delivered values",
+ "trap_type": "exchange_setup",
+ "answer": {
+  "heat_recovered_mean_MWh": 613.755888845781,
+  "efficiency_p10": 0.39609793715992314,
+  "prob_efficiency_below_40pct": 0.16666666666666666,
+  "cooling_delivered_mean_MWh": 220.61230149427226
+ },
+ "reference": {
+  "heat_recovered_mean_MWh": 601.287455051305,
+  "efficiency_p10": 0.34663628494800003,
+  "prob_efficiency_below_40pct": 0.20833333333333334,
+  "cooling_delivered_mean_MWh": 216.46682451530145
+ },
+ "shift_over_tol": {
+  "heat_recovered_mean_MWh": 0.3456038009144937,
+  "efficiency_p10": 1.9784660884769245,
+  "prob_efficiency_below_40pct": 0.8333333333333337,
+  "cooling_delivered_mean_MWh": 0.19150634228838945
+ },
+ "moves_a_key_beyond_tol": true
+}

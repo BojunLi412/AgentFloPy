@@ -1,0 +1,35 @@
+{
+ "trap": "8_mf6_behavior_smoothing_option",
+ "description": "ELASTIC_INELASTIC_SMOOTHING switched on (the documentation offers it to improve convergence of delay interbeds): the 0.1 % transition window is re-anchored at the preconsolidation stress of every time step, so with small stress increments per step the beds stay almost elastic",
+ "changed": {
+  "csub_extra": {
+   "head_based": true,
+   "elastic_inelastic_smoothing": true
+  }
+ },
+ "keys": {
+  "time_to_limit_days": {
+   "reference": 1910.244983737766,
+   "trap": null,
+   "shift_over_tol": null
+  },
+  "subsidence_3yr_ft": {
+   "reference": 0.1125602963886258,
+   "trap": 0.07113034572884207,
+   "shift_over_tol": 14.72
+  },
+  "subsidence_25yr_ft": {
+   "reference": 0.4865633655300456,
+   "trap": 0.07988897934086425,
+   "shift_over_tol": 27.86
+  },
+  "drawdown_25yr_ft": {
+   "reference": 41.96094009658327,
+   "trap": 44.25454687163631,
+   "shift_over_tol": 1.82
+  }
+ },
+ "note": "shift_over_tol null = the limit is never reached in the trap run (no value)",
+ "max_abs_budget_discrepancy_pct": 0.0,
+ "moves_a_key_beyond_tol": true
+}

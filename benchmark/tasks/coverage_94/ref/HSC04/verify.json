@@ -1,0 +1,122 @@
+{
+ "reference": {
+  "temp_bw_present_C": 13.327505564215432,
+  "temp_rise_bw_C": 0.703932944425322,
+  "heat_stored_east_change_MWh": 2523.8436438306935
+ },
+ "runtime_reference_s": 26.8,
+ "variants": {
+  "single_model_for_both_districts": {
+   "temp_bw_present_C": {
+    "value": 13.3275,
+    "change_in_tol": -0.0
+   },
+   "temp_rise_bw_C": {
+    "value": 0.7039,
+    "change_in_tol": -0.0
+   },
+   "heat_stored_east_change_MWh": {
+    "value": 2523.8433,
+    "change_in_tol": -0.0
+   }
+  },
+  "two_steps_per_month": {
+   "temp_bw_present_C": {
+    "value": 13.3253,
+    "change_in_tol": -0.007
+   },
+   "temp_rise_bw_C": {
+    "value": 0.7095,
+    "change_in_tol": 0.1
+   },
+   "heat_stored_east_change_MWh": {
+    "value": 2529.3622,
+    "change_in_tol": 0.044
+   }
+  },
+  "four_steps_per_month": {
+   "temp_bw_present_C": {
+    "value": 13.3242,
+    "change_in_tol": -0.011
+   },
+   "temp_rise_bw_C": {
+    "value": 0.7125,
+    "change_in_tol": 0.152
+   },
+   "heat_stored_east_change_MWh": {
+    "value": 2531.9837,
+    "change_in_tol": 0.065
+   }
+  },
+  "exchange_advection_upstream": {
+   "temp_bw_present_C": {
+    "value": 13.3583,
+    "change_in_tol": 0.103
+   },
+   "temp_rise_bw_C": {
+    "value": 0.7121,
+    "change_in_tol": 0.145
+   },
+   "heat_stored_east_change_MWh": {
+    "value": 2536.7508,
+    "change_in_tol": 0.102
+   }
+  },
+  "grid_12.5m": {
+   "temp_bw_present_C": {
+    "value": 13.4402,
+    "change_in_tol": 0.376
+   },
+   "temp_rise_bw_C": {
+    "value": 0.7,
+    "change_in_tol": -0.069
+   },
+   "heat_stored_east_change_MWh": {
+    "value": 2510.5401,
+    "change_in_tol": -0.105
+   }
+  },
+  "grid_12.5m_two_steps_per_month": {
+   "temp_bw_present_C": {
+    "value": 13.4383,
+    "change_in_tol": 0.369
+   },
+   "temp_rise_bw_C": {
+    "value": 0.7045,
+    "change_in_tol": 0.011
+   },
+   "heat_stored_east_change_MWh": {
+    "value": 2514.6571,
+    "change_in_tol": -0.073
+   }
+  }
+ },
+ "energy_balance": {
+  "present": {
+   "injected_above_11C_by_hand_MWh": 24434.56,
+   "stored_in_both_districts_model_MWh": 23058.231110988705,
+   "removed_by_the_eastfield_well_MWh": 1376.3289650402369,
+   "ratio_(stored+removed)/injected": 1.000000003111533,
+   "max_temperature_on_east_edge_C": 11.000000274098491
+  },
+  "planned": {
+   "injected_above_11C_by_hand_MWh": 34021.73111111111,
+   "stored_in_both_districts_model_MWh": 32208.543753753027,
+   "removed_by_the_eastfield_well_MWh": 1813.1867235878647,
+   "ratio_(stored+removed)/injected": 0.9999999813716057,
+   "max_temperature_on_east_edge_C": 11.000000469011848
+  }
+ },
+ "states": {
+  "present": {
+   "tmin_C": 10.99999997396677,
+   "tmax_C": 18.999959969127428,
+   "max_budget_discrepancy_pct": 0.0
+  },
+  "planned": {
+   "tmin_C": 10.999999967704573,
+   "tmax_C": 22.54148337477238,
+   "max_budget_discrepancy_pct": 0.0
+  }
+ }
+}

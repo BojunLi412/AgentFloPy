@@ -1,0 +1,50 @@
+{
+ "trap": "5_sign_spring_simvals_not_negated",
+ "description": "Spring discharge taken directly from the DRN SIMVALS (negative for outflow), so S < 1.4 cfs every week and the factor is always 0.6.",
+ "answer": {
+  "total_pumped_acft": 1711.827742064377,
+  "min_spring_cfs": 2.000493359190209,
+  "spring_jul31_cfs": 2.6206306349322483,
+  "factor_week_aug04": 0.6,
+  "spring_dec31_cfs": 2.9283442289588963
+ },
+ "shifts": {
+  "total_pumped_acft": {
+   "value": 1711.827742064377,
+   "reference": 2593.9824904233046,
+   "shift": 0.3400773720006766,
+   "shift_over_tol": 34.00773720006766
+  },
+  "min_spring_cfs": {
+   "value": 2.000493359190209,
+   "reference": 1.514751498757137,
+   "shift": 0.3206742893680094,
+   "shift_over_tol": 16.03371446840047
+  },
+  "spring_jul31_cfs": {
+   "value": 2.6206306349322483,
+   "reference": 1.7938234260922332,
+   "shift": 0.4609189493311384,
+   "shift_over_tol": 18.436757973245534
+  },
+  "factor_week_aug04": {
+   "value": 0.6,
+   "reference": 0.8429254337704171,
+   "shift": 0.2429254337704171,
+   "shift_over_tol": 8.097514459013903
+  },
+  "spring_dec31_cfs": {
+   "value": 2.9283442289588963,
+   "reference": 2.376553245081838,
+   "shift": 0.23218119981909233,
+   "shift_over_tol": 7.739373327303078
+  }
+ },
+ "moved_beyond_tol": [
+  "total_pumped_acft",
+  "min_spring_cfs",
+  "spring_jul31_cfs",
+  "factor_week_aug04",
+  "spring_dec31_cfs"
+ ]
+}

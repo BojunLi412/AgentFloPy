@@ -1,0 +1,354 @@
+{
+ "budget": {
+  "day": 1825.0,
+  "listing_cumulative_DRN_OUT_ML": 5715.456,
+  "reference_pumped_volume_ML": 5715.455853149781,
+  "rel_diff": 2.569352689814975e-08,
+  "from_storage_ML": 5392.161798492431,
+  "recharge_plus_net_fixed_head_ML": 323.293625,
+  "balance_ML": -0.000576507568359375,
+  "drainable_water_of_caved_zones_before_caving_ML": 2016.0,
+  "max_abs_percent_discrepancy_of_any_step": 0.0,
+  "terms_m3": {
+   "STO-SS_IN": 860853.6875,
+   "STO-SY_IN": 5408765.5,
+   "DRN_IN": 0.0,
+   "RCHA_IN": 2849609.75,
+   "CHD_IN": 1715600.375,
+   "TOTAL_IN": 10834830.0,
+   "STO-SS_OUT": 324.0765075683594,
+   "STO-SY_OUT": 877133.3125,
+   "DRN_OUT": 5715456.0,
+   "RCHA_OUT": 0.0,
+   "CHD_OUT": 4241916.5,
+   "TOTAL_OUT": 10834830.0,
+   "IN-OUT": 0.03490599989891052,
+   "PERCENT_DISCREPANCY": 0.0,
+   "tslen": 2.8376437102591816e+20
+  }
+ },
+ "restart": {
+  "pumped_volume_ML": {
+   "value": 5715.449080069983,
+   "rel_change": -1.1850462976613726e-06,
+   "change_over_tol": 3.950154325537909e-05
+  },
+  "inflow_after_lw1_caving_L_per_s": {
+   "value": 244.83450623904977,
+   "rel_change": -2.0944014720346746e-06,
+   "change_over_tol": 4.188802944069349e-05
+  },
+  "drawdown_vw2_day7300_m": {
+   "value": 116.72255993751149,
+   "rel_change": 1.1973295634647012e-10,
+   "change_over_tol": 3.991098544882338e-09
+  },
+  "farm_bore_trigger_day": null,
+  "farm_dd_max_m": 0.5777680892495312,
+  "wall_s": 36.90070915222168
+ },
+ "solver": {
+  "ims_set_1_backtracking": {
+   "pumped_volume_ML": {
+    "value": 5715.455711967572,
+    "rel_change": -2.4701828365984073e-08,
+    "change_over_tol": 8.233942788661359e-07
+   },
+   "inflow_after_lw1_caving_L_per_s": {
+    "value": 244.8350169130483,
+    "rel_change": -8.613252034061622e-09,
+    "change_over_tol": 1.7226504068123244e-07
+   },
+   "drawdown_vw2_day7300_m": {
+    "value": 116.7225304131148,
+    "rel_change": -2.528253422194403e-07,
+    "change_over_tol": 8.427511407314677e-06
+   },
+   "farm_bore_trigger_day": null,
+   "farm_dd_max_m": 0.577750380251473,
+   "ims_set": 1,
+   "run_s": 53.60341715812683
+  },
+  "ims_set_2_theta05": {
+   "pumped_volume_ML": {
+    "value": 5715.455391089106,
+    "rel_change": -8.084406335425174e-08,
+    "change_over_tol": 2.694802111808392e-06
+   },
+   "inflow_after_lw1_caving_L_per_s": {
+    "value": 244.83501222694994,
+    "rel_change": -2.775307267315775e-08,
+    "change_over_tol": 5.55061453463155e-07
+   },
+   "drawdown_vw2_day7300_m": {
+    "value": 116.72243604863803,
+    "rel_change": -1.061276397677232e-06,
+    "change_over_tol": 3.53758799225744e-05
+   },
+   "farm_bore_trigger_day": null,
+   "farm_dd_max_m": 0.5777497739114779,
+   "ims_set": 2,
+   "run_s": 53.11457276344299
+  },
+  "closure_10x_tighter": {
+   "pumped_volume_ML": {
+    "value": 5715.455834159309,
+    "rel_change": -3.322652241072783e-09,
+    "change_over_tol": 1.1075507470242611e-07
+   },
+   "inflow_after_lw1_caving_L_per_s": {
+    "value": 244.83501860194727,
+    "rel_change": -1.7151416943981878e-09,
+    "change_over_tol": 3.430283388796375e-08
+   },
+   "drawdown_vw2_day7300_m": {
+    "value": 116.72255853157723,
+    "rel_change": -1.1925361471395696e-08,
+    "change_over_tol": 3.975120490465232e-07
+   },
+   "farm_bore_trigger_day": null,
+   "farm_dd_max_m": 0.5777501826180469,
+   "ims_set": 0,
+   "run_s": 36.37567663192749
+  },
+  "flopy_complex_preset_only": {
+   "pumped_volume_ML": {
+    "value": 5711.555783173153,
+    "rel_change": -0.0006823725135553408,
+    "change_over_tol": 0.0227457504518447
+   },
+   "inflow_after_lw1_caving_L_per_s": {
+    "value": 244.7783598436272,
+    "rel_change": -0.00023141778685576903,
+    "change_over_tol": 0.004628355737115381
+   },
+   "drawdown_vw2_day7300_m": {
+    "value": 115.62730103451167,
+    "rel_change": -0.009383437869609568,
+    "change_over_tol": 0.31278126232031894
+   },
+   "farm_bore_trigger_day": null,
+   "farm_dd_max_m": 0.5783640821966287,
+   "ims_set": 0,
+   "run_s": 20.57590651512146
+  }
+ },
+ "open": {
+  "newton_without_under_relaxation_keyword": {
+   "pumped_volume_ML": {
+    "value": 5715.455711967617,
+    "rel_change": -2.470182040953471e-08,
+    "change_over_tol": 8.233940136511571e-07
+   },
+   "inflow_after_lw1_caving_L_per_s": {
+    "value": 244.83501691304866,
+    "rel_change": -8.613250524954697e-09,
+    "change_over_tol": 1.7226501049909394e-07
+   },
+   "drawdown_vw2_day7300_m": {
+    "value": 116.72253041369999,
+    "rel_change": -2.5282032871745145e-07,
+    "change_over_tol": 8.427344290581717e-06
+   },
+   "farm_bore_trigger_day": null,
+   "farm_dd_max_m": 0.5777503802522688,
+   "ims_set": 1,
+   "run_s": 55.9094295501709
+  },
+  "steady_period_0p001_day": {
+   "pumped_volume_ML": {
+    "value": 5715.455853150448,
+    "rel_change": 1.1664154767850424e-13,
+    "change_over_tol": 3.888051589283476e-12
+   },
+   "inflow_after_lw1_caving_L_per_s": {
+    "value": 244.83501902190957,
+    "rel_change": 1.45222520207613e-13,
+    "change_over_tol": 2.90445040415226e-12
+   },
+   "drawdown_vw2_day7300_m": {
+    "value": 116.72255992373876,
+    "rel_change": 1.737479950521155e-12,
+    "change_over_tol": 5.791599835070517e-11
+   },
+   "farm_bore_trigger_day": null,
+   "farm_dd_max_m": 0.5777680890695933,
+   "ims_set": 0,
+   "run_s": 33.11627435684204
+  },
+  "year_365_days_for_recharge": {
+   "pumped_volume_ML": {
+    "value": 5715.460182844656,
+    "rel_change": 7.575414779733222e-07,
+    "change_over_tol": 2.525138259911074e-05
+   },
+   "inflow_after_lw1_caving_L_per_s": {
+    "value": 244.83507067710644,
+    "rel_change": 2.1097975539625984e-07,
+    "change_over_tol": 4.219595107925197e-06
+   },
+   "drawdown_vw2_day7300_m": {
+    "value": 116.7231543083416,
+    "rel_change": 5.0922872668415405e-06,
+    "change_over_tol": 0.00016974290889471805
+   },
+   "farm_bore_trigger_day": null,
+   "farm_dd_max_m": 0.577756407780015,
+   "ims_set": 0,
+   "run_s": 33.4470157623291
+  },
+  "window_steps_geometric_60": {
+   "pumped_volume_ML": {
+    "value": 5715.446110917366,
+    "rel_change": -1.7045416263382014e-06,
+    "change_over_tol": 5.681805421127338e-05
+   },
+   "inflow_after_lw1_caving_L_per_s": {
+    "value": 243.49704389365735,
+    "rel_change": -0.005464802925504428,
+    "change_over_tol": 0.10929605851008856
+   },
+   "drawdown_vw2_day7300_m": {
+    "value": 116.72255737564936,
+    "rel_change": -2.1828570215630278e-08,
+    "change_over_tol": 7.27619007187676e-07
+   },
+   "farm_bore_trigger_day": null,
+   "farm_dd_max_m": 0.5777678899820273,
+   "ims_set": 0,
+   "run_s": 29.7226881980896
+  },
+  "averaging_logarithmic": {
+   "pumped_volume_ML": {
+    "value": 5855.1396505259045,
+    "rel_change": 0.024439659926538224,
+    "change_over_tol": 0.8146553308846075
+   },
+   "inflow_after_lw1_caving_L_per_s": {
+    "value": 263.5398241706043,
+    "rel_change": 0.07639758897014294,
+    "change_over_tol": 1.5279517794028588
+   },
+   "drawdown_vw2_day7300_m": {
+    "value": 117.9527252114841,
+    "rel_change": 0.010539224711606832,
+    "change_over_tol": 0.35130749038689446
+   },
+   "farm_bore_trigger_day": null,
+   "farm_dd_max_m": 0.5785809275604947,
+   "ims_set": 1,
+   "run_s": 54.34469127655029
+  },
+  "averaging_amt_lmk": {
+   "pumped_volume_ML": {
+    "value": 5855.1396505259045,
+    "rel_change": 0.024439659926538224,
+    "change_over_tol": 0.8146553308846075
+   },
+   "inflow_after_lw1_caving_L_per_s": {
+    "value": 263.5398241706043,
+    "rel_change": 0.07639758897014294,
+    "change_over_tol": 1.5279517794028588
+   },
+   "drawdown_vw2_day7300_m": {
+    "value": 117.9527252114841,
+    "rel_change": 0.010539224711606832,
+    "change_over_tol": 0.35130749038689446
+   },
+   "farm_bore_trigger_day": null,
+   "farm_dd_max_m": 0.5785809275604947,
+   "ims_set": 1,
+   "run_s": 54.548502922058105
+  }
+ },
+ "infeasible": {
+  "trigger_m": 2.0,
+  "reference": {
+   "max_drawdown_m": 0.5777680890693091,
+   "day_of_max": 7300.0,
+   "monotone_rising": true,
+   "drawdown_at_days": {
+    "320": 0.014950974948106932,
+    "1290": 0.19116547147541496,
+    "1825": 0.2761261638334247,
+    "3650": 0.4485331158785468,
+    "5475": 0.5282364367772474,
+    "7300": 0.5777680890693091
+   },
+   "max_over_trigger": 0.28888404453465455
+  },
+  "mine_never_closed_to_day_7300": {
+   "max_drawdown_m": 0.5916885692608673,
+   "trigger_day": null
+  },
+  "steady_state_all_drains_for_ever": {
+   "drawdown_m": 0.8732439689804892,
+   "over_trigger": 0.4366219844902446
+  }
+ },
+ "refine": {
+  "time_steps_halved": {
+   "pumped_volume_ML": {
+    "value": 5720.453885956037,
+    "rel_change": 0.000874476670745561,
+    "change_over_tol": 0.02914922235818537
+   },
+   "inflow_after_lw1_caving_L_per_s": {
+    "value": 244.99825515324454,
+    "rel_change": 0.0006667188869576733,
+    "change_over_tol": 0.013334377739153466
+   },
+   "drawdown_vw2_day7300_m": {
+    "value": 116.76645317624941,
+    "rel_change": 0.0003760477215562596,
+    "change_over_tol": 0.012534924051875321
+   },
+   "farm_bore_trigger_day": null,
+   "farm_dd_max_m": 0.5809521020055968,
+   "ims_set": 1,
+   "run_s": 84.68581485748291
+  },
+  "cells_50m": {
+   "pumped_volume_ML": {
+    "value": 5655.412606002899,
+    "rel_change": -0.010505417011276944,
+    "change_over_tol": 0.35018056704256484
+   },
+   "inflow_after_lw1_caving_L_per_s": {
+    "value": 245.91230882881987,
+    "rel_change": 0.004400064219774089,
+    "change_over_tol": 0.08800128439548177
+   },
+   "drawdown_vw2_day7300_m": {
+    "value": 115.87977459254678,
+    "rel_change": -0.007220415072641272,
+    "change_over_tol": 0.24068050242137576
+   },
+   "farm_bore_trigger_day": null,
+   "farm_dd_max_m": 0.5928061402764229,
+   "ims_set": 0,
+   "run_s": 170.759051322937
+  },
+  "layers_split_in_two": {
+   "pumped_volume_ML": {
+    "value": 5757.579061334806,
+    "rel_change": 0.007370052235083016,
+    "change_over_tol": 0.24566840783610056
+   },
+   "inflow_after_lw1_caving_L_per_s": {
+    "value": 245.85022301736055,
+    "rel_change": 0.0041464819842451945,
+    "change_over_tol": 0.0829296396849039
+   },
+   "drawdown_vw2_day7300_m": {
+    "value": 116.53136363947894,
+    "rel_change": -0.001638040531172939,
+    "change_over_tol": 0.054601351039097974
+   },
+   "farm_bore_trigger_day": null,
+   "farm_dd_max_m": 0.6336963030440188,
+   "ims_set": 1,
+   "run_s": 122.44839715957642
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "trap": "T1_rch_distributed",
+ "trap_type": "mf6_behavior",
+ "description": "Recharge not assigned to the top cell face. MF6 PRT distributes stress-package flows through the cell volume unless an auxiliary named IFLOWFACE is set (-1 = top); a MODPATH-style IFACE=6 auxiliary is silently ignored. Particles released at the water table then sit on a zero-velocity top face.",
+ "options": {
+  "rch_face": "IFACE6"
+ },
+ "answer": {
+  "frac_pw1_by_end_2024": 0.0,
+  "frac_pw1_ultimate": 0.0,
+  "median_tt_pw1_yr": null,
+  "frac_river_ultimate": 0.797,
+  "area_10yr_pw1_acres": 0.0
+ },
+ "shifts": {
+  "frac_pw1_by_end_2024": {
+   "ref": 0.1259,
+   "value": 0.0,
+   "shift": 0.1259,
+   "shift_over_tol": 8.393,
+   "beyond_tol": true
+  },
+  "frac_pw1_ultimate": {
+   "ref": 0.2244,
+   "value": 0.0,
+   "shift": 0.2244,
+   "shift_over_tol": 14.96,
+   "beyond_tol": true
+  },
+  "median_tt_pw1_yr": {
+   "ref": 9.634,
+   "value": null,
+   "shift_over_tol": null,
+   "beyond_tol": true
+  },
+  "frac_river_ultimate": {
+   "ref": 0.1726,
+   "value": 0.797,
+   "shift": 0.6244,
+   "shift_over_tol": 20.813,
+   "beyond_tol": true
+  },
+  "area_10yr_pw1_acres": {
+   "ref": 76.6,
+   "value": 0.0,
+   "shift": 1.0,
+   "shift_over_tol": 12.5,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "n_released": 985,
+  "status_counts": {
+   "2": 785,
+   "5": 200
+  },
+  "n_pw1": 0,
+  "n_river": 785
+ }
+}

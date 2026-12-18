@@ -1,0 +1,25 @@
+{
+ "trap": "2_mf6_behavior_pcs0_sign",
+ "description": "HEAD_BASED relative PCS0 given as +4 (a positive offset is silently reset to the initial stress = normally consolidated) instead of -4",
+ "changed": {
+  "pcs0": 4.0
+ },
+ "keys": {
+  "subsidence_end_pumping_mm": {
+   "reference": 38.88979360029911,
+   "trap": 59.104695807033885,
+   "shift_over_tol": 17.33
+  },
+  "residual_subsidence_mm": {
+   "reference": 35.28083600248138,
+   "trap": 55.53739661142218,
+   "shift_over_tol": 19.14
+  },
+  "drawdown_l3_hospital_m": {
+   "reference": 15.90140314534542,
+   "trap": 15.646401537863937,
+   "shift_over_tol": 0.53
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

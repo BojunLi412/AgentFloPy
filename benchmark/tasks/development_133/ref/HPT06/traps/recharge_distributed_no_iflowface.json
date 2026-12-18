@@ -1,0 +1,21 @@
+{
+ "answer": {
+  "median_travel_time_yr": 12.42631363491629,
+  "first_arrival_yr": 9.874949518419585
+ },
+ "info": {
+  "frac_captured": 1.0,
+  "R": [
+   1.65625,
+   1.3303571428571428
+  ],
+  "n": 192,
+  "status": {
+   "5": 192
+  }
+ },
+ "rel_shift": {
+  "median_travel_time_yr": 0.30973862302342137,
+  "first_arrival_yr": 0.40532748603512697
+ }
+}

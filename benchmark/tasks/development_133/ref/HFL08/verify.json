@@ -1,0 +1,32 @@
+{
+  "coarse grid 6000/250 m2, 73 steps": {
+    "t40_days": 294.40398485444933,
+    "depletion_fraction_180d": 0.3099110602758968,
+    "_ncpl": 1192,
+    "_nriv": 52
+  },
+  "reference grid, 730 steps": {
+    "t40_days": 296.0296357881099,
+    "depletion_fraction_180d": 0.30965448499665654,
+    "_ncpl": 1954,
+    "_nriv": 64
+  },
+  "reference grid, 73 steps (5 d)": {
+    "t40_days": 300.8378558964278,
+    "depletion_fraction_180d": 0.3062855695315865,
+    "_ncpl": 1954,
+    "_nriv": 64
+  },
+  "fine grid 1500/50 m2, 365 steps": {
+    "t40_days": 292.3949372228233,
+    "depletion_fraction_180d": 0.31174204332218514,
+    "_ncpl": 3510,
+    "_nriv": 94
+  },
+  "fine grid 1500/50 m2, 730 steps": {
+    "t40_days": 291.86405839423867,
+    "depletion_fraction_180d": 0.3121232610010946,
+    "_ncpl": 3510,
+    "_nriv": 94
+  }
+}

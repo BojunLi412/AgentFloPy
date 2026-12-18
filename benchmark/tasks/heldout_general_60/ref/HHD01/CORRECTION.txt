@@ -1,0 +1,114 @@
+HHD01 (heldout_general_60) - CORRECTED REFERENCE
+(not for the toolkit developer: this file names keys, quantities and task content of a held-out task)
+
+Reviewer: independent maintainer (reconciliation), 2026-11-10.
+Script: model_corrected.py in this folder. Run "python model_corrected.py" in its own folder with
+/opt/agentflopy/envs/flopy/bin/python (FloPy 3.11.0, MODFLOW 6.8.1). It writes answer_corrected.json
+(the two keys) and run_details_corrected.json next to itself, keeps every MODFLOW file in ./ws_corrected/ next to
+itself and deletes that folder at the end (HHD01_KEEP_WS=1 keeps it). No path outside its own folder is written.
+
+RESULT
+  key                     stored    corrected (full precision)   change     in tolerances
+  q_max_W_per_m           47.5      47.686010245361985           +0.39 %    0.13   (tolerance 3 % relative)
+  tmin_bhe_at_40Wpm_C     3.379     3.450616058091919            +0.072 C   0.36   (tolerance 0.2 C absolute)
+  Digits beyond the sixth decimal are solver noise (the closure sequence below is stable to six decimals).
+  The small net change hides two large ones of opposite sign (see "Step by step").
+
+RUN TIME
+  69 to 81 s wall time on one core (three 25-year runs of about 22 s each: 40 W/m, the check run at q_max, and a
+  no-load control). Clean-copy test: only model_corrected.py copied into an empty folder and run there; it wrote
+  the same two numbers to the last digit (work folder, clean_test/clean_run.log: 77 s).
+
+WHAT WAS CHANGED IN THE REFERENCE (ref/HHD01/model.py + cases.py) AND WHY
+  1. Closure of the flow solver. The reference gave the flow model "IMS COMPLEXITY SIMPLE" and nothing else: head
+     closure 1e-3 m, residual closure 0.1 m3/d, with a start head of 20.0 m everywhere. The through-flow of a 2-m
+     cell is 1.6 m3/d and the head difference between two such cells is 4 mm, so this closure is far too loose. MF6
+     solves the steady flow again in every time step from the heads of the last one and stops as soon as an
+     iteration changes the heads by less than 1 mm, so the flow field crept towards the solution for the whole
+     25 years (largest head error 2.9 mm after half a year, 0.8 mm at the end; water budget of the flow model
+     -0.56 % falling to -0.26 %). In the heat model the water-balance residual of every cell is a heat source or
+     sink (r x 4.184e6 J/m3/K x T, counted from 0 C). With no load at all the BHE cells of the reference went from
+     11.10 C down to 10.72 C; they must stay at 11.000 C.
+     Now: OUTER_DVCLOSE = INNER_DVCLOSE = 1e-9 m, INNER_RCLOSE = 1e-7 m3/d STRICT, 500 iterations allowed. The heads
+     agree with the exact plane to 5e-10 m, the no-load control stays at 11.0000000 +- 2e-7 C, and the yearly minimum
+     falls monotonically to its periodic value as it must. The script checks these three things itself and stops
+     with an error if one fails.
+  2. Width of the edge columns. The request says: cell widths grow by a factor of at most 1.25 "up to 25 m outside".
+     The reference's grid builder merged the remainder of each axis into the last cell, which made the west and east
+     edge columns 33.58 m wide (growth 1.34). These two columns hold the fixed heads 20.0 and 18.8 m at their
+     centres, so their width sets the hydraulic gradient: 1.2 m / (600 m - 33.58 m) = 0.0021186, 5.9 % more than the
+     0.002 of the request, and more than any grid inside the 25-m rule can give (0.002087 at most).
+     Now: the merge is removed, the remainder is the edge cell (7.58 m in x, 17.58 m in y). No cell is wider than
+     25 m and no cell grows by more than 1.25 outwards. Gradient between the fixed-head columns 0.0020256.
+  3. Position of the 2-m zone. The request asks for the load "in the 2 m x 2 m cell centred on" each BHE and for
+     2-m cells over x = 240-360 m, y = 150-250 m. With cell edges at 240, 242, ... the BHE coordinates (292, 300,
+     308; 196, 204) are cell corners; the reference put each load into the cell centred 1 m west and 1 m north.
+     Now: 2-m cells over x = 239-361 m, y = 149-251 m. The zone of the request is covered and every BHE is a cell
+     centre. The shift itself changes nothing (two grids with the same edge columns, one shifted by 1 m, agree to
+     seven digits); it only makes the remainder cell 1 m narrower.
+  4. Time step. 12 steps per half year are 15.22 d; the request says "15 days or less". Now 13 steps (14.05 d).
+     Effect 0.001 C.
+  5. Output. model.py wrote q_max_W_per_m and t_monitor_end_winter25_C (not a key); only cases.py wrote the stored
+     key. The corrected script writes both keys itself. The monitoring cell is dropped.
+  Not changed: every physical input (K, heads 20.0 / 18.8 m in the edge columns, porosity, kts = (2.4 - 0.3 x 0.6) /
+  0.7, solids heat capacity from the 2.5 MJ/m3/K bulk value, dispersivities, ESL = -q x 30 m x 86,400 J/d per BHE
+  cell in the first 182.625 d of each year, 11 C inflow through SSM, TVD), the closure of the heat solver (shown
+  below to be sufficient), the start head (20.0 m; it no longer matters) and the search for q_max (one linear step
+  from the 40 W/m run, then secant steps until the minimum is within 1e-6 C of 2.0 C; one check run is enough
+  because the heat model is linear in the load once the flow is converged).
+
+STEP BY STEP (my runs; each line adds one change to the line above)
+                                                              q_max_W_per_m   tmin_bhe_at_40Wpm_C
+  reference as stored                                            47.500197        3.379196
+  + flow closure converged                                       48.776505        3.619397     +0.240 C
+  + 13 steps per half year                                       48.769742        3.618374     -0.001 C
+  + 2-m zone centred on the BHEs (edge column 32.58 m)           48.726698        3.611853     -0.007 C
+  + remainder cell not merged (edge column 7.58 m)               47.686010        3.450616     -0.161 C   = corrected
+
+CLOSURE SEQUENCE (flow solver: OUTER_DVCLOSE = INNER_DVCLOSE in m / INNER_RCLOSE in m3/d; heat solver as in the
+reference unless named; "no-load" = BHE-cell temperature extrapolated to zero load, 11.0 for a valid model)
+  a) on the reference model (reference grid, 12 steps per half year)
+     closure                          q_max_W_per_m   tmin_bhe_at_40Wpm_C   no-load C   day of the minimum
+     reference (1e-3 / 0.1)             47.500197        3.379196           10.7347       2009 (year 6)
+     1e-4 / 1e-2                        48.767225        3.617288           10.9961       2374
+     1e-5 / 1e-3                        48.776461        3.619384           11.0000       5296
+     1e-6 / 1e-4                        48.776504        3.619397           11.0000       4931
+     1e-7 / 1e-5                        48.776505        3.619397           11.0000       7122
+     1e-8 / 1e-6                        48.776505        3.619397           11.0000       8949 (year 25)
+     1e-9 / 1e-7                        48.776505        3.619397           11.0000       8949
+     1e-10 / 1e-8                       48.776505        3.619397           11.0000       8949
+     heat solver, flow at 1e-9 / 1e-7: outer 1e-4, 1e-5, 1e-6, 1e-7, 1e-8, 1e-9, 1e-10 (inner ten times smaller,
+     residual 1e3 ... 1e-3 J/d): 48.776506, then 48.776505 six times; 3.619397 seven times. The heat solver of the
+     reference (outer 1e-6, inner 1e-8) was already tight enough.
+  b) on the corrected model (13 steps, 2-m zone 239-361 / 149-251, no merged edge cell)
+     reference closure (1e-3 / 0.1)     45.375722        3.008808           10.5152       2374
+     1e-4 / 1e-2                        47.677922        3.448768           10.9965       2374
+     1e-5 / 1e-3                        47.686006        3.450615           11.0000       8218
+     1e-6 / 1e-4                        47.686010        3.450616           11.0000       8949
+     1e-7 / 1e-5                        47.686010        3.450616           11.0000       7122
+     1e-8 / 1e-6                        47.686010        3.450616           11.0000       8949
+     1e-9 / 1e-7  (the script)          47.686010        3.450616           11.0000       8949
+     1e-10 / 1e-8                       47.686010        3.450616           11.0000       8949
+     1e-9 / 1e-7 and heat solver 1e-9 / 1e-10 / 1e-2 J/d
+                                        47.686010        3.450616           11.0000       8949
+  The keys stop moving at 1e-6 / 1e-4; the script uses 1e-9 / 1e-7. (With a converged flow the day of the minimum
+  carries no information: the yearly minima of years 15 to 25 agree to 3e-7 C, so the last digits decide which year
+  is reported. In the script's run they fall every year and the minimum is the end of the 25th heating season.)
+
+TIME STEP ON THE CORRECTED MODEL (flow converged)
+  steps per half year   step (d)    q_max_W_per_m   tmin_bhe_at_40Wpm_C
+  12                    15.22         47.692094        3.451579
+  13  (the script)      14.05         47.686010        3.450616
+  37                     4.94         47.644570        3.444050
+  183                    1.00         47.629854        3.441715
+  From 15 d down to 1 d the keys move by 0.010 C (0.05 tol) and 0.13 % (0.04 tol).
+
+CHECKS OF THE CORRECTED KEY AGAINST THE LISTED TRAPS (corrected model, one change each)
+  trap 3, bulk conductivity used as kts:        43.525819 / 2.729047   (-8.7 % = 2.9 tol, -0.72 C = 3.6 tol: outside)
+  builder's sensitivity, whole volumetric heat
+  capacity given to the solids:                 48.744246 / 3.614513   (+2.2 % = 0.74 tol, +0.16 C = 0.82 tol: inside,
+                                                                        as the builder intended)
+  Traps 1, 2 and 4 are factors away and were not rerun.
+
+Evidence: /opt/agentflopy/bench4_runs/_correction_2026-11-10/_reconcile_HHD01/
+  (README_reconcile.txt, all_results.json, corrected/, clean_test/). Reasoning: DETAILS_FOR_OWNER.txt in this folder.

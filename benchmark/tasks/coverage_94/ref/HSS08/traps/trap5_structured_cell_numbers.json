@@ -1,0 +1,41 @@
+{
+ "task": "HSS08",
+ "trap": 5,
+ "name": "structured_cell_numbers",
+ "trap_type": "grid_numbering",
+ "description": "Stream cells addressed with the row/column arithmetic of the regular 20 m grid (cell = row x ncol + column); the nested DISV grid numbers its cells differently, so the fixed heads end up in other cells.",
+ "keys": {
+  "ditch_outflow_2025_m3": {
+   "ref": 21739.165694398573,
+   "value": 0.0,
+   "shift": -21739.165694398573,
+   "tol_abs": 1086.9582847199288,
+   "ratio": 19.999999999999996
+  },
+  "fen_et_2027_m3": {
+   "ref": 30677.19657109289,
+   "value": 14328.157104976468,
+   "shift": -16349.039466116421,
+   "tol_abs": 1227.0878628437156,
+   "ratio": 13.323446479397433
+  },
+  "p1_depth_31aug2026_m": {
+   "ref": 0.3968163248943668,
+   "value": 0.8864250900637138,
+   "shift": 0.48960876516934704,
+   "tol_abs": 0.015,
+   "ratio": 32.640584344623136
+  },
+  "p1_depth_31aug2027_m": {
+   "ref": 0.2196912463969909,
+   "value": 0.7218418728706872,
+   "shift": 0.5021506264736963,
+   "tol_abs": 0.015,
+   "ratio": 33.47670843157976
+  }
+ },
+ "max_shift_over_tol": 33.47670843157976,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

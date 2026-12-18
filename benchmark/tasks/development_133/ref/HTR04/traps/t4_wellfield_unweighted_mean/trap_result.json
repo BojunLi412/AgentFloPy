@@ -1,0 +1,16 @@
+{
+  "wellfield_chloride_20yr_mg_per_L": {
+    "value": 32.9790442952255,
+    "shift": 0.2000775559352448,
+    "rel_shift": 0.006103839621504096,
+    "shift_over_tol": 0.20346132071680323,
+    "outside_tol": false
+  },
+  "road_salt_share_20yr_percent": {
+    "value": 16.146252117405176,
+    "shift": 2.5446296114080784,
+    "rel_shift": 0.18708279915033113,
+    "shift_over_tol": 2.5446296114080784,
+    "outside_tol": true
+  }
+}

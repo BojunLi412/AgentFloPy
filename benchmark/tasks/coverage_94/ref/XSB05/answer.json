@@ -1,0 +1,10 @@
+{
+ "subsidence_A_ft": 0.19836,
+ "extra_subsidence_B_ft": 0.02906,
+ "change_subsidence_C_ft": -0.07521,
+ "watertable_change_C_ft": 1.45833,
+ "verified": true,
+ "issues": [
+  "replacement_wells.csv: easting and northing of R-2 are transposed (the point lies far outside the model); swapped back to easting 6270200 ft, northing 2209830 ft"
+ ]
+}

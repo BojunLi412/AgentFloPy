@@ -1,0 +1,77 @@
+{
+ "trap": "trap2_data_issue",
+ "wrong_setup": "lake_stage.csv used as labelled: values converted from feet to metres (-126.2 ... -128.0 m)",
+ "options": {
+  "stage_correct": "False"
+ },
+ "answer": {
+  "toe_1996_m": null,
+  "toe_2020_m": null,
+  "years_to_half_brine_mw": null
+ },
+ "reference": {
+  "toe_1996_m": 137.782,
+  "toe_2020_m": 67.663,
+  "years_to_half_brine_mw": 4.685
+ },
+ "shift_in_units_of_tol": {
+  "toe_1996_m": "undefined (no crossing)",
+  "toe_2020_m": "undefined (no crossing)",
+  "years_to_half_brine_mw": "undefined (no crossing)"
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 14.7,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": -405.4,
+  "head_max_m": -128.012063,
+  "inland_inflow_1996_m3d": -39.69117341175607,
+  "toe_5yr_before_1996_m": NaN,
+  "mw_tds_1996_gL": 299.999999976,
+  "mw_tds_2020_gL": 299.999999983,
+  "toe_every_4yr_from_1996": [
+   NaN,
+   NaN,
+   NaN,
+   NaN,
+   NaN,
+   NaN,
+   NaN
+  ],
+  "years_to_half_at_x": {
+   "75.0": NaN,
+   "85.0": NaN,
+   "95.0": NaN,
+   "105.0": NaN,
+   "115.0": NaN,
+   "125.0": NaN
+  },
+  "mw_tds_each_year_gL": [
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0
+  ]
+ }
+}

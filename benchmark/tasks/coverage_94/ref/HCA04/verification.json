@@ -1,0 +1,220 @@
+{
+ "reference": {
+  "phi_min": 10.890135704473927,
+  "k_zone1_m_per_d": 42.37325845438848,
+  "streambed_k_m_per_d": 0.23484903548467148,
+  "flow_s5_pred_L_per_s": 118.89182516796423,
+  "depletion_s5_L_per_s": 22.420325964706237,
+  "sens_flow_s5_to_streambed_k_L_per_s": 5.03559190818379
+ },
+ "identifiability": {
+  "sd_transformed": [
+   0.026130088637955035,
+   0.03223828962581402,
+   0.04882983773443304
+  ],
+  "corr": [
+   [
+    1.0,
+    0.5643179669508969,
+    -0.09799994168708824
+   ],
+   [
+    0.5643179669508969,
+    1.0,
+    -0.7019030815557373
+   ],
+   [
+    -0.09799994168708837,
+    -0.7019030815557373,
+    1.0
+   ]
+  ],
+  "cond_JTJ": 19.142666694525747
+ },
+ "extra": {
+  "nfev": 35,
+  "nobs": 16,
+  "k_zone2_m_per_d": 10.319918937057045,
+  "flow_s5_cal_L_per_s": 141.31215113267046,
+  "station_flows_cal": {
+   "S2": 56.78334268379465,
+   "S3": 102.67950803187608,
+   "S4": 121.10414160639246,
+   "S5": 141.31215113267046
+  },
+  "station_flows_pred": {
+   "S2": 53.90242428889144,
+   "S3": 93.4812812031166,
+   "S4": 99.51687271166986,
+   "S5": 118.89182516796423
+  }
+ },
+ "multistart": [
+  {
+   "start": [
+    6.0,
+    1.2,
+    0.012
+   ],
+   "phi_min": 10.890135705077576,
+   "k_zone1_m_per_d": 42.3732664289198,
+   "streambed_k_m_per_d": 0.23484900604542291,
+   "flow_s5_pred_L_per_s": 118.89182850892685,
+   "depletion_s5_L_per_s": 22.420325237806807,
+   "sens_flow_s5_to_streambed_k_L_per_s": 5.035565913367179
+  },
+  {
+   "start": [
+    190.0,
+    45.0,
+    4.5
+   ],
+   "phi_min": 10.890135705425568,
+   "k_zone1_m_per_d": 42.37327878577931,
+   "streambed_k_m_per_d": 0.2348491573191948,
+   "flow_s5_pred_L_per_s": 118.8918419228294,
+   "depletion_s5_L_per_s": 22.420326144554735,
+   "sens_flow_s5_to_streambed_k_L_per_s": 5.035539366353703
+  },
+  {
+   "start": [
+    8.0,
+    40.0,
+    3.0
+   ],
+   "phi_min": 10.890135705361608,
+   "k_zone1_m_per_d": 42.37327869123437,
+   "streambed_k_m_per_d": 0.23484915679842816,
+   "flow_s5_pred_L_per_s": 118.89184181381886,
+   "depletion_s5_L_per_s": 22.420326146388206,
+   "sens_flow_s5_to_streambed_k_L_per_s": 5.035539518623011
+  },
+  {
+   "start": [
+    150.0,
+    2.0,
+    0.02
+   ],
+   "phi_min": 10.890135703892806,
+   "k_zone1_m_per_d": 42.37325271378903,
+   "streambed_k_m_per_d": 0.23484900723818478,
+   "flow_s5_pred_L_per_s": 118.8918203621118,
+   "depletion_s5_L_per_s": 22.42032593834226,
+   "sens_flow_s5_to_streambed_k_L_per_s": 5.035606315381358
+  },
+  {
+   "start": [
+    60.0,
+    8.0,
+    0.2
+   ],
+   "phi_min": 10.890135705402116,
+   "k_zone1_m_per_d": 42.3732786730849,
+   "streambed_k_m_per_d": 0.23484915597688052,
+   "flow_s5_pred_L_per_s": 118.8918418080706,
+   "depletion_s5_L_per_s": 22.420326147806136,
+   "sens_flow_s5_to_streambed_k_L_per_s": 5.035539593738747
+  },
+  {
+   "start": [
+    20.0,
+    20.0,
+    0.05
+   ],
+   "phi_min": 10.890135705576068,
+   "k_zone1_m_per_d": 42.37327831369331,
+   "streambed_k_m_per_d": 0.23484915121662858,
+   "flow_s5_pred_L_per_s": 118.89184133072939,
+   "depletion_s5_L_per_s": 22.420326072897353,
+   "sens_flow_s5_to_streambed_k_L_per_s": 5.035540406076677
+  },
+  {
+   "start": "stated, Nelder-Mead",
+   "phi_min": 10.890135571564826,
+   "k_zone1_m_per_d": 42.372657959629976,
+   "streambed_k_m_per_d": 0.23485232368748934,
+   "flow_s5_pred_L_per_s": 118.89144338467568,
+   "depletion_s5_L_per_s": 22.420379969174434,
+   "sens_flow_s5_to_streambed_k_L_per_s": 5.037205175554504,
+   "nfev": 269
+  }
+ ],
+ "optimiser_spread": {
+  "phi_min": 1.3290910061414252e-07,
+  "k_zone1_m_per_d": 0.0006004947585012133,
+  "streambed_k_m_per_d": 3.2882028178637945e-06,
+  "flow_s5_pred_L_per_s": 0.0003817832885459893,
+  "depletion_s5_L_per_s": 5.400446819692206e-05,
+  "sens_flow_s5_to_streambed_k_L_per_s": 0.001613267370714766
+ },
+ "optimiser_spread_over_tol": {
+  "phi_min": 3.051135087314392e-07,
+  "k_zone1_m_per_d": 0.00047238500601946013,
+  "streambed_k_m_per_d": 0.00028002693824803163,
+  "flow_s5_pred_L_per_s": 0.0003211181996799406,
+  "depletion_s5_L_per_s": 8.029093523132408e-05,
+  "sens_flow_s5_to_streambed_k_L_per_s": 0.002135819582060653
+ },
+ "sensitivity_vs_perturbation": {
+  "+2%": 5.007552800203285,
+  "+1%": 5.03559190818379,
+  "+0.5%": 5.0012743544215255
+ },
+ "sensitivity_halved_change_over_tol": 0.04543332659197644,
+ "solver_setting_scan": {
+  "reference (1e-9 m, 1e-10 m, 1e-8 m3/d)": {
+   "flow_s5_pred_L_per_s": 118.89182516796423,
+   "sensitivity": 5.03559190818379,
+   "sensitivity_shift_over_tol": 0.0
+  },
+  "MF6 defaults (CG)": {
+   "flow_s5_pred_L_per_s": 118.93676985878633,
+   "sensitivity": 5.119587351296673,
+   "sensitivity_shift_over_tol": 0.11120234343106664
+  },
+  "MF6 defaults with BICGSTAB": {
+   "flow_s5_pred_L_per_s": 119.02682861547014,
+   "sensitivity": 5.318564481689236,
+   "sensitivity_shift_over_tol": 0.3746300053234559
+  },
+  "COMPLEXITY MODERATE": {
+   "flow_s5_pred_L_per_s": 119.0766393044655,
+   "sensitivity": 5.311383566873928,
+   "sensitivity_shift_over_tol": 0.36512312583276807
+  },
+  "1e-4 m, 1e-4 m, 1e-2 m3/d": {
+   "flow_s5_pred_L_per_s": 118.89580147421678,
+   "sensitivity": 5.0134723764927,
+   "sensitivity_shift_over_tol": 0.02928425243666119
+  },
+  "1e-5 m, 1e-5 m, 1e-3 m3/d": {
+   "flow_s5_pred_L_per_s": 118.89204894051747,
+   "sensitivity": 5.035370250416804,
+   "sensitivity_shift_over_tol": 0.00029345476629448675
+  },
+  "delivered file (0.02 m, 0.01 m, 50 m3/d)": {
+   "flow_s5_pred_L_per_s": 120.81208519178357,
+   "sensitivity": 8.51599287300786,
+   "sensitivity_shift_over_tol": 4.607735003529259
+  }
+ },
+ "aquifer_budget_m3_per_d_prediction": {
+  "WEL": -4320.0,
+  "GHB": 4839.560465848697,
+  "RCHA": 4395.89322664,
+  "SFR": -4915.453694177284
+ },
+ "aquifer_budget_residual_m3_per_d": -1.6885869627003558e-06,
+ "creek_balance_prediction": {
+  "inflow": 5356.8,
+  "gain_from_aquifer": 4915.453694177284,
+  "inflow_plus_gain_L_per_s": 118.89182516408894,
+  "flow_s5_L_per_s": 118.89182516796423
+ },
+ "max_head_minus_land_surface_m": {
+  "calibrated": -0.0699587662167005,
+  "prediction": -0.20845846522712463
+ },
+ "min_station_flow_prediction_L_per_s": 53.90242428889144
+}

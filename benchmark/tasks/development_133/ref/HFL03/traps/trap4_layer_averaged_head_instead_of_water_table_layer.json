@@ -1,0 +1,16 @@
+{
+  "trap": "trap4_layer_averaged_head_instead_of_water_table_layer",
+  "kwargs": {
+    "obs_layer": -1
+  },
+  "answer": {
+    "Sy": null,
+    "note": "no root in [0.02, 0.4]: s - s_obs = 0.4401, 0.1055"
+  },
+  "reference": {
+    "Sy": 0.07487548828125
+  },
+  "shift": {
+    "Sy_abs": null
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "trap": "trap1_storativity_entered_as_Ss",
+  "kwargs": {
+    "ss_trap": true
+  },
+  "answer": {
+    "range_w400_m": 0.10446181443871311,
+    "lag_w400_min": 365.8425173685531
+  },
+  "reference": {
+    "range_w400_m": 1.0833708174539605,
+    "lag_w400_min": 96.89411874604617
+  },
+  "shift": {
+    "range_w400_m_rel": -0.9035770460531605,
+    "lag_w400_min_abs": 268.94839862250694
+  }
+}

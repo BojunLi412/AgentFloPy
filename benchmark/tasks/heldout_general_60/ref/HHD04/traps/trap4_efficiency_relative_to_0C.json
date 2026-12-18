@@ -1,0 +1,5 @@
+{
+  "eff_cycle2": 0.7351861519306452,
+  "tprod_end_cycle2": 41.32943943339023,
+  "note": "efficiency computed with absolute temperatures (relative to 0 degC) instead of 15 degC (post-processing of the reference run)"
+}

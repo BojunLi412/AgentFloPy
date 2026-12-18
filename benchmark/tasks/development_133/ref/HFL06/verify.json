@@ -1,0 +1,13 @@
+{
+  "DISV in map coordinates, ANGLE1=35 + XT3D": {
+    "h_obs_m": 53.527763356881565,
+    "q_fault_m3_per_d": 3695.4419016525826,
+    "nbarrier": 44
+  },
+  "reference rerun": {
+    "h_obs_m": 53.527757375311715,
+    "q_fault_m3_per_d": 3695.475100354734
+  },
+  "section x=1800 total flow (barrier + gap)": 6056.067476295208,
+  "upstream CHD inflow + upstream wells + upstream recharge": 6056.067475609037
+}

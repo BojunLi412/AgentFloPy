@@ -1,0 +1,28 @@
+{
+ "reference": {
+  "wellbore_drawdown_m": 9.169326871142353,
+  "drawdown_pz75_m": 2.760936113079296,
+  "maw_head_m": 38.83067312885765,
+  "cell_head_at_well_m": 40.06962847377085,
+  "n": 211
+ },
+ "refined_f2": {
+  "wellbore_drawdown_m": 9.166662438405972,
+  "drawdown_pz75_m": 2.7581895765444457,
+  "maw_head_m": 38.83333756159403,
+  "cell_head_at_well_m": 39.3574335620131,
+  "n": 417
+ },
+ "coarse_core5": {
+  "wellbore_drawdown_m": 9.169584227255278,
+  "drawdown_pz75_m": 2.7614956309089536,
+  "maw_head_m": 38.83041577274472,
+  "cell_head_at_well_m": 40.784230462150624,
+  "n": 141
+ },
+ "de_glee": {
+  "wellbore_drawdown_m": 9.160556586053392,
+  "drawdown_pz75_m": 2.75702915925226,
+  "B_m": 962.2504486493764
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "what": "stage 2 applied at the start of the stress period that contains 1 Aug 2028 (1 May 2028) instead of splitting the period",
+ "keys": {
+  "head_p12_ref_m": {
+   "reference": 425.8375,
+   "trap": 425.8375,
+   "shift_in_tol": 0.0
+  },
+  "river_volume_change_1000m3": {
+   "reference": 153.4907,
+   "trap": 191.7814,
+   "shift_in_tol": 4.99
+  },
+  "drawdown_p7_end_m": {
+   "reference": -0.2064,
+   "trap": -0.2066,
+   "shift_in_tol": -0.01
+  },
+  "river_gain_change_Ls": {
+   "reference": 5.9661,
+   "trap": 5.9739,
+   "shift_in_tol": 0.03
+  }
+ },
+ "max_abs_shift_in_tol": 4.99
+}

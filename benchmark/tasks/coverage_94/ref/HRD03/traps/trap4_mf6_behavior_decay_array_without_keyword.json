@@ -1,0 +1,28 @@
+{
+ "what": "DECAY array given in MST without the FIRST_ORDER_DECAY option: warning in the listing, no degradation.",
+ "options": {
+  "decay_keyword": false
+ },
+ "answer": {
+  "capture_fraction_gate": 0.5,
+  "median_gate_residence_d": 5.620396024654049,
+  "gate_flow_m3_d": 15.958638378446024,
+  "conc_mp3_ug_L": 1207.3692972654958
+ },
+ "reference": {
+  "capture_fraction_gate": 0.5,
+  "median_gate_residence_d": 5.6204,
+  "gate_flow_m3_d": 15.9586,
+  "conc_mp3_ug_L": 165.5217
+ },
+ "shift_in_units_of_tol": {
+  "capture_fraction_gate": 0.0,
+  "median_gate_residence_d": 0.0,
+  "gate_flow_m3_d": 0.0,
+  "conc_mp3_ug_L": 41.96
+ },
+ "fails": true,
+ "listing_warnings": [
+  "WARNING.  First- or zero-order decay is not active but decay was specified.  DECAY will have no affect on simulation results."
+ ]
+}

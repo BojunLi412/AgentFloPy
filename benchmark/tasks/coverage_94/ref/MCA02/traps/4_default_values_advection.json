@@ -1,0 +1,34 @@
+{
+ "trap": "4_default_values_advection",
+ "type": "default_values",
+ "what": "ADV scheme left at the MF6 default (upstream) instead of TVD: numerical dispersion replaces part of alpha_L.",
+ "keys": {
+  "phi_min": {
+   "trap": 59.82824919098086,
+   "reference": 38.87432599369129,
+   "shift_over_tol": 17.97
+  },
+  "alpha_l_m": {
+   "trap": 1.867489288323315,
+   "reference": 2.190963387699003,
+   "shift_over_tol": 4.92
+  },
+  "porosity": {
+   "trap": 0.3168496932684492,
+   "reference": 0.3097978528718606,
+   "shift_over_tol": 1.14
+  },
+  "conc_pb1_day200_mg_per_L": {
+   "trap": 2.29918918752,
+   "reference": 2.35075448631,
+   "shift_over_tol": 0.44
+  },
+  "peak_conc_pb1_mg_per_L": {
+   "trap": 2.98970576292,
+   "reference": 2.95371699467,
+   "shift_over_tol": 0.17
+  }
+ },
+ "max_shift_over_tol": 17.97,
+ "moves_a_key_beyond_tol": true
+}

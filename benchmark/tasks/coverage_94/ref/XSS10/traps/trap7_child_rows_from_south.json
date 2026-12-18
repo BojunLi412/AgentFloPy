@@ -1,0 +1,46 @@
+{
+ "task": "XSS10",
+ "trap": 7,
+ "name": "child_rows_from_south",
+ "trap_type": "grid_numbering",
+ "description": "Curtain, drains and piezometers placed in the child with rows counted from its southern edge (northing minus origin) instead of from the north: everything is mirrored about the middle of the block.",
+ "keys": {
+  "pza_head_before_m": {
+   "ref": 285.799972384,
+   "value": 278.479573421,
+   "shift": -7.320398963000002,
+   "tol_abs": 0.1,
+   "ratio": 73.20398963000002
+  },
+  "pza_head_day45_m": {
+   "ref": 282.198757862,
+   "value": 281.342299788,
+   "shift": -0.8564580739999883,
+   "tol_abs": 0.1,
+   "ratio": 8.564580739999883
+  },
+  "gallery_inflow_day50_L_per_min": {
+   "ref": 154.46333210533058,
+   "value": 155.29916178311424,
+   "shift": 0.8358296777836642,
+   "tol_abs": 3.0892666421066117,
+   "ratio": 0.27055925389907454
+  },
+  "pzb_peak_flood_m": {
+   "ref": 280.617616723,
+   "value": 286.005680383,
+   "shift": 5.38806366,
+   "tol_abs": 0.1,
+   "ratio": 53.8806366
+  },
+  "day_pza_below_280_m": {
+   "ref": null,
+   "value": 0.0,
+   "ratio": Infinity
+  }
+ },
+ "max_shift_over_tol": Infinity,
+ "proven": true,
+ "comfortable": true,
+ "note": "panel_depth_with_valley_layer_numbers: pza_head_before_m 285.800 (0.0 tol), pza_head_day45_m 282.915 (7.2 tol), gallery_inflow_day50_L_per_min 160.051 (1.8 tol), pzb_peak_flood_m 281.154 (5.4 tol), day_pza_below_280_m null (- tol)"
+}

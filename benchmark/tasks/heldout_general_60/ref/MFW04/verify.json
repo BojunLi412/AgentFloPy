@@ -1,0 +1,32 @@
+{
+ "reference": {
+  "rise_centre_40d_m": 4.120207750384253,
+  "rise_obs160_120d_m": 0.3231495306680543,
+  "peak_rise_centre_m": 4.120207750384253,
+  "t_peak_centre_d": 40.0,
+  "rise_obs160_40d_m": 1.7363761493396765,
+  "max_head": 42.12020775038425,
+  "cum_infiltration_m3": 240000.0,
+  "cum_recharge_m3": 239100.25111037883,
+  "cum_rejected_m3": 0.0,
+  "first_recharge_d": 1.0
+ },
+ "steps_x4": {
+  "rise_centre_40d_m": 4.127282195505266,
+  "rise_obs160_120d_m": 0.322316868383993,
+  "peak_rise_centre_m": 4.13749574923591,
+  "t_peak_centre_d": 40.75,
+  "rise_obs160_40d_m": 1.743181381710933,
+  "max_head": 42.13749574923591,
+  "cum_infiltration_m3": 240000.0,
+  "cum_recharge_m3": 239099.7417210189,
+  "cum_rejected_m3": 0.0,
+  "first_recharge_d": 0.25
+ },
+ "water_balance": {
+  "applied_m3": 240000.0,
+  "uzf_infiltration_m3": 240000.0,
+  "recharge_to_gw_m3": 239100.25111037883,
+  "rejected_m3": 0.0
+ }
+}

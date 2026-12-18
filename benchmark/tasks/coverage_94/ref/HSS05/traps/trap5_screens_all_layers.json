@@ -1,0 +1,41 @@
+{
+ "task": "HSS05",
+ "trap": 5,
+ "name": "screens_all_layers",
+ "trap_type": "package_geometry",
+ "description": "Relief wells connected to all eight sand layers instead of the screened interval (0 to -40 ft, layers 1-4).",
+ "keys": {
+  "peak_head_rw4_ft": {
+   "ref": 21.6340181102,
+   "value": 17.8229693604,
+   "shift": -3.811048749800001,
+   "tol_abs": 0.25,
+   "ratio": 15.244194999200005
+  },
+  "peak_relief_flow_gpm": {
+   "ref": 2010.4298046747833,
+   "value": 3540.0872676284043,
+   "shift": 1529.657462953621,
+   "tol_abs": 80.41719218699133,
+   "ratio": 19.02152290267436
+  },
+  "peak_channel_stage_ft": {
+   "ref": 8.289421707168573,
+   "value": 8.963698525562803,
+   "shift": 0.6742768183942296,
+   "tol_abs": 0.04,
+   "ratio": 16.85692045985574
+  },
+  "relief_volume_acre_ft": {
+   "ref": 12.337438995142582,
+   "value": 20.80191099865881,
+   "shift": 8.464472003516226,
+   "tol_abs": 0.4934975598057033,
+   "ratio": 17.15200376441335
+  }
+ },
+ "max_shift_over_tol": 19.02152290267436,
+ "proven": true,
+ "comfortable": true,
+ "note": "screens_in_layers_1-2_only: peak_head_rw4_ft 24.5303 (11.6 tol), peak_relief_flow_gpm 952.3575 (13.2 tol), peak_channel_stage_ft 7.7667 (13.1 tol), relief_volume_acre_ft 6.0154 (12.8 tol)"
+}

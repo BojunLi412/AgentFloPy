@@ -1,0 +1,5 @@
+head_based_100steps         : compaction 0.8000 m (head -40.00 m)
+effective_stress_100steps   : compaction 0.3912 m (head -40.00 m)
+effective_stress_2steps     : compaction 0.3320 m (head -40.00 m)
+head_based_2steps           : compaction 0.8000 m (head -40.00 m)
+analytical constant-Ss b*Skv*dh = 0.8000 m. Result: HEAD_BASED matches; the default formulation gives less compaction and changes with the number of time steps.

@@ -1,0 +1,28 @@
+{
+ "steps_300_reference": {
+  "t_depletion_40pct_d": 61.650006817999284,
+  "depletion_150d_L_per_s": 13.007150899390867,
+  "q_gauge_150d_m3_per_s": 0.5025326040401419,
+  "q_gauge_steady_m3_per_s": 0.5476451729541735,
+  "h1min_end": 21.16790815115874,
+  "h1_well_end": 22.244337669210307
+ },
+ "steps_600": {
+  "t_depletion_40pct_d": 61.54638342348372,
+  "depletion_150d_L_per_s": 13.010881545126182,
+  "q_gauge_150d_m3_per_s": 0.5025136738370924,
+  "q_gauge_steady_m3_per_s": 0.5476451729541735,
+  "h1min_end": 21.167827232577917,
+  "h1_well_end": 22.244011163264343
+ },
+ "steps_75": {
+  "t_depletion_40pct_d": 62.27543434230202,
+  "depletion_150d_L_per_s": 12.984857951262423,
+  "q_gauge_150d_m3_per_s": 0.5026448354052643,
+  "q_gauge_steady_m3_per_s": 0.5476451729541735,
+  "h1min_end": 21.168386764633613,
+  "h1_well_end": 22.246283602124976
+ },
+ "outlet_depletion_150d_L_per_s": 16.003329900784305,
+ "pumping_L_per_s": 25.0
+}

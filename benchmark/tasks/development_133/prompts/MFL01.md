@@ -1,0 +1,11 @@
+We are permitting a new 2000 m^3/d supply well in a faulted sandstone aquifer and need a steady-state MODFLOW 6 model to predict heads on both sides of a fault. Model area: x from 0 to 3000 m (east), y from 0 to 2000 m (north), regular grid of 50 m x 50 m cells (40 rows, 60 columns). Two layers: (1) alluvium, top 50 m, bottom 20 m, unconfined, Kh = 3 m/d, Kv = 0.3 m/d; (2) sandstone, top 20 m, bottom -40 m, confined, Kh = 10 m/d, Kv = 1 m/d. Boundaries: the westernmost column is a fixed head of 46.0 m in both layers (regional upland inflow); a river runs along the easternmost column and is incised only into the alluvium, so represent it as a fixed head of 30.0 m in layer 1 of the easternmost column (layer 2 there is an ordinary active cell); all other boundaries are no-flow. Recharge is 200 mm/yr (365 d/yr) applied to the top layer. A vertical normal fault offsets the sandstone along a straight trace from (x, y) = (880, 0) to (2180, 2000) m; it does not cut the younger alluvium, which drapes across it unbroken. The fault core is a clay gouge 25 cm wide with hydraulic conductivity 0.001 m/d; represent it as a horizontal flow barrier on the cell faces of the 50 m grid that separate cells whose centres lie on opposite sides of the trace. Because this staircase of faces is longer than the straight trace, multiply the gouge's hydraulic characteristic (K / width) by trace length / total length of the barrier faces, so that the barrier passes the same flow as the straight fault would. The supply well, screened over the full sandstone, is at (2475, 1025) m and pumps 2000 m^3/d. Report the steady heads in the sandstone at monitoring well MW-W (1225, 1425) (key h_obsW_m) and MW-E (2025, 575) (key h_obsE_m), in metres, taken as the head of the layer-2 cell containing each point, and the total groundwater discharge to the river, in m^3/d (key q_river_m3_per_d, positive for flow from the aquifer into the river).
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `h_obsW_m`
+- `h_obsE_m`
+- `q_river_m3_per_d`
+
+Compute every value from MODFLOW 6 output written by your own model run.

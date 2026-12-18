@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "frac_to_creek": 0.0,
+  "median_travel_time_creek_yr": NaN
+ },
+ "info": {
+  "ncell": 3120,
+  "status": {
+   "5": 192
+  },
+  "frac_well": 1.0,
+  "n": 192
+ },
+ "shift": {
+  "frac_to_creek": 0.5416666666666666,
+  "median_travel_time_creek_yr": NaN
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "override": {
+  "ft_to_m": 1.0
+ },
+ "answer": {
+  "tce_shallow_1to2m_12yr_ug_per_L": 305.7806186680563,
+  "tce_deep_7to8m_12yr_ug_per_L": 190.0200649942903
+ },
+ "rel_shift": {
+  "tce_shallow_1to2m_12yr_ug_per_L": 5.8564683797979535,
+  "tce_deep_7to8m_12yr_ug_per_L": 8.535535481795014
+ },
+ "shift_over_tol": {
+  "tce_shallow_1to2m_12yr_ug_per_L": 117.12936759595907,
+  "tce_deep_7to8m_12yr_ug_per_L": 170.71070963590026
+ }
+}

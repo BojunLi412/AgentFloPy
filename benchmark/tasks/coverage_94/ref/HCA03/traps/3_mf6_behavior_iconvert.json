@@ -1,0 +1,39 @@
+{
+ "trap": "3_mf6_behavior_iconvert",
+ "type": "mf6_behavior",
+ "what": "STO ICONVERT left at 0 (flopy/MF6 default) for the surficial sand: MF6 then ignores SY and uses SS x thickness only.",
+ "keys": {
+  "phi_min_ft2": {
+   "trap": 1.0301668589323392,
+   "reference": 0.0023375224234995252,
+   "shift_over_tol": 10992.72
+  },
+  "k_aquifer_ft_per_d": {
+   "trap": 102.89349205907665,
+   "reference": 84.96798458761785,
+   "shift_over_tol": 7.03
+  },
+  "storativity": {
+   "trap": 9.306524730161425e-05,
+   "reference": 0.0001516061300861743,
+   "shift_over_tol": 7.72
+  },
+  "kv_clay_ft_per_d": {
+   "trap": 0.03600770100530867,
+   "reference": 0.01982228137035149,
+   "shift_over_tol": 16.33
+  },
+  "drawdown_hollis_180d_ft": {
+   "trap": 28.75590133224,
+   "reference": 1.5253030907000493,
+   "shift_over_tol": 595.09
+  },
+  "watertable_decline_tw1_180d_ft": {
+   "trap": 29.034746649010003,
+   "reference": 1.0734741555299934,
+   "shift_over_tol": 651.19
+  }
+ },
+ "max_shift_over_tol": 10992.72,
+ "moves_a_key_beyond_tol": true
+}

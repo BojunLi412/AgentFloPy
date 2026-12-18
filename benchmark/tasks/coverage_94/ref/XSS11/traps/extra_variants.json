@@ -1,0 +1,163 @@
+{
+ "k33_as_absolute_value": {
+  "stage_15may_ft": {
+   "value": 5223.742746220956,
+   "ratio": 0.0
+  },
+  "stage_30sep_ft": {
+   "value": 5218.75139149311,
+   "ratio": 1.7589535813749535
+  },
+  "seepage_jul_sep_acft": {
+   "value": 58.25236325454782,
+   "ratio": 5.585642794437178
+  },
+  "toe_drain_peak_gpm": {
+   "value": 566.9995960027082,
+   "ratio": 0.0
+  },
+  "head_pzn2_31aug_ft": {
+   "value": 5207.873457874631,
+   "ratio": 8.0763133263099
+  },
+  "nonconverged_steps": 0
+ },
+ "drn_to_mvr_record_only": {
+  "stage_15may_ft": {
+   "value": 5223.742746220956,
+   "ratio": 0.0
+  },
+  "stage_30sep_ft": {
+   "value": 5218.575496134972,
+   "ratio": 0.0
+  },
+  "seepage_jul_sep_acft": {
+   "value": 80.82547480100872,
+   "ratio": 0.0
+  },
+  "toe_drain_peak_gpm": {
+   "value": 414.4331686521762,
+   "ratio": 6.72691957922503
+  },
+  "head_pzn2_31aug_ft": {
+   "value": 5208.277273540946,
+   "ratio": 0.0
+  },
+  "nonconverged_steps": 0
+ },
+ "start_stage_mean_floor": {
+  "stage_15may_ft": {
+   "value": 5223.742746220956,
+   "ratio": 0.0
+  },
+  "stage_30sep_ft": {
+   "value": 5218.575496134972,
+   "ratio": 0.0
+  },
+  "seepage_jul_sep_acft": {
+   "value": 80.82547480100872,
+   "ratio": 0.0
+  },
+  "toe_drain_peak_gpm": {
+   "value": 566.9995960027082,
+   "ratio": 0.0
+  },
+  "head_pzn2_31aug_ft": {
+   "value": 5208.277273540946,
+   "ratio": 0.0
+  },
+  "nonconverged_steps": 0
+ },
+ "start_stage_of_delivered_model": {
+  "stage_15may_ft": {
+   "value": 5222.972561132512,
+   "ratio": 7.701850884441228
+  },
+  "stage_30sep_ft": {
+   "value": 5218.571758146838,
+   "ratio": 0.03737988134162151
+  },
+  "seepage_jul_sep_acft": {
+   "value": 79.68177682672209,
+   "ratio": 0.28300433176604484
+  },
+  "toe_drain_peak_gpm": {
+   "value": 534.9996026636612,
+   "ratio": 1.4109354558911438
+  },
+  "head_pzn2_31aug_ft": {
+   "value": 5208.273468222455,
+   "ratio": 0.07610636981553398
+  },
+  "nonconverged_steps": 0
+ },
+ "liner_from_the_start": {
+  "stage_15may_ft": {
+   "value": 5226.391839598794,
+   "ratio": 26.49093377837744
+  },
+  "stage_30sep_ft": {
+   "value": 5218.558026357735,
+   "ratio": 0.17469777237238304
+  },
+  "seepage_jul_sep_acft": {
+   "value": 86.39449163167568,
+   "ratio": 1.3780350426342192
+  },
+  "toe_drain_peak_gpm": {
+   "value": 154.4154068254412,
+   "ratio": 18.19155569448132
+  },
+  "head_pzn2_31aug_ft": {
+   "value": 5208.261969242867,
+   "ratio": 0.3060859615834488
+  },
+  "nonconverged_steps": 0
+ },
+ "no_liner": {
+  "stage_15may_ft": {
+   "value": 5223.742746220956,
+   "ratio": 0.0
+  },
+  "stage_30sep_ft": {
+   "value": 5216.729486076489,
+   "ratio": 18.460100584834436
+  },
+  "seepage_jul_sep_acft": {
+   "value": 337.9924841677185,
+   "ratio": 63.635137312796886
+  },
+  "toe_drain_peak_gpm": {
+   "value": 862.2983055790207,
+   "ratio": 13.020234567102849
+  },
+  "head_pzn2_31aug_ft": {
+   "value": 5213.94384734452,
+   "ratio": 113.33147607147112
+  },
+  "nonconverged_steps": 0
+ },
+ "delivered_solver_and_plain_tvk": {
+  "stage_15may_ft": {
+   "value": 5223.5017839398915,
+   "ratio": 2.409622810646397
+  },
+  "stage_30sep_ft": {
+   "value": 5218.768190562553,
+   "ratio": 1.926944275810456
+  },
+  "seepage_jul_sep_acft": {
+   "value": 95.26176254433483,
+   "ratio": 3.572212295410094
+  },
+  "toe_drain_peak_gpm": {
+   "value": 552.3777434750073,
+   "ratio": 0.6447029517650282
+  },
+  "head_pzn2_31aug_ft": {
+   "value": 5208.572676232723,
+   "ratio": 5.90805383553743
+  },
+  "nonconverged_steps": 0
+ }
+}

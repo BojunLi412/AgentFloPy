@@ -1,0 +1,19 @@
+{
+ "answer": {
+  "frac_well_A": 0.0,
+  "frac_well_B": 0.0,
+  "median_travel_time_A_yr": NaN
+ },
+ "info": {
+  "status": {
+   "10": 256
+  },
+  "n": 256,
+  "frac_river": 0.0
+ },
+ "shift": {
+  "frac_well_A": 0.55859375,
+  "frac_well_B": 0.35546875,
+  "median_travel_time_A_yr": NaN
+ }
+}

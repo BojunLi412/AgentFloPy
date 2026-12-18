@@ -1,0 +1,43 @@
+{
+ "trap": "3_storage_setting_storagecoefficient",
+ "type": "storage_setting",
+ "what": "The delivered STO has the option STORAGECOEFFICIENT, so the SS array is the storage coefficient S = Ss x 15 m; a specific storage written into it directly is 15 times too small as storage.",
+ "runs": {
+  "ss_into_s_array": {
+   "keys": {
+    "phi_min": {
+     "trap": 507.53006378132784,
+     "reference": 387.3283785281098,
+     "shift_over_tol": 7.76
+    },
+    "riverbed_leakance_per_d": {
+     "trap": 0.11910402928935672,
+     "reference": 0.12032463899163563,
+     "shift_over_tol": 0.34
+    },
+    "specific_storage_per_m": {
+     "trap": 0.000999999999999999,
+     "reference": 7.881949168579885e-05,
+     "shift_over_tol": 292.18
+    },
+    "peak_head_pz3_design_m": {
+     "trap": 30.0272586162448,
+     "reference": 30.02026356308102,
+     "shift_over_tol": 0.7
+    },
+    "max_river_inflow_volume_design_m3": {
+     "trap": 15917.528680807864,
+     "reference": 15988.822327793627,
+     "shift_over_tol": 0.22
+    },
+    "peak_ditch_flow_design_L_per_s": {
+     "trap": 22.03514898243434,
+     "reference": 22.02453607238324,
+     "shift_over_tol": 0.02
+    }
+   },
+   "max_shift_over_tol": 292.18
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,16 @@
+{
+  "cis_dce_supply_well_ug_per_L": {
+    "value": 41.338292465752545,
+    "shift": -90.39235688871577,
+    "rel_shift": -0.6861907789240671,
+    "shift_over_tol": 13.723815578481341,
+    "outside_tol": true
+  },
+  "tce_to_creek_kg_per_yr": {
+    "value": 25.128396449999997,
+    "shift": 12.438077399999997,
+    "rel_shift": 0.9801233011553006,
+    "shift_over_tol": 19.60246602310601,
+    "outside_tol": true
+  }
+}

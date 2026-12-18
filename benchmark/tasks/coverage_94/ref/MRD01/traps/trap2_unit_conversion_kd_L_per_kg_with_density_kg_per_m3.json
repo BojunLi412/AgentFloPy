@@ -1,0 +1,22 @@
+{
+ "what": "Kd = 0.10 (L/kg) entered unchanged next to a bulk density of 1700 kg/m3, so R = 681 instead of 1.68.",
+ "options": {
+  "kd": 0.1
+ },
+ "answer": {
+  "mass_removed_kg": 1.9677816249540907e-48,
+  "conc_mw4_start_ug_L": 1.0482079782090109e-141,
+  "t_below_limit_yr": null
+ },
+ "reference": {
+  "mass_removed_kg": 185.9186,
+  "conc_mw4_start_ug_L": 261.1337,
+  "t_below_limit_yr": 5.1215
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 20.0,
+  "conc_mw4_start_ug_L": 20.0,
+  "t_below_limit_yr": "no value (never below the limit / not defined): fails"
+ },
+ "fails": true
+}

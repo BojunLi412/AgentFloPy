@@ -1,0 +1,41 @@
+{
+ "task": "XSS12",
+ "trap": 3,
+ "name": "anisotropy_without_xt3d",
+ "trap_type": "mf6_behavior",
+ "description": "NPF without XT3D: K22 and ANGLE1 are accepted, but the two-point conductance uses only the conductivity along each cell connection, which misrepresents anisotropy that is not aligned with the connections of a Voronoi grid.",
+ "keys": {
+  "median_travel_time_yr": {
+   "ref": 26.03153201557977,
+   "value": 26.40185492760047,
+   "shift": 0.37032291202070056,
+   "tol_abs": 1.5618919209347861,
+   "ratio": 0.23709893562869816
+  },
+  "fraction_older_50yr": {
+   "ref": 0.26397919375812745,
+   "value": 0.2847854356306892,
+   "shift": 0.020806241872561748,
+   "tol_abs": 0.012,
+   "ratio": 1.7338534893801456
+  },
+  "wellfield_capture_fraction": {
+   "ref": 0.3842652795838752,
+   "value": 0.39076723016905074,
+   "shift": 0.006501950585175553,
+   "tol_abs": 0.03,
+   "ratio": 0.21673168617251845
+  },
+  "river_net_gain_m3_per_d": {
+   "ref": 3498.5910760507545,
+   "value": 3767.7142878062405,
+   "shift": 269.12321175548595,
+   "tol_abs": 104.95773228152264,
+   "ratio": 2.5641103890624355
+  }
+ },
+ "max_shift_over_tol": 2.5641103890624355,
+ "proven": true,
+ "comfortable": true,
+ "note": "the error does not go away with another mesh (largest triangle 2500 m2): {'river_net_gain_m3_per_d': 3778.3719, 'median_travel_time_yr': 26.3096, 'fraction_older_50yr': 0.2835, 'wellfield_capture_fraction': 0.3914, '_n_well_river_lake_other': [602, 684, 252, 0], '_status_counts': {2: 684, 6: 854}}"
+}

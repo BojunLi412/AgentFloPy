@@ -1,0 +1,1 @@
+Analytical q = -K.grad(h): Kxx = 15.5 m/d, Kxy = 7.794 m/d -> qx = 0.031000 m/d, qy = 0.0155885 m/d. Reference MF6 (41x41, 10 m, XT3D): 0.0310000 / 0.0155885 (exact to 1e-9). Grid check n = 21 and n = 81: identical to 1e-9. Trap (XT3D off): qx = 0.01231 m/d (-60 %, 30x tol), qy = 2.9e-12 (-100 %, 50x tol).

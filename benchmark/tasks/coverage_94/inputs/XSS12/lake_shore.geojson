@@ -1,0 +1,29 @@
+{
+ "type": "FeatureCollection",
+ "name": "lake shore",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "lake shore"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      6700.0,
+      900.0
+     ],
+     [
+      7000.0,
+      1900.0
+     ],
+     [
+      6600.0,
+      2900.0
+     ]
+    ]
+   }
+  }
+ ]
+}

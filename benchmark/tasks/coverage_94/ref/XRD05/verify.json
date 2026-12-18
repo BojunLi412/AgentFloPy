@@ -1,0 +1,259 @@
+{
+ "reference": {
+  "mass_removed_lb": 7.313982503663704,
+  "c_ew1_10yr_ug_L": 23.6891146819552,
+  "c_mw5_10yr_ug_L": 37.57483694803667,
+  "capture_fraction_ew1": 0.34375,
+  "_c_ew1_cells_by_layer_10yr": [
+   46.71412223095708,
+   16.982280414214827
+  ],
+  "_c_mw5_yearly": [
+   14.6,
+   0.4,
+   160.4,
+   119.3,
+   84.8,
+   66.8,
+   56.4,
+   49.0,
+   42.8,
+   37.6
+  ],
+  "_c_ew1_yearly": [
+   249.8,
+   78.7,
+   38.5,
+   35.5,
+   32.8,
+   30.5,
+   28.4,
+   26.6,
+   25.1,
+   23.7
+  ],
+  "_runtime_s": 15.359592199325562,
+  "_c_min": -0.06024913968774467,
+  "_mw5_peak_after_grout": 162.74665941268347,
+  "_mw5_peak_time_yr": 2.833333333333332,
+  "_mw5_at_3_4_5_7_10yr": [
+   160.4,
+   119.3,
+   84.8,
+   56.4,
+   37.6
+  ],
+  "_l1_r30_10yr": 52.87480319905373,
+  "_flow_budget_discrepancy_max_pct": 0.0,
+  "_maw_flows_first_step": [
+   -507.77,
+   507.77,
+   -88.77,
+   -296.23
+  ],
+  "_maw_flows_last_step": [
+   -0.0,
+   -0.0,
+   -86.85,
+   -298.15
+  ],
+  "_min_sat_thickness_l1_ft": 6.037390390771896,
+  "_head_l1_minus_gravel_at_window_ft": 2.632111139084396,
+  "_prt_status": {
+   "5": 21,
+   "6": 11
+  },
+  "_prt_captured": 11,
+  "_prt_captured_ids": [
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25
+  ]
+ },
+ "time_steps_halved": {
+  "keys": {
+   "mass_removed_lb": 7.3477616915073,
+   "c_ew1_10yr_ug_L": 23.63273665801617,
+   "c_mw5_10yr_ug_L": 37.30811365717242,
+   "capture_fraction_ew1": 0.34375
+  },
+  "change": {
+   "mass_removed_lb": 0.004618439793460703,
+   "c_ew1_10yr_ug_L": -0.002379912660137277,
+   "c_mw5_10yr_ug_L": -0.007098455044079322,
+   "capture_fraction_ew1": 0.0
+  }
+ },
+ "grid_10ft_cells": {
+  "keys": {
+   "mass_removed_lb": 7.622308471632748,
+   "c_ew1_10yr_ug_L": 23.900762600217192,
+   "c_mw5_10yr_ug_L": 37.84629797203198,
+   "capture_fraction_ew1": 0.21875
+  },
+  "change": {
+   "mass_removed_lb": 0.04215568847951147,
+   "c_ew1_10yr_ug_L": 0.008934395442950483,
+   "c_mw5_10yr_ug_L": 0.007224542966632664,
+   "capture_fraction_ew1": -0.125
+  },
+  "note": "site model rebuilt with 10 ft cells (site_model.build_flow, refine=2), each well connected to one 10 ft cell per layer so that the THIEM well-to-cell relation stays valid (borehole cross-flow in the first step: [-514.9, 514.9] against [-507.77, 507.77] ft3/d). The capture key is not comparable: it is defined by entry into the 20 ft cell of EW-1 on the handed-over grid, here a 10 ft cell.",
+  "capture_fraction_with_stop_zone_on_the_20ft_footprint": 0.34375
+ },
+ "grid_10ft_cells_wells_on_four_cells_NOT_EQUIVALENT": {
+  "keys": {
+   "mass_removed_lb": 6.897151545498836,
+   "c_ew1_10yr_ug_L": 23.260928663656966,
+   "c_mw5_10yr_ug_L": 37.02675592500796,
+   "capture_fraction_ew1": 0.375
+  },
+  "change": {
+   "mass_removed_lb": -0.05699097009817421,
+   "c_ew1_10yr_ug_L": -0.018075222482856146,
+   "c_mw5_10yr_ug_L": -0.014586384600594934,
+   "capture_fraction_ew1": 0.03125
+  },
+  "note": "same, but each well connected to the four 10 ft cells of its 20 ft cell: this is a different object (the THIEM relation is applied four times; borehole cross-flow -856 instead of -508 ft3/d), kept only to document why it must not be used as a convergence test. Its capture count uses the same 20 ft footprint as the reference."
+ },
+ "alt_capture_with_stop_at_weak_sink": {
+  "keys": {
+   "mass_removed_lb": 7.313982503663704,
+   "c_ew1_10yr_ug_L": 23.6891146819552,
+   "c_mw5_10yr_ug_L": 37.57483694803667,
+   "capture_fraction_ew1": 0.34375
+  },
+  "change": {
+   "mass_removed_lb": 0.0,
+   "c_ew1_10yr_ug_L": 0.0,
+   "c_mw5_10yr_ug_L": 0.0,
+   "capture_fraction_ew1": 0.0
+  },
+  "note": "STOP_AT_WEAK_SINK instead of a stop zone on the EW-1 cells: same capture count"
+ },
+ "open_adv_upstream": {
+  "keys": {
+   "mass_removed_lb": 7.137392982018293,
+   "c_ew1_10yr_ug_L": 23.69860089397642,
+   "c_mw5_10yr_ug_L": 38.45400600293668,
+   "capture_fraction_ew1": 0.34375
+  },
+  "change": {
+   "mass_removed_lb": -0.024144099545897788,
+   "c_ew1_10yr_ug_L": 0.00040044603390962093,
+   "c_mw5_10yr_ug_L": 0.023397814237114036,
+   "capture_fraction_ew1": 0.0
+  }
+ },
+ "open_dsp_xt3d_off": {
+  "keys": {
+   "mass_removed_lb": 7.221361746095826,
+   "c_ew1_10yr_ug_L": 23.110096579602263,
+   "c_mw5_10yr_ug_L": 49.80539752849894,
+   "capture_fraction_ew1": 0.34375
+  },
+  "change": {
+   "mass_removed_lb": -0.012663519159566287,
+   "c_ew1_10yr_ug_L": -0.024442369844829788,
+   "c_mw5_10yr_ug_L": 0.3254987000309881,
+   "capture_fraction_ew1": 0.0
+  }
+ },
+ "mapping_atv_1ft": {
+  "keys": {
+   "mass_removed_lb": 7.305273750779356,
+   "c_ew1_10yr_ug_L": 23.669366092135192,
+   "c_mw5_10yr_ug_L": 37.50794560224272,
+   "capture_fraction_ew1": 0.34375
+  },
+  "change": {
+   "mass_removed_lb": -0.001190699168337601,
+   "c_ew1_10yr_ug_L": -0.0008336567273681608,
+   "c_mw5_10yr_ug_L": -0.0017802165285894429,
+   "capture_fraction_ew1": 0.0
+  },
+  "note": "ATV (transverse dispersivity for vertical flow) 1 ft instead of 0.1 ft"
+ },
+ "mapping_alv_default": {
+  "keys": {
+   "mass_removed_lb": 7.313982503663704,
+   "c_ew1_10yr_ug_L": 23.6891146819552,
+   "c_mw5_10yr_ug_L": 37.57483694803667,
+   "capture_fraction_ew1": 0.34375
+  },
+  "change": {
+   "mass_removed_lb": 0.0,
+   "c_ew1_10yr_ug_L": 0.0,
+   "c_mw5_10yr_ug_L": 0.0,
+   "capture_fraction_ew1": 0.0
+  },
+  "note": "ALV not given (defaults to ALH)"
+ },
+ "mapping_alv_1ft": {
+  "keys": {
+   "mass_removed_lb": 6.842843882322186,
+   "c_ew1_10yr_ug_L": 22.036572345296207,
+   "c_mw5_10yr_ug_L": 19.442143395420455,
+   "capture_fraction_ew1": 0.34375
+  },
+  "change": {
+   "mass_removed_lb": -0.06441615373095519,
+   "c_ew1_10yr_ug_L": -0.06975956505110721,
+   "c_mw5_10yr_ug_L": -0.4825754421154892,
+   "capture_fraction_ew1": 0.0
+  },
+  "note": "ALV = 1 ft: longitudinal dispersivity for vertical flow is part of the answer"
+ },
+ "stated_decay_also_on_sorbed": {
+  "keys": {
+   "mass_removed_lb": 6.5795836790626945,
+   "c_ew1_10yr_ug_L": 16.958783247698392,
+   "c_mw5_10yr_ug_L": 13.523832491857368,
+   "capture_fraction_ew1": 0.34375
+  },
+  "change": {
+   "mass_removed_lb": -0.10041025176545554,
+   "c_ew1_10yr_ug_L": -0.2841107202450047,
+   "c_mw5_10yr_ug_L": -0.6400827364717545,
+   "capture_fraction_ew1": 0.0
+  },
+  "note": "the text says dissolved only"
+ },
+ "open_solver_closure_0.05ft_2000ft3d": {
+  "keys": {
+   "mass_removed_lb": 7.332853254466932,
+   "c_ew1_10yr_ug_L": 23.71488209583765,
+   "c_mw5_10yr_ug_L": 37.70441215778287,
+   "capture_fraction_ew1": 0.34375
+  },
+  "change": {
+   "mass_removed_lb": 0.0025800924180192533,
+   "c_ew1_10yr_ug_L": 0.0010877322444673848,
+   "c_mw5_10yr_ug_L": 0.0034484570066236953,
+   "capture_fraction_ew1": 0.0
+  },
+  "note": "handed-over model rewritten with other IMS closure criteria; largest flow budget discrepancy of a time step 0.99 %"
+ },
+ "open_solver_closure_1e-8ft": {
+  "keys": {
+   "mass_removed_lb": 7.3139824737040655,
+   "c_ew1_10yr_ug_L": 23.68911470547319,
+   "c_mw5_10yr_ug_L": 37.57483703628491,
+   "capture_fraction_ew1": 0.34375
+  },
+  "change": {
+   "mass_removed_lb": -4.096214109172687e-09,
+   "c_ew1_10yr_ug_L": 9.927762782973808e-10,
+   "c_mw5_10yr_ug_L": 2.3485994793100194e-09,
+   "capture_fraction_ew1": 0.0
+  },
+  "note": "handed-over model rewritten with other IMS closure criteria; largest flow budget discrepancy of a time step 0.0 %"
+ }
+}

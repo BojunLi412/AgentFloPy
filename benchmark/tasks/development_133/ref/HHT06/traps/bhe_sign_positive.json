@@ -1,0 +1,31 @@
+{
+ "trap": "BHE energy rate entered as positive (heat injection) instead of extraction",
+ "kwargs": {
+  "bhe_rate_cell": 21600000.0
+ },
+ "keys": {
+  "bhe_mean_temp_25yr_C": {
+   "value": 16.075752437971097,
+   "ref": 5.663960317635697,
+   "shift": 10.4117921203354,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 34.705973734451334
+  },
+  "temp_mw_layer4_25yr_C": {
+   "value": 13.3155154559496,
+   "ref": 7.3590623415994045,
+   "shift": 5.956453114350195,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 19.85484371450065
+  }
+ },
+ "any_key_outside_tol": true
+}

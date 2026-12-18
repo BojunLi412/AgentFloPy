@@ -1,0 +1,114 @@
+{
+ "base": {
+  "drain_tds_2045_mg_per_L": 1819.320997506527,
+  "drain_salt_2045_tonnes": 828.4943570289804,
+  "salt_storage_gain_2026_2045_tonnes": 10361.899373704531,
+  "mw3_tds_end2045_mg_per_L": 2045.0892622839635,
+  "_cmin": 742.8905334463052,
+  "_cmax": 3688.8712958302235
+ },
+ "nstp2": {
+  "drain_tds_2045_mg_per_L": 1819.145858574621,
+  "drain_salt_2045_tonnes": 829.1931884238993,
+  "salt_storage_gain_2026_2045_tonnes": 10367.888120293628,
+  "mw3_tds_end2045_mg_per_L": 2045.209280761465,
+  "_cmin": 741.3622484171301,
+  "_cmax": 3691.2451540285538,
+  "_rel_change": {
+   "drain_tds_2045_mg_per_L": 9.626609715718845e-05,
+   "drain_salt_2045_tonnes": 0.0008434956605195719,
+   "salt_storage_gain_2026_2045_tonnes": 0.0005779583812881524,
+   "mw3_tds_end2045_mg_per_L": 5.868618045911229e-05
+  }
+ },
+ "nstp4": {
+  "drain_tds_2045_mg_per_L": 1819.186803954902,
+  "drain_salt_2045_tonnes": 829.6813511310418,
+  "salt_storage_gain_2026_2045_tonnes": 10370.722405431068,
+  "mw3_tds_end2045_mg_per_L": 2045.2866573011888,
+  "_cmin": 740.5443481913878,
+  "_cmax": 3692.1144925535523,
+  "_rel_change": {
+   "drain_tds_2045_mg_per_L": 7.376023901715112e-05,
+   "drain_salt_2045_tonnes": 0.0014327123558426865,
+   "salt_storage_gain_2026_2045_tonnes": 0.0008514878796186038,
+   "mw3_tds_end2045_mg_per_L": 9.652146772549103e-05
+  }
+ },
+ "cell16.7": {
+  "drain_tds_2045_mg_per_L": 1827.0075261221436,
+  "drain_salt_2045_tonnes": 830.4934096708514,
+  "salt_storage_gain_2026_2045_tonnes": 10402.621448486947,
+  "mw3_tds_end2045_mg_per_L": 2044.73661247839,
+  "_cmin": 544.3782910957082,
+  "_cmax": 3700.133171999988,
+  "_rel_change": {
+   "drain_tds_2045_mg_per_L": 0.004224943605966986,
+   "drain_salt_2045_tonnes": 0.0024128741794207263,
+   "salt_storage_gain_2026_2045_tonnes": 0.003929981687117761,
+   "mw3_tds_end2045_mg_per_L": 0.00017243736597572824
+  }
+ },
+ "cell10": {
+  "drain_tds_2045_mg_per_L": 1829.435043056545,
+  "drain_salt_2045_tonnes": 830.1643479027994,
+  "salt_storage_gain_2026_2045_tonnes": 10412.031944590259,
+  "mw3_tds_end2045_mg_per_L": 2044.7477311721127,
+  "_cmin": 513.6321186245682,
+  "_cmax": 3695.849665182045,
+  "_rel_change": {
+   "drain_tds_2045_mg_per_L": 0.005559241917110785,
+   "drain_salt_2045_tonnes": 0.0020156937215693614,
+   "salt_storage_gain_2026_2045_tonnes": 0.004838164228167409,
+   "mw3_tds_end2045_mg_per_L": 0.000167000589240493
+  }
+ },
+ "cell16.7_nstp2": {
+  "drain_tds_2045_mg_per_L": 1826.845657166743,
+  "drain_salt_2045_tonnes": 831.1701448642946,
+  "salt_storage_gain_2026_2045_tonnes": 10408.27841086783,
+  "mw3_tds_end2045_mg_per_L": 2044.852682412868,
+  "_cmin": 542.6890336472019,
+  "_cmax": 3702.3343217297424,
+  "_rel_change": {
+   "drain_tds_2045_mg_per_L": 0.004135971425894021,
+   "drain_salt_2045_tonnes": 0.0032296995297706895,
+   "salt_storage_gain_2026_2045_tonnes": 0.004475920436073234,
+   "mw3_tds_end2045_mg_per_L": 0.00011568192912581586
+  }
+ },
+ "xt3d_on": {
+  "drain_tds_2045_mg_per_L": 1821.069285849728,
+  "drain_salt_2045_tonnes": 829.2905040688852,
+  "salt_storage_gain_2026_2045_tonnes": 10334.869051890984,
+  "mw3_tds_end2045_mg_per_L": 2048.882760885099,
+  "_cmin": 757.9268660574891,
+  "_cmax": 3838.2507164718077,
+  "_rel_change": {
+   "drain_tds_2045_mg_per_L": 0.0009609565027816039,
+   "drain_salt_2045_tonnes": 0.0009609565027815057,
+   "salt_storage_gain_2026_2045_tonnes": 0.0026086261638616063,
+   "mw3_tds_end2045_mg_per_L": 0.0018549305749611651
+  }
+ },
+ "upstream": {
+  "drain_tds_2045_mg_per_L": 1813.7770753534967,
+  "drain_salt_2045_tonnes": 825.9697293102388,
+  "salt_storage_gain_2026_2045_tonnes": 10431.023048307496,
+  "mw3_tds_end2045_mg_per_L": 2045.070763687845,
+  "_cmin": 750.8392056386276,
+  "_cmax": 3681.26195316975,
+  "_rel_change": {
+   "drain_tds_2045_mg_per_L": 0.0030472479351519115,
+   "drain_salt_2045_tonnes": 0.003047247935151962,
+   "salt_storage_gain_2026_2045_tonnes": 0.006670946330397699,
+   "mw3_tds_end2045_mg_per_L": 9.045373451217747e-06
+  }
+ },
+ "mass_balance": {
+  "storage_gain_from_boundary_flux_sums_t": 10361.9013671875,
+  "storage_gain_key_t": 10361.899373704531,
+  "drain_salt_2045_from_list_budget_SSM_DRN_t": 828.494873046875,
+  "drain_salt_2045_key_t": 828.4943570289804
+ }
+}

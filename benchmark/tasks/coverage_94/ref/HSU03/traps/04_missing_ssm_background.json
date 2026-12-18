@@ -1,0 +1,35 @@
+{
+ "trap": "background chloride given to the initial condition only: SSM has no concentration for the water entering through the fixed-head boundary and for the recharge outside the landfill, which then enter at 0 mg/L",
+ "trap_type": "missing_ssm",
+ "answer": {
+  "t250_d": 5530.755688414838,
+  "c30_mgL": 319.351832915,
+  "s_t250_ksand_d": -11207.58700957306,
+  "s_t250_porosity_d": 12870.161436140346,
+  "s_c30_atv_mgL": -109.3700623707356,
+  "s_c30_leach_mgL": 725.1259180211446,
+  "sd_t250_d": 1680.6943859319792,
+  "sd_c30_mgL": 101.90119184556767
+ },
+ "reference": {
+  "t250_d": 5345.750885345209,
+  "c30_mgL": 354.174146305,
+  "s_t250_ksand_d": -10995.095770449883,
+  "s_t250_porosity_d": 12444.680992616519,
+  "s_c30_atv_mgL": -107.99056875963382,
+  "s_c30_leach_mgL": 715.4981142641664,
+  "sd_t250_d": 1598.8552830497947,
+  "sd_c30_mgL": 100.29072680865072
+ },
+ "shift_over_tol": {
+  "t250_d": 0.865195587287837,
+  "c30_mgL": 2.457993740741067,
+  "s_t250_ksand_d": 0.24157502076319218,
+  "s_t250_porosity_d": 0.4273717861633685,
+  "s_c30_atv_mgL": 0.08516136343796626,
+  "s_c30_leach_mgL": 0.16820106798743364,
+  "sd_t250_d": 0.6398257533827386,
+  "sd_c30_mgL": 0.20072456947959272
+ },
+ "moves_a_key_beyond_tol": true
+}

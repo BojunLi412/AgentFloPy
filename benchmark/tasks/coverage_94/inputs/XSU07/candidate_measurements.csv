@@ -1,0 +1,4 @@
+id,measurement,quantity,layer,row,column,date,error_sd,unit
+A,head in new piezometer PZ-11,head,2,15,30,2026-12-31,0.03,m
+B,TCE in existing well MW-4,concentration,2,18,31,2026-12-31,40,ug/L
+C,TCE in new well MW-9,concentration,2,14,43,2026-12-31,0.04,ug/L

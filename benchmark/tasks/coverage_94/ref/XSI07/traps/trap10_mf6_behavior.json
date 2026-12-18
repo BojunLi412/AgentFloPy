@@ -1,0 +1,49 @@
+{
+ "trap": "trap10_mf6_behavior",
+ "wrong_setup": "DSP with XT3D_OFF (copied from many example scripts): the simplified dispersion formulation instead of the full tensor that MF6 uses by default and the request names",
+ "options": {
+  "xt3d_off": "True"
+ },
+ "answer": {
+  "toe_2025_m": 88.4472,
+  "toe_advance_2100_m": 87.2864,
+  "year_w12_exceeds": 2087.162,
+  "head_range_p1_2024_m": 0.1865,
+  "fw_head_w12_2100_m": 0.9778
+ },
+ "reference": {
+  "toe_2025_m": 104.0012,
+  "toe_advance_2100_m": 85.3921,
+  "year_w12_exceeds": 2078.9688,
+  "head_range_p1_2024_m": 0.1865,
+  "fw_head_w12_2100_m": 0.9909
+ },
+ "shift_in_units_of_tol": {
+  "toe_2025_m": -1.5,
+  "toe_advance_2100_m": 0.22,
+  "year_w12_exceeds": 1.37,
+  "head_range_p1_2024_m": -0.0,
+  "fw_head_w12_2100_m": -0.44
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 54.6,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": 0.6027500231940044,
+  "head_max_m": 1.3,
+  "canal_inflow_2024_m3d": 0.40912810883145406,
+  "w12_tds_2025_gL": 0.000386815852038,
+  "w12_tds_2100_gL": 6.41374770123,
+  "toe_2100_m": 175.73354717266764,
+  "w12_mf6_head_2100_m": 0.811414565519,
+  "toe_10yr_before_2025_m": 88.44621077055457,
+  "toe_every_15yr_from_2025": [
+   88.4,
+   96.4,
+   110.7,
+   128.2,
+   149.6,
+   175.7
+  ]
+ }
+}

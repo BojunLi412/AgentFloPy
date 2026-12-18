@@ -1,0 +1,55 @@
+{
+ "task": "XSS16",
+ "trap": 6,
+ "name": "one_time_step_per_month",
+ "trap_type": "existing_model_setting",
+ "description": "The time stepping of the delivered model (one step per month) is kept.",
+ "keys": {
+  "pond_stage_2022_08_31_m": {
+   "ref": 99.9575869736956,
+   "value": 100.0526258726406,
+   "shift": 0.09503889894500617,
+   "tol_abs": 0.01,
+   "ratio": 9.503889894500617
+  },
+  "pond_chloride_2022_09_30_mg_per_L": {
+   "ref": 72.40524152731925,
+   "value": 66.56332130235857,
+   "shift": -5.841920224960674,
+   "tol_abs": 2.1721572458195775,
+   "ratio": 2.6894554877202075
+  },
+  "pond_chloride_2023_09_30_mg_per_L": {
+   "ref": 58.85367939512874,
+   "value": 53.00436303697012,
+   "shift": -5.849316358158617,
+   "tol_abs": 1.765610381853862,
+   "ratio": 3.3129145695308675
+  },
+  "gw_chloride_p1_2023_09_30_mg_per_L": {
+   "ref": 80.0838048167635,
+   "value": 78.52604290261726,
+   "shift": -1.5577619141462407,
+   "tol_abs": 2.4025141445029052,
+   "ratio": 0.6483882385086024
+  },
+  "gw_chloride_p2_2023_09_30_mg_per_L": {
+   "ref": 31.70838009240716,
+   "value": 30.258386179651183,
+   "shift": -1.4499939127559784,
+   "tol_abs": 0.9512514027722148,
+   "ratio": 1.5243014712307255
+  },
+  "seepage_chloride_wy2023_kg": {
+   "ref": 1069.7507240999998,
+   "value": 1399.0660473999997,
+   "shift": 329.3153232999998,
+   "tol_abs": 32.092521723,
+   "ratio": 10.26143492687852
+  }
+ },
+ "max_shift_over_tol": 10.26143492687852,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant of model.solve: {\"nstp\": \"delivered\"}"
+}

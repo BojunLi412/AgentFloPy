@@ -1,0 +1,41 @@
+{
+ "task": "HSS05",
+ "trap": 6,
+ "name": "volume_unweighted",
+ "trap_type": "output_extraction",
+ "description": "Event volume taken as the plain average of the saved well rates times 240 h, although the saved steps are 0.25 h long in the first 48 h and 2 h long afterwards.",
+ "keys": {
+  "peak_head_rw4_ft": {
+   "ref": 21.6340181102,
+   "value": 21.6340181102,
+   "shift": 0.0,
+   "tol_abs": 0.25,
+   "ratio": 0.0
+  },
+  "peak_relief_flow_gpm": {
+   "ref": 2010.4298046747833,
+   "value": 2010.4298046747833,
+   "shift": 0.0,
+   "tol_abs": 80.41719218699133,
+   "ratio": 0.0
+  },
+  "peak_channel_stage_ft": {
+   "ref": 8.289421707168573,
+   "value": 8.289421707168573,
+   "shift": 0.0,
+   "tol_abs": 0.04,
+   "ratio": 0.0
+  },
+  "relief_volume_acre_ft": {
+   "ref": 12.337438995142582,
+   "value": 34.11515611013222,
+   "shift": 21.777717114989635,
+   "tol_abs": 0.4934975598057033,
+   "ratio": 44.12933089996193
+  }
+ },
+ "max_shift_over_tol": 44.12933089996193,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

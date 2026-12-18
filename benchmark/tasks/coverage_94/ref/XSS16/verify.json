@@ -1,0 +1,480 @@
+{
+ "answer": {
+  "pond_stage_2022_08_31_m": 99.9575869736956,
+  "pond_chloride_2022_09_30_mg_per_L": 72.40524152731925,
+  "pond_chloride_2023_09_30_mg_per_L": 58.85367939512874,
+  "gw_chloride_p1_2023_09_30_mg_per_L": 80.0838048167635,
+  "gw_chloride_p2_2023_09_30_mg_per_L": 31.70838009240716,
+  "seepage_chloride_wy2023_kg": 1069.7507240999998
+ },
+ "wall_s": 51.542816400527954,
+ "states": {
+  "flow_budget_max_step_discrepancy_pct": 0.0,
+  "pond_budget_max_step_discrepancy_pct": 0.0,
+  "uzf_budget_max_step_discrepancy_pct": 0.0,
+  "mass_budget_max_step_discrepancy_pct": 0.0,
+  "lkt_budget_max_step_discrepancy_pct": 0.0,
+  "uzt_budget_max_step_discrepancy_pct": 0.0,
+  "budget_tables_checked_per_listing": [
+   731,
+   731
+  ],
+  "all_steps_converged": true,
+  "min_depth_to_water_upland_m": 1.6307957134552709,
+  "min_depth_to_water_fringe_m": 0.17308428442899526,
+  "min_saturated_thickness_m": 7.729331250612631,
+  "pond_stage_min_m": 99.91299141008577,
+  "pond_stage_max_m": 100.0823766740463,
+  "pond_bed_highest_m": 99.179,
+  "pond_never_dry": true,
+  "days_with_weir_outflow": 501,
+  "uzf_rejected_infiltration_m3": 0.0,
+  "ghb_east_in_m3": 13981.527001350538,
+  "ghb_east_out_m3": 157.5236160602198,
+  "ghb_west_in_m3": 0.0,
+  "ghb_west_out_m3": 106360.84195732312,
+  "conc_cells_min_max": [
+   28.646702028010722,
+   111.02972350520696
+  ],
+  "conc_uz_min_max": [
+   14.0,
+   75.83419458398507
+  ],
+  "conc_pond_min_max": [
+   43.29143224538714,
+   94.90536991199308
+  ]
+ },
+ "check_stage": {
+  "stage_from_water_balance_and_geometry_m": 99.95758696672013,
+  "mf6_m": 99.9575869736956,
+  "difference_m": -6.9754690912304795e-09,
+  "max_abs_difference_all_days_m": 1.1732637972272641e-08
+ },
+ "check_pond_chloride": {
+  "pond_chloride_2022_09_30_mg_per_L": {
+   "recomputed": 72.4052415273191,
+   "mf6": 72.40524152731925,
+   "rel_difference": -1.9984014443252818e-15
+  },
+  "pond_chloride_2023_09_30_mg_per_L": {
+   "recomputed": 58.85367939512899,
+   "mf6": 58.85367939512874,
+   "rel_difference": 4.440892098500626e-15
+  },
+  "max_rel_difference_all_days": 5.329070518200751e-15
+ },
+ "check_seepage_chloride": {
+  "sum_flow_x_conc_kg": 1069.750724173706,
+  "mf6_listing_kg": 1069.7507240999998,
+  "rel_difference": 6.890021886363229e-11,
+  "moved_to_pond_kg": 802.3131212542667
+ },
+ "check_system_chloride_balance": {
+  "in_kg": {
+   "fringe rain": 495.6530132286007,
+   "upland infiltration": 3271.1662889852737,
+   "pond rain": 137.3425480821139,
+   "ghb inflow": 587.2241340567225
+  },
+  "out_kg": {
+   "ghb outflow": 6235.696863242852,
+   "drain water leaving the site": 880.8066558326385,
+   "weir": 3626.5455872764833
+  },
+  "storage_change_kg": {
+   "groundwater": -6354.825708798635,
+   "unsaturated zone": 440.37616568000533,
+   "pond": -337.21358267724037
+  },
+  "residual_kg": -3.796607255935669e-06,
+  "residual_over_total_in": -8.453086127895615e-10,
+  "chloride_that_transpiration_would_remove_at_cell_concentration_kg": 646.5102292022635
+ },
+ "check_cell_balance_reference": {
+  "p1": {
+   "cell_1based": 344,
+   "max_step_residual_over_cell_mass_per_step": 0.00010396802590295588,
+   "cumulative_residual_over_cell_mass": -0.05566411542092802
+  },
+  "p2": {
+   "cell_1based": 775,
+   "max_step_residual_over_cell_mass_per_step": 1.1181027639111813e-05,
+   "cumulative_residual_over_cell_mass": -0.003498597658706854
+  }
+ },
+ "check_cell_balance_advection_only": {
+  "p1": {
+   "cell_1based": 344,
+   "max_step_residual_over_cell_mass_per_step": 4.393815720095678e-13,
+   "cumulative_residual_over_cell_mass": -6.416770215552273e-11
+  },
+  "p2": {
+   "cell_1based": 775,
+   "max_step_residual_over_cell_mass_per_step": 8.445227719292458e-12,
+   "cumulative_residual_over_cell_mass": -2.7153291659175715e-10
+  },
+  "answer": {
+   "pond_stage_2022_08_31_m": 99.9575869736956,
+   "pond_chloride_2022_09_30_mg_per_L": 72.47732852587492,
+   "pond_chloride_2023_09_30_mg_per_L": 58.63268336223381,
+   "gw_chloride_p1_2023_09_30_mg_per_L": 81.28069409269771,
+   "gw_chloride_p2_2023_09_30_mg_per_L": 31.551408764149482,
+   "seepage_chloride_wy2023_kg": 1054.5694515
+  }
+ },
+ "runs": {
+  "dt_half": {
+   "variant": {
+    "nstp": "x2"
+   },
+   "answer": {
+    "pond_stage_2022_08_31_m": 99.95674546149095,
+    "pond_chloride_2022_09_30_mg_per_L": 72.4143052304876,
+    "pond_chloride_2023_09_30_mg_per_L": 58.83920138701278,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 80.0765555327226,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 31.703462341138472,
+    "seepage_chloride_wy2023_kg": 1070.2454088000002
+   },
+   "wall_s": 100.06046557426453,
+   "shift_over_tol": {
+    "pond_stage_2022_08_31_m": 0.08415122046443457,
+    "pond_chloride_2022_09_30_mg_per_L": 0.004172673587879011,
+    "pond_chloride_2023_09_30_mg_per_L": 0.008200001690495526,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 0.003017374135963584,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 0.005169770319767373,
+    "seepage_chloride_wy2023_kg": 0.015414329365267827
+   },
+   "max_shift_over_tol": 0.08415122046443457
+  },
+  "dt_2day": {
+   "variant": {
+    "nstp": 15
+   },
+   "answer": {
+    "pond_stage_2022_08_31_m": 99.95925620025352,
+    "pond_chloride_2022_09_30_mg_per_L": 72.38418850519339,
+    "pond_chloride_2023_09_30_mg_per_L": 58.87899517012499,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 80.09652810975066,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 31.717982600531176,
+    "seepage_chloride_wy2023_kg": 1068.7584221000002
+   },
+   "wall_s": 25.496302366256714,
+   "shift_over_tol": {
+    "pond_stage_2022_08_31_m": 0.1669226557922343,
+    "pond_chloride_2022_09_30_mg_per_L": 0.009692218261994017,
+    "pond_chloride_2023_09_30_mg_per_L": 0.01433825676176077,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 0.005295824383083307,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 0.01009460600639385,
+    "seepage_chloride_wy2023_kg": 0.0309200382744773
+   },
+   "max_shift_over_tol": 0.1669226557922343
+  },
+  "dt_5day": {
+   "variant": {
+    "nstp": 6
+   },
+   "answer": {
+    "pond_stage_2022_08_31_m": 99.96336785645266,
+    "pond_chloride_2022_09_30_mg_per_L": 72.3146134525898,
+    "pond_chloride_2023_09_30_mg_per_L": 58.92943196293961,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 80.12947589696867,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 31.746842573098466,
+    "seepage_chloride_wy2023_kg": 1065.3475858999998
+   },
+   "wall_s": 12.524685621261597,
+   "shift_over_tol": {
+    "pond_stage_2022_08_31_m": 0.5780882757065342,
+    "pond_chloride_2022_09_30_mg_per_L": 0.04172261234948336,
+    "pond_chloride_2023_09_30_mg_per_L": 0.04290446442172283,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 0.019009702943753964,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 0.04043356002336924,
+    "seepage_chloride_wy2023_kg": 0.13720137787877312
+   },
+   "max_shift_over_tol": 0.5780882757065342
+  },
+  "ims_tighter": {
+   "variant": {
+    "ims": {
+     "outer_dvclose": 1e-09,
+     "inner_dvclose": 1e-10,
+     "rclose": 1e-07
+    },
+    "cl_tol": 1e-09
+   },
+   "answer": {
+    "pond_stage_2022_08_31_m": 99.95758667852608,
+    "pond_chloride_2022_09_30_mg_per_L": 72.40525904272435,
+    "pond_chloride_2023_09_30_mg_per_L": 58.85368973300142,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 80.08380542479188,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 31.708381269757442,
+    "seepage_chloride_wy2023_kg": 1069.7505680999998
+   },
+   "wall_s": 56.89883542060852,
+   "shift_over_tol": {
+    "pond_stage_2022_08_31_m": 2.9516951371988398e-05,
+    "pond_chloride_2022_09_30_mg_per_L": 8.063599050521006e-06,
+    "pond_chloride_2023_09_30_mg_per_L": 5.855126808730732e-06,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 2.530800386465145e-07,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 1.2376857241273738e-06,
+    "seepage_chloride_wy2023_kg": 4.8609455314034575e-06
+   },
+   "max_shift_over_tol": 2.9516951371988398e-05
+  },
+  "ims_1e-4": {
+   "variant": {
+    "ims": {
+     "outer_dvclose": 0.0001,
+     "inner_dvclose": 1e-05,
+     "rclose": 0.01
+    }
+   },
+   "answer": {
+    "pond_stage_2022_08_31_m": 99.95776941048248,
+    "pond_chloride_2022_09_30_mg_per_L": 72.39756241062122,
+    "pond_chloride_2023_09_30_mg_per_L": 58.85216430233835,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 80.08592014082967,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 31.708983647427843,
+    "seepage_chloride_wy2023_kg": 1069.5319573
+   },
+   "wall_s": 36.87295913696289,
+   "shift_over_tol": {
+    "pond_stage_2022_08_31_m": 0.01824367868863419,
+    "pond_chloride_2022_09_30_mg_per_L": 0.0035352489847626824,
+    "pond_chloride_2023_09_30_mg_per_L": 0.0008581127557676794,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 0.000880462689889894,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 0.0006344852884556469,
+    "seepage_chloride_wy2023_kg": 0.00681675319528184
+   },
+   "max_shift_over_tol": 0.01824367868863419
+  },
+  "cl_tol_1e-4": {
+   "variant": {
+    "cl_tol": 0.0001
+   },
+   "answer": {
+    "pond_stage_2022_08_31_m": 99.9575869736956,
+    "pond_chloride_2022_09_30_mg_per_L": 72.40524152731925,
+    "pond_chloride_2023_09_30_mg_per_L": 58.85367939512874,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 80.08380481676322,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 31.70838009240716,
+    "seepage_chloride_wy2023_kg": 1069.7507240999998
+   },
+   "wall_s": 47.529196977615356,
+   "shift_over_tol": {
+    "pond_stage_2022_08_31_m": 0.0,
+    "pond_chloride_2022_09_30_mg_per_L": 0.0,
+    "pond_chloride_2023_09_30_mg_per_L": 0.0,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 1.1829986306400968e-13,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 0.0,
+    "seepage_chloride_wy2023_kg": 0.0
+   },
+   "max_shift_over_tol": 1.1829986306400968e-13
+  },
+  "xt3d_off": {
+   "variant": {
+    "xt3d_off": true
+   },
+   "answer": {
+    "pond_stage_2022_08_31_m": 99.9575869736956,
+    "pond_chloride_2022_09_30_mg_per_L": 72.46620513707758,
+    "pond_chloride_2023_09_30_mg_per_L": 58.79315520678936,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 80.30180004689203,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 31.737107328988063,
+    "seepage_chloride_wy2023_kg": 1068.4497754
+   },
+   "wall_s": 37.303390979766846,
+   "shift_over_tol": {
+    "pond_stage_2022_08_31_m": 0.0,
+    "pond_chloride_2022_09_30_mg_per_L": 0.028065928410873277,
+    "pond_chloride_2023_09_30_mg_per_L": 0.03427947012626272,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 0.09073629415556558,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 0.030199415735086544,
+    "seepage_chloride_wy2023_kg": 0.04053744081654931
+   },
+   "max_shift_over_tol": 0.09073629415556558
+  },
+  "tvd": {
+   "variant": {
+    "scheme": "tvd"
+   },
+   "answer": {
+    "pond_stage_2022_08_31_m": 99.9575869736956,
+    "pond_chloride_2022_09_30_mg_per_L": 72.64985257564715,
+    "pond_chloride_2023_09_30_mg_per_L": 58.55788344872909,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 82.04542463989767,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 30.972231252812993,
+    "seepage_chloride_wy2023_kg": 1058.7272593000002
+   },
+   "wall_s": 52.844395875930786,
+   "shift_over_tol": {
+    "pond_stage_2022_08_31_m": 0.0,
+    "pond_chloride_2022_09_30_mg_per_L": 0.11261203524683264,
+    "pond_chloride_2023_09_30_mg_per_L": 0.16753183456537124,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 0.8164862744398295,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 0.7738741172405351,
+    "seepage_chloride_wy2023_kg": 0.34349014063607625
+   },
+   "max_shift_over_tol": 0.8164862744398295
+  },
+  "alt_fmi_auxmixed_ts": {
+   "variant": {
+    "coupling": "fmi",
+    "evt": "auxmixed",
+    "rain_input": "ts"
+   },
+   "answer": {
+    "pond_stage_2022_08_31_m": 99.9575869736956,
+    "pond_chloride_2022_09_30_mg_per_L": 72.40524152731925,
+    "pond_chloride_2023_09_30_mg_per_L": 58.85367939512874,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 80.0838048167635,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 31.70838009240716,
+    "seepage_chloride_wy2023_kg": 1069.7507240999998
+   },
+   "wall_s": 54.33813166618347,
+   "shift_over_tol": {
+    "pond_stage_2022_08_31_m": 0.0,
+    "pond_chloride_2022_09_30_mg_per_L": 0.0,
+    "pond_chloride_2023_09_30_mg_per_L": 0.0,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 0.0,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 0.0,
+    "seepage_chloride_wy2023_kg": 0.0
+   },
+   "max_shift_over_tol": 0.0
+  },
+  "no_ghb_conc": {
+   "variant": {
+    "ghb": false
+   },
+   "answer": {
+    "pond_stage_2022_08_31_m": 99.9575869736956,
+    "pond_chloride_2022_09_30_mg_per_L": 72.40524152671082,
+    "pond_chloride_2023_09_30_mg_per_L": 58.85367661664047,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 80.08380479960742,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 31.695452844474406,
+    "seepage_chloride_wy2023_kg": 1069.7506879999999
+   },
+   "wall_s": 48.080495834350586,
+   "shift_over_tol": {
+    "pond_stage_2022_08_31_m": 0.0,
+    "pond_chloride_2022_09_30_mg_per_L": 2.8010105389358864e-10,
+    "pond_chloride_2023_09_30_mg_per_L": 1.5736700999761001e-06,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 7.1408873141875915e-09,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 0.013589728115071408,
+    "seepage_chloride_wy2023_kg": 1.1248726510190373e-06
+   },
+   "max_shift_over_tol": 0.013589728115071408
+  },
+  "season_changes_one_period_early": {
+   "variant": {
+    "season_shift": -1
+   },
+   "answer": {
+    "pond_stage_2022_08_31_m": 99.9575869736956,
+    "pond_chloride_2022_09_30_mg_per_L": 72.4399036990519,
+    "pond_chloride_2023_09_30_mg_per_L": 58.735770076132,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 80.16114026066103,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 31.94792830154065,
+    "seepage_chloride_wy2023_kg": 1077.5010998
+   },
+   "wall_s": 48.039822816848755,
+   "shift_over_tol": {
+    "pond_stage_2022_08_31_m": 0.0,
+    "pond_chloride_2022_09_30_mg_per_L": 0.015957487331710242,
+    "pond_chloride_2023_09_30_mg_per_L": 0.06678105215542211,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 0.03218938130893953,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 0.25182429001983847,
+    "seepage_chloride_wy2023_kg": 0.24150098789044847
+   },
+   "max_shift_over_tol": 0.25182429001983847
+  },
+  "other_dispersivities_zero": {
+   "variant": {
+    "dsp_extra": {
+     "alv": 0.0,
+     "ath2": 0.0,
+     "atv": 0.0
+    }
+   },
+   "answer": {
+    "pond_stage_2022_08_31_m": 99.9575869736956,
+    "pond_chloride_2022_09_30_mg_per_L": 72.40524152731925,
+    "pond_chloride_2023_09_30_mg_per_L": 58.85367939512874,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 80.0838048167635,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 31.70838009240716,
+    "seepage_chloride_wy2023_kg": 1069.7507240999998
+   },
+   "wall_s": 48.215479612350464,
+   "shift_over_tol": {
+    "pond_stage_2022_08_31_m": 0.0,
+    "pond_chloride_2022_09_30_mg_per_L": 0.0,
+    "pond_chloride_2023_09_30_mg_per_L": 0.0,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 0.0,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 0.0,
+    "seepage_chloride_wy2023_kg": 0.0
+   },
+   "max_shift_over_tol": 0.0
+  },
+  "worst_combination": {
+   "variant": {
+    "nstp": 15,
+    "ims": {
+     "outer_dvclose": 0.0001,
+     "inner_dvclose": 1e-05,
+     "rclose": 0.01
+    },
+    "cl_tol": 0.0001,
+    "xt3d_off": true,
+    "coupling": "fmi",
+    "evt": "auxmixed",
+    "rain_input": "ts"
+   },
+   "answer": {
+    "pond_stage_2022_08_31_m": 99.9594108411404,
+    "pond_chloride_2022_09_30_mg_per_L": 72.43576690357597,
+    "pond_chloride_2023_09_30_mg_per_L": 58.81430218279198,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 80.31292006123944,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 31.747225473609934,
+    "seepage_chloride_wy2023_kg": 1067.3638589999996
+   },
+   "wall_s": 17.666831970214844,
+   "shift_over_tol": {
+    "pond_stage_2022_08_31_m": 0.1823867444798566,
+    "pond_chloride_2022_09_30_mg_per_L": 0.014053023240129877,
+    "pond_chloride_2023_09_30_mg_per_L": 0.022302322608351622,
+    "gw_chloride_p1_2023_09_30_mg_per_L": 0.09536478484431155,
+    "gw_chloride_p2_2023_09_30_mg_per_L": 0.04083608296352185,
+    "seepage_chloride_wy2023_kg": 0.07437449511141522
+   },
+   "max_shift_over_tol": 0.1823867444798566
+  }
+ },
+ "tol": {
+  "pond_stage_2022_08_31_m": [
+   "abs",
+   0.01
+  ],
+  "pond_chloride_2022_09_30_mg_per_L": [
+   "rel",
+   0.03
+  ],
+  "pond_chloride_2023_09_30_mg_per_L": [
+   "rel",
+   0.03
+  ],
+  "gw_chloride_p1_2023_09_30_mg_per_L": [
+   "rel",
+   0.03
+  ],
+  "gw_chloride_p2_2023_09_30_mg_per_L": [
+   "rel",
+   0.03
+  ],
+  "seepage_chloride_wy2023_kg": [
+   "rel",
+   0.03
+  ]
+ },
+ "total_wall_s": 447.82869243621826
+}

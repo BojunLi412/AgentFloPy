@@ -1,0 +1,35 @@
+{
+ "reference": {
+  "drawdown_east_m": 1.1790545214782107,
+  "drawdown_north_m": 0.8264026536092928
+ },
+ "dupuit_series": {
+  "drawdown_east_m": 1.174067845928434,
+  "drawdown_north_m": 0.8246440460006248
+ },
+ "max_rel_diff_dupuit_series": 0.004229385036007338,
+ "refined_x3": {
+  "drawdown_east_m": 1.1745351142087799,
+  "drawdown_north_m": 0.8248249608478773
+ },
+ "max_rel_diff_refined_x3": 0.0038330774252616218,
+ "max_rel_diff_newton": 0.002330768574449804,
+ "max_rel_diff_default_solver_any_start": 0.0005245930409893962,
+ "confined_instead_of_unconfined": {
+  "drawdown_east_m": 0.915436430987743,
+  "drawdown_north_m": 0.6474616697745965
+ },
+ "lowest_head_m": 16.009976885330925,
+ "stated_start_and_closure_1e-6_difference_over_tolerance": {
+  "MF6_DEFAULT": 1.972195868671796e-05,
+  "SIMPLE": 1.972195868671796e-05,
+  "MODERATE": 6.439198349835817e-07,
+  "COMPLEX": 2.438594212957376e-06
+ },
+ "outer_closure_1e-6_only": {
+  "MF6_DEFAULT": "MF6 did not converge",
+  "SIMPLE": "MF6 did not converge",
+  "MODERATE": 9.12699230090278e-06,
+  "COMPLEX": 2.891475809073291e-05
+ }
+}

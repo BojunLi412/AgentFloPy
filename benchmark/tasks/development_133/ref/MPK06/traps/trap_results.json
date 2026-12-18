@@ -1,0 +1,44 @@
+{
+ "sft_inflow_conc0": {
+  "description": "SFT INFLOW concentrations (upstream 1.2 mg/L, effluent 22 mg/L) not set -> default 0",
+  "normal_termination": true,
+  "nitrate_gauge_mg_per_L": {
+   "answer": 1.3980203239899853,
+   "shift": -0.7851315129733824,
+   "shift_over_tol": 26.17105043244608
+  },
+  "nitrate_load_gauge_kg_per_d": {
+   "answer": 30.754043517313384,
+   "shift": -0.78513284368242,
+   "shift_over_tol": 26.171094789414
+  }
+ },
+ "rch_no_ssm": {
+  "description": "recharge nitrate (14 mg/L) not passed to GWT via SSM",
+  "normal_termination": true,
+  "nitrate_gauge_mg_per_L": {
+   "answer": 5.876165113899508,
+   "shift": -0.09686383961952727,
+   "shift_over_tol": 3.2287946539842425
+  },
+  "nitrate_load_gauge_kg_per_d": {
+   "answer": 129.26552963981,
+   "shift": -0.09686943286154942,
+   "shift_over_tol": 3.228981095384981
+  }
+ },
+ "no_time_conv": {
+  "description": "SFR TIME_CONVERSION not set (Manning in seconds) in a day-based model",
+  "normal_termination": true,
+  "nitrate_gauge_mg_per_L": {
+   "answer": 20.99781666284452,
+   "shift": 2.227255727106314,
+   "shift_over_tol": 74.24185757021046
+  },
+  "nitrate_load_gauge_kg_per_d": {
+   "answer": 0.013346353299850662,
+   "shift": -0.9999067539532116,
+   "shift_over_tol": 33.33022513177372
+  }
+ }
+}

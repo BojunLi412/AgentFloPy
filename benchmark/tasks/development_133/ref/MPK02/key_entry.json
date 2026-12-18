@@ -1,0 +1,8 @@
+{
+  "answer": {
+    "depletion_60d_L_per_s": 6.362234635691695,
+    "depletion_365d_L_per_s": 12.57151054582664
+  },
+  "reference_script": "ref/MPK02/model.py",
+  "verification": "Reference uses 1-day steps. Time-step refinement: dt=0.5 d gives 6.377/12.574 L/s (+0.24%/+0.02%, < tol/2); dt=5 d (the coarsest allowed by the text) gives 6.241/12.549 (-1.9%/-0.2%, inside tol). Grid is specified. Baseline check: transient run without pumping reproduces the steady gauge flow (depletion 5e-7 L/s). Traps -> confined_storage: 60d 14.428 L/s (+126.8%, 25.4x tol), 365d 14.428 L/s (+14.8%, 3.0x tol); rlen_valley: 60d 5.687 L/s (-10.6%, 2.1x tol), 365d 12.162 L/s (-3.3%, 0.7x tol); total_exchange: 60d 9.231 L/s (+45.1%, 9.0x tol), 365d 19.798 L/s (+57.5%, 11.5x tol) Standard (non-Newton) formulation: 6.358/12.569 L/s (-0.07%/-0.02%)."
+}

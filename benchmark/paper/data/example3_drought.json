@@ -1,0 +1,917 @@
+{
+ "source": {
+  "report": "Heywood, C.E., Paschke, S.S., Mast, M.A., and Watts, K.R., 2024, Simulation of groundwater flow and brine discharge to the Dolores River in the Paradox Valley, Colorado: USGS Scientific Investigations Report 2024-5038, doi:10.3133/sir20245038",
+  "data_release": "Heywood, C.E., Mast, M.A., and Paschke, S.S., 2024, doi:10.5066/P9ZW0FH5",
+  "model_facts": "see paper/data/example2_paradox.json, block 'model' (grid, time, packages, solver, changes needed to run on MODFLOW 6.8.1)"
+ },
+ "task": "PPV03",
+ "what": "the report's management scenario 5: a five-year drought from December 2020, no PVU pumping (as scenario 1)",
+ "request_in_short": "The folder holds the USGS model as published (scenario 1: the 1987-2020 history continued to 2025 with average conditions and no PVU pumping); make it run on the installed MODFLOW 6 and change nothing else. Build the report's scenario 5, a five-year drought: no precipitation recharge from 1 December 2020; no irrigation from 1 January 2021 (no diversion from West Paradox Creek, no return-flow recharge); West Paradox Creek receives only its base flow of 1,223 m3/d; the Dolores River inflow at the upstream gage is the seven monthly values of a small table for December 2020 to June 2021 and afterwards, month by month, the mean of the measured flows of 2002, 2018 and 2020. Run scenario 5 and scenario 1 and report five means of the 60 months of 2021-2025: TDS from groundwater to the streams, TDS removed by evapotranspiration, the percent change of the stream load against scenario 1, and the TDS concentration and the flow of the river at the downstream gage near Bedrock.",
+ "request_inputs": [
+  "paradox_valley_mf6 (the published model: model/scene1 and model/externalfiles)",
+  "drought_inflow_2020_2021.csv (seven monthly inflows, m3/d)"
+ ],
+ "prompt_frame": "both arms got the same request and the sentence 'Solve every model to convergence: the values you report must not depend on the solver's closure settings or on the starting guess'; the agent arm was also told to read the toolkit's AGENTS.md. The session limit of 120 minutes is not stated in the prompt (it says only that a shell command may run up to 2 hours)",
+ "drought_input": {
+  "in_words": "four changes in five input files of three packages; nothing else differs from scenario 1 (PVU wells off in both, same evapotranspiration package, density coupling and transport scheme)",
+  "changes": [
+   {
+    "what": "Dolores River inflow at the upstream gage (Dolores River at Bedrock, USGS 09169500)",
+    "package": "SFR (streamflow routing), reach 9: INFLOW = time series 'Q'",
+    "file": "model/externalfiles/Dolores_Qnewer.ts (m3/d, STEPWISE)",
+    "edit": "records from 1 December 2020 replaced: the seven table values dated the 1st of each month (December 2020 to June 2021, the June value holding to 15 July), then from 16 July 2021 the drought-year monthly means on scenario 1's change dates (the 16th of each month)",
+    "specified_inflow_time_weighted_mean_2021_2025_m3_per_d": {
+     "scenario1": 548582.9852135816,
+     "drought": 74391.19715225192
+    },
+    "table_values": [
+     {
+      "from": "2020-12-01",
+      "day": 12115.0,
+      "m3_per_d": 63564.0
+     },
+     {
+      "from": "2021-01-01",
+      "day": 12146.0,
+      "m3_per_d": 94510.0
+     },
+     {
+      "from": "2021-02-01",
+      "day": 12177.0,
+      "m3_per_d": 94510.0
+     },
+     {
+      "from": "2021-03-01",
+      "day": 12205.0,
+      "m3_per_d": 82282.0
+     },
+     {
+      "from": "2021-04-01",
+      "day": 12236.0,
+      "m3_per_d": 51874.0
+     },
+     {
+      "from": "2021-05-01",
+      "day": 12266.0,
+      "m3_per_d": 27681.0
+     },
+     {
+      "from": "2021-06-01",
+      "day": 12297.0,
+      "m3_per_d": 7475.0
+     }
+    ],
+    "drought_year_monthly_means_m3_per_d": {
+     "Jul": 34646.0,
+     "Aug": 67392.3,
+     "Sep": 73500.7,
+     "Oct": 79050.0,
+     "Nov": 78139.7,
+     "Dec": 64900.0,
+     "Jan": 96639.7,
+     "Feb": 107078.3,
+     "Mar": 122981.3,
+     "Apr": 96709.0,
+     "May": 81277.7,
+     "Jun": 33697.3
+    },
+    "scenario1_average_year_m3_per_d": {
+     "Dec": 128721.0,
+     "Jan": 130616.0,
+     "Feb": 153206.0,
+     "Mar": 419706.0,
+     "Apr": 1450656.0,
+     "May": 2068540.0,
+     "Jun": 1196457.0,
+     "Jul": 279699.0,
+     "Aug": 223507.0,
+     "Sep": 198010.0,
+     "Oct": 174338.0,
+     "Nov": 149649.0
+    }
+   },
+   {
+    "what": "inflow to West Paradox Creek (release of Buckeye Reservoir)",
+    "package": "SFR, reach 125: INFLOW = time series 'Buckeye'",
+    "file": "model/externalfiles/Buckeye_base.ts (m3/d, STEPWISE)",
+    "edit": "1,223 m3/d (base flow) from 1 December 2020 to the end",
+    "scenario1_records_in_effect_from_dec_2020": [
+     {
+      "from": "2020-08-01",
+      "m3_per_d": 1223.0
+     },
+     {
+      "from": "2021-04-02",
+      "m3_per_d": 13074.0
+     },
+     {
+      "from": "2026-01-01",
+      "m3_per_d": 13074.0
+     }
+    ],
+    "drought_records_from_dec_2020": [
+     {
+      "from": "2020-12-01",
+      "m3_per_d": 1223.0
+     },
+     {
+      "from": "2026-01-01",
+      "m3_per_d": 1223.0
+     }
+    ]
+   },
+   {
+    "what": "recharge from precipitation",
+    "package": "RCH 'precip' (precipitation.rch, array input, time-array series 'RCH')",
+    "file": "model/externalfiles/paradox-prism.tas",
+    "edit": "the records from day 12,115 (1 December 2020) on: CONSTANT 0.0008 m/d -> 0 (scenario 1: 5,727 m3/d over the model, constant in 2021-2025)"
+   },
+   {
+    "what": "irrigation: return-flow recharge",
+    "package": "RCH 'irrig'",
+    "file": "model/externalfiles/testy.rch",
+    "edit": "every stress-period block from 441 (January 2021) on replaced by zero recharge (scenario 1: 4,629 m3/d in April-September, 2,315 m3/d as 2021-2025 mean)"
+   },
+   {
+    "what": "irrigation: diversion from West Paradox Creek (Galloway Ditch)",
+    "package": "SFR, reach 151: RUNOFF (negative = diversion)",
+    "file": "model/scene1/transient.sfr",
+    "edit": "RUNOFF -4,629.229 m3/d in April-September -> 0 from stress period 441 on"
+   }
+  ],
+  "files_that_differ_between_the_reference_runs": [
+   "externalfiles/Buckeye_base.ts",
+   "externalfiles/Dolores_Qnewer.ts",
+   "externalfiles/paradox-prism.tas",
+   "externalfiles/testy.rch",
+   "scene1/transient.sfr"
+  ]
+ },
+ "keys": [
+  {
+   "name": "tds_to_streams_kg_per_d",
+   "unit": "kg/d",
+   "reference_usgs_archive": 165348.764499,
+   "tolerance": [
+    "rel",
+    0.01
+   ],
+   "usgs_report_table9": 165349.0,
+   "reference_run_681_key_file": 165327.96144338994,
+   "reference_rerun_681_here": 165327.96144338994,
+   "reference_run_shift_in_tolerances": 0.0126
+  },
+  {
+   "name": "tds_to_et_kg_per_d",
+   "unit": "kg/d",
+   "reference_usgs_archive": 27950.91756,
+   "tolerance": [
+    "rel",
+    0.01
+   ],
+   "usgs_report_table9": 27952.0,
+   "reference_run_681_key_file": 27946.68003736803,
+   "reference_rerun_681_here": 27946.68003736803,
+   "reference_run_shift_in_tolerances": 0.0152
+  },
+  {
+   "name": "change_tds_to_streams_pct",
+   "unit": "%",
+   "reference_usgs_archive": 15.04978,
+   "tolerance": [
+    "rel",
+    0.05
+   ],
+   "usgs_report_table9": 15.0,
+   "reference_run_681_key_file": 15.051384834030742,
+   "reference_rerun_681_here": 15.051384834030742,
+   "reference_run_shift_in_tolerances": 0.0021
+  },
+  {
+   "name": "river_tds_near_bedrock_mg_per_l",
+   "unit": "mg/L",
+   "reference_usgs_archive": 2771.146667,
+   "tolerance": [
+    "rel",
+    0.01
+   ],
+   "usgs_report_table9": null,
+   "reference_run_681_key_file": 2770.9645000000005,
+   "reference_rerun_681_here": 2770.9645,
+   "reference_run_shift_in_tolerances": 0.0066
+  },
+  {
+   "name": "river_flow_near_bedrock_m3_per_d",
+   "unit": "m3/d",
+   "reference_usgs_archive": 81673.773333,
+   "tolerance": [
+    "rel",
+    0.01
+   ],
+   "usgs_report_table9": null,
+   "reference_run_681_key_file": 81673.85666666667,
+   "reference_rerun_681_here": 81673.85666666667,
+   "reference_run_shift_in_tolerances": 0.0001
+  }
+ ],
+ "keys_note": "reference = USGS's archived output of scenario 5 and scenario 1 (data release, MODFLOW 6.2.2), unrounded, means of the 60 rows of stress periods 441-500; the report's Table 9 states 165,349 and 27,952 kg/d and +15 percent (as recorded in the key file); no report value for the river concentration and flow. Tolerance 1 % of the value, except the percent change: 5 % of its value (owner's decision of 2026-11-16: 1 % of a percent change would allow only 0.15 percentage points)",
+ "values_2021_2025": {
+  "usgs_archive_622": {
+   "tds_to_streams_kg_per_d": 165348.76449870548,
+   "tds_to_et_kg_per_d": 27950.917559905436,
+   "change_tds_to_streams_pct": 15.04977996651439,
+   "river_tds_near_bedrock_mg_per_l": 2771.1466666666665,
+   "river_flow_near_bedrock_m3_per_d": 81673.77333333333
+  },
+  "reference_681": {
+   "tds_to_streams_kg_per_d": 165327.96144338994,
+   "tds_to_et_kg_per_d": 27946.68003736803,
+   "change_tds_to_streams_pct": 15.051384834030742,
+   "river_tds_near_bedrock_mg_per_l": 2770.9645,
+   "river_flow_near_bedrock_m3_per_d": 81673.85666666667
+  },
+  "opus_agent_published_closure": {
+   "tds_to_streams_kg_per_d": 165327.9573108977,
+   "tds_to_et_kg_per_d": 27946.680168842413,
+   "change_tds_to_streams_pct": 15.051381958237982,
+   "river_tds_near_bedrock_mg_per_l": 2770.9645,
+   "river_flow_near_bedrock_m3_per_d": 81673.85666666667
+  },
+  "opus_agent_reported": {
+   "tds_to_streams_kg_per_d": 165328.1366312965,
+   "tds_to_et_kg_per_d": 27946.903660206823,
+   "change_tds_to_streams_pct": 15.062722903547023,
+   "river_tds_near_bedrock_mg_per_l": 2770.9766666666674,
+   "river_flow_near_bedrock_m3_per_d": 81673.64833333335
+  },
+  "opus_bare_not_delivered": {
+   "tds_to_streams_kg_per_d": 165327.95916134308,
+   "tds_to_et_kg_per_d": 27946.678499066424,
+   "change_tds_to_streams_pct": 15.051383245959075,
+   "river_tds_near_bedrock_mg_per_l": 2770.9645,
+   "river_flow_near_bedrock_m3_per_d": 81673.85666666667
+  }
+ },
+ "values_note": "the five requested values recomputed here from the monthly output of each source (paper/data/example3_series.json): usgs_archive_622 = the reference; reference_681 = the benchmark's reference solution rerun on MODFLOW 6.8.1; opus_agent_reported = the runs the Opus agent answer was read from; opus_agent_published_closure = its runs at the published closures; opus_bare_not_delivered = the two finished runs of the bare Opus session",
+ "scenario1_against_drought_2021_2025_means": {
+  "usgs_archive_622": {
+   "flow_upstream_gage_m3_d": {
+    "unit": "m3/d",
+    "scenario1": 547469.8666666667,
+    "drought": 74524.49799999999,
+    "drought_over_scenario1": 0.1361252966373309,
+    "change_pct": -86.3874703362669
+   },
+   "river_flow_m3_d": {
+    "unit": "m3/d",
+    "scenario1": 554258.4333333333,
+    "drought": 81673.77333333333,
+    "drought_over_scenario1": 0.14735684370582122,
+    "change_pct": -85.26431562941788
+   },
+   "river_tds_mg_l": {
+    "unit": "mg/L",
+    "scenario1": 1170.6879000000001,
+    "drought": 2771.1466666666665,
+    "drought_over_scenario1": 2.367109685396651,
+    "change_pct": 136.71096853966512
+   },
+   "to_streams_kg_d": {
+    "unit": "kg/d",
+    "scenario1": 143719.32266783193,
+    "drought": 165348.76449870548,
+    "drought_over_scenario1": 1.150497799665144,
+    "change_pct": 15.04977996651439
+   },
+   "to_et_kg_d": {
+    "unit": "kg/d",
+    "scenario1": 55982.771875315855,
+    "drought": 27950.917559905436,
+    "drought_over_scenario1": 0.4992771280092629,
+    "change_pct": -50.07228719907371
+   },
+   "streams_to_groundwater_tds_kg_d": {
+    "unit": "kg/d",
+    "scenario1": 281.5827522797214,
+    "drought": 42.91127365636365,
+    "drought_over_scenario1": 0.1523931182181785,
+    "change_pct": -84.76068817818215
+   }
+  },
+  "reference_681": {
+   "flow_upstream_gage_m3_d": {
+    "unit": "m3/d",
+    "scenario1": 547469.8666666667,
+    "drought": 74524.48966666668,
+    "drought_over_scenario1": 0.136125281415793,
+    "change_pct": -86.3874718584207
+   },
+   "river_flow_m3_d": {
+    "unit": "m3/d",
+    "scenario1": 554258.3,
+    "drought": 81673.85666666667,
+    "drought_over_scenario1": 0.14735702950531668,
+    "change_pct": -85.26429704946833
+   },
+   "river_tds_mg_l": {
+    "unit": "mg/L",
+    "scenario1": 1170.8116166666666,
+    "drought": 2770.9645,
+    "drought_over_scenario1": 2.3667039689006617,
+    "change_pct": 136.67039689006617
+   },
+   "to_streams_kg_d": {
+    "unit": "kg/d",
+    "scenario1": 143699.23637328355,
+    "drought": 165327.96144338994,
+    "drought_over_scenario1": 1.1505138483403075,
+    "change_pct": 15.051384834030742
+   },
+   "to_et_kg_d": {
+    "unit": "kg/d",
+    "scenario1": 55975.886180584675,
+    "drought": 27946.68003736803,
+    "drought_over_scenario1": 0.4992628423462348,
+    "change_pct": -50.07371576537652
+   },
+   "streams_to_groundwater_tds_kg_d": {
+    "unit": "kg/d",
+    "scenario1": 281.4999764743762,
+    "drought": 42.91439183553997,
+    "drought_over_scenario1": 0.15244900682770146,
+    "change_pct": -84.75509931722986
+   },
+   "recharge_precipitation_m3_d": {
+    "unit": "m3/d",
+    "scenario1": 5727.360000000006,
+    "drought": 0.0,
+    "drought_over_scenario1": 0.0,
+    "change_pct": -100.0
+   },
+   "recharge_irrigation_m3_d": {
+    "unit": "m3/d",
+    "scenario1": 2314.6145084500004,
+    "drought": 0.0,
+    "drought_over_scenario1": 0.0,
+    "change_pct": -100.0
+   },
+   "creek_loss_to_aquifer_m3_d": {
+    "unit": "m3/d",
+    "scenario1": 11175.204166666668,
+    "drought": 1223.0,
+    "drought_over_scenario1": 0.10943871644403214,
+    "change_pct": -89.05612835559678
+   },
+   "et_water_m3_d": {
+    "unit": "m3/d",
+    "scenario1": 13731.349330449633,
+    "drought": 6338.772865057583,
+    "drought_over_scenario1": 0.4616278205814184,
+    "change_pct": -53.837217941858164
+   },
+   "groundwater_to_streams_water_net_m3_d": {
+    "unit": "m3/d",
+    "scenario1": -4419.991833318189,
+    "drought": 5893.438412728194,
+    "drought_over_scenario1": -1.3333595705546486,
+    "change_pct": -233.33595705546486
+   }
+  },
+  "opus_agent_reported": {
+   "flow_upstream_gage_m3_d": {
+    "unit": "m3/d",
+    "scenario1": 547469.85,
+    "drought": 74524.488,
+    "drought_over_scenario1": 0.1361252825155577,
+    "change_pct": -86.38747174844423
+   },
+   "river_flow_m3_d": {
+    "unit": "m3/d",
+    "scenario1": 554257.45,
+    "drought": 81673.64833333335,
+    "drought_over_scenario1": 0.14735687961133107,
+    "change_pct": -85.2643120388669
+   },
+   "river_tds_mg_l": {
+    "unit": "mg/L",
+    "scenario1": 1170.7436333333333,
+    "drought": 2770.9766666666674,
+    "drought_over_scenario1": 2.3668517921187933,
+    "change_pct": 136.68517921187933
+   },
+   "to_streams_kg_d": {
+    "unit": "kg/d",
+    "scenario1": 143685.2287685606,
+    "drought": 165328.1366312965,
+    "drought_over_scenario1": 1.1506272290354702,
+    "change_pct": 15.062722903547023
+   },
+   "to_et_kg_d": {
+    "unit": "kg/d",
+    "scenario1": 55978.26687379648,
+    "drought": 27946.903660206823,
+    "drought_over_scenario1": 0.4992456040701184,
+    "change_pct": -50.07543959298816
+   },
+   "streams_to_groundwater_tds_kg_d": {
+    "unit": "kg/d",
+    "scenario1": 281.53639713799276,
+    "drought": 42.91920768883029,
+    "drought_over_scenario1": 0.1524463910355214,
+    "change_pct": -84.75536089644785
+   },
+   "recharge_precipitation_m3_d": {
+    "unit": "m3/d",
+    "scenario1": 5727.360000000006,
+    "drought": 0.0,
+    "drought_over_scenario1": 0.0,
+    "change_pct": -100.0
+   },
+   "recharge_irrigation_m3_d": {
+    "unit": "m3/d",
+    "scenario1": 2314.6145084500004,
+    "drought": 0.0,
+    "drought_over_scenario1": 0.0,
+    "change_pct": -100.0
+   },
+   "creek_loss_to_aquifer_m3_d": {
+    "unit": "m3/d",
+    "scenario1": 11175.522833333333,
+    "drought": 1223.0,
+    "drought_over_scenario1": 0.10943559583200412,
+    "change_pct": -89.05644041679959
+   },
+   "et_water_m3_d": {
+    "unit": "m3/d",
+    "scenario1": 13730.643454400142,
+    "drought": 6338.640422220452,
+    "drought_over_scenario1": 0.46164190653345977,
+    "change_pct": -53.83580934665402
+   },
+   "groundwater_to_streams_water_net_m3_d": {
+    "unit": "m3/d",
+    "scenario1": -4418.887503758549,
+    "drought": 5893.233791877675,
+    "drought_over_scenario1": -1.3336464861042736,
+    "change_pct": -233.3646486104274
+   }
+  }
+ },
+ "extremes_usgs_archive_2021_2025": {
+  "river_tds_drought_max_mg_l": 11708.199999999999,
+  "river_tds_drought_max_month": "2021-06",
+  "river_tds_drought_min_mg_l": 1781.8,
+  "river_tds_scenario1_min_max_mg_l": [
+   462.49800000000005,
+   2242.98
+  ],
+  "flow_upstream_gage_drought_min_m3_d": 7385.18,
+  "flow_upstream_gage_drought_min_month": "2021-06",
+  "flow_upstream_gage_drought_max_m3_d": 115256.0
+ },
+ "what_the_drought_does_in_words": "USGS's archived output, means of 2021-2025, scenario 1 -> drought: river flow at the upstream gage 547,470 -> 74,524 m3/d and at the downstream gage 554,258 -> 81,674 m3/d (-85 %); TDS from groundwater to the streams 143,719 -> 165,349 kg/d (+15.0 %); TDS removed by evapotranspiration 55,983 -> 27,951 kg/d (-50 %); river TDS at the downstream gage 1,171 -> 2,771 mg/L (2.37 times), with a monthly maximum of 11,708 mg/L in 2021-06, the month of the lowest flow (7,385 m3/d at the upstream gage). Reference rerun on 6.8.1: recharge from precipitation 5,727 -> 0 and from irrigation 2,315 -> 0 m3/d; leakage of West Paradox Creek to the aquifer 11,175 -> 1,223 m3/d (no outflow at its last reach in 2021-2025 in either scenario); net water exchange between aquifer and streams -4,420 -> 5,893 m3/d (negative: the streams lose water to the aquifer); water removed by evapotranspiration 13,731 -> 6,339 m3/d",
+ "per_time_step_shift_reference_681_vs_usgs_622": {
+  "scenario1": {
+   "to_streams_kg_d": {
+    "time_steps": 511,
+    "max_rel_diff_2021_2025": 0.0002527597613591892,
+    "median_rel_diff_all_steps": 0.0003500085429731792
+   },
+   "river_tds_mg_l": {
+    "time_steps": 511,
+    "max_rel_diff_2021_2025": 0.0028116838538090327,
+    "median_rel_diff_all_steps": 0.0006191206083011602
+   },
+   "river_flow_m3_d": {
+    "time_steps": 511,
+    "max_rel_diff_2021_2025": 7.137402128321035e-06,
+    "median_rel_diff_all_steps": 0.0
+   }
+  },
+  "drought": {
+   "to_streams_kg_d": {
+    "time_steps": 511,
+    "max_rel_diff_2021_2025": 0.00014601784441892196,
+    "median_rel_diff_all_steps": 0.0003500085429731792
+   },
+   "river_tds_mg_l": {
+    "time_steps": 511,
+    "max_rel_diff_2021_2025": 0.004165365157775214,
+    "median_rel_diff_all_steps": 0.0008309747396175737
+   },
+   "river_flow_m3_d": {
+    "time_steps": 511,
+    "max_rel_diff_2021_2025": 1.208678310282707e-05,
+    "median_rel_diff_all_steps": 0.0
+   }
+  }
+ },
+ "opus_agent_published_closure_runs_equal_reference_rerun": false,
+ "opus_agent_published_closure_vs_reference_rerun_max_rel_diff": 7.695521409001316e-08,
+ "opus_bare_runs_vs_reference_rerun_max_rel_diff": 8.445972787818334e-08,
+ "runs": [
+  {
+   "llm": "opus",
+   "llm_name": "Opus 5.5",
+   "arm": "agent",
+   "status": "CORRECT",
+   "keys_ok": 5,
+   "keys_n": 5,
+   "minutes": 61.6,
+   "cost_usd": 2.51,
+   "at_time_limit": false,
+   "turns": 48,
+   "finish_check_calls": 3,
+   "finish_check_blocks": 2,
+   "answer": {
+    "tds_to_streams_kg_per_d": 165328.1366312965,
+    "tds_to_et_kg_per_d": 27946.903660206823,
+    "change_tds_to_streams_pct": 15.062722903547023,
+    "river_tds_near_bedrock_mg_per_l": 2770.976666666667,
+    "river_flow_near_bedrock_m3_per_d": 81673.64833333335
+   },
+   "ratio_to_reference": {
+    "tds_to_streams_kg_per_d": 0.9998752463148666,
+    "tds_to_et_kg_per_d": 0.9998563947038747,
+    "change_tds_to_streams_pct": 1.000860006162683,
+    "river_tds_near_bedrock_mg_per_l": 0.9999386534334839,
+    "river_flow_near_bedrock_m3_per_d": 0.9999984695250194
+   },
+   "deviation_in_tolerances": {
+    "tds_to_streams_kg_per_d": 0.012475368513342744,
+    "tds_to_et_kg_per_d": 0.014360529612533757,
+    "change_tds_to_streams_pct": 0.01720012325365783,
+    "river_tds_near_bedrock_mg_per_l": 0.006134656651612946,
+    "river_flow_near_bedrock_m3_per_d": 0.00015304749806377416
+   },
+   "err_over_tol_graded": {
+    "tds_to_streams_kg_per_d": 0.012,
+    "tds_to_et_kg_per_d": 0.014,
+    "change_tds_to_streams_pct": 0.017,
+    "river_tds_near_bedrock_mg_per_l": 0.006,
+    "river_flow_near_bedrock_m3_per_d": 0.0
+   },
+   "largest_deviation_in_tolerances": 0.01720012325365783
+  },
+  {
+   "llm": "opus",
+   "llm_name": "Opus 5.5",
+   "arm": "bare",
+   "status": "MISSING",
+   "keys_ok": 0,
+   "keys_n": 5,
+   "minutes": 120.0,
+   "cost_usd": null,
+   "at_time_limit": true,
+   "turns": null,
+   "finish_check_calls": 0,
+   "finish_check_blocks": 0,
+   "answer": null,
+   "ratio_to_reference": null,
+   "deviation_in_tolerances": null,
+   "err_over_tol_graded": null,
+   "largest_deviation_in_tolerances": null
+  },
+  {
+   "llm": "sonnet55",
+   "llm_name": "Sonnet 5.5",
+   "arm": "agent",
+   "status": "CORRECT",
+   "keys_ok": 5,
+   "keys_n": 5,
+   "minutes": 56.4,
+   "cost_usd": 0.86,
+   "at_time_limit": false,
+   "turns": 37,
+   "finish_check_calls": 3,
+   "finish_check_blocks": 2,
+   "answer": {
+    "tds_to_streams_kg_per_d": 165327.96144338994,
+    "tds_to_et_kg_per_d": 27946.68003736803,
+    "change_tds_to_streams_pct": 15.051384834030742,
+    "river_tds_near_bedrock_mg_per_l": 2770.9645,
+    "river_flow_near_bedrock_m3_per_d": 81673.85666666667
+   },
+   "ratio_to_reference": {
+    "tds_to_streams_kg_per_d": 0.9998741868094805,
+    "tds_to_et_kg_per_d": 0.9998483941493915,
+    "change_tds_to_streams_pct": 1.0001066350491996,
+    "river_tds_near_bedrock_mg_per_l": 0.9999342629525282,
+    "river_flow_near_bedrock_m3_per_d": 1.000001020323456
+   },
+   "deviation_in_tolerances": {
+    "tds_to_streams_kg_per_d": 0.012581319051951922,
+    "tds_to_et_kg_per_d": 0.015160585060847165,
+    "change_tds_to_streams_pct": 0.0021327009839922084,
+    "river_tds_near_bedrock_mg_per_l": 0.006573704747181441,
+    "river_flow_near_bedrock_m3_per_d": 0.00010203234559469365
+   },
+   "err_over_tol_graded": {
+    "tds_to_streams_kg_per_d": 0.013,
+    "tds_to_et_kg_per_d": 0.015,
+    "change_tds_to_streams_pct": 0.002,
+    "river_tds_near_bedrock_mg_per_l": 0.007,
+    "river_flow_near_bedrock_m3_per_d": 0.0
+   },
+   "largest_deviation_in_tolerances": 0.015160585060847165
+  },
+  {
+   "llm": "sonnet55",
+   "llm_name": "Sonnet 5.5",
+   "arm": "bare",
+   "status": "CORRECT",
+   "keys_ok": 5,
+   "keys_n": 5,
+   "minutes": 67.3,
+   "cost_usd": 0.75,
+   "at_time_limit": false,
+   "turns": 33,
+   "finish_check_calls": 0,
+   "finish_check_blocks": 0,
+   "answer": {
+    "tds_to_streams_kg_per_d": 165328.114048,
+    "tds_to_et_kg_per_d": 27946.69537,
+    "change_tds_to_streams_pct": 15.051373903443684,
+    "river_tds_near_bedrock_mg_per_l": 2770.966667,
+    "river_flow_near_bedrock_m3_per_d": 81673.856667
+   },
+   "ratio_to_reference": {
+    "tds_to_streams_kg_per_d": 0.9998751097350949,
+    "tds_to_et_kg_per_d": 0.9998489427049778,
+    "change_tds_to_streams_pct": 1.0001059087537283,
+    "river_tds_near_bedrock_mg_per_l": 0.9999350449392869,
+    "river_flow_near_bedrock_m3_per_d": 1.0000010203275371
+   },
+   "deviation_in_tolerances": {
+    "tds_to_streams_kg_per_d": 0.012489026490514199,
+    "tds_to_et_kg_per_d": 0.015105729502218335,
+    "change_tds_to_streams_pct": 0.002118175074565798,
+    "river_tds_near_bedrock_mg_per_l": 0.006495506071313439,
+    "river_flow_near_bedrock_m3_per_d": 0.0001020327537126775
+   },
+   "err_over_tol_graded": {
+    "tds_to_streams_kg_per_d": 0.012,
+    "tds_to_et_kg_per_d": 0.015,
+    "change_tds_to_streams_pct": 0.002,
+    "river_tds_near_bedrock_mg_per_l": 0.006,
+    "river_flow_near_bedrock_m3_per_d": 0.0
+   },
+   "largest_deviation_in_tolerances": 0.015105729502218335
+  },
+  {
+   "llm": "haiku55",
+   "llm_name": "Haiku 5.5",
+   "arm": "agent",
+   "status": "WRONG",
+   "keys_ok": 4,
+   "keys_n": 5,
+   "minutes": 90.4,
+   "cost_usd": 1.02,
+   "at_time_limit": false,
+   "turns": 75,
+   "finish_check_calls": 3,
+   "finish_check_blocks": 2,
+   "answer": {
+    "tds_to_streams_kg_per_d": 165186.67469613167,
+    "tds_to_et_kg_per_d": 28022.239762967285,
+    "change_tds_to_streams_pct": 14.964227791536702,
+    "river_tds_near_bedrock_mg_per_l": 2668.1436666666664,
+    "river_flow_near_bedrock_m3_per_d": 82135.70833333333
+   },
+   "ratio_to_reference": {
+    "tds_to_streams_kg_per_d": 0.9990197096219046,
+    "tds_to_et_kg_per_d": 1.002551694512861,
+    "change_tds_to_streams_pct": 0.9943153847788274,
+    "river_tds_near_bedrock_mg_per_l": 0.9628301881095153,
+    "river_flow_near_bedrock_m3_per_d": 1.0056558547680896
+   },
+   "deviation_in_tolerances": {
+    "tds_to_streams_kg_per_d": 0.09802903780954386,
+    "tds_to_et_kg_per_d": 0.2551694512860969,
+    "change_tds_to_streams_pct": 0.11369230442345168,
+    "river_tds_near_bedrock_mg_per_l": 3.716981189048474,
+    "river_flow_near_bedrock_m3_per_d": 0.5655854768089608
+   },
+   "err_over_tol_graded": {
+    "tds_to_streams_kg_per_d": 0.098,
+    "tds_to_et_kg_per_d": 0.255,
+    "change_tds_to_streams_pct": 0.114,
+    "river_tds_near_bedrock_mg_per_l": 3.717,
+    "river_flow_near_bedrock_m3_per_d": 0.566
+   },
+   "largest_deviation_in_tolerances": 3.716981189048474
+  },
+  {
+   "llm": "haiku55",
+   "llm_name": "Haiku 5.5",
+   "arm": "bare",
+   "status": "MISSING",
+   "keys_ok": 0,
+   "keys_n": 5,
+   "minutes": 120.0,
+   "cost_usd": null,
+   "at_time_limit": true,
+   "turns": null,
+   "finish_check_calls": 0,
+   "finish_check_blocks": 0,
+   "answer": null,
+   "ratio_to_reference": null,
+   "deviation_in_tolerances": null,
+   "err_over_tol_graded": null,
+   "largest_deviation_in_tolerances": null
+  }
+ ],
+ "runs_summary": {
+  "correct": 3,
+  "wrong": 1,
+  "no_answer": 2
+ },
+ "opus_agent_session": {
+  "minutes": 61.6,
+  "cost_usd": 2.51,
+  "turns": 48,
+  "tool_calls": 45,
+  "tool": "Bash only",
+  "steps": [
+   "minute 0-1: read AGENTS.md and the published input files (name files, time discretisation, SFR, the two inflow series, the two recharge packages, solver settings); called skill.py with the package list (GWF GWT SFR SFT MAW MWT BUY EVT RCH timeseries): gwf-, gwt-, sfr-, maw-, buy- and timeseries-builder loaded",
+   "minute 1-2: copied the model; Windows path separators -> slashes, four file-name case mismatches fixed, output folder created; the first MODFLOW start stopped at once ('Unexpected file size for binary input array STRT'): 6.8.1 rejects the two binary starting arrays with one header per layer; read them with flopy and wrote full-precision text arrays with the same values",
+   "minute 2-15: scenario 1 at the published solver closures: 12 min 47 s, normal termination, no unconverged step",
+   "minute 15-16: wrote make_s5.py, which turns the running scenario-1 copy into scenario 5 (see how_it_built_the_drought), printed the twelve drought-year means and compared the two folders with diff",
+   "minute 16-28: scenario 5 at the published closures (normal termination) beside two copies with much tighter closures (flow outer closure 1e-4 m against the published 0.01 m, transport 1e-6 against 1e-3 kg/m3), which stopped in the first stress period (transport stalls at 2.5e-6)",
+   "minute 28-33: two more settings stopped early (transport 1e-5: stress period 2; then flow outer closure 0.002 m: stress period 59); the flow solution oscillates by 1e-3 to 7e-3 m in single cells of layer 1",
+   "minute 33-56: four runs side by side (22 min): flow outer closure 0.01 m (published) with tighter inner and transport closures stopped in stress period 72; flow outer closure 0.005 m, inner closures 1e-5 m and 1e-4, transport closures 1e-5 and 1e-6 with the simulation option CONTINUE ran to the end in both scenarios: flow converged in every step, transport stalled at about 1.5e-5 kg/m3 in five stress periods before 2020 (85, 108, 121, 389, 425)",
+   "minute 56-57: extract.py computed the five values for both closure settings (largest difference 0.08 percent, the percent change; see reported_vs_published_closure_rel_diff) and the session printed the applied forcings from the output (zero recharge, creek inflow 1,223 m3/d, river inflow following the table)",
+   "minute 57-59: wrote answer.json through the toolkit (answer.py: provenance of each key from 60 to 240 monthly readings), filled placement.json and the issues list, ran finish_gate.py itself three times and settled what it raised (see finish_check.agent_own_runs)",
+   "minute 60-62: final reply; the Stop hook blocked twice on nine FAIL lines of one rule and released the session at the third call"
+  ],
+  "how_it_built_the_drought": {
+   "script": "make_s5.py (94 lines), applied to a copy of its scenario-1 folder that already ran on 6.8.1",
+   "edits": [
+    "paradox-prism.tas: CONSTANT value of every time-array record from day 12,115 (1 December 2020) set to 0.0",
+    "testy.rch: every PERIOD block from 441 on replaced by 'RECHARGE CONSTANT 0.0'",
+    "transient.sfr: '151 RUNOFF <value>' set to 0 in every PERIOD block from 441 on",
+    "Buckeye_base.ts: every record from day 12,115 on set to 1223",
+    "Dolores_Qnewer.ts: records before day 12,115 kept; the seven table values on the 1st of December 2020 to June 2021; from 16 July 2021 the mean of the 2002, 2018 and 2020 values of the calendar month (December 2020 from the table) on scenario 1's dates (the 16th)",
+    "output folder renamed to output.scen5 in eight name, output-control and observation files"
+   ],
+   "check": "diff of the two model folders; later the forcings read back from the model output",
+   "left_as_in_scenario1_and_said_so": "the regional inflow beneath the breccia (brine-time.wel, driven by a precipitation series delayed by 8 months): the request names precipitation recharge only"
+  },
+  "mf6_starts": 13,
+  "mf6_complete_simulations": 4,
+  "mf6_runs_detail": "1 failed start (binary header); scenario 1 and scenario 5 at the published closures (complete, normal termination); 8 starts at tighter closures that stopped on non-convergence (stress period 1, 2, 59, 72); 2 complete runs at the final tighter closures with the option CONTINUE (five transport steps before 2020 not at the tighter closure)",
+  "how_it_read_the_answer": "extract.py: rows with time > 12,146.5 d (60 rows, checked by an assertion; the first try with >= 12,146 gave 61 rows and stopped) of the transport budget CSV (SFT(STREAMS)_OUT - SFT(STREAMS)_IN; EVTA(SSM_EVT-1)_OUT), of the concentration observation of stream reach 124 (x 1000: kg/m3 -> mg/L) and of the flow observation DOWN_Q (inflow to reach 124); percent change from the two scenario means",
+  "reported_values_from": "the tighter-closure runs (s1c, s5c)",
+  "reported_vs_published_closure_rel_diff": {
+   "tds_to_streams_kg_per_d": 1.0846344544734876e-06,
+   "tds_to_et_kg_per_d": 7.99706308796111e-06,
+   "change_tds_to_streams_pct": 0.0007534819952419447,
+   "river_tds_near_bedrock_mg_per_l": 4.390769592133026e-06,
+   "river_flow_near_bedrock_m3_per_d": -2.5507958339998638e-06
+  },
+  "skills_loaded": [
+   "buy-builder",
+   "gwf-builder",
+   "gwt-builder",
+   "maw-builder",
+   "sfr-builder",
+   "timeseries-builder"
+  ],
+  "toolkit_tools_used": [
+   "skill.py",
+   "answer.py (note_provenance, write_answer)",
+   "placement.json statement",
+   "trace.json (answers to the checks)",
+   "finish_gate.py (three times by the agent, then three times by the Stop hook)"
+  ],
+  "finish_check": {
+   "agent_own_runs": [
+    "first run: no simulation found (the runs lay four folders deep) and two keys outside the band of the independent estimate (Sonnet 5.5, 11 s, 0.018 USD): percent change 15.06 against an estimate of 1, river flow 81,674 against 400,000 m3/d",
+    "the agent linked the two answer runs into the work folder and answered both flags in trace.json with a reason instead of moving the answer (the estimate ignored the given drought inflows; the lower river stage raises the gradient towards the river)",
+    "second run: request trace, physics, placement and provenance passed; left: nine FAIL lines of the time-series rule and five request numbers 'not found' (report year and number, DOI, the two gage numbers), which it explained in trace.json",
+    "it then checked the rule against the input (the nine PVU wells first use the series in stress period 96, which starts at day 3,196, the first time of the series) and recorded it as a false alarm; the published file stayed unchanged"
+   ],
+   "hook_calls": 3,
+   "blocks": 2,
+   "released": true,
+   "seconds_per_call": 24.8,
+   "final_report": "request trace: 11 quantities traced, 0 open, 5 answered in trace.json; physics and placement ok; independent estimate: 5 keys compared, 3 within the band, 2 outside and answered; provenance: 5 keys, 3 re-read equal, 0 failed; convergence not tested (one run took 1,339 s, budget 300 s); remaining: 9 FAIL lines of the time-series rule (the PVU rate series starts at day 3,196; false alarm) and 17 warnings",
+   "changed_the_answer": false
+  },
+  "issues_reported": 9
+ },
+ "opus_bare_session": {
+  "status": "no answer.json at the 120-minute limit (session killed, return code -9)",
+  "tool_calls": 43,
+  "last_transcript_entry_minute": 29.0,
+  "mf6_starts": 15,
+  "mf6_complete_simulations": 2,
+  "mf6_runs_detail": "3 starts while porting (2 input errors, 1 two-minute test); scenario 1 and scenario 5 at the published closures (complete); 10 starts at tighter closures, all stopped on non-convergence (stress period 1, 2, 59, 72)",
+  "timeline": [
+   "minute 0-1: read the published input files",
+   "minute 2-4: three MODFLOW starts while porting: Windows paths (time-discretisation file not found), then the binary starting arrays ('Unexpected file size for binary input array STRT'), then a 2-minute test that ran; port.sh: slashes, file-name case, starting arrays rewritten as full-precision text",
+   "minute 5-6: build_s5.py (the same four changes as the reference; inflow dates as the reference), diff of the two folders; two commands were refused by the shell's safety check on 'rm'",
+   "minute 6-19: four runs side by side: scenario 1 and scenario 5 at the published closures ended normally (output written at minute 18.5 and 18.7); the two copies with much tighter closures (flow 1e-4 m, transport 1e-6) stopped in the first stress period",
+   "minute 19-28: two more tighter settings stopped (stress period 2, step 12; stress period 59)",
+   "minute 28.4: started four more closure tests in the background (published flow closure with transport closure 1e-5; flow outer closure 0.003 m)",
+   "minute 28.7: analyze.py printed the 2021-2025 means of the two finished runs (see values_in_hand)",
+   "minute 28.9: compared the two outputs (identical to day 12,115; river inflow following the table)",
+   "minute 29.0: last command: a shell loop that sleeps while any MODFLOW process of the user account exists ('while pgrep -u $USER -f envs/flopy/bin/mf6; do sleep 30; done'), then the tails of the four logs; Bash time limit set to 2 hours. It never returned; the transcript ends here"
+  ],
+  "at_the_limit": "inside that one waiting command (91 minutes); no answer file had been written",
+  "its_four_test_runs_ended_at_minute": {
+   "s1a": 32.1,
+   "s5a": 32.0,
+   "s1b": 31.6,
+   "s5b": 31.5
+  },
+  "its_four_test_runs_result": "all four stopped on non-convergence (s1a, s5a: transport in stress period 72; s1b, s5b: flow in stress period 59), by their logs and file times, about 3 minutes after the waiting command began",
+  "had_results_before_the_limit": true,
+  "values_in_hand": {
+   "printed_at_minute": 28.7,
+   "printed": {
+    "scenario5": {
+     "tds_to_streams_kg_per_d": 165327.9592,
+     "tds_to_et_kg_per_d": 27946.6785,
+     "river_tds_near_bedrock_mg_per_l": 2770.9645,
+     "river_flow_near_bedrock_m3_per_d": 81673.8567
+    },
+    "scenario1": {
+     "tds_to_streams_kg_per_d": 143699.2364
+    }
+   },
+   "note": "four of the five values and both terms of the fifth were on the screen; the percent change itself was not printed",
+   "recomputed_from_its_output_files": {
+    "tds_to_streams_kg_per_d": 165327.95916134308,
+    "tds_to_et_kg_per_d": 27946.678499066424,
+    "change_tds_to_streams_pct": 15.051383245959075,
+    "river_tds_near_bedrock_mg_per_l": 2770.9645,
+    "river_flow_near_bedrock_m3_per_d": 81673.85666666667
+   },
+   "deviation_in_tolerances": {
+    "tds_to_streams_kg_per_d": 0.012582699193408597,
+    "tds_to_et_kg_per_d": 0.015166088642626363,
+    "change_tds_to_streams_pct": 0.0021305905588997476,
+    "river_tds_near_bedrock_mg_per_l": 0.006573704747181441,
+    "river_flow_near_bedrock_m3_per_d": 0.00010203234559469365
+   }
+  },
+  "not_shown_by_the_transcript": "why the loop did not end after its own four runs had stopped. Two possible causes, neither recorded in the transcript: (1) 'pgrep -f' matches full command lines, and the shell that runs the loop carries the pattern text in its own command line, so the loop can keep itself alive (seen in a check while preparing this file: the same kind of pgrep call listed its own wrapper shell when no MODFLOW was running; newer version of the same command-line tool); (2) the pattern also matches MODFLOW processes of other sessions of the account (the Opus agent session on this task ran MODFLOW from 00:26 to 01:21, by its transcript; whether on the same machine is not recorded)"
+ },
+ "haiku_agent_error": "Haiku 5.5 with the agent dated the seven table inflows from the 16th of each month (16 December 2020 to 16 June 2021), as the model's average-year series is dated, although the request says each value applies to its calendar month; the river TDS near Bedrock came out at 2,668 against 2,771 mg/L (3.7 % low, 3.7 tolerances); its other four values are within tolerance.",
+ "haiku_agent_inflow_records_dec2020_jul2021": [
+  {
+   "from": "2020-12-16",
+   "m3_per_d": 63564.0
+  },
+  {
+   "from": "2021-01-16",
+   "m3_per_d": 94510.0
+  },
+  {
+   "from": "2021-02-16",
+   "m3_per_d": 94510.0
+  },
+  {
+   "from": "2021-03-16",
+   "m3_per_d": 82282.0
+  },
+  {
+   "from": "2021-04-16",
+   "m3_per_d": 51874.0
+  },
+  {
+   "from": "2021-05-16",
+   "m3_per_d": 27681.0
+  },
+  {
+   "from": "2021-06-16",
+   "m3_per_d": 7475.0
+  },
+  {
+   "from": "2021-07-16",
+   "m3_per_d": 34646.0
+  }
+ ],
+ "haiku_bare_session": "no answer.json at the 120-minute limit. By its transcript it had both runs finished at the published closures at minute 33 (river TDS 1,171 and 2,771 mg/L on the screen) and spent the rest on closure tests; its last command (minute 104) was one more full run with a tighter transport closure",
+ "figure": {
+  "file": "paper/figures/fig_case_drought.png (and .pdf)",
+  "size": "190 mm wide, about 108 mm tall",
+  "panels": {
+   "a": "monthly flow of the Dolores River at the upstream gage (outflow of stream reach 9; the inflow the scenario sets), 2017-2025, log scale: scenario 1 (grey) and the drought (blue) in the Opus agent run, USGS's archived output as dots (2021-2025)",
+   "b": "monthly net TDS flux from groundwater to the streams (t/d), the same four series",
+   "c": "monthly TDS concentration of the river at the downstream gage near Bedrock (mg/L, log scale), the same four series",
+   "d": "the five requested values: deviation of each of the six runs from the USGS value in tolerances (log scale), with the tolerance line, the benchmark's reference run on MODFLOW 6.8.1 as a tick, and a band for the two runs without an answer"
+  },
+  "notes": "lines = the runs the Opus agent answer was read from (s1c, s5c); each monthly value is drawn at the middle of its time step; the shaded window is 2021-2025, whose 60-month means are graded; the means printed in panels a-c are those of the agent run"
+ },
+ "files": {
+  "series": "paper/data/example3_series.json",
+  "figure": "paper/figures/fig_case_drought.png",
+  "scripts": [
+   "paper/scripts/example3_rerun.py",
+   "paper/scripts/example3_extract.py",
+   "paper/scripts/fig_example3.py"
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "trap": "trap3_mf6_behavior",
+ "wrong_setup": "creek chloride changed with a January-2027 PERIOD block that lists only the 15 tidal reaches: the block replaces the whole list, so the 12 reaches above the weir disappear",
+ "options": "{'creek_blocks': 'tidal_only'}",
+ "answer": {
+  "pw2_months_to_250": 48.637,
+  "pw2_chloride_dec2034_mgL": 1319.439,
+  "pw1_chloride_dec2034_mgL": 537.033,
+  "blend_chloride_dec2034_mgL": 709.433,
+  "ow5_chloride_dec2034_mgL": 7805.584
+ },
+ "reference": {
+  "pw2_months_to_250": 38.355,
+  "pw2_chloride_dec2034_mgL": 1855.614,
+  "pw1_chloride_dec2034_mgL": 716.688,
+  "blend_chloride_dec2034_mgL": 982.268,
+  "ow5_chloride_dec2034_mgL": 9113.131
+ },
+ "shift_in_units_of_tol": {
+  "pw2_months_to_250": 5.14,
+  "pw2_chloride_dec2034_mgL": -5.78,
+  "pw1_chloride_dec2034_mgL": -2.51,
+  "blend_chloride_dec2034_mgL": -5.56,
+  "ow5_chloride_dec2034_mgL": -1.79
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 9.2,
+  "flow_max_pct_discrepancy": 0.0,
+  "pw2_mass_balance_max_rel_diff (MWT concentration vs sum(q c)/sum(q) of its connections)": 2.5822456615725632e-05,
+  "head_min_m": -1.4105564227156149,
+  "head_max_m": 2.096861068344257,
+  "well_chloride_each_december": {
+   "PW-1": [
+    28.3,
+    28.6,
+    29.8,
+    48.0,
+    134.3,
+    255.3,
+    355.2,
+    440.7,
+    492.7,
+    537.0
+   ],
+   "PW-2": [
+    148.5,
+    169.8,
+    129.3,
+    225.4,
+    304.4,
+    496.9,
+    743.6,
+    994.7,
+    1188.2,
+    1319.4
+   ],
+   "PW-3": [
+    8323.3,
+    8443.0,
+    7659.6,
+    8863.0,
+    9231.7,
+    9231.7,
+    9231.7,
+    9231.7,
+    9231.7,
+    9231.7
+   ],
+   "PW-4": [
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0
+   ]
+  },
+  "rates_dec2034_m3d": [
+   -785.5,
+   -1023.4,
+   0.0,
+   -719.5
+  ],
+  "pw4_cell_row_col_1based": [
+   16,
+   28
+  ],
+  "plain_mean_screen_cells_dec2034": {
+   "1": 538.2497382,
+   "2": 1208.092913675,
+   "3": 10249.260238750001,
+   "4": 29.9999997775
+  },
+  "blend_plain_mean_of_wells_dec2034": 628.8240135233426,
+  "blend_rate_weighted_of_cell_means_dec2034": 664.7433146627922
+ }
+}

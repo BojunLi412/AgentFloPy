@@ -1,0 +1,46 @@
+{
+ "task": "XSS15",
+ "trap": 4,
+ "name": "ks_cm_per_h_as_m_per_d",
+ "trap_type": "unit_conversion",
+ "description": "Ks from the soil table converted from cm to m but not from hours to days (0.6 cm/h used as 0.006 m/d): most of the rain and irrigation is rejected at the surface.",
+ "keys": {
+  "recharge_plot_mm": {
+   "ref": 809.1710036470287,
+   "value": 117.28074726890623,
+   "shift": -691.8902563781224,
+   "tol_abs": 24.27513010941086,
+   "ratio": 28.502020514810503
+  },
+  "head_ow1_m": {
+   "ref": 4.966688764099746,
+   "value": 4.8335904656040904,
+   "shift": -0.13309829849565524,
+   "tol_abs": 0.02,
+   "ratio": 6.654914924782762
+  },
+  "bromide_cup_mg_per_L": {
+   "ref": 29.931573624096263,
+   "value": 0.0692433520138062,
+   "shift": -29.862330272082456,
+   "tol_abs": 1.1972629449638506,
+   "ratio": 24.942165292674368
+  },
+  "bromide_ow1_mg_per_L": {
+   "ref": 6.668066287951361,
+   "value": 0.0007673705033181161,
+   "shift": -6.667298917448043,
+   "tol_abs": 0.3334033143975681,
+   "ratio": 19.997698371701237
+  },
+  "t_exceed_d": {
+   "ref": 307.92830927928384,
+   "value": null,
+   "ratio": 1e9
+  }
+ },
+ "max_shift_over_tol": 1e9,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

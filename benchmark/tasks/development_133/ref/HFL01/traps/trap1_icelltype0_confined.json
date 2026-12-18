@@ -1,0 +1,15 @@
+{
+  "trap": "trap1_icelltype0_confined",
+  "kwargs": {
+    "confined": true
+  },
+  "answer": {
+    "K_m_per_d": 3.3477345655432407
+  },
+  "reference": {
+    "K_m_per_d": 3.9951255634791627
+  },
+  "shift": {
+    "K_rel": -0.1620452192676869
+  }
+}

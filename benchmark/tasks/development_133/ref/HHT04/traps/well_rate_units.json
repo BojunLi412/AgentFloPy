@@ -1,0 +1,31 @@
+{
+ "trap": "50 L/s entered as 50 m3/d",
+ "kwargs": {
+  "qw": 50.0
+ },
+ "keys": {
+  "pumped_temp_60d_C": {
+   "value": 11.000002166512674,
+   "ref": 13.245334572470622,
+   "shift": -2.2453324059579476,
+   "tol": [
+    "abs",
+    0.25
+   ],
+   "tol_abs": 0.25,
+   "shift_over_tol": 8.98132962383179
+  },
+  "pumped_temp_120d_C": {
+   "value": 11.00028044287981,
+   "ref": 14.265652042786032,
+   "shift": -3.2653715999062225,
+   "tol": [
+    "abs",
+    0.25
+   ],
+   "tol_abs": 0.25,
+   "shift_over_tol": 13.06148639962489
+  }
+ },
+ "any_key_outside_tol": true
+}

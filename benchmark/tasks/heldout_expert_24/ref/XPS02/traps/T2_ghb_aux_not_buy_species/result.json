@@ -1,0 +1,100 @@
+{
+ "trap": "T2_ghb_aux_not_buy_species",
+ "trap_type": "mf6_behavior",
+ "description": "Sea-floor GHB carries the seawater chloride in an auxiliary named CHLORIDE (used by SSM) while the BUY species is named CONCENTRATION: BUY finds no matching aux and treats the boundary fluid as fresh water.",
+ "options": {
+  "ghb_aux": "CHLORIDE"
+ },
+ "answer": {
+  "toe_2024_m": 65.7,
+  "year_pumped_exceeds_250": 2031.94,
+  "chloride_pumped_2039_mgL": 1084.0,
+  "toe_2039_m": 217.6
+ },
+ "shifts": {
+  "toe_2024_m": {
+   "ref": 24.7,
+   "value": 65.7,
+   "shift": 41.0,
+   "shift_over_tol": 5.125,
+   "beyond_tol": true
+  },
+  "year_pumped_exceeds_250": {
+   "ref": 2035.91,
+   "value": 2031.94,
+   "shift": 3.97,
+   "shift_over_tol": 2.335,
+   "beyond_tol": true
+  },
+  "chloride_pumped_2039_mgL": {
+   "ref": 594.9,
+   "value": 1084.0,
+   "shift": 0.822155,
+   "shift_over_tol": 3.162,
+   "beyond_tol": true
+  },
+  "toe_2039_m": {
+   "ref": 164.6,
+   "value": 217.6,
+   "shift": 53.0,
+   "shift_over_tol": 5.3,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "cw_every_year": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.1,
+   0.4,
+   2.0,
+   7.7,
+   21.5,
+   49.5,
+   94.8,
+   168.9,
+   255.6,
+   357.2,
+   464.6,
+   573.8,
+   679.4,
+   784.9,
+   888.0,
+   987.7,
+   1084.0
+  ],
+  "toe_1990_from_ic": -291.5
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "answer": {
+    "canal_diversion_m3_per_s": 1.074474601422073,
+    "canal_seepage_m3_per_d": 2315.189765174598,
+    "river_gauge_m3_per_s": 0.6264559206763908
+  },
+  "reference_script": "ref/MPK03/model.py",
+  "verification": "Independent semi-analytical check: heads stay >8 m below all streambed bottoms (disconnected seepage), so each reach loses rhk*w*L*(d+rbth)/rbth with d the Manning depth of the mean reach flow; marching this down the river and canal gives diversion 1.074475 m3/s, canal seepage 2315.19 m3/d, gauge 0.626456 m3/s, identical to the MF6 reference (diff < 1e-6 rel). Grid is fixed by the text. Traps (all Normal termination) -> upto_fixed: canal_diversion_m3_per_s 1.2 (+11.7%, 3.9x tol), canal_seepage_m3_per_d 2420 (+4.5%, 0.9x tol), river_gauge_m3_per_s 0.5056 (-19.3%, 6.4x tol); no_time_conversion: canal_diversion_m3_per_s 0 (-100.0%, 33.3x tol), canal_seepage_m3_per_d -0 (-100.0%, 20.0x tol), river_gauge_m3_per_s -0 (-100.0%, 33.3x tol); canal_len_cell: canal_diversion_m3_per_s 1.074 (+0.0%, 0.0x tol), canal_seepage_m3_per_d 1639 (-29.2%, 5.8x tol), river_gauge_m3_per_s 0.6265 (+0.0%, 0.0x tol) Standard (non-Newton) formulation gives identical answers."
+}

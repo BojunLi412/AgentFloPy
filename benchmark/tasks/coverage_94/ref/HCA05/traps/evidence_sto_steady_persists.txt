@@ -1,0 +1,4 @@
+head in the pumped cell at the end of period 2 (steady value 9.5 m):
+  STEADY-STATE period 1, TRANSIENT period 2 : 9.75
+  STEADY-STATE period 1, nothing for period 2: 9.5 -> still steady
+  no PERIOD block at all                     : 9.75 -> transient from the start

@@ -1,0 +1,26 @@
+{
+ "reference": {
+  "chloride_well_2yr_mg_per_L": 57.46691117672091,
+  "chloride_well_15yr_mg_per_L": 54.91209710896553,
+  "_diag": {
+   "riv_in": 1144.855851468761,
+   "riv_out": 344.8497886401601,
+   "chd_in": 4004.976802100811,
+   "head_well": 27.81838863997669
+  }
+ },
+ "dt5": {
+  "chloride_well_2yr_mg_per_L": 57.59948810618412,
+  "chloride_well_15yr_mg_per_L": 54.91181328625843,
+  "_diag": {
+   "riv_in": 1144.8558547657594,
+   "riv_out": 344.8497868528648,
+   "chd_in": 4004.9768060118113,
+   "head_well": 27.818388638531417
+  }
+ },
+ "rel_diff_dt5": {
+  "chloride_well_2yr_mg_per_L": 0.0023070133185949526,
+  "chloride_well_15yr_mg_per_L": -5.168673608335617e-06
+ }
+}

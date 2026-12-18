@@ -1,0 +1,34 @@
+{
+ "task": "HSS04",
+ "trap": 1,
+ "name": "tvk_k_without_k33",
+ "trap_type": "mf6_behavior",
+ "description": "TVK lists only K for the caved cells: in MF6 6.8.1 K33 never follows a TVK change of K (also when NPF has no K33), so the caved zone keeps the vertical conductivity of the intact rock and does not drain to the seam.",
+ "keys": {
+  "pumped_volume_ML": {
+   "ref": 5715.455853149781,
+   "value": 1767.5825300669367,
+   "shift": -3947.8733230828448,
+   "tol_abs": 171.46367559449342,
+   "ratio": 23.02454621595451
+  },
+  "inflow_after_lw1_caving_L_per_s": {
+   "ref": 244.83501902187402,
+   "value": 20.89926300478494,
+   "shift": -223.9357560170891,
+   "tol_abs": 12.241750951093701,
+   "ratio": 18.29278809148476
+  },
+  "drawdown_vw2_day7300_m": {
+   "ref": 116.72255992353595,
+   "value": 113.27120783332657,
+   "shift": -3.451352090209383,
+   "tol_abs": 3.5016767977060783,
+   "ratio": 0.9856283973638965
+  }
+ },
+ "max_shift_over_tol": 23.02454621595451,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'tvk_k33': False}; IMS set 1; TVS 'Setting' lines in the listing: 3600; farm-bore drawdown max 0.549 m"
+}

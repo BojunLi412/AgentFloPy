@@ -1,0 +1,31 @@
+{
+ "trap": "25 W/m applied per cell without multiplying by the 10 m of borehole in the cell",
+ "kwargs": {
+  "bhe_rate_cell": -2160000.0
+ },
+ "keys": {
+  "bhe_mean_temp_25yr_C": {
+   "value": 10.34926841476318,
+   "ref": 5.663960317635697,
+   "shift": 4.685308097127484,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 15.617693657091614
+  },
+  "temp_mw_layer4_25yr_C": {
+   "value": 10.03946854633413,
+   "ref": 7.3590623415994045,
+   "shift": 2.680406204734725,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 8.93468734911575
+  }
+ },
+ "any_key_outside_tol": true
+}

@@ -1,0 +1,58 @@
+{
+  "reference": {
+    "lake_cl_10yr_mg_per_L": 70.24158486330796,
+    "lake_cl_30yr_mg_per_L": 133.60208526993577
+  },
+  "tol": {
+    "lake_cl_10yr_mg_per_L": [
+      "rel",
+      0.04
+    ],
+    "lake_cl_30yr_mg_per_L": [
+      "rel",
+      0.04
+    ]
+  },
+  "no_chd_ssm": {
+    "lake_cl_10yr_mg_per_L": {
+      "value": 69.13310201739351,
+      "shift": -0.01578100562610581,
+      "shift_over_tol": -0.39452514065264527
+    },
+    "lake_cl_30yr_mg_per_L": {
+      "value": 61.909247353173534,
+      "shift": -0.5366146626522389,
+      "shift_over_tol": -13.415366566305972
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  },
+  "no_inflow_conc": {
+    "lake_cl_10yr_mg_per_L": {
+      "value": 59.21424584910679,
+      "shift": -0.15699160313168725,
+      "shift_over_tol": -3.9247900782921814
+    },
+    "lake_cl_30yr_mg_per_L": {
+      "value": 110.82822911216986,
+      "shift": -0.17046033459547105,
+      "shift_over_tol": -4.261508364886776
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  },
+  "no_bathymetry_table": {
+    "lake_cl_10yr_mg_per_L": {
+      "value": 68.53710857723738,
+      "shift": -0.024265914406509256,
+      "shift_over_tol": -0.6066478601627314
+    },
+    "lake_cl_30yr_mg_per_L": {
+      "value": 122.06208428390453,
+      "shift": -0.0863759047077394,
+      "shift_over_tol": -2.159397617693485
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  }
+}

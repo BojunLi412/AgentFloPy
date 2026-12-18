@@ -1,0 +1,22 @@
+{
+ "default_specific_gravities_1.7_2.0": {
+  "subsidence_end2014_m": 0.4034945330276444,
+  "subsidence_end2024_m": 0.3624360352791931
+ },
+ "pcs0_entered_in_kPa": {
+  "subsidence_end2014_m": 0.06236158160173995,
+  "subsidence_end2024_m": 0.02377070177593458
+ },
+ "lenses_lumped_single_24m_bed": {
+  "subsidence_end2014_m": 0.24654375388880634,
+  "subsidence_end2024_m": 0.22332251522815308
+ },
+ "only_layer3_interbed_compaction_reported": {
+  "subsidence_end2014_m": 0.25581505657578346,
+  "subsidence_end2024_m": 0.23522433343474275
+ },
+ "reference": {
+  "subsidence_end2014_m": 0.37678249285384596,
+  "subsidence_end2024_m": 0.3385853840006296
+ }
+}

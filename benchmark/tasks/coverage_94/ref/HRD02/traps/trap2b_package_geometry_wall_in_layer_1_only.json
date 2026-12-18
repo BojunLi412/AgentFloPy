@@ -1,0 +1,25 @@
+{
+ "what": "The barrier is entered in layer 1 only.",
+ "options": {
+  "wall_layers": [
+   1
+  ]
+ },
+ "answer": {
+  "q_min_gpm": 11,
+  "capture_fraction_6gpm": 0.5347222222222222,
+  "median_travel_time_20gpm_yr": 7.045755049288587
+ },
+ "reference": {
+  "q_min_gpm": 13,
+  "capture_fraction_6gpm": 0.6458,
+  "median_travel_time_20gpm_yr": 7.0174
+ },
+ "shift_in_units_of_tol": {
+  "q_min_gpm": 0.8,
+  "capture_fraction_6gpm": 1.85,
+  "median_travel_time_20gpm_yr": 0.08
+ },
+ "captured_at_20gpm": 144,
+ "fails": true
+}

@@ -1,0 +1,5 @@
+parameter,meaning,low,high,unit
+k_mult,multiplier for the hydraulic conductivity of both layers (horizontal and vertical),0.6,1.6,-
+recharge,recharge on the whole model area,9,15,in/yr
+porosity,effective porosity of both layers,22,30,fraction
+ghb_head,head of the eastern general-head boundary,292,300,ft

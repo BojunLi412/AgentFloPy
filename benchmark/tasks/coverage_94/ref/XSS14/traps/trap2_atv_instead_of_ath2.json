@@ -1,0 +1,48 @@
+{
+ "task": "XSS14",
+ "trap": 2,
+ "name": "atv_instead_of_ath2",
+ "trap_type": "mf6_behavior",
+ "description": "alpha_TV given as ATV only (ALH 200, ATH1 20, ATV 2): MF6 then sets ATH2 = ATH1 = 20 m, so the vertical spreading of the (horizontally flowing) water uses the horizontal transverse dispersivity.",
+ "keys": {
+  "age_mw3_yr": {
+   "ref": 10114.426561443213,
+   "value": 8532.240850687504,
+   "shift": -1582.1857107557098,
+   "tol_abs": 303.4327968432964,
+   "ratio": 5.214287075147014
+  },
+  "age_mw9_yr": {
+   "ref": 74879.02991395428,
+   "value": 42240.28495019179,
+   "shift": -32638.74496376249,
+   "tol_abs": 2246.3708974186284,
+   "ratio": 14.529544075410094
+  },
+  "age_mw10_yr": {
+   "ref": 7432.798149119776,
+   "value": 6241.76076143409,
+   "shift": -1191.0373876856856,
+   "tol_abs": 222.98394447359328,
+   "ratio": 5.341359399204338
+  },
+  "mean_age_warm_springs_yr": {
+   "ref": 7026.75191555876,
+   "value": 7202.848634298507,
+   "shift": 176.0967187397473,
+   "tol_abs": 210.80255746676278,
+   "ratio": 0.8353632937660752
+  },
+  "playa_et_m3_per_yr": {
+   "ref": 3713794.903818965,
+   "value": 3713794.903818965,
+   "shift": 0.0,
+   "tol_abs": 74275.89807637931,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 14.529544075410094,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

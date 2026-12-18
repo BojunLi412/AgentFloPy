@@ -1,0 +1,62 @@
+{
+ "dx2.5_dz1": {
+  "lens_depth_centre_m": 30.48630317394053,
+  "head_centre_m": 0.7618819562553276,
+  "_last_10pct_depth_range": [
+   30.48630317394053,
+   30.49072135352207
+  ]
+ },
+ "dt7.5": {
+  "lens_depth_centre_m": 30.45729044466255,
+  "head_centre_m": 0.7624912637755569,
+  "_last_10pct_depth_range": [
+   30.45452240888923,
+   30.45729044466255
+  ]
+ },
+ "dt30": {
+  "lens_depth_centre_m": 30.868917495542455,
+  "head_centre_m": 0.7616289131160608,
+  "_last_10pct_depth_range": [
+   30.64101996048851,
+   30.868917495542455
+  ]
+ },
+ "years300": {
+  "lens_depth_centre_m": 30.47721380048841,
+  "head_centre_m": 0.7624146795227839,
+  "_last_10pct_depth_range": [
+   30.4757815156842,
+   30.47721380048841
+  ]
+ },
+ "dx10_dz4": {
+  "lens_depth_centre_m": 30.434199573520942,
+  "head_centre_m": 0.7634882975891509,
+  "_last_10pct_depth_range": [
+   30.42991320010452,
+   30.434199573520942
+  ]
+ },
+ "upstream": {
+  "lens_depth_centre_m": 30.32716977843446,
+  "head_centre_m": 0.7612165406487572,
+  "_last_10pct_depth_range": [
+   30.320822418308165,
+   30.32716977843446
+  ]
+ },
+ "dt180_oscillating": {
+  "lens_depth_centre_m": 22.147524869679046,
+  "head_centre_m": 0.7505598491244257,
+  "_last_10pct_depth_range": [
+   22.147524869679046,
+   22.46763533437189
+  ]
+ },
+ "reference": {
+  "lens_depth_centre_m": 30.458142880437663,
+  "head_centre_m": 0.7624904367268803
+ }
+}

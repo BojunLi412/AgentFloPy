@@ -1,0 +1,126 @@
+{
+ "__reference__": {
+  "recharge_plot_mm": 809.1710036470287,
+  "head_ow1_m": 4.966688764099746,
+  "bromide_cup_mg_per_L": 29.931573624096263,
+  "bromide_ow1_mg_per_L": 6.668066287951361,
+  "t_exceed_d": 307.92830927928384
+ },
+ "dtmax_0.5d|{\"dt_irr\": 0.01, \"dtmax\": 0.5}": {
+  "recharge_plot_mm": 806.9962477199255,
+  "head_ow1_m": 4.966600091825044,
+  "bromide_cup_mg_per_L": 29.911297273203896,
+  "bromide_ow1_mg_per_L": 6.6755397235637375,
+  "t_exceed_d": 309.29438260531896,
+  "_mf6_s": 112.0,
+  "_nsteps": 1820
+ },
+ "dtmax_0.25d|{\"dt_irr\": 0.005, \"dtmax\": 0.25}": {
+  "recharge_plot_mm": 805.9222289590399,
+  "head_ow1_m": 4.966589136996339,
+  "bromide_cup_mg_per_L": 29.89192648214225,
+  "bromide_ow1_mg_per_L": 6.679148192269208,
+  "t_exceed_d": 309.9527671972445,
+  "_mf6_s": 353.6133632659912,
+  "_nsteps": 3280
+ },
+ "ntrail_20|{\"ntrail\": 20}": {
+  "recharge_plot_mm": 810.2078639515867,
+  "head_ow1_m": 4.9677071235775125,
+  "bromide_cup_mg_per_L": 29.91607689022011,
+  "bromide_ow1_mg_per_L": 6.662536184769779,
+  "t_exceed_d": 305.48076125849644,
+  "_mf6_s": 60.20301079750061,
+  "_nsteps": 1054
+ },
+ "ntrail_30|{\"ntrail\": 30}": {
+  "recharge_plot_mm": 810.2541253379695,
+  "head_ow1_m": 4.967929800227716,
+  "bromide_cup_mg_per_L": 29.837948330000657,
+  "bromide_ow1_mg_per_L": 6.662884334524332,
+  "t_exceed_d": 307.0736836315872,
+  "_mf6_s": 121.05267477035522,
+  "_nsteps": 1054
+ },
+ "nwave_600|{\"nwave\": 600}": {
+  "recharge_plot_mm": 809.1710036470287,
+  "head_ow1_m": 4.966688764099746,
+  "bromide_cup_mg_per_L": 29.931573624096263,
+  "bromide_ow1_mg_per_L": 6.668066287951361,
+  "t_exceed_d": 307.92830927928384,
+  "_mf6_s": 37.3606173992157,
+  "_nsteps": 1054
+ },
+ "ntrail_10|{\"ntrail\": 10}": {
+  "recharge_plot_mm": 824.7737571188177,
+  "head_ow1_m": 4.9671322584845345,
+  "bromide_cup_mg_per_L": 28.705271162796695,
+  "bromide_ow1_mg_per_L": 6.607573589463268,
+  "t_exceed_d": 301.7844437675721,
+  "_mf6_s": 19.268101692199707,
+  "_nsteps": 1054
+ },
+ "fixed_steps_no_ats|{\"no_ats\": true}": {
+  "recharge_plot_mm": 809.4917159305232,
+  "head_ow1_m": 4.966887045508524,
+  "bromide_cup_mg_per_L": 29.899814403805138,
+  "bromide_ow1_mg_per_L": 6.666795453648337,
+  "t_exceed_d": 307.6168034459741,
+  "_mf6_s": 32.741366147994995,
+  "_nsteps": 910
+ },
+ "uzf_also_in_layer_8|{\"nuz\": 8}": {
+  "recharge_plot_mm": 809.1710036470287,
+  "head_ow1_m": 4.966688764099746,
+  "bromide_cup_mg_per_L": 29.931573624096192,
+  "bromide_ow1_mg_per_L": 6.668066287969511,
+  "t_exceed_d": 307.9283092779947,
+  "_mf6_s": 37.981008529663086,
+  "_nsteps": 1054
+ },
+ "simulate_et_keyword_only|{\"et_keyword_only\": true}": {
+  "recharge_plot_mm": 809.1710036470287,
+  "head_ow1_m": 4.966688764099746,
+  "bromide_cup_mg_per_L": 29.931573624096263,
+  "bromide_ow1_mg_per_L": 6.668066287951361,
+  "t_exceed_d": 307.92830927928384,
+  "_mf6_s": 37.27094602584839,
+  "_nsteps": 1054
+ },
+ "linear_gwet_added|{\"linear_gwet\": true}": {
+  "recharge_plot_mm": 809.1710036470287,
+  "head_ow1_m": 4.966688764099746,
+  "bromide_cup_mg_per_L": 29.931573624096263,
+  "bromide_ow1_mg_per_L": 6.668066287951361,
+  "t_exceed_d": 307.92830927928384,
+  "_mf6_s": 37.51464653015137,
+  "_nsteps": 1054
+ },
+ "closure_x0.1|{\"hclose\": 1e-07}": {
+  "recharge_plot_mm": 809.1709996755035,
+  "head_ow1_m": 4.966688609613252,
+  "bromide_cup_mg_per_L": 29.931573624096,
+  "bromide_ow1_mg_per_L": 6.668068195905642,
+  "t_exceed_d": 307.92830217119047,
+  "_mf6_s": 42.282469272613525,
+  "_nsteps": 1054
+ },
+ "first_step_of_set_0.005d|{\"dt_irr\": 0.005}": {
+  "recharge_plot_mm": 809.1811431836774,
+  "head_ow1_m": 4.9666960420155295,
+  "bromide_cup_mg_per_L": 29.93051277678011,
+  "bromide_ow1_mg_per_L": 6.668090182706756,
+  "t_exceed_d": 307.9259527040156,
+  "_mf6_s": 40.27837371826172,
+  "_nsteps": 1198
+ },
+ "bromide_as_labelled|{\"bromide_as_labelled\": true}": {
+  "recharge_plot_mm": 809.1710036470287,
+  "head_ow1_m": 4.966688764099746,
+  "bromide_cup_mg_per_L": 0.02993157334723171,
+  "bromide_ow1_mg_per_L": 0.006668071813470331,
+  "t_exceed_d": null,
+  "_mf6_s": 37.56528973579407,
+  "_nsteps": 1054
+ }
+}

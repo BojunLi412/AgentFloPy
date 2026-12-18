@@ -1,0 +1,21 @@
+{
+ "trap": "storage_setting",
+ "description": "storativity S = 1.2e-3 entered as specific storage (not divided by the 20 m thickness, no STORAGECOEFFICIENT option), so the storage is 20 times too large",
+ "keys": {
+  "drawdown_end_pumping_m": {
+   "reference": 1.1375733493904931,
+   "trap": 0.2725342663181394,
+   "shift": -0.8650390830723538,
+   "tolerance": 0.034127200481714796,
+   "shift_over_tol": 25.34749615737857
+  },
+  "drawdown_end_recovery_m": {
+   "reference": 0.2317883214907397,
+   "trap": 0.17661281516990357,
+   "shift": -0.05517550632083612,
+   "tolerance": 0.011589416074536986,
+   "shift_over_tol": 4.760853002944798
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

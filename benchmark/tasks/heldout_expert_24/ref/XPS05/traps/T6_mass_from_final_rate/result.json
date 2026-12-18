@@ -1,0 +1,48 @@
+{
+ "trap": "T6_mass_from_final_rate",
+ "trap_type": "output_extraction",
+ "description": "Mass crossed computed as the final GWT-GWT exchange mass rate times 20 years instead of the time integral (cumulative exchange term of the budget).",
+ "options": {
+  "mass_mode": "final_rate"
+ },
+ "answer": {
+  "tce_supply_well_2025_ugL": 12.91,
+  "crossfault_flow_m3d": 844.7,
+  "frac_crossfault_into_lower_sand": 0.1578,
+  "tce_mass_crossed_fault_kg": 543.786
+ },
+ "shifts": {
+  "tce_supply_well_2025_ugL": {
+   "ref": 12.91,
+   "value": 12.91,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "crossfault_flow_m3d": {
+   "ref": 844.7,
+   "value": 844.7,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "frac_crossfault_into_lower_sand": {
+   "ref": 0.1578,
+   "value": 0.1578,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "tce_mass_crossed_fault_kg": {
+   "ref": 285.99,
+   "value": 543.786,
+   "shift": 0.901416,
+   "shift_over_tol": 2.254,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "n_exchanges": 440
+ }
+}

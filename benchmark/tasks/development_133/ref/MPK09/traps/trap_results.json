@@ -1,0 +1,44 @@
+{
+  "no_infiltration_conc": {
+    "answer": {
+      "time_recharge_exceeds_10mgL_yr": NaN,
+      "nitrate_load_to_water_table_kg_per_ha": 50.16148004904204
+    },
+    "rel_shift": {
+      "time_recharge_exceeds_10mgL_yr": null,
+      "nitrate_load_to_water_table_kg_per_ha": -0.9477279592244519
+    },
+    "shift_over_tol": {
+      "time_recharge_exceeds_10mgL_yr": "never exceeds (inf)",
+      "nitrate_load_to_water_table_kg_per_ha": 18.954559184489035
+    }
+  },
+  "uzet_default": {
+    "answer": {
+      "time_recharge_exceeds_10mgL_yr": 3.007871740661172,
+      "nitrate_load_to_water_table_kg_per_ha": 1283.6689275388535
+    },
+    "rel_shift": {
+      "time_recharge_exceeds_10mgL_yr": -0.04165429981237185,
+      "nitrate_load_to_water_table_kg_per_ha": 0.3376797187206725
+    },
+    "shift_over_tol": {
+      "time_recharge_exceeds_10mgL_yr": 1.041357495309296,
+      "nitrate_load_to_water_table_kg_per_ha": 6.753594374413449
+    }
+  },
+  "uzf_top_layer_only": {
+    "answer": {
+      "time_recharge_exceeds_10mgL_yr": 0.013636972960864656,
+      "nitrate_load_to_water_table_kg_per_ha": 1239.851067101367
+    },
+    "rel_shift": {
+      "time_recharge_exceeds_10mgL_yr": -0.9956550892034556,
+      "nitrate_load_to_water_table_kg_per_ha": 0.29201820743260376
+    },
+    "shift_over_tol": {
+      "time_recharge_exceeds_10mgL_yr": 24.891377230086388,
+      "nitrate_load_to_water_table_kg_per_ha": 5.840364148652075
+    }
+  }
+}

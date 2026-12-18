@@ -1,0 +1,80 @@
+{
+ "trap": "trap3_mf6_behavior",
+ "wrong_setup": "raised gallery rate written as a PERIOD block for month 13 only: MF6 keeps that list until a new block replaces it, so the gallery pumps 28 m3/d to the end of month 60",
+ "options": {
+  "drought_kw": "{'gallery_reset': False}"
+ },
+ "answer": {
+  "lens_depth_mw1_today_m": 8.886,
+  "lens_thinning_mw1_drought_m": 2.476,
+  "lens_depth_mw1_month60_m": 7.969,
+  "gallery_chloride_peak_mgL": 1970.622,
+  "gallery_chloride_month60_mgL": 980.874,
+  "lens_thinning_mw2_channel_m": 1.514
+ },
+ "reference": {
+  "lens_depth_mw1_today_m": 8.886,
+  "lens_thinning_mw1_drought_m": 2.476,
+  "lens_depth_mw1_month60_m": 8.241,
+  "gallery_chloride_peak_mgL": 1970.622,
+  "gallery_chloride_month60_mgL": 713.35,
+  "lens_thinning_mw2_channel_m": 1.514
+ },
+ "shift_in_units_of_tol": {
+  "lens_depth_mw1_today_m": 0.0,
+  "lens_thinning_mw1_drought_m": 0.0,
+  "lens_depth_mw1_month60_m": -0.66,
+  "gallery_chloride_peak_mgL": -0.0,
+  "gallery_chloride_month60_mgL": 3.75,
+  "lens_thinning_mw2_channel_m": 0.0
+ },
+ "mf6_error": null,
+ "diag": {
+  "today": {
+   "mf6_seconds": 113.5,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_m": -0.014787144280104286,
+   "head_max_m": 0.25073880824359923,
+   "c_min": 0.0003340790489806035,
+   "c_max": 1.0277511785952336
+  },
+  "drought": {
+   "mf6_seconds": 28.9,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  "channel": {
+   "mf6_seconds": 59.7,
+   "flow_max_pct_discrepancy": 0.0,
+   "channel_cells": 19
+  },
+  "mw1_cell_1based": 291,
+  "mw2_cell_1based": 392,
+  "gallery_chloride_today_mgL": 257.4124738807916,
+  "lens_depth_mw2_today_m": 8.466761055432647,
+  "gallery_chloride_month": 24,
+  "lens_depth_mw1_by_6_months": [
+   8.113,
+   7.504,
+   6.882,
+   6.41,
+   6.667,
+   7.026,
+   7.336,
+   7.588,
+   7.795,
+   7.969
+  ],
+  "gallery_chloride_by_6_months": [
+   414.9,
+   626.2,
+   1307.1,
+   1970.6,
+   1504.0,
+   1300.2,
+   1184.7,
+   1103.2,
+   1037.7,
+   980.9
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "ref": {
+  "produced_temp_10yr_C": 9.842391761859606,
+  "time_below_11p5C_d": 169.20931998671315
+ },
+ "dt0.5": {
+  "produced_temp_10yr_C": 9.842339462191946,
+  "time_below_11p5C_d": 168.8931039339298
+ },
+ "energy_check": {
+  "cum_injected_J_listing": 179310000000000.0,
+  "cum_injected_J_expected": 179312589287597.9,
+  "cum_produced_J_listing": 242370000000000.0,
+  "cum_produced_J_from_tprod": 242370549824001.0,
+  "net_removed_by_heat_pump_J": 63060549824001.0,
+  "P_times_t_J": 63072000000000.0
+ }
+}

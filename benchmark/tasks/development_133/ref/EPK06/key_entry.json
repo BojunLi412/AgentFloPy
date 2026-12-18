@@ -1,0 +1,8 @@
+{
+  "answer": {
+    "outlet_flow_m3_per_s": 0.17780371806486403,
+    "head_east_mid_m": 24.02971790400251
+  },
+  "reference_script": "ref/EPK06/model.py",
+  "verification": "Mass balance: inflow 0.141584 + recharge 0.036219 = 0.177804 m3/s; model 0.177804 m3/s. Dupuit h^2 = hs^2 + (R/K)(2Lx - x^2) from the simulated stream-cell head hs=19.493 m (L=1475 m, x=1450 m) gives 24.052 m vs model 24.030 m (diff 0.022 m). Grid is specified in the text; for information a 25-m grid gives 24.111 m (cell centre moves) and identical outlet flow. Note: default IMS 'complex' closure (dvclose 0.1 m) from a poor start gave 0.194 m3/s (2.3% budget error), hence the tight-closure requirement in the text. Trap (K 25 entered as m/d): head 20.982 m, shift -3.05 m = 30x tol (outlet flow unchanged). Leaving out SFR TIME_CONVERSION is not silent here (convergence failure with every IMS complexity)."
+}

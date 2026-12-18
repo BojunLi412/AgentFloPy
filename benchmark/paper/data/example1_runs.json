@@ -1,0 +1,26 @@
+{
+ "opus:full": {
+  "cis_dce_supply_well_ug_per_L": 131.81082572486216,
+  "tce_to_creek_kg_per_yr": 12.656314275000002
+ },
+ "opus:bare": {
+  "cis_dce_supply_well_ug_per_L": 98.67815822630901,
+  "tce_to_creek_kg_per_yr": 21.12050069038207
+ },
+ "sonnet55:full": {
+  "cis_dce_supply_well_ug_per_L": 131.81082605746647,
+  "tce_to_creek_kg_per_yr": 12.656305076038324
+ },
+ "sonnet55:bare": {
+  "cis_dce_supply_well_ug_per_L": 1.4839999179494332,
+  "tce_to_creek_kg_per_yr": 74.80232170362339
+ },
+ "haiku55:full": {
+  "cis_dce_supply_well_ug_per_L": 131.81078640271403,
+  "tce_to_creek_kg_per_yr": 12.655792383920135
+ },
+ "haiku55:bare": {
+  "cis_dce_supply_well_ug_per_L": 98.678,
+  "tce_to_creek_kg_per_yr": 21.1205
+ }
+}

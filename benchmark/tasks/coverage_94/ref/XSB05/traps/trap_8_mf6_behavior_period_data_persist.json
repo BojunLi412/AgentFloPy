@@ -1,0 +1,30 @@
+{
+ "trap": "8_mf6_behavior_period_data_persist",
+ "description": "scenario B: recharge and well blocks written for the drought years 2029-2036 only; period data stay in force until the next block, so the drought lasts to 2045",
+ "changed": {
+  "restore": false
+ },
+ "keys": {
+  "subsidence_A_ft": {
+   "reference": 0.198356495132413,
+   "trap": 0.198356495132413,
+   "shift_over_tol": 0.0
+  },
+  "extra_subsidence_B_ft": {
+   "reference": 0.029061228018725127,
+   "trap": 0.12843480144822955,
+   "shift_over_tol": 113.98
+  },
+  "change_subsidence_C_ft": {
+   "reference": -0.07520616309651589,
+   "trap": -0.07520616309651589,
+   "shift_over_tol": 0.0
+  },
+  "watertable_change_C_ft": {
+   "reference": 1.4583304830750876,
+   "trap": 1.4583304830750876,
+   "shift_over_tol": 0.0
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

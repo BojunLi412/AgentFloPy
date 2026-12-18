@@ -1,0 +1,48 @@
+{
+ "type": "FeatureCollection",
+ "name": "pit_stage3",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "stage": 3,
+    "floor_m_AHD": 170.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2260.0,
+       1880.0
+      ],
+      [
+       2940.0,
+       1860.0
+      ],
+      [
+       3135.0,
+       2270.0
+      ],
+      [
+       2960.0,
+       2650.0
+      ],
+      [
+       2315.0,
+       2610.0
+      ],
+      [
+       2130.0,
+       2250.0
+      ],
+      [
+       2260.0,
+       1880.0
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

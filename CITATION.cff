@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this toolkit or this benchmark, please cite the paper."
+title: "AgentFloPy: an LLM agent for building groundwater models from natural language problem descriptions"
+type: software
+authors:
+  - family-names: Li
+    given-names: Bojun
+  - family-names: Liu
+    given-names: Yuzheng
+  - family-names: Song
+    given-names: Wenjin
+  - family-names: Bi
+    given-names: Tianyi
+  - family-names: He
+    given-names: Yu
+  - family-names: Luo
+    given-names: Jian
+version: "2.7.1"
+repository-code: "https://github.com/BojunLi412/AgentFloPy"

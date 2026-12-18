@@ -1,0 +1,28 @@
+{
+ "what": "Mass-transfer coefficient 0.005 (per year) entered in a model that runs in days.",
+ "options": {
+  "zeta": 0.005
+ },
+ "answer": {
+  "mass_removed_kg": 674.6901132942671,
+  "mass_left_at_shutdown_kg": 1216.2747243901206,
+  "c_ew1_shutdown_ug_L": 1236.4985487643232,
+  "c_ew1_rebound_peak_ug_L": 2523.049318978913,
+  "t_compliance_yr": null
+ },
+ "reference": {
+  "mass_removed_kg": 144.5722,
+  "mass_left_at_shutdown_kg": 1742.6899,
+  "c_ew1_shutdown_ug_L": 361.8695,
+  "c_ew1_rebound_peak_ug_L": 1769.1383,
+  "t_compliance_yr": null
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 73.34,
+  "mass_left_at_shutdown_kg": 10.07,
+  "c_ew1_shutdown_ug_L": 30.21,
+  "c_ew1_rebound_peak_ug_L": 5.33,
+  "t_compliance_yr": "correct (null)"
+ },
+ "fails": true
+}

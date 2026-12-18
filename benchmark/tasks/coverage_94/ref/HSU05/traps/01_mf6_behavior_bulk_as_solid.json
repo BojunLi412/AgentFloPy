@@ -1,0 +1,35 @@
+{
+ "trap": "bulk thermal conductivity and bulk volumetric heat capacity typed in as KTS and as HEAT_CAPACITY_SOLID x DENSITY_SOLID: MF6 adds the water share on top (bulk = n*water + (1-n)*solid)",
+ "trap_type": "mf6_behavior",
+ "answer": {
+  "dT_well_K": -0.976907863368,
+  "t_half_kelvin_d": 925.6315727004019,
+  "energy_deficit_GJ": 198.1952899312987,
+  "css_dT_hk_K": 0.7963039533999905,
+  "css_dT_lambda_K": 0.18371427889999348,
+  "css_thalf_heatcap_d": 679.2663958075877,
+  "css_dT_porosity_K": -0.05645821899999959,
+  "css_energy_hk_GJ": -224.7359957001322
+ },
+ "reference": {
+  "dT_well_K": -0.920117609773,
+  "t_half_kelvin_d": 793.8452357691874,
+  "energy_deficit_GJ": 194.41904681973813,
+  "css_dT_hk_K": 0.7452288803999951,
+  "css_dT_lambda_K": 0.22736370429999875,
+  "css_thalf_heatcap_d": 994.0189682452569,
+  "css_dT_porosity_K": 0.0,
+  "css_energy_hk_GJ": -226.23778824609246
+ },
+ "shift_over_tol": {
+  "dT_well_K": 1.2344129270389812,
+  "t_half_kelvin_d": 3.3202022508460747,
+  "energy_deficit_GJ": 0.3884643169824652,
+  "css_dT_hk_K": 0.8567011146391237,
+  "css_dT_lambda_K": 1.9198062212432696,
+  "css_thalf_heatcap_d": 3.9580805609940013,
+  "css_dT_porosity_K": 5.645821899999959,
+  "css_energy_hk_GJ": 0.08297644248574129
+ },
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,62 @@
+{
+ "trap": "T7_riv_distributed_passthrough",
+ "trap_type": "weak_sink",
+ "description": "River left as a distributed sink and the default weak-sink behaviour (pass through) kept: particles enter the gaining-river cells and continue beneath the river to the east boundary; none discharge to the river.",
+ "options": {
+  "riv_face": null,
+  "weak_stop": false
+ },
+ "answer": {
+  "frac_pw1_by_end_2024": 0.1259,
+  "frac_pw1_ultimate": 0.2244,
+  "median_tt_pw1_yr": 9.634,
+  "frac_river_ultimate": 0.0,
+  "area_10yr_pw1_acres": 76.6
+ },
+ "shifts": {
+  "frac_pw1_by_end_2024": {
+   "ref": 0.1259,
+   "value": 0.1259,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "frac_pw1_ultimate": {
+   "ref": 0.2244,
+   "value": 0.2244,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "median_tt_pw1_yr": {
+   "ref": 9.634,
+   "value": 9.634,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "frac_river_ultimate": {
+   "ref": 0.1726,
+   "value": 0.0,
+   "shift": 0.1726,
+   "shift_over_tol": 5.753,
+   "beyond_tol": true
+  },
+  "area_10yr_pw1_acres": {
+   "ref": 76.6,
+   "value": 76.6,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "n_released": 985,
+  "status_counts": {
+   "5": 985
+  },
+  "n_pw1": 221,
+  "n_river": 0
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "trap": "3_mf6_behavior_cumulative_compaction",
+ "description": "compaction read at the end of 2045 as written by CSUB: the output is cumulative since the first transient step of the run (2016), the 2026-2045 value is the difference to the end of 2025",
+ "changed": {
+  "extraction": "value at end of 2045 instead of 2045 minus 2025"
+ },
+ "keys": {
+  "subsidence_A_ft": {
+   "reference": 0.198356495132413,
+   "trap": 0.27145735745313,
+   "shift_over_tol": 12.28
+  },
+  "extra_subsidence_B_ft": {
+   "reference": 0.029061228018725127,
+   "trap": 0.029061228018725127,
+   "shift_over_tol": 0.0
+  },
+  "change_subsidence_C_ft": {
+   "reference": -0.07520616309651589,
+   "trap": -0.07520616309651589,
+   "shift_over_tol": 0.0
+  },
+  "watertable_change_C_ft": {
+   "reference": 1.4583304830750876,
+   "trap": 1.4583304830750876,
+   "shift_over_tol": 0.0
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

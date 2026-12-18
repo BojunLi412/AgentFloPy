@@ -1,0 +1,42 @@
+{
+ "trap": "7_mf6_behavior_smoothing_option",
+ "description": "ELASTIC_INELASTIC_SMOOTHING switched on as a convergence aid",
+ "changed": {
+  "csub_extra": {
+   "elastic_inelastic_smoothing": true
+  }
+ },
+ "keys": {
+  "compaction_l2_2025_mm": {
+   "reference": 23.01452187820897,
+   "trap": 25.953582740225222,
+   "shift_over_tol": 5.11
+  },
+  "compaction_l3_2025_mm": {
+   "reference": 95.25126776322226,
+   "trap": 58.49464138600625,
+   "shift_over_tol": 12.86
+  },
+  "days_to_100mm": {
+   "reference": 4088.5083417422297,
+   "trap": null,
+   "shift_over_tol": null
+  },
+  "residual_subsidence_2080_mm": {
+   "reference": 88.77638766922362,
+   "trap": 54.936764679494885,
+   "shift_over_tol": 15.25
+  },
+  "days_after_shutdown_back_to_50mm": {
+   "reference": null,
+   "trap": null,
+   "wrong": false
+  }
+ },
+ "minimum_subsidence_after_shutdown_mm": {
+  "reference": 88.77638766922362,
+  "trap": 54.936764679494885
+ },
+ "note": "shift_over_tol null = 100 mm is never reached in the trap run; 'wrong' = the trap run returns a number for the key whose correct answer is null",
+ "moves_a_key_beyond_tol": true
+}

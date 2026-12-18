@@ -1,0 +1,14 @@
+{
+ "steps_per_yr_36": {
+  "subsidence_end2014_m": 0.37723874955873604,
+  "subsidence_end2024_m": 0.33932886113368893
+ },
+ "ndelaycells_39": {
+  "subsidence_end2014_m": 0.37678447783343005,
+  "subsidence_end2024_m": 0.33858643789595283
+ },
+ "reference": {
+  "subsidence_end2014_m": 0.37678249285384596,
+  "subsidence_end2024_m": 0.3385853840006296
+ }
+}

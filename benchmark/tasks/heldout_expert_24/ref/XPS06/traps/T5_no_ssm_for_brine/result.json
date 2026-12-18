@@ -1,0 +1,58 @@
+{
+ "trap": "T5_no_ssm_for_brine",
+ "trap_type": "missing_ssm",
+ "description": "Brine GHB not listed in SSM: MF6 gives unlisted inflows zero concentration without warning, so the water entering through the shale is fresh.",
+ "options": {
+  "ghb_ssm": false
+ },
+ "answer": {
+  "tds_pumped_10yr_mgL": 0.0,
+  "brine_inflow_10yr_m3d": 37.7,
+  "years_to_500_mgL": NaN,
+  "z_1gL_below_well_10yr_m": NaN
+ },
+ "shifts": {
+  "tds_pumped_10yr_mgL": {
+   "ref": 710.1,
+   "value": 0.0,
+   "shift": 1.0,
+   "shift_over_tol": 12.5,
+   "beyond_tol": true
+  },
+  "brine_inflow_10yr_m3d": {
+   "ref": 35.89,
+   "value": 37.7,
+   "shift": 0.050432,
+   "shift_over_tol": 0.56,
+   "beyond_tol": false
+  },
+  "years_to_500_mgL": {
+   "ref": 5.52,
+   "value": NaN,
+   "shift_over_tol": null,
+   "beyond_tol": true
+  },
+  "z_1gL_below_well_10yr_m": {
+   "ref": -64.13,
+   "value": NaN,
+   "shift_over_tol": null,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "net_ghb_m3d": -204.33283279103546,
+  "cw_yearly": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

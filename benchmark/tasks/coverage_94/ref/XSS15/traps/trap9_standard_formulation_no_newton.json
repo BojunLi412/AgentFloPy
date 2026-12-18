@@ -1,0 +1,46 @@
+{
+ "task": "XSS15",
+ "trap": 9,
+ "name": "standard_formulation_no_newton",
+ "trap_type": "mf6_behavior",
+ "description": "Flow model without the Newton-Raphson formulation: the groundwater cells above the water table start dry, MF6 makes them inactive and skips the UZF cells in them, so hardly any water and no bromide reach the water table; the run still ends with normal termination.",
+ "keys": {
+  "recharge_plot_mm": {
+   "ref": 809.1710036470287,
+   "value": 37.37254837533724,
+   "shift": -771.7984552716914,
+   "tol_abs": 24.27513010941086,
+   "ratio": 31.79379273326673
+  },
+  "head_ow1_m": {
+   "ref": 4.966688764099746,
+   "value": 4.801984037958588,
+   "shift": -0.1647047261411574,
+   "tol_abs": 0.02,
+   "ratio": 8.23523630705787
+  },
+  "bromide_cup_mg_per_L": {
+   "ref": 29.931573624096263,
+   "value": 0.0,
+   "shift": -29.931573624096263,
+   "tol_abs": 1.1972629449638506,
+   "ratio": 25.0
+  },
+  "bromide_ow1_mg_per_L": {
+   "ref": 6.668066287951361,
+   "value": 0.0,
+   "shift": -6.668066287951361,
+   "tol_abs": 0.3334033143975681,
+   "ratio": 19.999999999999996
+  },
+  "t_exceed_d": {
+   "ref": 307.92830927928384,
+   "value": null,
+   "ratio": 1e9
+  }
+ },
+ "max_shift_over_tol": 1e9,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

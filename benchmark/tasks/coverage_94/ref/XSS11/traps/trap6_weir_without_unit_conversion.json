@@ -1,0 +1,48 @@
+{
+ "task": "XSS11",
+ "trap": 6,
+ "name": "weir_without_unit_conversion",
+ "trap_type": "existing_model_setting",
+ "description": "LAK is left without LENGTH_CONVERSION and TIME_CONVERSION: the weir equation uses g = 9.81 in a model in feet and days, the overflow passes almost nothing and the reservoir rises above the crest in August.",
+ "keys": {
+  "stage_15may_ft": {
+   "ref": 5223.742746220956,
+   "value": 5223.742746220956,
+   "shift": 0.0,
+   "tol_abs": 0.1,
+   "ratio": 0.0
+  },
+  "stage_30sep_ft": {
+   "ref": 5218.575496134972,
+   "value": 5221.056714934614,
+   "shift": 2.4812187996421926,
+   "tol_abs": 0.1,
+   "ratio": 24.812187996421926
+  },
+  "seepage_jul_sep_acft": {
+   "ref": 80.82547480100872,
+   "value": 87.86565085874126,
+   "shift": 7.040176057732538,
+   "tol_abs": 4.041273740050436,
+   "ratio": 1.742068592870097
+  },
+  "toe_drain_peak_gpm": {
+   "ref": 566.9995960027082,
+   "value": 566.9995960027082,
+   "shift": 0.0,
+   "tol_abs": 22.67998384010833,
+   "ratio": 0.0
+  },
+  "head_pzn2_31aug_ft": {
+   "ref": 5208.277273540946,
+   "value": 5208.3814444702175,
+   "shift": 0.10417092927127669,
+   "tol_abs": 0.05,
+   "ratio": 2.083418585425534
+  }
+ },
+ "max_shift_over_tol": 24.812187996421926,
+ "proven": true,
+ "comfortable": true,
+ "note": "time steps reported as not converged in this trap run: 0 (the run ends with normal termination)"
+}

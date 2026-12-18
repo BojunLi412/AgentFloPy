@@ -1,0 +1,20 @@
+Small experiments on the GWF-GWF exchange of MF6 6.8.1 (leads of NOTES.md section 3), results in exchange_leads.txt.
+
+A  IHC of a vertically refined connection. A parent strip (one 10 m layer) meets a child strip with two 5 m layers.
+   Exact flow for a uniform K: 33.333. IHC = 2 reproduces it; IHC = 1 uses the mean of the two cell thicknesses per
+   connection and overstates the interface conductance.
+B  Overlap. The parent cell that the child replaces is left active: MF6 terminates normally, no warning, and the
+   strip carries water twice.
+C  GNC together with XT3D on the exchange.
+D  NEWTON: models with NEWTON in their name files, exchange without the NEWTON option (and the reverse).
+E  CELL_AVERAGING of the exchange is its own option (models LOGARITHMIC, exchange default).
+
+A  inflow at the parent CHD: IHC=2 -> 33.3333 (exact 33.3333);  IHC=1 -> 36.3636  (+9.1 %)
+B  parent cells under the child left active: normal termination = True; inflow 50.0000 instead of 33.3333; messages: ''
+C  GNC + XT3D on the exchange: normal termination = False; q = None; messages: 'ERROR REPORT: | 1. Ghost node correction not supported combined with XT3D for exchange | Errors occurred while processing exchange(s)'
+C' GNC without XT3D: normal termination = True; q = 34.482758620689665
+D  unconfined strip (heads 9 -> 6 m, cell top 10): NEWTON in models = True, in exchange = True: normal termination = True; inflow = 7.9857; messages: ''
+D  unconfined strip (heads 9 -> 6 m, cell top 10): NEWTON in models = True, in exchange = False: normal termination = True; inflow = 7.7943; messages: ''
+D  unconfined strip (heads 9 -> 6 m, cell top 10): NEWTON in models = False, in exchange = True: normal termination = True; inflow = 7.4935; messages: ''
+D  unconfined strip (heads 9 -> 6 m, cell top 10): NEWTON in models = False, in exchange = False: normal termination = True; inflow = 7.3792; messages: ''
+E  child K = 0.1, parent K = 1: models with CELL_AVERAGING LOGARITHMIC -> 6.0606; models with the default -> 6.0606 (equal: the exchange keeps its own default, harmonic; the interface is the only K contrast)

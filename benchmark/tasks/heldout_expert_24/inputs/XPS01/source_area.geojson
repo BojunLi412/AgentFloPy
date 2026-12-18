@@ -1,0 +1,52 @@
+{
+ "type": "FeatureCollection",
+ "name": "source_water_area",
+ "crs_note": "site coordinates in metres; origin at the south-west corner of the model domain",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "SWAA"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       600.0,
+       300.0
+      ],
+      [
+       1750.0,
+       260.0
+      ],
+      [
+       2250.0,
+       650.0
+      ],
+      [
+       2380.0,
+       1500.0
+      ],
+      [
+       1650.0,
+       1830.0
+      ],
+      [
+       700.0,
+       1700.0
+      ],
+      [
+       420.0,
+       1050.0
+      ],
+      [
+       600.0,
+       300.0
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

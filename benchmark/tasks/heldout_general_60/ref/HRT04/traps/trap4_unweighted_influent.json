@@ -1,0 +1,20 @@
+{
+ "override": {
+  "extraction": "unweighted"
+ },
+ "answer": {
+  "influent_tce_3yr_ug_per_L": 325.2348934209813,
+  "time_influent_below_100_ug_per_L_yr": 8.456899704456976,
+  "tce_mass_in_clay_10yr_kg": 27.286798879782424
+ },
+ "rel_shift": {
+  "influent_tce_3yr_ug_per_L": -0.2600258281203871,
+  "time_influent_below_100_ug_per_L_yr": -0.1266236841741759,
+  "tce_mass_in_clay_10yr_kg": 0.0
+ },
+ "shift_over_tol": {
+  "influent_tce_3yr_ug_per_L": 5.200516562407742,
+  "time_influent_below_100_ug_per_L_yr": 2.532473683483518,
+  "tce_mass_in_clay_10yr_kg": 0.0
+ }
+}

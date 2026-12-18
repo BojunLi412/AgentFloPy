@@ -1,0 +1,23 @@
+{
+ "truth": {
+  "K_sand_m_per_d": 14.0,
+  "recharge_mm_per_yr": 280.0
+ },
+ "reference_fit": {
+  "K_sand_m_per_d": 14.073654719505726,
+  "recharge_mm_per_yr": 280.5916118429081,
+  "cost": 0.13865572823837366
+ },
+ "fit_unrounded_data": {
+  "K_sand_m_per_d": 14.000000000640398,
+  "recharge_mm_per_yr": 280.0000001012321
+ },
+ "fit_raw_units": {
+  "K_sand_m_per_d": 14.086545180809297,
+  "recharge_mm_per_yr": 280.709834939866
+ },
+ "jacobian_singular_values_raw": [
+  17.318110784403945,
+  2.762782299515778
+ ]
+}

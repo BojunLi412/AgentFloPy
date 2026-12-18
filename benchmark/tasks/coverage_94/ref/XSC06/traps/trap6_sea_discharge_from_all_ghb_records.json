@@ -1,0 +1,11 @@
+{
+ "what": "net GHB flow summed over both GHB packages (sea and inland) instead of the sea package only",
+ "keys": {
+  "sea_discharge_change_m3d": {
+   "reference": -601.2237,
+   "trap": -864.2611,
+   "shift_in_tol": -8.75
+  }
+ },
+ "max_abs_shift_in_tol": 8.75
+}

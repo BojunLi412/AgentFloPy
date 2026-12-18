@@ -1,0 +1,4 @@
+PCS0=-15 (relative head offset)                        : compaction 0.5030 m (final head 60.0 m)
+PCS0=85 + SPECIFIED_INITIAL_PRECONSOLIDATION_STRESS    : compaction 0.5030 m (final head 60.0 m)
+PCS0=85 typed without SPECIFIED option                 : compaction 0.8000 m (final head 60.0 m)
+Result: the absolute preconsolidation head is honoured only with a SPECIFIED_INITIAL_* option; typed without it, 85 is read as an offset and the interbed behaves as normally consolidated (0.80 m).

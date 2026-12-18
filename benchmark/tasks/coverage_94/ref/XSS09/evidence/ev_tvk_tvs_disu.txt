@@ -1,0 +1,18 @@
+TVK / TVS evidence on a DISU column of 3 cells (MF6 6.8.1).
+
+A. TVK, middle cell K 1 -> 100 m/d (K33 of all cells 0.1 m/d in NPF); flow down the column, m3/d:
+   K only        : before 15.0000   after 15.0000      (hand value with the old K33: 15.0000)
+   K and K33     : before 15.0000   after 29.9700      (hand value with K33 = 100: 29.9700)
+   A TVK change of K does not change the vertical conductance; K33 has to be listed.
+
+B1. TVS, closed column, water level 14 m (middle cell, 10-20 m, holds 4 m of water at SY 0.05);
+    SY of the middle cell 0.05 -> 1.0 at the start of period 2. Head of the middle cell after periods 1, 2, 3:
+   STO PERIOD block for period 1 only : 14.0000  14.0000  14.0000   'TVS package: Setting' lines: 0
+   STO PERIOD block in every period   : 14.0000  10.2005  10.2005   'TVS package: Setting' lines: 1
+   Without a PERIOD block of its own in the STO file for that period the TVS change is skipped silently
+   (gwf-sto.f90, sto_rp: 'if (this%iper /= kper) return' stands before 'call this%tvs%rp()').
+
+B2. The same change with storage change integration (default) and without:
+   default  : head of the middle cell 14.0000 -> 10.2005  (0.05 x 4 m of water = 0.2 m in a void of SY 1: level 10.2 m;
+              the water is kept, the new pore space is empty)
+   disabled : head of the middle cell 14.0000 -> 14.0000  (the level is kept: the cell now holds 4 m of water, 3.8 m of it new)

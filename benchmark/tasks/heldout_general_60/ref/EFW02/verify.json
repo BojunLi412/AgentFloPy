@@ -1,0 +1,18 @@
+{
+ "reference": {
+  "drawdown_obs_6h_m": 1.7668835723976812,
+  "drawdown_obs_36h_m": 2.7547205170341513,
+  "edge_drawdown_m": 1.677908456088062e-05,
+  "ncell": 56169
+ },
+ "refined_f2": {
+  "drawdown_obs_6h_m": 1.770288492426225,
+  "drawdown_obs_36h_m": 2.7534892382468072,
+  "edge_drawdown_m": 5.12556790255303e-06,
+  "ncell": 219961
+ },
+ "theis": {
+  "drawdown_obs_6h_m": 1.774820606066893,
+  "drawdown_obs_36h_m": 2.7543965685861322
+ }
+}

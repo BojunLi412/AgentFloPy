@@ -1,0 +1,19 @@
+{
+  "trap": "trap4_monthly_time_steps_first_step_below_half",
+  "kwargs": {
+    "nstp": 24,
+    "interpolate": false
+  },
+  "answer": {
+    "t50_days": 334.58333333333337,
+    "q_spring_365d_m3_per_d": 1021.3816768605867
+  },
+  "reference": {
+    "t50_days": 316.01103217375606,
+    "q_spring_365d_m3_per_d": 997.4266136234219
+  },
+  "rel_shift": {
+    "t50_days": 0.058771053123757744,
+    "q_spring_365d_m3_per_d": 0.02401686791787272
+  }
+}

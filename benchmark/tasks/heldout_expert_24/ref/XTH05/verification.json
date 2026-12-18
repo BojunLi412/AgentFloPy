@@ -1,0 +1,68 @@
+{
+ "base": {
+  "gage_temp_aug2030_F": 64.56146754576665,
+  "basin_warming_at_gage_aug2030_F": 0.43634696606874,
+  "gw_discharge_to_creek_aug2030_cfs": 0.9533942005618736,
+  "bw2_temp_end_aug2030_F": 80.40819963535236
+ },
+ "nstp12": {
+  "gage_temp_aug2030_F": 64.55884913190566,
+  "basin_warming_at_gage_aug2030_F": 0.4324824662678708,
+  "gw_discharge_to_creek_aug2030_cfs": 0.9534591316018344,
+  "bw2_temp_end_aug2030_F": 80.55424781515768,
+  "_change": {
+   "gage_temp_aug2030_F": -0.0026184138609863794,
+   "basin_warming_at_gage_aug2030_F": -0.0038644998008692255,
+   "gw_discharge_to_creek_aug2030_cfs": 6.493103996074723e-05,
+   "bw2_temp_end_aug2030_F": 0.14604817980531948
+  }
+ },
+ "refine3": {
+  "gage_temp_aug2030_F": 64.58500673277513,
+  "basin_warming_at_gage_aug2030_F": 0.42864682132818643,
+  "gw_discharge_to_creek_aug2030_cfs": 0.9535341319353838,
+  "bw2_temp_end_aug2030_F": 80.05405277022595,
+  "_change": {
+   "gage_temp_aug2030_F": 0.02353918700848112,
+   "basin_warming_at_gage_aug2030_F": -0.007700144740553583,
+   "gw_discharge_to_creek_aug2030_cfs": 0.0001399313735102048,
+   "bw2_temp_end_aug2030_F": -0.3541468651264097
+  }
+ },
+ "metres": {
+  "gage_temp_aug2030_F": 64.56146746699437,
+  "basin_warming_at_gage_aug2030_F": 0.4363469903065038,
+  "gw_discharge_to_creek_aug2030_cfs": 0.9533943290505417,
+  "bw2_temp_end_aug2030_F": 80.4081997853414,
+  "_change": {
+   "gage_temp_aug2030_F": -7.877227403696452e-08,
+   "basin_warming_at_gage_aug2030_F": 2.423776379600895e-08,
+   "gw_discharge_to_creek_aug2030_cfs": 1.284886680386066e-07,
+   "bw2_temp_end_aug2030_F": 1.4998903452578816e-07
+  }
+ },
+ "xt3d_on": {
+  "gage_temp_aug2030_F": 64.56532682645513,
+  "basin_warming_at_gage_aug2030_F": 0.44069179445838813,
+  "gw_discharge_to_creek_aug2030_cfs": 0.9533942005618736,
+  "bw2_temp_end_aug2030_F": 80.14386960094082,
+  "_change": {
+   "gage_temp_aug2030_F": 0.0038592806884878428,
+   "basin_warming_at_gage_aug2030_F": 0.004344828389648114,
+   "gw_discharge_to_creek_aug2030_cfs": 0.0,
+   "bw2_temp_end_aug2030_F": -0.2643300344115431
+  }
+ },
+ "upstream": {
+  "gage_temp_aug2030_F": 64.55288179153686,
+  "basin_warming_at_gage_aug2030_F": 0.4342075085815793,
+  "gw_discharge_to_creek_aug2030_cfs": 0.9533942005618736,
+  "bw2_temp_end_aug2030_F": 80.22951523213595,
+  "_change": {
+   "gage_temp_aug2030_F": -0.00858575422978447,
+   "basin_warming_at_gage_aug2030_F": -0.002139457487160712,
+   "gw_discharge_to_creek_aug2030_cfs": 0.0,
+   "bw2_temp_end_aug2030_F": -0.17868440321640833
+  }
+ }
+}

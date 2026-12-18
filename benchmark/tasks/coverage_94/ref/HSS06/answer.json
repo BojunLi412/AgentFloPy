@@ -1,0 +1,8 @@
+{
+ "reservoir_seepage_L_per_min": 4882.908690592356,
+ "trench_inflow_north_L_per_min": 2493.952945424587,
+ "trench_inflow_south_L_per_min": 2388.9557451582,
+ "head_pz_a_m": 101.1690319398568,
+ "head_pz_b_m": 111.22819078748991,
+ "head_pz_c_m": 108.98382337119507
+}

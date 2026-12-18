@@ -1,0 +1,30 @@
+{
+  "thti_residual": {
+    "answer": {
+      "recharge_to_water_table_m3": 1134.1038838702405,
+      "total_et_m3": 187275.69369795185
+    },
+    "rel_shift": {
+      "recharge_to_water_table_m3": -0.9797550329792178,
+      "total_et_m3": -0.3329146166711578
+    },
+    "shift_over_tol": {
+      "recharge_to_water_table_m3": 19.595100659584357,
+      "total_et_m3": 11.097153889038594
+    }
+  },
+  "no_gwet": {
+    "answer": {
+      "recharge_to_water_table_m3": 56877.40825009416,
+      "total_et_m3": 252551.02387517176
+    },
+    "rel_shift": {
+      "recharge_to_water_table_m3": 0.015322556097047944,
+      "total_et_m3": -0.10040062730413453
+    },
+    "shift_over_tol": {
+      "recharge_to_water_table_m3": 0.30645112194095886,
+      "total_et_m3": 3.3466875768044844
+    }
+  }
+}

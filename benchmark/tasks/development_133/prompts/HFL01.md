@@ -1,0 +1,9 @@
+Help us calibrate the hydraulic conductivity of a valley-fill aquifer to the late-summer steady water level in our monitoring well. Use the agency's standard grid: one layer of 25 m x 25 m cells covering 0 <= x <= 3000 m (east) and 0 <= y <= 2000 m (north), i.e. 80 rows x 120 columns. The aquifer is an unconfined, homogeneous, isotropic sand and gravel resting on a flat impermeable base at 0 m; land surface (model top) rises linearly from 32 m at the river (x = 3000 m) to 60 m at the mountain front (x = 0), evaluated at cell centres. Inflows: areal recharge 120 mm/yr (365 d/yr); mountain-front recharge entering through the west boundary at 3.5 L/s per km of mountain front, distributed uniformly along the front and applied to the westernmost column of cells. Outflows: evapotranspiration from the water table at a maximum rate of 1.2 mm/d when the water table is at land surface, decreasing linearly to zero at 6 ft below land surface; two irrigation wells, each pumping 20 L/s, in the cells centred at (2812.5, 812.5) and (2812.5, 1187.5) m; and a river along the east edge occupying the easternmost column, with stage 30.0 m, riverbed bottom at 27.5 m and riverbed conductance 0.5 m^2/d per metre of channel length. The north and south edges are no-flow. The steady head measured in the monitoring well at the centre of cell (2212.5, 1012.5) m is 33.18 m. Hydraulic conductivity is known to lie between 2.5 and 60 m/d, and within that range the simulated head at the well decreases monotonically with K. Find the uniform K that reproduces the observed head, to within 1%, and report it in m/d (key K_m_per_d).
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `K_m_per_d`
+
+Compute every value from MODFLOW 6 output written by your own model run.

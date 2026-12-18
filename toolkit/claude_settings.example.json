@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "PYTHONNOUSERSITE=1 /opt/agentflopy/envs/flopy/bin/python /opt/agentflopy/Agent-FloPy/skills_v2/tools/finish_gate.py --hook --max-blocks 2",
+            "timeout": 900
+          }
+        ]
+      }
+    ]
+  }
+}

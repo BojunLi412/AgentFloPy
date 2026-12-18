@@ -1,0 +1,38 @@
+{
+ "trap": "1_mf6_behavior_decay_keyword",
+ "type": "mf6_behavior",
+ "what": "DECAY array written to MST without the FIRST_ORDER_DECAY option: MF6 only prints a warning in the listing and simulates no decay.",
+ "runs": {
+  "no_decay_keyword": {
+   "keys": {
+    "phi_min": {
+     "trap": 7.477941953625757,
+     "reference": 0.1637807688973302,
+     "shift_over_tol": 1488.61
+    },
+    "kd_L_per_kg": {
+     "trap": 0.33850446260945155,
+     "reference": 0.24769180904426505,
+     "shift_over_tol": 12.22
+    },
+    "half_life_yr": {
+     "trap": 5.000000000000001,
+     "reference": 3.1778399651812124,
+     "shift_over_tol": 19.11
+    },
+    "mass_discharge_line_2024_g_per_d": {
+     "trap": 23.00363254818708,
+     "reference": 4.079595846159869,
+     "shift_over_tol": 154.62
+    },
+    "conc_mw2_2030_ug_per_L": {
+     "trap": 2108.723008,
+     "reference": 423.2737638,
+     "shift_over_tol": 66.37
+    }
+   },
+   "max_shift_over_tol": 1488.61
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,16 @@
+{
+  "trap": "trap4_storativity_used_as_Ss",
+  "kwargs": {
+    "ss_trap": true
+  },
+  "answer": {
+    "K_gouge_m_per_d": null,
+    "note": "no root in [0.0001, 1.0]: s-s_obs = -0.7190, -0.6557"
+  },
+  "reference": {
+    "K_gouge_m_per_d": 0.005011484952294922
+  },
+  "shift": {
+    "K_rel": null
+  }
+}

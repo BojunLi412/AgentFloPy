@@ -1,0 +1,31 @@
+{
+ "trap": "SFE INFLOW temperature not set for the upstream inflow (defaults to 0 degC)",
+ "kwargs": {
+  "set_inflow_temp": false
+ },
+ "keys": {
+  "stream_temp_1km_20d_C": {
+   "value": 3.298068276883602,
+   "ref": 17.235206543749065,
+   "shift": -13.937138266865464,
+   "tol": [
+    "abs",
+    0.5
+   ],
+   "tol_abs": 0.5,
+   "shift_over_tol": 27.874276533730928
+  },
+  "stream_temp_outlet_20d_C": {
+   "value": 5.50554971498196,
+   "ref": 14.045049648227902,
+   "shift": -8.539499933245942,
+   "tol": [
+    "abs",
+    0.5
+   ],
+   "tol_abs": 0.5,
+   "shift_over_tol": 17.078999866491884
+  }
+ },
+ "any_key_outside_tol": true
+}

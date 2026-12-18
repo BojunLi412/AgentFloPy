@@ -1,0 +1,14 @@
+{
+ "trap": "default_values",
+ "description": "PRP without EXTEND_TRACKING: the particle is terminated at the end of the 1-day simulation (istatus 10) after moving 6 cm; the last track time is 1 d, not the travel time",
+ "keys": {
+  "travel_time_d": {
+   "reference": 6088.358241850309,
+   "trap": 1.0,
+   "shift": -6087.358241850309,
+   "tolerance": 182.65074725550926,
+   "shift_over_tol": 33.32785840363813
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,25 @@
+{
+ "what": "Auxiliary concentration added to the recharge list but no SSM source entry for it.",
+ "options": {
+  "ssm": false
+ },
+ "answer": {
+  "c_mwa_30yr_ug_L": 1.2697627371168057e-08,
+  "c_mwc_2yr_ug_L": 5.400436769646282,
+  "t_mwb_below_10_yr": 10.231791516594607,
+  "mass_degraded_kg": 49.40503110843169
+ },
+ "reference": {
+  "c_mwa_30yr_ug_L": 4.311,
+  "c_mwc_2yr_ug_L": 5.4822,
+  "t_mwb_below_10_yr": 10.7371,
+  "mass_degraded_kg": 55.7129
+ },
+ "shift_in_units_of_tol": {
+  "c_mwa_30yr_ug_L": 10.0,
+  "c_mwc_2yr_ug_L": 0.15,
+  "t_mwb_below_10_yr": 0.94,
+  "mass_degraded_kg": 3.77
+ },
+ "fails": true
+}

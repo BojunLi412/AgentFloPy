@@ -1,0 +1,99 @@
+{
+ "trap": "T6_density_slope_tds",
+ "trap_type": "density_units",
+ "description": "Density slope taken from the TDS rule of thumb (0.7 kg/m3 per g/L -> 0.0007 per mg/L) although the species is chloride: seawater (19,000 mg/L) density becomes 1013.3 instead of 1025 kg/m3.",
+ "options": {
+  "drhodc": 0.0007
+ },
+ "answer": {
+  "toe_2024_m": -178.0,
+  "year_pumped_exceeds_250": NaN,
+  "chloride_pumped_2039_mgL": 0.0,
+  "toe_2039_m": -82.5
+ },
+ "shifts": {
+  "toe_2024_m": {
+   "ref": 24.7,
+   "value": -178.0,
+   "shift": 202.7,
+   "shift_over_tol": 25.337,
+   "beyond_tol": true
+  },
+  "year_pumped_exceeds_250": {
+   "ref": 2035.91,
+   "value": NaN,
+   "shift_over_tol": null,
+   "beyond_tol": true
+  },
+  "chloride_pumped_2039_mgL": {
+   "ref": 594.9,
+   "value": 0.0,
+   "shift": 1.0,
+   "shift_over_tol": 3.846,
+   "beyond_tol": true
+  },
+  "toe_2039_m": {
+   "ref": 164.6,
+   "value": -82.5,
+   "shift": 247.1,
+   "shift_over_tol": 24.71,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "cw_every_year": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "toe_1990_from_ic": -291.3
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "reference": {
+  "keys": {
+   "mass_removed_kg": 144.57223825196215,
+   "mass_left_at_shutdown_kg": 1742.6899273896584,
+   "c_ew1_shutdown_ug_L": 361.8694782845617,
+   "c_ew1_rebound_peak_ug_L": 1769.1382929607912,
+   "t_compliance_yr": null
+  },
+  "rel_change": {
+   "mass_removed_kg": 0.0,
+   "mass_left_at_shutdown_kg": 0.0,
+   "c_ew1_shutdown_ug_L": 0.0,
+   "c_ew1_rebound_peak_ug_L": 0.0
+  },
+  "c_ew1_min_after_shutdown_ug_L": 589.0312092225563,
+  "c_ew1_end_ug_L": 1445.4421987505282,
+  "first_time_below_target_yr": 0.3736164321504003,
+  "balance_residual_kg": 2.2404641211032865e-06,
+  "head_min_m": 69.79345063988578,
+  "c_min_anywhere": -0.00023484076702523266,
+  "runtime_s": 63.88000512123108
+ },
+ "time_steps_24_per_year": {
+  "keys": {
+   "mass_removed_kg": 144.59807820511747,
+   "mass_left_at_shutdown_kg": 1742.664709541971,
+   "c_ew1_shutdown_ug_L": 361.8600018048225,
+   "c_ew1_rebound_peak_ug_L": 1770.9883986068255,
+   "t_compliance_yr": null
+  },
+  "rel_change": {
+   "mass_removed_kg": 0.00017873385283205236,
+   "mass_left_at_shutdown_kg": -1.4470645231275117e-05,
+   "c_ew1_shutdown_ug_L": -2.6187562941519397e-05,
+   "c_ew1_rebound_peak_ug_L": 0.001045766548265716
+  },
+  "c_ew1_min_after_shutdown_ug_L": 491.74948804884235,
+  "c_ew1_end_ug_L": 1445.3589823000918,
+  "first_time_below_target_yr": 0.3437437044904177,
+  "balance_residual_kg": 2.2408441305160523e-06,
+  "head_min_m": 69.79345063904977,
+  "c_min_anywhere": -0.0009400556276551263,
+  "runtime_s": 110.39127969741821
+ },
+ "grid_5m": {
+  "keys": {
+   "mass_removed_kg": 144.53331711217376,
+   "mass_left_at_shutdown_kg": 1742.9639538309395,
+   "c_ew1_shutdown_ug_L": 361.76290596950514,
+   "c_ew1_rebound_peak_ug_L": 1796.9118203086218,
+   "t_compliance_yr": null
+  },
+  "rel_change": {
+   "mass_removed_kg": -0.00026921586231896965,
+   "mass_left_at_shutdown_kg": 0.0001572433724292266,
+   "c_ew1_shutdown_ug_L": -0.000294504846227314,
+   "c_ew1_rebound_peak_ug_L": 0.015698901243808055
+  },
+  "c_ew1_min_after_shutdown_ug_L": 597.897457819244,
+  "c_ew1_end_ug_L": 1468.0237375352367,
+  "first_time_below_target_yr": 0.3737779954975887,
+  "balance_residual_kg": 2.2304773926734922e-06,
+  "head_min_m": 70.27471813033881,
+  "c_min_anywhere": -4.5594752903454824e-08,
+  "runtime_s": 243.84725141525269
+ },
+ "grid_5m_time_steps_24_per_year": {
+  "keys": {
+   "mass_removed_kg": 144.55881997650727,
+   "mass_left_at_shutdown_kg": 1742.9390561397709,
+   "c_ew1_shutdown_ug_L": 361.7535290595333,
+   "c_ew1_rebound_peak_ug_L": 1798.7842368827512,
+   "t_compliance_yr": null
+  },
+  "rel_change": {
+   "mass_removed_kg": -9.281363847667765e-05,
+   "mass_left_at_shutdown_kg": 0.0001429564411872567,
+   "c_ew1_shutdown_ug_L": -0.0003204172553541387,
+   "c_ew1_rebound_peak_ug_L": 0.016757278975825678
+  },
+  "c_ew1_min_after_shutdown_ug_L": 497.47807271894123,
+  "c_ew1_end_ug_L": 1467.939896171048,
+  "first_time_below_target_yr": 0.34397565197337543,
+  "balance_residual_kg": 2.2308700680732725e-06,
+  "head_min_m": 70.27471813072597,
+  "c_min_anywhere": -2.3437283637983236e-07,
+  "runtime_s": 441.47673773765564
+ },
+ "alt_volfrac_0.5_converted": {
+  "keys": {
+   "mass_removed_kg": 144.57223830919432,
+   "mass_left_at_shutdown_kg": 1742.689928497362,
+   "c_ew1_shutdown_ug_L": 361.8694786341058,
+   "c_ew1_rebound_peak_ug_L": 1769.13829487964,
+   "t_compliance_yr": null
+  },
+  "rel_change": {
+   "mass_removed_kg": 3.958724835030374e-10,
+   "mass_left_at_shutdown_kg": 6.35628629743454e-10,
+   "c_ew1_shutdown_ug_L": 9.659397384652042e-10,
+   "c_ew1_rebound_peak_ug_L": 1.0846233707132779e-09
+  },
+  "c_ew1_min_after_shutdown_ug_L": 589.0312097934448,
+  "c_ew1_end_ug_L": 1445.4422027577255,
+  "first_time_below_target_yr": 0.3736164321519689,
+  "balance_residual_kg": -7.510185241699219e-12,
+  "head_min_m": 69.79345063988578,
+  "c_min_anywhere": -0.00023484076702541068,
+  "runtime_s": 61.236900091171265
+ },
+ "alt_volfrac_0.9_converted": {
+  "keys": {
+   "mass_removed_kg": 144.57223824415445,
+   "mass_left_at_shutdown_kg": 1742.6899272385476,
+   "c_ew1_shutdown_ug_L": 361.8694782368773,
+   "c_ew1_rebound_peak_ug_L": 1769.1382926990257,
+   "t_compliance_yr": null
+  },
+  "rel_change": {
+   "mass_removed_kg": -5.4005523261730974e-11,
+   "mass_left_at_shutdown_kg": -8.671119476573456e-11,
+   "c_ew1_shutdown_ug_L": -1.3177239908728976e-10,
+   "c_ew1_rebound_peak_ug_L": -1.4796216695511345e-10
+  },
+  "c_ew1_min_after_shutdown_ug_L": 589.0312091446764,
+  "c_ew1_end_ug_L": 1445.4421982038737,
+  "first_time_below_target_yr": 0.37361643215018564,
+  "balance_residual_kg": 2.546159505844116e-06,
+  "head_min_m": 69.79345063988578,
+  "c_min_anywhere": -0.0002348407670252079,
+  "runtime_s": 61.364319801330566
+ },
+ "open_adv_upstream": {
+  "keys": {
+   "mass_removed_kg": 143.89209542954399,
+   "mass_left_at_shutdown_kg": 1743.2580125547006,
+   "c_ew1_shutdown_ug_L": 359.9841866513203,
+   "c_ew1_rebound_peak_ug_L": 1744.7342307018102,
+   "t_compliance_yr": null
+  },
+  "rel_change": {
+   "mass_removed_kg": -0.00470451886642857,
+   "mass_left_at_shutdown_kg": 0.00032598178030051055,
+   "c_ew1_shutdown_ug_L": -0.005209866392099789,
+   "c_ew1_rebound_peak_ug_L": -0.013794321425341403
+  },
+  "c_ew1_min_after_shutdown_ug_L": 564.804349345904,
+  "c_ew1_end_ug_L": 1427.3182892002064,
+  "first_time_below_target_yr": 0.3690710518028962,
+  "balance_residual_kg": 2.238996148109436e-06,
+  "head_min_m": 69.79345063988578,
+  "c_min_anywhere": -9.844451240208335e-05,
+  "runtime_s": 29.85571575164795
+ },
+ "open_dsp_xt3d_off": {
+  "keys": {
+   "mass_removed_kg": 145.26252057007116,
+   "mass_left_at_shutdown_kg": 1741.8850411826704,
+   "c_ew1_shutdown_ug_L": 362.5659409743785,
+   "c_ew1_rebound_peak_ug_L": 1734.8660155806062,
+   "t_compliance_yr": null
+  },
+  "rel_change": {
+   "mass_removed_kg": 0.004774653325253088,
+   "mass_left_at_shutdown_kg": -0.00046186426761159633,
+   "c_ew1_shutdown_ug_L": 0.001924624019462487,
+   "c_ew1_rebound_peak_ug_L": -0.01937229978942326
+  },
+  "c_ew1_min_after_shutdown_ug_L": 566.335193474167,
+  "c_ew1_end_ug_L": 1410.805021525646,
+  "first_time_below_target_yr": 0.3759631861907835,
+  "balance_residual_kg": 2.2502327263355254e-06,
+  "head_min_m": 69.79345063988578,
+  "c_min_anywhere": 2.1075268421101277e-29,
+  "runtime_s": 37.403186559677124
+ },
+ "mass_balance_reference_kg": {
+  "_mass_initial_kg": 1905.6559626000003,
+  "_well_out_total_kg": 144.572238252,
+  "_chd_out_total_kg": 140.90656540839998,
+  "_mass_end_kg": 1620.1771566991363,
+  "_balance_residual_kg": 2.2404641211032865e-06
+ },
+ "infeasibility": {
+  "target_ug_L": 750.0,
+  "lowest_c_ew1_at_year_42_over_all_cases_ug_L": 1410.805021525646,
+  "margin_factor": 1.8810733620341946,
+  "note": "After shutdown the concentration at EW-1 climbs back above the target within a few time steps (c_ew1_min_after_shutdown_ug_L is the first value after shutdown, still rising), peaks near 1,770 ug/L and is still almost twice the target at year 42 in every case.  So no time exists from which it stays below the target for the rest of the simulation; the only crossing below the target is the one during pumping (first_time_below_target_yr)."
+ }
+}

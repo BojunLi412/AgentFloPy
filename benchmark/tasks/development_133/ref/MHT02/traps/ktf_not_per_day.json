@@ -1,0 +1,31 @@
+{
+ "trap": "streambed conductivity 1.4 W/m/K entered without x86400",
+ "kwargs": {
+  "ktf": 1.4
+ },
+ "keys": {
+  "stream_temp_1km_20d_C": {
+   "value": 18.885029934914797,
+   "ref": 17.235206543749065,
+   "shift": 1.6498233911657323,
+   "tol": [
+    "abs",
+    0.5
+   ],
+   "tol_abs": 0.5,
+   "shift_over_tol": 3.2996467823314646
+  },
+  "stream_temp_outlet_20d_C": {
+   "value": 15.866300602800528,
+   "ref": 14.045049648227902,
+   "shift": 1.8212509545726263,
+   "tol": [
+    "abs",
+    0.5
+   ],
+   "tol_abs": 0.5,
+   "shift_over_tol": 3.6425019091452526
+  }
+ },
+ "any_key_outside_tol": true
+}

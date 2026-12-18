@@ -1,0 +1,441 @@
+{
+ "SST01": {
+  "answer": {
+   "head_col11_m": 16.421875,
+   "head_col31_m": 14.921875000000002
+  },
+  "reference_script": "ref/SST01/model.py",
+  "verification": "Closed form h(x) = h1 + (h2-h1) x/L + N x (L-x)/(2T) with L = 2000 m, T = 160 m2/d: 16.42188 and 14.92188 m; reference differs by 1.8e-15 m. Default solver settings: 0 m; convertible cells: 0 m (tolerance 0.02 m).",
+  "runtime_s": 2.1
+ },
+ "SST02": {
+  "answer": {
+   "head_obs_east_m": 48.73261049662174,
+   "head_obs_north_m": 49.02330113040572
+  },
+  "reference_script": "ref/SST02/model.py",
+  "verification": "Exact series for a point well in a square with fixed head on all sides (side 2000 m): 48.7393 and 49.0269 m; reference differs by at most 0.0067 m. Grid refined x5: 0.0065 m. Default solver: 5.6e-05 m; convertible cells: 0 m (tolerance 0.03 m).",
+  "runtime_s": 1.9
+ },
+ "SST03": {
+  "answer": {
+   "river_gain_m3_per_d": 1799.9999999959718,
+   "head_north_m": 28.300000000121084
+  },
+  "reference_script": "ref/SST03/model.py",
+  "verification": "Closed form of the one-dimensional finite-difference problem: river gain 1800 m3/d (= recharge 0.0006 m/d x 3,000,000 m2), head 28.3 m; reference differs by 2.2e-12 (relative) and 1.2e-10 m. Default solver: gain 1799.9994, head 28.30011. Convertible cells: identical. Solver presets: with the stated starting head and an outer and inner closure of 1e-6 m the default, SIMPLE, MODERATE and COMPLEX settings all give the key (largest difference 1e-05 of the tolerance); without a stated closure a preset alone can be silently off, e.g. COMPLEX only start 2 m: 1.33 of the tolerance (full sweep in drafts/starter/selfcheck/solver_preset_sweep.json).",
+  "runtime_s": 3.2
+ },
+ "SST04": {
+  "answer": {
+   "drain_flow_m3_per_d": 1962.5482462680432
+  },
+  "reference_script": "ref/SST04/model.py",
+  "verification": "No closed form. Grid refined x3 and x5 (same drain footprint and total conductance): 1976.31 and 1977.44 m3/d, i.e. 0.7 % and 0.76 % from the reference (tolerance 3 %). Thiem estimate in series with the drain conductance: 2055.8 m3/d. Default solver: 9.8e-10 relative; convertible cells: identical (heads above the top).",
+  "runtime_s": 1.9
+ },
+ "SST05": {
+  "answer": {
+   "head_south_m": 8.132061962999824,
+   "et_flow_m3_per_d": 227.06078742325963
+  },
+  "reference_script": "ref/SST05/model.py",
+  "verification": "Closed form for flow with head-proportional evapotranspiration (cosh profile): head 8.13206 m, ET 227.233 m3/d; reference differs by 6.3e-06 m and 0.076 %. Convertible cells: head 8.12921 m, ET 225.924 m3/d (inside tolerance/2). Default solver: head 8.13212, ET 227.061. Without ET the head would be 9.5 m. Solver presets: with the stated starting head and an outer and inner closure of 1e-6 m the default, SIMPLE, MODERATE and COMPLEX settings all give the key (largest difference 1.5e-06 of the tolerance); without a stated closure a preset alone can be silently off, e.g. MODERATE only start 25 m: 1.01 of the tolerance (full sweep in drafts/starter/selfcheck/solver_preset_sweep.json).",
+  "runtime_s": 3.9
+ },
+ "SST06": {
+  "answer": {
+   "leakage_m3_per_d": 278.8150360965899,
+   "head_clay_m": 28.486930545182968
+  },
+  "reference_script": "ref/SST06/model.py",
+  "verification": "Closed form, vertical resistances in series between layer centres (4 + 500 + 500 + 0.25 d): leakage 278.815 m3/d, clay head 28.48693 m; reference differs by 1.3e-15 (relative) and 3.6e-15 m. Default solver and convertible cells: identical to 6 digits.",
+  "runtime_s": 1.9
+ },
+ "SST07": {
+  "answer": {
+   "head_corner_m": 3.4585615740411817,
+   "head_centre_m": 2.443561287619625
+  },
+  "reference_script": "ref/SST07/model.py",
+  "verification": "No closed form. Grid refined x3 (same sea footprint, conductance per unit area): 3.4463 and 2.4315 m, at most 0.012 m from the reference (tolerance 0.04 m). Water balance: 1800 m3/d of recharge through 119 sea cells of 20 m2/d gives a mean head of 0.756 m in them. Default solver: 0.00027 m; convertible cells: identical. Solver presets: with the stated starting head and an outer and inner closure of 1e-6 m the default, SIMPLE, MODERATE and COMPLEX settings all give the key (largest difference 3.6e-05 of the tolerance); without a stated closure a preset alone can be silently off, e.g. COMPLEX only start 17 m: 4.92 of the tolerance (full sweep in drafts/starter/selfcheck/solver_preset_sweep.json).",
+  "runtime_s": 3.2
+ },
+ "SST08": {
+  "answer": {
+   "head_between_wells_m": 36.58997589626274,
+   "head_north_obs_m": 36.98974705994472
+  },
+  "reference_script": "ref/SST08/model.py",
+  "verification": "Exact series (point wells in a rectangle, fixed head west and east, no flow north and south, plus the linear regional head): 36.5921 and 36.9897 m; reference differs by at most 0.0021 m; grid x3: 0.0019 m; default solver: 0.0017 m (tolerance 0.03 m).",
+  "runtime_s": 2.2
+ },
+ "SST09": {
+  "answer": {
+   "head_basin_centre_m": 21.798903530989044,
+   "head_outside_m": 20.673323324729996
+  },
+  "reference_script": "ref/SST09/model.py",
+  "verification": "Exact double sine series for uniform recharge on a rectangle inside a fixed-head rectangle: 21.791 and 20.6731 m; reference differs by at most 0.0079 m; grid x3: 0.007 m; default solver: 3.1e-05 m (tolerance 0.03 m).",
+  "runtime_s": 3.0
+ },
+ "SST10": {
+  "answer": {
+   "flow_m3_per_d": 49.87012984411763,
+   "head_downstream_m": 52.34632034654431
+  },
+  "reference_script": "ref/SST10/model.py",
+  "verification": "Closed form, 840 m of sand and 140 m of silt in series between the fixed-head columns: flow 49.8701 m3/d, head 52.34632 m; reference differs by 5.2e-10 (relative) and 2.2e-10 m. Default solver: flow 49.879 m3/d (0.02 %).",
+  "runtime_s": 3.0
+ },
+ "SST11": {
+  "answer": {
+   "drawdown_100m_m": 1.084612843657041,
+   "drawdown_200m_m": 0.6325341484952318
+  },
+  "reference_script": "ref/SST11/model.py",
+  "verification": "Theis solution with the no-flow model edges as image wells: 1.0837 and 0.6343 m (plain Theis 1.0783 and 0.62668 m); reference within 0.28 %. 600 time steps: 0.37 %; 30 steps with multiplier 1.2: 1 %; grid x3: 0.34 %; default solver: 0.041 % (tolerance 3 %).",
+  "runtime_s": 2.2,
+  "trap_run": {
+   "script": "ref/SST11/traps/trap.py",
+   "trap": "unit_conversion",
+   "description": "pumping rate 5 L/s entered as 5 m3/d (not multiplied by 86.4)",
+   "shift_over_tolerance": {
+    "drawdown_100m_m": 32.9,
+    "drawdown_200m_m": 32.9
+   }
+  }
+ },
+ "SST12": {
+  "answer": {
+   "river_gain_m3_per_d": 1090.0701563996645,
+   "head_obs_m": 20.21281981376286
+  },
+  "reference_script": "ref/SST12/model.py",
+  "verification": "Closed forms: without the well the model is one-dimensional (river gain 2203.13 m3/d, model 2203.13); with the well the share taken from the river depends only on the well's distance from it, giving 1090.07 m3/d (reference within 9.5e-11 relative). Head: grid x3 differs by 0.0026 m (tolerance 0.03 m). Default solver: 5.3e-05 relative and 3.8e-05 m. Lowest head 19.47 m, above the layer top (10 m) and the river bottom (17 m).",
+  "runtime_s": 1.8,
+  "trap_run": {
+   "script": "ref/SST12/traps/trap.py",
+   "trap": "unit_conversion",
+   "description": "K = 2e-4 m/s converted with 3600 s (m/h) instead of 86400 s/d; entering 2e-4 directly as m/d gives river gain -1137.9 m3/d and head -39566.3 m",
+   "shift_over_tolerance": {
+    "river_gain_m3_per_d": 65.2,
+    "head_obs_m": 355.1
+   }
+  }
+ },
+ "SST13": {
+  "answer": {
+   "head_divide_m": 12.168930571791112,
+   "head_mid_m": 11.677778708563068,
+   "stream_gain_m3_per_d": 36.06164352996578
+  },
+  "reference_script": "ref/SST13/model.py",
+  "verification": "Dupuit closed form h^2 = hs^2 + (N/K)(L^2 - x^2), L = 592.5 m: 12.1689 and 11.6778 m (reference within 2.8e-05 m); stream gain = recharge on columns 1-39 = 36.062 m3/d. Newton formulation: 0.0068 m; default solver from starting heads 1 to 20 m: at most 0.014 m (tolerance 0.05 m). A grid refined x3 changes the gain by 0.31 m3/d only because the recharge area then ends 5 m closer to the stream line (tolerance 3 %). With a confined layer the divide head would be 11.202 m. Solver wording: with the stated starting head and an outer and inner closure of 1e-6 m the default, SIMPLE, MODERATE and COMPLEX settings all give the key (largest difference 0.00019 of the tolerance); with only the outer criterion at 1e-6 MF6 does not converge under: default, SIMPLE, MODERATE, COMPLEX.",
+  "runtime_s": 1.8,
+  "trap_run": {
+   "script": "ref/SST13/traps/trap.py",
+   "trap": "unit_conversion",
+   "description": "recharge 300 mm/yr converted to 0.3 m but used per day (0.3 m/d instead of 0.000822 m/d); MF6 still terminates normally (the head rises above the layer top and the cells become confined); dividing by 12 instead of 365 gives a divide head of 49.1 m",
+   "shift_over_tolerance": {
+    "head_divide_m": 8951.0,
+    "head_mid_m": 6823.3,
+    "stream_gain_m3_per_d": 12133.3
+   }
+  }
+ },
+ "SST14": {
+  "answer": {
+   "pit_inflow_L_per_s": 15.510337328252948
+  },
+  "reference_script": "ref/SST14/model.py",
+  "verification": "No closed form. Grid refined x3 and x5 (same drain footprint and conductance per unit area): 15.672 and 15.685 L/s, i.e. 1 % and 1.1 % from the reference (tolerance 3 %). Newton formulation: 0.48 %; default solver from three starting heads: at most 0.041 %. With a confined layer the flow would be 17.16 L/s. Solver wording: with the stated starting head and an outer and inner closure of 1e-6 m the default, SIMPLE, MODERATE and COMPLEX settings all give the key (largest difference 1.3e-05 of the tolerance); with only the outer criterion at 1e-6 MF6 does not converge under: default, SIMPLE.",
+  "runtime_s": 1.7,
+  "trap_run": {
+   "script": "ref/SST14/traps/trap.py",
+   "trap": "unit_conversion",
+   "description": "drain flow left in m3/d (the MF6 budget unit) instead of converted to L/s (1 m3/d = 1000/86400 L/s)",
+   "shift_over_tolerance": {
+    "pit_inflow_L_per_s": 2846.7
+   }
+  }
+ },
+ "SST15": {
+  "answer": {
+   "head_300m_m": 11.392932112656675,
+   "head_600m_m": 10.8716493159498
+  },
+  "reference_script": "ref/SST15/model.py",
+  "verification": "Closed form h = 10 + 2 erfc(x / (2 sqrt(T t / S))), T = 200 m2/d, S = 0.001, t = 1.5 d: 11.3971 and 10.8772 m; reference within 0.0055 m. 150 time steps: 0.0011 m; 30 steps with multiplier 1.2: 0.019 m; grid x3: 1.9e-05 m (tolerance 0.03 m).",
+  "runtime_s": 1.7,
+  "trap_run": {
+   "script": "ref/SST15/traps/trap.py",
+   "trap": "unit_conversion",
+   "description": "simulation length of 36 hours entered as 36 (days) instead of 1.5 days",
+   "shift_over_tolerance": {
+    "head_300m_m": 16.3,
+    "head_600m_m": 29.7
+   }
+  }
+ },
+ "SST16": {
+  "answer": {
+   "et_flow_m3_per_d": 117.82978871172826,
+   "head_grove_m": 8.289269570645144
+  },
+  "reference_script": "ref/SST16/model.py",
+  "verification": "No closed form. Grid refined x3 and x5: ET 118.044 and 118.061 m3/d (0.2 % from the reference, tolerance 2 %), head 8.2917 m (0.0024 m, tolerance 0.03 m). Newton formulation: 0.077 % and 0.0021 m. Default solver from starting heads 1, 6.5, 9 and 10 m: at most 0.032 % and 0.00085 m. Grove heads 8.289 to 8.59 m, between extinction elevation 6 m and surface 10 m. Water balance: ET = inflow from the ditches. With a confined layer: ET 120.81 m3/d, head 8.369 m. Solver wording: with the stated starting head and an outer and inner closure of 1e-6 m the default, SIMPLE, MODERATE and COMPLEX settings all give the key (largest difference 2.6e-05 of the tolerance); with only the outer criterion at 1e-6 MF6 does not converge under: default, SIMPLE.",
+  "runtime_s": 1.8,
+  "trap_run": {
+   "script": "ref/SST16/traps/trap.py",
+   "trap": "unit_conversion",
+   "description": "maximum evapotranspiration rate 6 mm/d entered as 6 m/d (not divided by 1000): the water table in the grove is pulled down to the extinction elevation",
+   "shift_over_tolerance": {
+    "et_flow_m3_per_d": 216.4,
+    "head_grove_m": 76.3
+   }
+  }
+ },
+ "SST17": {
+  "answer": {
+   "drawdown_river_side_m": 1.0554033146055772,
+   "drawdown_land_side_m": 1.7778660294661464
+  },
+  "reference_script": "ref/SST17/model.py",
+  "verification": "Exact series for a point well in a rectangle with fixed head on the river side and no flow on the other three: 1.0508 and 1.7729 m; reference within 0.44 %; grid x3: 0.39 %; default solver: 0.0044 % (tolerance 3 %).",
+  "runtime_s": 1.7,
+  "trap_run": {
+   "script": "ref/SST17/traps/trap.py",
+   "trap": "unit_conversion",
+   "description": "pumping rate 50 m3/h entered as 50 m3/d (not multiplied by 24)",
+   "shift_over_tolerance": {
+    "drawdown_river_side_m": 31.9,
+    "drawdown_land_side_m": 31.9
+   }
+  }
+ },
+ "SST18": {
+  "answer": {
+   "drawdown_east_m": 1.1790545214782107,
+   "drawdown_north_m": 0.8264026536092928
+  },
+  "reference_script": "ref/SST18/model.py",
+  "verification": "Dupuit closed form h = sqrt(H^2 - 2 Q G / K) with G the exact series for a point well in a square with fixed head on all sides: 1.1741 and 0.82464 m; reference within 0.42 %. Grid x3: 0.38 %; Newton formulation: 0.23 %; default solver from three starting heads: at most 0.052 % (tolerance 3 %). Lowest head 16.01 m (in the well cell; no cell dries). With a confined layer the drawdowns would be 0.915 and 0.647 m. Solver wording: with the stated starting head and an outer and inner closure of 1e-6 m the default, SIMPLE, MODERATE and COMPLEX settings all give the key (largest difference 2e-05 of the tolerance); with only the outer criterion at 1e-6 MF6 does not converge under: default, SIMPLE.",
+  "runtime_s": 1.8,
+  "trap_run": {
+   "script": "ref/SST18/traps/trap.py",
+   "trap": "unit_conversion",
+   "description": "pumping rate 0.82 ML/d entered as 0.82 m3/d (not multiplied by 1000)",
+   "shift_over_tolerance": {
+    "drawdown_east_m": 33.3,
+    "drawdown_north_m": 33.3
+   }
+  }
+ },
+ "SST19": {
+  "answer": {
+   "drawdown_obs_m": 34.64454689581315,
+   "drawdown_far_corner_m": 34.21438893453275
+  },
+  "reference_script": "ref/SST19/model.py",
+  "verification": "Water balance: mean drawdown Q t / (S A) = 36 m, model 36 m. Exact cosine series for a closed rectangle: 34.6453 and 34.2153 m; reference within 0.0028 %. 300 time steps, grid x3, default solver: all below 0.01 % (tolerance 3 %). Lowest head 17.36 m, above the layer top (0 m).",
+  "runtime_s": 1.8,
+  "trap_run": {
+   "script": "ref/SST19/traps/trap.py",
+   "trap": "unit_conversion",
+   "description": "pumping rate 500 L/min entered as 500 m3/d (correct: 500 x 1.44 = 720 m3/d)",
+   "shift_over_tolerance": {
+    "drawdown_obs_m": 10.2,
+    "drawdown_far_corner_m": 10.2
+   }
+  }
+ },
+ "SST20": {
+  "answer": {
+   "head_north_m": 31.6369215332115,
+   "head_south_m": 32.09045600947588
+  },
+  "reference_script": "ref/SST20/model.py",
+  "verification": "Conductance 120 m2/d per cell. Water balance: river gain 2950 m3/d = recharge minus pumping (2950). Without the well the southern head has the closed form 32.2917 m. Grid refined x3: 31.6372 and 32.0904 m, within 0.00028 m; default solver: 0.00024 m (tolerance 0.03 m). Lowest head 29.75 m, above the river bottom (28 m).",
+  "runtime_s": 2.2,
+  "trap_run": {
+   "script": "ref/SST20/traps/trap.py",
+   "trap": "unit_conversion",
+   "description": "riverbed thickness 25 cm used as 25 m in C = Kbed L W / thickness (conductance 1.2 instead of 120 m2/d per cell)",
+   "shift_over_tolerance": {
+    "head_north_m": 2705.7,
+    "head_south_m": 2705.7
+   }
+  }
+ },
+ "SST21": {
+  "answer": {
+   "drawdown_end_pumping_m": 1.1375733493904931,
+   "drawdown_end_recovery_m": 0.2317883214907397
+  },
+  "reference_script": "ref/SST21/model.py",
+  "verification": "Theis with superposition for the recovery and image wells for the no-flow edges: 1.1339 and 0.2291 m; reference within 0.32 % and 1.1 %. 400 steps per period: 0.3 % and 0.97 %; grid x3: 0.59 % and 0.065 %; the STORAGECOEFFICIENT option with ss = 0.0012 gives the same to 12 digits (tolerances 3 % and 5 %).",
+  "runtime_s": 2.1,
+  "trap_run": {
+   "script": "ref/SST21/traps/trap.py",
+   "trap": "storage_setting",
+   "description": "storativity S = 1.2e-3 entered as specific storage (not divided by the 20 m thickness, no STORAGECOEFFICIENT option), so the storage is 20 times too large",
+   "shift_over_tolerance": {
+    "drawdown_end_pumping_m": 25.3,
+    "drawdown_end_recovery_m": 4.8
+   }
+  }
+ },
+ "SST22": {
+  "answer": {
+   "conc_200m_mg_per_L": 54.210703239061225
+  },
+  "reference_script": "ref/SST22/model.py",
+  "verification": "Ogata-Banks with retardation factor 2: 54.407 mg/L; reference within 0.36 %. Grid x3 with 300 steps: 0.63 %; 400 steps: 1.3 %; 50 steps: 1.5 %; TVD scheme: 0.59 % (tolerance 5 %). Without retardation the solution is 99.95 mg/L.",
+  "runtime_s": 2.0,
+  "trap_run": {
+   "script": "ref/SST22/traps/trap.py",
+   "trap": "default_values",
+   "description": "MST given bulk_density and distcoef but not the SORPTION keyword: sorption stays off (MF6 default), retardation factor 1 instead of 2; listing warnings: WARNING. Sorption is not active but BULK_DENSITY was specified. BULK_DENSITY will have no affect on simulation results. | WARNING. Sorption is not active but distribution coefficient was specified. DISTCOEF will have no affect on simulation results.",
+   "shift_over_tolerance": {
+    "conc_200m_mg_per_L": 16.7
+   }
+  }
+ },
+ "SST23": {
+  "answer": {
+   "drawdown_150m_m": 0.6770275033770474,
+   "drawdown_300m_m": 0.33339512634818647
+  },
+  "reference_script": "ref/SST23/model.py",
+  "verification": "No closed form. Grid x3 with 160 steps: 0.82 %; 400 steps: 0.011 %; Newton: 0.00011 %; default solver: 0.041 %; constant-thickness cell type in all layers: 0.023 %; all layers convertible: identical (tolerance 4 %). Water balance of the closed system: pumped 8000 m3, storage release computed from the mean drawdown of each layer 8000.02 m3 (mean water-table drawdown 0.0207 m, largest 0.202 m). Bracket for orientation: steady leaky-aquifer (de Glee) drawdown for a fixed water table 0.618 and 0.29 m; the same plus the local water-table drawdown 0.732 and 0.347 m.",
+  "runtime_s": 2.1,
+  "trap_run": {
+   "script": "ref/SST23/traps/trap.py",
+   "trap": "storage_setting",
+   "description": "STO with iconvert = 0 in all layers: the specific yield 0.1 of layer 1 is ignored (storage Ss x thickness = 1.5e-4), the mean water-table drawdown becomes 5.23 m instead of 0.02 m",
+   "shift_over_tolerance": {
+    "drawdown_150m_m": 196.0,
+    "drawdown_300m_m": 395.0
+   }
+  }
+ },
+ "SST24": {
+  "answer": {
+   "drawdown_obs_m": 1.3372408492229333,
+   "head_obs_end_m": 21.984793048471623
+  },
+  "reference_script": "ref/SST24/model.py",
+  "verification": "Pre-pumping head: linear profile, 23.322 m. Exact transient series for a well in a rectangle (zero drawdown west and east, no flow north and south): drawdown 1.3394 m, head 21.9826 m; reference within 0.16 % and 0.0022 m. 400 steps: 0.26 %; grid x3: 0.32 %; default solver: 0.029 % (tolerances 3 % and 0.04 m).",
+  "runtime_s": 1.8,
+  "trap_run": {
+   "script": "ref/SST24/traps/trap.py",
+   "trap": "storage_setting",
+   "description": "STO written with TRANSIENT for period 2 only: period 1 is then transient as well (listing: ['OUTPUT CONTROL FOR STRESS PERIOD 2 IS REPEATED USING SETTINGS FROM A PREVIOUS STRESS PERIOD.', 'STRESS PERIOD 2 IS TRANSIENT']), so the 'pre-pumping' heads are not at equilibrium; with both periods steady the keys become 2.587 m and 20.735 m",
+   "shift_over_tolerance": {
+    "drawdown_obs_m": 11.6,
+    "head_obs_end_m": 30.3
+   }
+  }
+ },
+ "SST25": {
+  "answer": {
+   "conc_mw1_mg_per_L": 247.64516894083093,
+   "conc_mw2_mg_per_L": 148.56345284028797
+  },
+  "reference_script": "ref/SST25/model.py",
+  "verification": "No exact closed form for a finite source. Grid refined x3: 0.68 %; 600 steps: 0.0082 %; run to 3000 d (steady plume): 0.021 %; TVD scheme: 1 %; default closure with BICGSTAB: 0.9 % (tolerance 5 %). Domenico-type approximation for orientation: 244.7 and 143 mg/L.",
+  "runtime_s": 4.3,
+  "trap_run": {
+   "script": "ref/SST25/traps/trap.py",
+   "trap": "default_values",
+   "description": "MST given decay = 0.002 1/d but not the FIRST_ORDER_DECAY keyword: decay stays off (MF6 default); listing warning: WARNING. First- or zero-order decay is not active but decay was specified. DECAY will have no affect on simulation results.",
+   "shift_over_tolerance": {
+    "conc_mw1_mg_per_L": 19.4,
+    "conc_mw2_mg_per_L": 42.7
+   }
+  }
+ },
+ "SST26": {
+  "answer": {
+   "travel_time_d": 6088.358241850309
+  },
+  "reference_script": "ref/SST26/model.py",
+  "verification": "Closed form t = (n b / N) ln(x1 / x0) with x from the divide (290 m to 980 m): 6088.3582 d; reference within 2.6e-10 (relative). A 20000-day period without EXTEND_TRACKING gives the same (6088.3582 d). Default solver: 0.68 % (tolerance 3 %).",
+  "runtime_s": 2.0,
+  "trap_run": {
+   "script": "ref/SST26/traps/trap.py",
+   "trap": "default_values",
+   "description": "PRP without EXTEND_TRACKING: the particle is terminated at the end of the 1-day simulation (istatus 10) after moving 6 cm; the last track time is 1 d, not the travel time",
+   "shift_over_tolerance": {
+    "travel_time_d": 33.3
+   }
+  }
+ },
+ "SST27": {
+  "answer": {
+   "conc_mw_mg_per_L": 140.66899193240783
+  },
+  "reference_script": "ref/SST27/model.py",
+  "verification": "Closed form: aquifer and bed resistances in series give v = 0.15094 m/d and a head of 1.5094 m in the estuary cells (model 1.5094); Ogata-Banks: 140.09 mg/L, reference within 0.41 %. Grid x3 with 600 steps: 0.23 %; 800 steps: 0.6 %; TVD: 1.4 % (tolerance 5 %).",
+  "runtime_s": 2.1,
+  "trap_run": {
+   "script": "ref/SST27/traps/trap.py",
+   "trap": "boundary_type",
+   "description": "estuary as fixed head 0 m (CHD) instead of GHB with 2.5 m2/d per cell: the bed resistance is lost, the flow is 1.6 times larger and the front arrives much earlier",
+   "shift_over_tolerance": {
+    "conc_mw_mg_per_L": 13.8
+   }
+  }
+ },
+ "SST28": {
+  "answer": {
+   "conc_well_mg_per_L": 49.89293055863937
+  },
+  "reference_script": "ref/SST28/model.py",
+  "verification": "No closed form for a pumped cell. Most accurate run (grid x3, TVD, 472 steps): 50.82 mg/L, 1.9 % from the reference; grid x3 with 315 steps: upstream 51.24, TVD 50.7, central 50.3 mg/L; 420 steps on the stated grid: 0.96 % (tolerance 6 %). The request states the upstream scheme and the default dispersion formulation (XT3D) because on the stated grid the other documented choices move the key: upstream with XT3D off -2.37 %, UTVD +0.26 % (XT3D off -3.12 %), TVD -1.73 % (XT3D off -5.00 %), central -7.28 % (XT3D off -10.57 %). Advective travel time trench to well along the centre line: 1051.8 d, so the front arrives at the stated time. Without the well the cell would hold 29.49 mg/L.",
+  "runtime_s": 4.5,
+  "trap_run": {
+   "script": "ref/SST28/traps/trap.py",
+   "trap": "sign_convention",
+   "description": "well rate entered as +60 m3/d (injection of clean water) instead of -60 m3/d (extraction): the solute is pushed away from the well cell",
+   "shift_over_tolerance": {
+    "conc_well_mg_per_L": 16.7
+   }
+  }
+ },
+ "SST29": {
+  "answer": {
+   "travel_time_d": 1616.111657442298
+  },
+  "reference_script": "ref/SST29/model.py",
+  "verification": "Semi-analytical: velocity on the line from well to canal from the exact series for a point well in the rectangle, integrated from x = 930 to 1200 m: 1633.16 d; reference within 1 %. Grid x3: 1630.93 d; x5: 1632.4 d (1 %, tolerance 5 %). A 1-day period with EXTEND_TRACKING gives the same time (1616.11 d).",
+  "runtime_s": 2.0,
+  "trap_run": {
+   "script": "ref/SST29/traps/trap.py",
+   "trap": "sign_convention",
+   "description": "injection rate entered as -500 m3/d (extraction): flow is toward the well, the particle ends in the well cell (x = 920.0 m, istatus 5) after a few days",
+   "shift_over_tolerance": {
+    "travel_time_d": 19.9
+   }
+  }
+ },
+ "SST30": {
+  "answer": {
+   "conc_mw_mg_per_L": 830.3291216085314,
+   "head_canal_cell_m": 12.580000004544052
+  },
+  "reference_script": "ref/SST30/model.py",
+  "verification": "Closed form: a perched canal leaks 4 m3/d per cell, so v = 0.2 m/d, head under the canal 12.58 m (reference within 4.5e-09 m) and Ogata-Banks 826.03 mg/L (reference within 0.52 %). Grid x3 with 450 steps: 1.3 %; TVD: 1 %; default closure: head 0.0085 m (tolerances 5 % and 0.05 m).",
+  "runtime_s": 2.1,
+  "trap_run": {
+   "script": "ref/SST30/traps/trap.py",
+   "trap": "boundary_type",
+   "description": "canal as GHB (or as a river whose bed bottom is not above the water table): leakage C (stage - head) instead of C (stage - bed bottom), almost twice the flow",
+   "shift_over_tolerance": {
+    "conc_mw_mg_per_L": 15.7,
+    "head_canal_cell_m": 29.6
+   }
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "T1_porosity_per_aquifer_volume": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "influent_tce_end2026_ug_per_L",
+   "influent_tce_end2030_ug_per_L",
+   "tce_removed_2026_2030_kg",
+   "days_to_influent_below_100_ug_per_L",
+   "tce_remaining_end2030_kg"
+  ],
+  "max_shift_over_tol": 5.27
+ },
+ "T2_cim_default_zero": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "influent_tce_end2026_ug_per_L",
+   "influent_tce_end2030_ug_per_L",
+   "tce_removed_2026_2030_kg",
+   "days_to_influent_below_100_ug_per_L",
+   "tce_remaining_end2030_kg"
+  ],
+  "max_shift_over_tol": 14.05
+ },
+ "T3_sorption_keyword_missing": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "influent_tce_end2026_ug_per_L",
+   "influent_tce_end2030_ug_per_L",
+   "tce_removed_2026_2030_kg",
+   "days_to_influent_below_100_ug_per_L",
+   "tce_remaining_end2030_kg"
+  ],
+  "max_shift_over_tol": 13.88
+ },
+ "T4_bulk_density_per_aquifer": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "tce_remaining_end2030_kg"
+  ],
+  "max_shift_over_tol": 1.54
+ },
+ "T5_unweighted_influent": {
+  "type": "output_extraction",
+  "keys_beyond_tol": [
+   "influent_tce_end2026_ug_per_L",
+   "influent_tce_end2030_ug_per_L",
+   "days_to_influent_below_100_ug_per_L"
+  ],
+  "max_shift_over_tol": 4.96
+ },
+ "T6_mass_mobile_only": {
+  "type": "output_extraction",
+  "keys_beyond_tol": [
+   "tce_remaining_end2030_kg"
+  ],
+  "max_shift_over_tol": 12.93
+ },
+ "T7_mass_units": {
+  "type": "unit_conversion",
+  "keys_beyond_tol": [
+   "tce_removed_2026_2030_kg",
+   "tce_remaining_end2030_kg"
+  ],
+  "max_shift_over_tol": 19.98
+ }
+}

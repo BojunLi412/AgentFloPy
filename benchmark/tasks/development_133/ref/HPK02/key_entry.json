@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "max_rate_L_per_s": 56.2001953125,
+  "depletion_at_max_rate_L_per_s": 26.98516852973532
+ },
+ "reference_script": "ref/HPK02/model.py",
+ "verification": "Bisection (tol 0.02 L/s) on 2-layer model, 5 m cells at the well growing x1.2 to 50 m, 30 steps x1.1; condition (a) binds (well level 10.002 m), depletion is below 40 L/s. Refinement (max rate / depletion): ref 56.20/26.61; dmin2.5 56.20/27.33; dmin10 56.27/27.94; growth1.1_dmax25 56.23/27.29; lower_unit_3_sublayers 56.45/26.80; nstp80 56.17/26.81. Depletion at 56.2 L/s by grid (conv_study.json): 5 m->50 m 26.61, 5->25 m 27.24, 5->10 m 27.17, 2.5->10 m 26.91, 10 m uniform 27.01, 5 m uniform 26.99 (used as answer); all within 1.5 % (< tol/2 = 2.5 %). Rate varies <= 0.25 L/s (0.4 %). Traps (each re-optimised on the 5->50 m grid, shifts vs answer; grid offset is only -1.4 %; shift and shift/tol): thiem: rate +19.74 L/s (11.7x), depletion +8.89 L/s (6.6x); skin_only: rate +11.08 L/s (6.6x), depletion +4.83 L/s (3.6x); cell_head: rate +28.54 L/s (16.9x), depletion +13.01 L/s (9.6x); iconvert0: rate -4.76 L/s (2.8x), depletion +13.01 L/s (9.6x); one_layer: rate +10.05 L/s (6.0x), depletion +5.20 L/s (3.9x)"
+}

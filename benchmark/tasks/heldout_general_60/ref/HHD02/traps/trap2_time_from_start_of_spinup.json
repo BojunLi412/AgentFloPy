@@ -1,0 +1,6 @@
+{
+  "trap2_time_from_start_of_spinup": {
+    "time_to_250mgL_Cl_yr": 613.6177997617217,
+    "note": "threshold time reported as simulation time including the 600-yr pre-development period"
+  }
+}

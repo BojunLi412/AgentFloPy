@@ -1,0 +1,14 @@
+{
+ "reference": {
+  "lake_stage_m": 35.22622005580682,
+  "outlet_discharge_L_per_s": 30.58611523784563,
+  "net_groundwater_inflow_to_lake_m3_per_d": 1352.9964969617158
+ },
+ "ghb_plus_hand_weir": {
+  "lake_stage_m": 35.22613029479981,
+  "outlet_discharge_L_per_s": 30.42918825515313,
+  "net_groundwater_inflow_to_lake_m3_per_d": 1339.4202916873903
+ },
+ "lak_budget_closure_m3_per_d": -2.3971708742465125e-05,
+ "weir_check_at_ref_stage_L_per_s": 30.58611523784563
+}

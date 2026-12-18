@@ -1,0 +1,38 @@
+{
+ "reference": {
+  "contributing_area_ha": 172.375,
+  "median_travel_time_yr": 33.309368620847394
+ },
+ "Q_over_R_ha": 172.55905511811025,
+ "area_balance_rel_err": 0.0010666210358203012,
+ "dx12.5": {
+  "answer": {
+   "contributing_area_ha": 172.453125,
+   "median_travel_time_yr": 33.51615185075373
+  },
+  "info": {
+   "npart": 31840,
+   "ncap": 11037,
+   "Q_over_R_ha": 172.55905511811025
+  },
+  "rel_diff": {
+   "contributing_area_ha": 0.0004532269760696157,
+   "median_travel_time_yr": 0.00620796005652643
+  }
+ },
+ "sub2": {
+  "answer": {
+   "contributing_area_ha": 172.671875,
+   "median_travel_time_yr": 33.38746223185963
+  },
+  "info": {
+   "npart": 31680,
+   "ncap": 11051,
+   "Q_over_R_ha": 172.55905511811025
+  },
+  "rel_diff": {
+   "contributing_area_ha": 0.0017222625090645394,
+   "median_travel_time_yr": 0.0023444938840227326
+  }
+ }
+}

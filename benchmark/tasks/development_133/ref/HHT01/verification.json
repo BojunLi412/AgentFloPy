@@ -1,0 +1,24 @@
+{
+ "ref": {
+  "produced_temp_end_C": 13.528930797421753,
+  "recovered_energy_MWh": 508.29470522530585
+ },
+ "dt1": {
+  "produced_temp_end_C": 13.50650272298848,
+  "recovered_energy_MWh": 512.3483094883758
+ },
+ "fine_grid_dt1": {
+  "produced_temp_end_C": 13.5211279095848,
+  "recovered_energy_MWh": 510.90393216826766
+ },
+ "half400": {
+  "produced_temp_end_C": 13.528927332196,
+  "recovered_energy_MWh": 508.29444981949484
+ },
+ "upstream": {
+  "produced_temp_end_C": 13.361760936236566,
+  "recovered_energy_MWh": 474.1631469352792
+ },
+ "injected_energy_rel_11C_MWh": 702.912,
+ "recovery_efficiency": 0.7231270845074573
+}

@@ -1,0 +1,18 @@
+{
+ "dt10": {
+  "conc_well_year10_ug_per_L": 30.851998006249513,
+  "time_well_exceeds_5ug_per_L_yr": 6.450297706580879
+ },
+ "dt2": {
+  "conc_well_year10_ug_per_L": 30.91489251891488,
+  "time_well_exceeds_5ug_per_L_yr": 6.533387024941104
+ },
+ "dsp_xt3d_off": {
+  "conc_well_year10_ug_per_L": 30.56457373702277,
+  "time_well_exceeds_5ug_per_L_yr": 6.507676576521158
+ },
+ "reference": {
+  "conc_well_year10_ug_per_L": 30.894294151078213,
+  "time_well_exceeds_5ug_per_L_yr": 6.501037271838763
+ }
+}

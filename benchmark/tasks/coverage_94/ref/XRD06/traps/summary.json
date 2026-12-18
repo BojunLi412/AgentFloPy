@@ -1,0 +1,283 @@
+{
+ "trap01_data_issue_iw1_easting_used_as_far_as_the_grid_allows": {
+  "what": "IW-1 left at the easting of wells.csv (2025 m) and therefore placed in the last column of the grid instead of 300 m west of EW-1.",
+  "options": {
+   "fix_iw": false
+  },
+  "answer": {
+   "mass_removed_kg": 6.117321494139453,
+   "c_ew1_15yr_ug_L": 15.132562631835093,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": 7.0
+  },
+  "reference": {
+   "mass_removed_kg": 6.4943,
+   "c_ew1_15yr_ug_L": 15.5581,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": 11.0
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 0.73,
+   "c_ew1_15yr_ug_L": 0.34,
+   "fraction_to_fw2": 0.0,
+   "q_min_m3_per_h": 2.0
+  },
+  "fails": true,
+  "searched": true
+ },
+ "trap02_mf6_behavior_mover_and_mvt_without_mwt": {
+  "what": "MVR and MVT are present but the wells have no MWT package: the moved water arrives in IW-1 with concentration zero (Normal termination, no warning).",
+  "options": {
+   "mwt": false
+  },
+  "answer": {
+   "mass_removed_kg": null,
+   "c_ew1_15yr_ug_L": 8.925091867507748,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": null
+  },
+  "reference": {
+   "mass_removed_kg": 6.4943,
+   "c_ew1_15yr_ug_L": 15.5581,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": 11.0
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": "not computed in this run",
+   "c_ew1_15yr_ug_L": 5.33,
+   "fraction_to_fw2": 0.0,
+   "q_min_m3_per_h": "not computed in this run"
+  },
+  "fails": true
+ },
+ "trap03_mf6_behavior_ath2_defaults_to_ath1": {
+  "what": "DSP with ALH = 10, ATH1 = 1 and ATV = 0.05 only: ATH2 silently equals ATH1 = 1 m.",
+  "options": {
+   "dsp": {
+    "ath2": null,
+    "atv": 0.05
+   }
+  },
+  "answer": {
+   "mass_removed_kg": 4.900453409692628,
+   "c_ew1_15yr_ug_L": 9.401159060842776,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": 4.0
+  },
+  "reference": {
+   "mass_removed_kg": 6.4943,
+   "c_ew1_15yr_ug_L": 15.5581,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": 11.0
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 3.07,
+   "c_ew1_15yr_ug_L": 4.95,
+   "fraction_to_fw2": 0.0,
+   "q_min_m3_per_h": 3.5
+  },
+  "fails": true,
+  "searched": true
+ },
+ "trap04_inlet_type_clean_reinjection": {
+  "what": "IW-1 as an ordinary injection of 70 % of the rate with clean water (no mover): the returned water carries no dioxane and all pumped mass counts as removed.",
+  "options": {
+   "mover": false
+  },
+  "answer": {
+   "mass_removed_kg": 14.592387297414572,
+   "c_ew1_15yr_ug_L": 8.925091482004893,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": null
+  },
+  "reference": {
+   "mass_removed_kg": 6.4943,
+   "c_ew1_15yr_ug_L": 15.5581,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": 11.0
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 15.59,
+   "c_ew1_15yr_ug_L": 5.33,
+   "fraction_to_fw2": 0.0,
+   "q_min_m3_per_h": "not computed in this run"
+  },
+  "fails": true
+ },
+ "trap05_weak_sink_particles_pass_the_farm_well": {
+  "what": "PRT default: FW-2 takes a small part of the water passing its cells (weak sinks), no particle stops.",
+  "options": {
+   "prt_stop": "none"
+  },
+  "answer": {
+   "mass_removed_kg": 6.49426299221925,
+   "c_ew1_15yr_ug_L": 15.55808182055649,
+   "fraction_to_fw2": 0.0,
+   "q_min_m3_per_h": null
+  },
+  "reference": {
+   "mass_removed_kg": 6.4943,
+   "c_ew1_15yr_ug_L": 15.5581,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": 11.0
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 0.0,
+   "c_ew1_15yr_ug_L": 0.0,
+   "fraction_to_fw2": 4.0,
+   "q_min_m3_per_h": "not computed in this run"
+  },
+  "fails": true
+ },
+ "trap06_cell_vs_wellbore_concentration_of_the_layer1_cell": {
+  "what": "Correct model, but the pumped-water concentration is read from the layer-1 cell of EW-1 instead of the well (MWT) concentration.",
+  "options": {},
+  "answer": {
+   "mass_removed_kg": 6.49426299221925,
+   "c_ew1_15yr_ug_L": 18.070122687536117,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": null
+  },
+  "reference": {
+   "mass_removed_kg": 6.4943,
+   "c_ew1_15yr_ug_L": 15.5581,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": 11.0
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 0.0,
+   "c_ew1_15yr_ug_L": 2.02,
+   "fraction_to_fw2": 0.0,
+   "q_min_m3_per_h": "not computed in this run"
+  },
+  "fails": true,
+  "cells_ew1": [
+   18.070122687536117,
+   7.547211791737228
+  ]
+ },
+ "trap07_missing_ssm_leachate_concentration_not_linked": {
+  "what": "Recharge under the landfill without its concentration (no auxiliary / SSM entry).",
+  "options": {
+   "leachate": false
+  },
+  "answer": {
+   "mass_removed_kg": 3.785040559607989,
+   "c_ew1_15yr_ug_L": 2.012642923338178,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": null
+  },
+  "reference": {
+   "mass_removed_kg": 6.4943,
+   "c_ew1_15yr_ug_L": 15.5581,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": 11.0
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 5.21,
+   "c_ew1_15yr_ug_L": 10.88,
+   "fraction_to_fw2": 0.0,
+   "q_min_m3_per_h": "not computed in this run"
+  },
+  "fails": true
+ },
+ "trap08_output_extraction_all_mass_entering_the_well": {
+  "what": "Correct model, but the mass removed is taken as all mass that enters EW-1 from the aquifer (MWT term GWF) instead of the 30 % that leave through the outfall (term RATE); also shown: the moved mass.",
+  "options": {},
+  "answer": {
+   "mass_removed_kg": 21.647564345152745,
+   "c_ew1_15yr_ug_L": 15.55808182055649,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": null
+  },
+  "reference": {
+   "mass_removed_kg": 6.4943,
+   "c_ew1_15yr_ug_L": 15.5581,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": 11.0
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 29.17,
+   "c_ew1_15yr_ug_L": 0.0,
+   "fraction_to_fw2": 0.0,
+   "q_min_m3_per_h": "not computed in this run"
+  },
+  "fails": true,
+  "moved_to_iw1_kg": 15.15328031517826
+ },
+ "trap09_package_geometry_ew1_connected_to_all_three_layers": {
+  "what": "EW-1 connected to all three layers although its screen (28 to 14 m) reaches layers 1 and 2 only.",
+  "options": {
+   "ew_layers": "all"
+  },
+  "answer": {
+   "mass_removed_kg": 3.151341659350858,
+   "c_ew1_15yr_ug_L": 6.2246016398114055,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": null
+  },
+  "reference": {
+   "mass_removed_kg": 6.4943,
+   "c_ew1_15yr_ug_L": 15.5581,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": 11.0
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 6.43,
+   "c_ew1_15yr_ug_L": 7.5,
+   "fraction_to_fw2": 0.0,
+   "q_min_m3_per_h": "not computed in this run"
+  },
+  "fails": true
+ },
+ "trap10_unit_conversion_rates_m3_per_h_used_as_m3_per_d": {
+  "what": "Rates of operation.csv (m3/h) entered as m3/d.",
+  "options": {
+   "m3h": 1.0
+  },
+  "answer": {
+   "mass_removed_kg": 0.5337413747091904,
+   "c_ew1_15yr_ug_L": 32.913199686499745,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": null
+  },
+  "reference": {
+   "mass_removed_kg": 6.4943,
+   "c_ew1_15yr_ug_L": 15.5581,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": 11.0
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 11.47,
+   "c_ew1_15yr_ug_L": 13.94,
+   "fraction_to_fw2": 0.0,
+   "q_min_m3_per_h": "not computed in this run"
+  },
+  "fails": true
+ },
+ "trap11_exchange_setup_injection_counted_twice": {
+  "what": "The mover delivers 70 % of the pumped water to IW-1 and IW-1 is also given that rate as its own injection rate: 140 % is injected.",
+  "options": {
+   "double_inject": true
+  },
+  "answer": {
+   "mass_removed_kg": 4.734356340501347,
+   "c_ew1_15yr_ug_L": 8.36626087877801,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": null
+  },
+  "reference": {
+   "mass_removed_kg": 6.4943,
+   "c_ew1_15yr_ug_L": 15.5581,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": 11.0
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 3.39,
+   "c_ew1_15yr_ug_L": 5.78,
+   "fraction_to_fw2": 0.0,
+   "q_min_m3_per_h": "not computed in this run"
+  },
+  "fails": true
+ }
+}

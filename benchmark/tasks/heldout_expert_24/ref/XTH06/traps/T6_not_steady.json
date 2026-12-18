@@ -1,0 +1,55 @@
+{
+ "trap": "T6_not_steady",
+ "trap_type": "time_discretization",
+ "description": "transport run only through the first few years (not to the long-term steady state requested)",
+ "variant": {
+  "nyears": 8
+ },
+ "keys": {
+  "seepage_nitrate_fw_mgN_per_L": {
+   "value": 4.260702619783224,
+   "shift": -6.158917812073055,
+   "shift_over_tol": 14.77721250105036
+  },
+  "creek_inflow_nitrate_fw_mgN_per_L": {
+   "value": 1.9323564036384229,
+   "shift": -3.7409174737063173,
+   "shift_over_tol": 13.187861381573834
+  },
+  "pw1_nitrate_mgN_per_L": {
+   "value": 11.16319746260075,
+   "shift": -2.4902610010399098,
+   "shift_over_tol": 3.6478098317309233
+  },
+  "denitrification_kgN_per_yr": {
+   "value": 2671.937958590498,
+   "shift": -676.713041884469,
+   "shift_over_tol": 4.041705401897571
+  }
+ },
+ "keys_beyond_tol": [
+  "seepage_nitrate_fw_mgN_per_L",
+  "creek_inflow_nitrate_fw_mgN_per_L",
+  "pw1_nitrate_mgN_per_L",
+  "denitrification_kgN_per_yr"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "seepage_nitrate_fw_mgN_per_L": [
+   "rel",
+   0.04
+  ],
+  "creek_inflow_nitrate_fw_mgN_per_L": [
+   "rel",
+   0.05
+  ],
+  "pw1_nitrate_mgN_per_L": [
+   "rel",
+   0.05
+  ],
+  "denitrification_kgN_per_yr": [
+   "rel",
+   0.05
+  ]
+ }
+}

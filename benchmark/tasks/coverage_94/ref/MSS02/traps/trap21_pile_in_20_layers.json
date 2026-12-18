@@ -1,0 +1,34 @@
+{
+ "task": "MSS02",
+ "trap": 21,
+ "name": "pile_in_20_layers",
+ "trap_type": "package_geometry",
+ "description": "Barrier placed in the top 20 layers (one layer per foot assumed) instead of the 40 half-foot layers above the pile toe.",
+ "keys": {
+  "seepage_gpm_per_100ft": {
+   "ref": 30.923997633178022,
+   "value": 32.129691978898244,
+   "shift": 1.2056943457202216,
+   "tol_abs": 0.9277199289953406,
+   "ratio": 1.2996318264132893
+  },
+  "uplift_head_p1_ft": {
+   "ref": 520.8298952321663,
+   "value": 521.864470068756,
+   "shift": 1.034574836589627,
+   "tol_abs": 0.3,
+   "ratio": 3.4485827886320903
+  },
+  "uplift_force_kip_per_ft": {
+   "ref": 59.415741543878525,
+   "value": 62.04683102923477,
+   "shift": 2.6310894853562417,
+   "tol_abs": 1.4853935385969632,
+   "ratio": 1.7713080183729977
+  }
+ },
+ "max_shift_over_tol": 3.4485827886320903,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant of trap 2 | head range in the trap run 506.00 to 532.00 ft; MF6 budget discrepancy 0.0 %"
+}

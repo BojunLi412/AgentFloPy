@@ -1,0 +1,6 @@
+station,reach,position,flow_L_per_s
+S1,1,upstream end,62.0
+S2,15,downstream end,55.0
+S3,30,downstream end,105.7
+S4,45,downstream end,125.0
+S5,62,downstream end,141.3

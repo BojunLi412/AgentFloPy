@@ -1,0 +1,30 @@
+{
+ "trap": "5_unit_conversion_acre_ft_per_year",
+ "description": "replacement-well rate of 600 acre-ft/yr entered as 600 ft3/d (1 acre-ft/yr = 119.26 ft3/d)",
+ "changed": {
+  "afy_to_cfd": 1.0
+ },
+ "keys": {
+  "subsidence_A_ft": {
+   "reference": 0.198356495132413,
+   "trap": 0.198356495132413,
+   "shift_over_tol": 0.0
+  },
+  "extra_subsidence_B_ft": {
+   "reference": 0.029061228018725127,
+   "trap": 0.029061228018725127,
+   "shift_over_tol": 0.0
+  },
+  "change_subsidence_C_ft": {
+   "reference": -0.07520616309651589,
+   "trap": -0.08279265219079911,
+   "shift_over_tol": 3.36
+  },
+  "watertable_change_C_ft": {
+   "reference": 1.4583304830750876,
+   "trap": 3.9481990254790276,
+   "shift_over_tol": 34.15
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

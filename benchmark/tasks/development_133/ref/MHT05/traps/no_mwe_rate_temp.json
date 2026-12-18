@@ -1,0 +1,31 @@
+{
+ "trap": "MWE RATE (injection temperature) not set for the injection well",
+ "kwargs": {
+  "mwe_rate": false
+ },
+ "keys": {
+  "produced_temp_1yr_C": {
+   "value": 5.645469597720867,
+   "ref": 16.236353793435445,
+   "shift": -10.590884195714578,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 35.30294731904859
+  },
+  "produced_temp_3yr_C": {
+   "value": 3.500788455446493,
+   "ref": 17.666141048587694,
+   "shift": -14.1653525931412,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 47.21784197713734
+  }
+ },
+ "any_key_outside_tol": true
+}

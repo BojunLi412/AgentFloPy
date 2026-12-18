@@ -1,0 +1,34 @@
+{
+ "task": "MSS01",
+ "trap": 2,
+ "name": "piles_stop_at_silt",
+ "trap_type": "package_geometry",
+ "description": "Barrier placed only in the upper sand and the silt (model layers 1-2) instead of every layer above the pile toe at -24 m (layers 1-3): the lower sand is not cut off above the toe.",
+ "keys": {
+  "water_table_upper_sand_at_house_m": {
+   "ref": -2.886005670588258,
+   "value": -2.8859791797239587,
+   "shift": 2.6490864299510974e-05,
+   "tol_abs": 0.05,
+   "ratio": 0.0005298172859902195
+  },
+  "water_level_pit_centre_m": {
+   "ref": -18.735667225008573,
+   "value": -13.696269581649764,
+   "shift": 5.039397643358809,
+   "tol_abs": 0.35,
+   "ratio": 14.39827898102517
+  },
+  "leakage_through_silt_L_per_s": {
+   "ref": 23.3753211576581,
+   "value": 23.375394951574915,
+   "shift": 7.379391681539005e-05,
+   "tol_abs": 0.467506423153162,
+   "ratio": 0.0001578457817064346
+  }
+ },
+ "max_shift_over_tol": 14.39827898102517,
+ "proven": true,
+ "comfortable": true,
+ "note": " | state: dry cells outside ring by layer [0, 0, 0, 0], min saturated thickness upper sand outside ring 3.05 m"
+}

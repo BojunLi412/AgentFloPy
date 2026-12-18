@@ -1,0 +1,26 @@
+{
+ "what": "no TRANSIENT keyword: the drought periods are solved as steady state",
+ "keys": {
+  "outflow_base_Ls": {
+   "reference": 319.2302,
+   "trap": 319.2302,
+   "shift_in_tol": 0.0
+  },
+  "gain_change_drought_Ls": {
+   "reference": -53.0619,
+   "trap": -82.5764,
+   "shift_in_tol": -11.12
+  },
+  "depletion_emergency_Ls": {
+   "reference": 6.3193,
+   "trap": 23.7192,
+   "shift_in_tol": 45.89
+  },
+  "drawdown_obs_m": {
+   "reference": 0.746,
+   "trap": 1.4781,
+   "shift_in_tol": 19.63
+  }
+ },
+ "max_abs_shift_in_tol": 45.89
+}

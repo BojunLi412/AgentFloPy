@@ -1,0 +1,17 @@
+{
+ "reference": {
+  "perchlorate_extracted_1yr_ug_per_L": 314.07415073266776,
+  "perchlorate_extracted_8yr_ug_per_L": 22.135705124699392,
+  "mass_removed_8yr_kg": 118.02592834109784
+ },
+ "dt5": {
+  "perchlorate_extracted_1yr_ug_per_L": 314.75611000315007,
+  "perchlorate_extracted_8yr_ug_per_L": 21.79054770976234,
+  "mass_removed_8yr_kg": 118.08712329508079
+ },
+ "rel_diff_dt5": {
+  "perchlorate_extracted_1yr_ug_per_L": 0.002171332052929076,
+  "perchlorate_extracted_8yr_ug_per_L": -0.015592790606517415,
+  "mass_removed_8yr_kg": 0.0005184873768253606
+ }
+}

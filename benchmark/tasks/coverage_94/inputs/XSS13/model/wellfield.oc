@@ -1,0 +1,11 @@
+# Cedar Flats wellfield model, regional + nested wellfield grid (feet, days)
+BEGIN options
+  BUDGET  FILEOUT  wellfield.cbc
+  HEAD  FILEOUT  wellfield.hds
+END options
+
+BEGIN period  1
+  SAVE  HEAD  LAST
+  SAVE  BUDGET  LAST
+END period  1
+

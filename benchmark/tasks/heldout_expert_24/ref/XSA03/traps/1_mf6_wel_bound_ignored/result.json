@@ -1,0 +1,50 @@
+{
+ "trap": "1_mf6_wel_bound_ignored",
+ "description": "Daily rates written to the WEL 'BOUND' array; MF6 6.8.1 keeps well rates in 'Q' and silently ignores BOUND, so the wells pump the rates in the WEL file (January planned rates) all year.",
+ "answer": {
+  "total_pumped_acft": 1965.1129027662996,
+  "min_spring_cfs": 1.974763632220134,
+  "spring_jul31_cfs": 2.717596428149608,
+  "factor_week_aug04": 1.0,
+  "spring_dec31_cfs": 2.5932218461652736
+ },
+ "shifts": {
+  "total_pumped_acft": {
+   "value": 1965.1129027662996,
+   "reference": 2593.9824904233046,
+   "shift": 0.24243401409944812,
+   "shift_over_tol": 24.243401409944813
+  },
+  "min_spring_cfs": {
+   "value": 1.974763632220134,
+   "reference": 1.514751498757137,
+   "shift": 0.3036881850524259,
+   "shift_over_tol": 15.184409252621295
+  },
+  "spring_jul31_cfs": {
+   "value": 2.717596428149608,
+   "reference": 1.7938234260922332,
+   "shift": 0.5149743216754474,
+   "shift_over_tol": 20.598972867017896
+  },
+  "factor_week_aug04": {
+   "value": 1.0,
+   "reference": 0.8429254337704171,
+   "shift": 0.15707456622958293,
+   "shift_over_tol": 5.235818874319431
+  },
+  "spring_dec31_cfs": {
+   "value": 2.5932218461652736,
+   "reference": 2.376553245081838,
+   "shift": 0.09116926015935935,
+   "shift_over_tol": 3.0389753386453116
+  }
+ },
+ "moved_beyond_tol": [
+  "total_pumped_acft",
+  "min_spring_cfs",
+  "spring_jul31_cfs",
+  "factor_week_aug04",
+  "spring_dec31_cfs"
+ ]
+}

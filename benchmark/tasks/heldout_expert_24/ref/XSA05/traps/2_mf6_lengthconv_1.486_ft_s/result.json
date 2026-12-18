@@ -1,0 +1,49 @@
+{
+ "trap": "2_mf6_lengthconv_1.486_ft_s",
+ "description": "Model in ft and seconds with DFW LENGTH_CONVERSION 1.486 (the US Manning constant); MF6 cube-roots LENGTH_CONVERSION, so it must be 3.28081.",
+ "answer": {
+  "peak_outflow_cfs": 14.02420935617738,
+  "time_of_peak_min": 65.0,
+  "runoff_depth_in": 0.9179854249294472,
+  "infiltration_depth_in": 1.5120856852834303,
+  "max_depth_outlet_in": 1.0939148603565627
+ },
+ "shifts": {
+  "peak_outflow_cfs": {
+   "value": 14.02420935617738,
+   "reference": 17.167404914059517,
+   "shift": 0.18309089659252853,
+   "shift_over_tol": 2.6155842370361215
+  },
+  "time_of_peak_min": {
+   "value": 65.0,
+   "reference": 65.0,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "runoff_depth_in": {
+   "value": 0.9179854249294472,
+   "reference": 0.9516495459808262,
+   "shift": 0.03537449389174322,
+   "shift_over_tol": 1.1791497963914408
+  },
+  "infiltration_depth_in": {
+   "value": 1.5120856852834303,
+   "reference": 1.4784225488507798,
+   "shift": 0.0227696313606809,
+   "shift_over_tol": 1.138481568034045
+  },
+  "max_depth_outlet_in": {
+   "value": 1.0939148603565627,
+   "reference": 1.2476768569690648,
+   "shift": 0.12323863807655329,
+   "shift_over_tol": 1.0269886506379442
+  }
+ },
+ "moved_beyond_tol": [
+  "peak_outflow_cfs",
+  "runoff_depth_in",
+  "infiltration_depth_in",
+  "max_depth_outlet_in"
+ ]
+}

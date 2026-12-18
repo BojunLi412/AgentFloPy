@@ -1,0 +1,55 @@
+{
+ "trap": "T3_sorption_keyword_missing",
+ "trap_type": "mf6_behavior",
+ "description": "BULK_DENSITY/DISTCOEF given without SORPTION: MF6 only warns and runs without retardation",
+ "variant": {
+  "no_sorption_kw": true
+ },
+ "keys": {
+  "vc_pw4_2030_ug_per_L": {
+   "value": 13.38256220455818,
+   "shift": 6.64385123893904,
+   "shift_over_tol": 16.432052739354074
+  },
+  "cdce_pw4_2030_ug_per_L": {
+   "value": 53.59301582299008,
+   "shift": 28.799776043985542,
+   "shift_over_tol": 23.231958631218355
+  },
+  "vc_pw4_peak_ug_per_L": {
+   "value": 112.371279988151,
+   "shift": 87.34991326249133,
+   "shift_over_tol": 69.82025739858013
+  },
+  "year_vc_pw4_first_exceeds_10_ug_per_L": {
+   "value": 1995.0603077361495,
+   "shift": -3.05237536938057,
+   "shift_over_tol": 10.1745845646019
+  }
+ },
+ "keys_beyond_tol": [
+  "vc_pw4_2030_ug_per_L",
+  "cdce_pw4_2030_ug_per_L",
+  "vc_pw4_peak_ug_per_L",
+  "year_vc_pw4_first_exceeds_10_ug_per_L"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "vc_pw4_2030_ug_per_L": [
+   "rel",
+   0.06
+  ],
+  "cdce_pw4_2030_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "vc_pw4_peak_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "year_vc_pw4_first_exceeds_10_ug_per_L": [
+   "abs",
+   0.3
+  ]
+ }
+}

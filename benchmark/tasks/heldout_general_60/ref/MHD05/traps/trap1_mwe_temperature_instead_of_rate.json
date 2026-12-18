@@ -1,0 +1,10 @@
+{
+  "pumped_temp_end_C": 9.303495563124748,
+  "heat_recovery_fraction": -0.3691008192413128,
+  "cell_temp_layer1_end_C": 9.317598675003305,
+  "cell_temp_layer2_end_C": 9.302051689179361,
+  "maw_connection_flows_end_m3d": [
+    79.75384615390067,
+    179.44615384584176
+  ]
+}

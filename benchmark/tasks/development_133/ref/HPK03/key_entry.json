@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "max_daily_mean_flow_m3s": 0.17768725576692887,
+  "seepage_volume_m3": 18516.57579225534
+ },
+ "reference_script": "ref/HPK03/model.py",
+ "verification": "Time-step convergence (2 h reference): 4 h / 2 h / 1 h / 0.5 h -> max daily mean 0.177719 / 0.177687 / 0.177672 / 0.177665 m3/s (0.5 h vs 2 h: -0.01 %), seepage 18470 / 18517 / 18547 / 18563 m3 (+0.25 %); 800 wave sets identical. Budget check: rejected infiltration routed to creek over the event 13006 m3, seepage 18517 m3, both pass through MVR (MF6 percent discrepancy ~0). Traps (ref/HPK03/traps/trap_results.json, shift/tol): iconvert=0 -> 1.517 m3/s (+754 %, 251x) and 129433 m3 (120x); no SFR TIME_CONVERSION -> 0.1785 m3/s (0.15x) but seepage 444642 m3 (+2301 %, 460x); no steady-state start (transient from heads 1 m below land) -> 0.1427 m3/s (-19.7 %, 6.6x), seepage 20688 m3 (+11.7 %, 2.3x); seepage taken from DRN term only -> 0.014 m3 (-100 %, 20x). Note: Drain discharge scaling is cubic under Newton (stated in text); an inconsistent Sy (0.12 vs thts-thtr) made the solution time-step dependent, so Sy = thts - thtr = 0.30 was used."
+}

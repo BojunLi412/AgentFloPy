@@ -1,0 +1,25 @@
+{
+ "what": "PRT default: FW-2 takes a small part of the water passing its cells (weak sinks), no particle stops.",
+ "options": {
+  "prt_stop": "none"
+ },
+ "answer": {
+  "mass_removed_kg": 6.49426299221925,
+  "c_ew1_15yr_ug_L": 15.55808182055649,
+  "fraction_to_fw2": 0.0,
+  "q_min_m3_per_h": null
+ },
+ "reference": {
+  "mass_removed_kg": 6.4943,
+  "c_ew1_15yr_ug_L": 15.5581,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": 11.0
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 0.0,
+  "c_ew1_15yr_ug_L": 0.0,
+  "fraction_to_fw2": 4.0,
+  "q_min_m3_per_h": "not computed in this run"
+ },
+ "fails": true
+}

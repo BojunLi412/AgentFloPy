@@ -1,0 +1,78 @@
+{
+ "trap": "4_unit_conversion",
+ "type": "unit_conversion",
+ "what": "The model works in m and days while the record is in cm above a gauge zero and in hours: (a) the ditch discharge comes out in m3/d and has to be divided by 86.4 to give L/s; (b) record times written into the time series in hours without dividing by 24 stretch the flood 24 times (the series still covers the run, so MF6 does not complain). (Omitting the gauge zero is not silent: MF6 stops because the stage is below the river bottom.)",
+ "runs": {
+  "ditch_no_conversion": {
+   "keys": {
+    "phi_min": {
+     "trap": 387.3283785281098,
+     "reference": 387.3283785281098,
+     "shift_over_tol": 0.0
+    },
+    "riverbed_leakance_per_d": {
+     "trap": 0.12032463899163563,
+     "reference": 0.12032463899163563,
+     "shift_over_tol": 0.0
+    },
+    "specific_storage_per_m": {
+     "trap": 7.881949168579885e-05,
+     "reference": 7.881949168579885e-05,
+     "shift_over_tol": 0.0
+    },
+    "peak_head_pz3_design_m": {
+     "trap": 30.02026356308102,
+     "reference": 30.02026356308102,
+     "shift_over_tol": 0.0
+    },
+    "max_river_inflow_volume_design_m3": {
+     "trap": 15988.822327793627,
+     "reference": 15988.822327793627,
+     "shift_over_tol": 0.0
+    },
+    "peak_ditch_flow_design_L_per_s": {
+     "trap": 1902.919916653912,
+     "reference": 22.02453607238324,
+     "shift_over_tol": 2846.67
+    }
+   },
+   "max_shift_over_tol": 2846.67
+  },
+  "ts_hours_as_days": {
+   "keys": {
+    "phi_min": {
+     "trap": 1647309.4689280554,
+     "reference": 387.3283785281098,
+     "shift_over_tol": 106300.12
+    },
+    "riverbed_leakance_per_d": {
+     "trap": 0.0050000000000000044,
+     "reference": 0.12032463899163563,
+     "shift_over_tol": 31.95
+    },
+    "specific_storage_per_m": {
+     "trap": 1.000000000000002e-06,
+     "reference": 7.881949168579885e-05,
+     "shift_over_tol": 24.68
+    },
+    "peak_head_pz3_design_m": {
+     "trap": 28.99972293637805,
+     "reference": 30.02026356308102,
+     "shift_over_tol": 102.05
+    },
+    "max_river_inflow_volume_design_m3": {
+     "trap": -1.635431136156386,
+     "reference": 15988.822327793627,
+     "shift_over_tol": 50.01
+    },
+    "peak_ditch_flow_design_L_per_s": {
+     "trap": -0.0,
+     "reference": 22.02453607238324,
+     "shift_over_tol": 33.33
+    }
+   },
+   "max_shift_over_tol": 106300.12
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

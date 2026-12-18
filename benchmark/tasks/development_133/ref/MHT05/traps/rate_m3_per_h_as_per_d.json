@@ -1,0 +1,31 @@
+{
+ "trap": "45 m3/h entered as 45 m3/d",
+ "kwargs": {
+  "q": 45.0
+ },
+ "keys": {
+  "produced_temp_1yr_C": {
+   "value": 12.000004147246774,
+   "ref": 16.236353793435445,
+   "shift": -4.236349646188671,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 14.12116548729557
+  },
+  "produced_temp_3yr_C": {
+   "value": 12.845897419464068,
+   "ref": 17.666141048587694,
+   "shift": -4.820243629123626,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 16.06747876374542
+  }
+ },
+ "any_key_outside_tol": true
+}

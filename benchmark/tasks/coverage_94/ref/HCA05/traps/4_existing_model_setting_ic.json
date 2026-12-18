@@ -1,0 +1,33 @@
+{
+ "trap": "4_existing_model_setting_ic",
+ "type": "existing_model_setting",
+ "what": "Transient run started from the delivered IC (a uniform 60 m first guess) instead of the steady state of the delivered model.",
+ "runs": {
+  "start_from_delivered_ic": {
+   "keys": {
+    "phi_min_m2": {
+     "trap": 152.8888746787601,
+     "reference": 0.15101064401288278,
+     "shift_over_tol": 33714.59
+    },
+    "specific_yield": {
+     "trap": 0.028044579352347734,
+     "reference": 0.1179652286781074,
+     "shift_over_tol": 38.11
+    },
+    "recharge_fraction": {
+     "trap": 0.21386663314088647,
+     "reference": 0.20983559873601146,
+     "shift_over_tol": 0.96
+    },
+    "head_ow2_end_2022_m": {
+     "trap": 59.970820246947,
+     "reference": 61.659012980572,
+     "shift_over_tol": 56.27
+    }
+   },
+   "max_shift_over_tol": 33714.59
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

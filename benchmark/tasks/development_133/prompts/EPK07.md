@@ -1,0 +1,9 @@
+A county drainage engineer wants a quick MODFLOW 6 check of how much Hortonian runoff from a farm field reaches a roadside drainage channel during a long design rainstorm. Grid: one layer, 12 rows x 9 columns of 40 m x 40 m cells (row 1 is the north edge), top 30.0 m, bottom 0.0 m, K = 5 m/d, unconfined (icelltype 1), initial head 12.0 m. Run a single steady-state stress period of 1 day (time units days). A deep, well-drained aquifer keeps the water table at 12.0 m: put a general-head boundary in every cell with stage 12.0 m and conductance 1.0e4 m2/d. The channel runs north to south through column 9: one SFR reach per row (12 reaches, reach length 40 m, width 6 m, slope 0.002, Manning n 0.035, streambed thickness 0.5 m), streambed top 29.0 m in row 1 dropping 0.08 m per reach downstream. The channel is concrete-lined, so its streambed hydraulic conductivity is zero. An upstream inflow of 3.5 cfs enters reach 1. Every cell in columns 1-8 is a UZF land-surface cell (surface depression depth 0.05 m, residual water content 0.08, saturated water content 0.42, initial water content 0.20, Brooks-Corey epsilon 4.0; 7 trailing waves, 40 wave sets; no ET). Soils: the clay loam in rows 1-7 of columns 1-5 has a saturated vertical hydraulic conductivity of 0.20 in/h; all other field cells are silt loam with 0.65 in/h. The storm applies a constant rainfall (infiltration) rate of 0.45 in/h to every field cell. Any rain that cannot infiltrate runs off overland and enters the channel reach in the same row (route all of it, no losses). Report the steady flow leaving the downstream end of the channel (reach 12) in answer.json as outlet_flow_cfs (cubic feet per second).
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `outlet_flow_cfs`
+
+Compute every value from MODFLOW 6 output written by your own model run.

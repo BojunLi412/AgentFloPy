@@ -1,0 +1,25 @@
+{
+ "what": "HWVA of the exchange given as a face area instead of a width; below tol",
+ "keys": {
+  "temp_bw_present_C": {
+   "reference": 13.3275,
+   "trap": 13.4508,
+   "shift_in_tol": 0.41
+  },
+  "temp_rise_bw_C": {
+   "reference": 0.7039,
+   "trap": 0.7401,
+   "shift_in_tol": 0.64
+  },
+  "heat_stored_east_change_MWh": {
+   "reference": 2523.8436,
+   "trap": 2591.9541,
+   "shift_in_tol": 0.54
+  }
+ },
+ "max_abs_shift_in_tol": 0.64,
+ "temperature_range_C": [
+  11.0,
+  22.51
+ ]
+}

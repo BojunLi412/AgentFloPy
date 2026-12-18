@@ -1,0 +1,37 @@
+{
+ "variant": "total_gain",
+ "trap": "seepage-run gain compared with the river gain over the whole model length instead of between the two gauges",
+ "trap_type": "output_extraction",
+ "keys": {
+  "K_sand_m_per_d": {
+   "reference": 14.073654719505726,
+   "trap_value": 6.9667361676334485,
+   "abs_shift": -7.106918551872277,
+   "rel_shift": -0.504980312045191,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "shift_over_tol": 12.624507801129775
+  },
+  "recharge_mm_per_yr": {
+   "reference": 280.5916118429081,
+   "trap_value": 210.64937150948361,
+   "abs_shift": -69.94224033342448,
+   "rel_shift": -0.24926703928905156,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 8.308901309635052
+  }
+ },
+ "keys_outside_tol": [
+  "K_sand_m_per_d",
+  "recharge_mm_per_yr"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "fit_cost": 81.41629746272038
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "capture_fraction": 0.0,
+ "median_travel_time_captured_yr": null,
+ "n_captured": 0,
+ "n_particles": 144,
+ "well_cell_weak_sink": true,
+ "well_cell_outflow_m3d": 37.24221690865348,
+ "Q_m3d": 299.8046132928,
+ "status_counts": {
+  "5": 144
+ },
+ "min_wt_minus_L1bot": 7.076475461118115
+}

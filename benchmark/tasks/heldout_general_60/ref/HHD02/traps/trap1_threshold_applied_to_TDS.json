@@ -1,0 +1,6 @@
+{
+  "trap1_threshold_applied_to_TDS": {
+    "time_to_250mgL_Cl_yr": 12.177763741523643,
+    "note": "simulated TDS (or Cl converted to TDS) compared with 250 mg/L"
+  }
+}

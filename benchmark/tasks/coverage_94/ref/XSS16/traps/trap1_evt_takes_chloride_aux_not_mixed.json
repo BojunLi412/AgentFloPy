@@ -1,0 +1,55 @@
+{
+ "task": "XSS16",
+ "trap": 1,
+ "name": "evt_takes_chloride_aux_not_mixed",
+ "trap_type": "mf6_behavior",
+ "description": "EVT gets an auxiliary concentration of 0 but is listed in SSM with AUX instead of AUXMIXED (or an SPC file without MIXED): for a sink the auxiliary value is ignored and the water still leaves at the cell concentration.",
+ "keys": {
+  "pond_stage_2022_08_31_m": {
+   "ref": 99.9575869736956,
+   "value": 99.9575869736956,
+   "shift": 0.0,
+   "tol_abs": 0.01,
+   "ratio": 0.0
+  },
+  "pond_chloride_2022_09_30_mg_per_L": {
+   "ref": 72.40524152731925,
+   "value": 70.78762509637068,
+   "shift": -1.6176164309485728,
+   "tol_abs": 2.1721572458195775,
+   "ratio": 0.7447050318579627
+  },
+  "pond_chloride_2023_09_30_mg_per_L": {
+   "ref": 58.85367939512874,
+   "value": 55.5790173725299,
+   "shift": -3.2746620225988394,
+   "tol_abs": 1.765610381853862,
+   "ratio": 1.8546911913604054
+  },
+  "gw_chloride_p1_2023_09_30_mg_per_L": {
+   "ref": 80.0838048167635,
+   "value": 61.03376001875068,
+   "shift": -19.050044798012827,
+   "tol_abs": 2.4025141445029052,
+   "ratio": 7.929212338499841
+  },
+  "gw_chloride_p2_2023_09_30_mg_per_L": {
+   "ref": 31.70838009240716,
+   "value": 31.708379525966176,
+   "shift": -5.66440984783867e-07,
+   "tol_abs": 0.9512514027722148,
+   "ratio": 5.954692767160166e-07
+  },
+  "seepage_chloride_wy2023_kg": {
+   "ref": 1069.7507240999998,
+   "value": 990.7852612000001,
+   "shift": -78.9654628999997,
+   "tol_abs": 32.092521723,
+   "ratio": 2.4605564991612017
+  }
+ },
+ "max_shift_over_tol": 7.929212338499841,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant of model.solve: {\"evt\": \"aux\"}"
+}

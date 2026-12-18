@@ -1,0 +1,3 @@
+{
+ "text": "Alternative formulation: every lake connection as a GHB with a hand-computed conductance and the stage found by bisection on the lake balance with the hand weir equation: stage 35.2261 m, outflow 30.43 L/s, groundwater 1339 m3/d vs LAK 35.2262, 30.59, 1353; LAK budget closure -2.4e-05 m3/d; weir equation at the LAK stage reproduces the LAK outflow exactly. Trap runs (ref/MFW03/traps/): bedleak_is_K: net_groundwater_inflow_to_lake_m3_per_d 1353 -> 1183 (2.5 x tol); no_timeconv: lake_stage_m 35.23 -> 36.46 (412.1 x tol); vertical_only: net_groundwater_inflow_to_lake_m3_per_d 1353 -> 564.9 (11.6 x tol)."
+}

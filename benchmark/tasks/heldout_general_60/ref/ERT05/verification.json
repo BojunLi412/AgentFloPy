@@ -1,0 +1,27 @@
+{
+ "R": 2.6111111111111107,
+ "Dp_m2_per_d": 5.76e-05,
+ "analytic": {
+  "conc_0p30m_25yr_mg_per_L": 23.155086118837087,
+  "mass_into_clay_25yr_g_per_m2": 40.07428443857068
+ },
+ "analytic_boundary_shift": {
+  "conc_0p30m_25yr_mg_per_L (boundary at dz/2)": 23.31000930389736
+ },
+ "reference": {
+  "conc_0p30m_25yr_mg_per_L": 23.308729067451473,
+  "mass_into_clay_25yr_g_per_m2": 39.75826555375513
+ },
+ "refined_dz0.0025_dt2.5": {
+  "conc_0p30m_25yr_mg_per_L": 23.231650578996636,
+  "mass_into_clay_25yr_g_per_m2": 39.91598140716982
+ },
+ "rel_diff_vs_analytic": {
+  "conc_0p30m_25yr_mg_per_L": 0.006635386619849193,
+  "mass_into_clay_25yr_g_per_m2": -0.007885827264114242
+ },
+ "rel_diff_refined": {
+  "conc_0p30m_25yr_mg_per_L": -0.0033068507610082287,
+  "mass_into_clay_25yr_g_per_m2": 0.0039668695607821824
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "task": "MSS01",
+ "trap": 3,
+ "name": "newton_no_perched",
+ "trap_type": "mf6_behavior",
+ "description": "NEWTON formulation (PERCHED cannot be combined with it): seepage through the silt stays driven by the head of the lower sand although that head is below the base of the silt.",
+ "keys": {
+  "water_table_upper_sand_at_house_m": {
+   "ref": -2.886005670588258,
+   "value": -3.228825843582774,
+   "shift": -0.3428201729945157,
+   "tol_abs": 0.05,
+   "ratio": 6.8564034598903145
+  },
+  "water_level_pit_centre_m": {
+   "ref": -18.735667225008573,
+   "value": -18.590610199315318,
+   "shift": 0.14505702569325507,
+   "tol_abs": 0.35,
+   "ratio": 0.41444864483787164
+  },
+  "leakage_through_silt_L_per_s": {
+   "ref": 23.3753211576581,
+   "value": 24.792926880519477,
+   "shift": 1.4176057228613779,
+   "tol_abs": 0.467506423153162,
+   "ratio": 3.0322700451902653
+  }
+ },
+ "max_shift_over_tol": 6.8564034598903145,
+ "proven": true,
+ "comfortable": true,
+ "note": " | state: dry cells outside ring by layer [0, 0, 0, 0], min saturated thickness upper sand outside ring 2.66 m"
+}

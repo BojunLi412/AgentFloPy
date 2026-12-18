@@ -1,0 +1,37 @@
+{
+ "variant": "hydchr_is_K",
+ "trap": "sheet-pile K entered as the HFB hydraulic characteristic (not divided by the 0.1 m thickness)",
+ "trap_type": "unit_conversion",
+ "keys": {
+  "Q_min_per_well_L_per_s": {
+   "reference": 13.050644206433109,
+   "trap_value": 11.849259160157406,
+   "abs_shift": -1.2013850462757034,
+   "rel_shift": -0.0920556125255104,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 3.0685204175170133
+  },
+  "min_wellbore_level_12Lps_m": {
+   "reference": 11.062676471397161,
+   "trap_value": 9.92337974726569,
+   "abs_shift": -1.139296724131471,
+   "rel_shift": -0.10298563164864782,
+   "tol": [
+    "abs",
+    0.2
+   ],
+   "shift_over_tol": 3.797655747104904
+  }
+ },
+ "keys_outside_tol": [
+  "Q_min_per_well_L_per_s",
+  "min_wellbore_level_12Lps_m"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "pit_max_head_12Lps_m": 13.415253634591046
+ }
+}

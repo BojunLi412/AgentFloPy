@@ -1,0 +1,18 @@
+{
+  "trap": "trap3_reach_length_sqrt_cell_area",
+  "kwargs": {
+    "reach_len": "cellsize"
+  },
+  "answer": {
+    "capture_fraction": 0.49280815037458975,
+    "river_net_to_aquifer_pumping_m3_per_d": 2324.889665183443
+  },
+  "reference": {
+    "capture_fraction": 0.40316716792961044,
+    "river_net_to_aquifer_pumping_m3_per_d": 1911.8236318906168
+  },
+  "shift": {
+    "capture_fraction": 0.08964098244497931,
+    "river_net_to_aquifer_pumping_m3_per_d": 413.0660332928262
+  }
+}

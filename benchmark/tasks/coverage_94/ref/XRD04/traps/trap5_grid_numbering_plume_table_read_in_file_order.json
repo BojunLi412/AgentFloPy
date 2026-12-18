@@ -1,0 +1,28 @@
+{
+ "what": "tce_2025.csv (south row first) reshaped straight into the MF6 array (north row first): plume mirrored.",
+ "options": {
+  "flip": false
+ },
+ "answer": {
+  "mass_removed_kg": 53.27974966222709,
+  "mass_left_at_shutdown_kg": 1814.6981858632648,
+  "c_ew1_shutdown_ug_L": 99.629329039007,
+  "c_ew1_rebound_peak_ug_L": 99.629329039007,
+  "t_compliance_yr": 0.0
+ },
+ "reference": {
+  "mass_removed_kg": 144.5722,
+  "mass_left_at_shutdown_kg": 1742.6899,
+  "c_ew1_shutdown_ug_L": 361.8695,
+  "c_ew1_rebound_peak_ug_L": 1769.1383,
+  "t_compliance_yr": null
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 12.63,
+  "mass_left_at_shutdown_kg": 1.38,
+  "c_ew1_shutdown_ug_L": 9.06,
+  "c_ew1_rebound_peak_ug_L": 11.8,
+  "t_compliance_yr": "gives 0.00 where no value exists: fails"
+ },
+ "fails": true
+}

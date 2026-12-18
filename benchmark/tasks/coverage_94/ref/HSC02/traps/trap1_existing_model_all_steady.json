@@ -1,0 +1,26 @@
+{
+ "what": "STO file used as provided: every stress period is steady state",
+ "keys": {
+  "head_p12_ref_m": {
+   "reference": 425.8375,
+   "trap": 425.7808,
+   "shift_in_tol": -1.89
+  },
+  "river_volume_change_1000m3": {
+   "reference": 153.4907,
+   "trap": 487.1851,
+   "shift_in_tol": 43.48
+  },
+  "drawdown_p7_end_m": {
+   "reference": -0.2064,
+   "trap": -0.2085,
+   "shift_in_tol": -0.15
+  },
+  "river_gain_change_Ls": {
+   "reference": 5.9661,
+   "trap": 6.1446,
+   "shift_in_tol": 0.6
+  }
+ },
+ "max_abs_shift_in_tol": 43.48
+}

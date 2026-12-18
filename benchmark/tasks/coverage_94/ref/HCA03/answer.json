@@ -1,0 +1,10 @@
+{
+ "phi_min_ft2": 0.00233752,
+ "k_aquifer_ft_per_d": 84.968,
+ "storativity": 0.000151606,
+ "kv_clay_ft_per_d": 0.0198223,
+ "drawdown_hollis_180d_ft": 1.5253,
+ "watertable_decline_tw1_180d_ft": 1.07347,
+ "verified": true,
+ "issues": []
+}

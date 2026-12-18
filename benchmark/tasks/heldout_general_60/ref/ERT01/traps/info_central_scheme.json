@@ -1,0 +1,17 @@
+{
+ "override": {
+  "scheme": "CENTRAL"
+ },
+ "answer": {
+  "conc_port_30min_mg_per_L": 69.59350794700693,
+  "time_port_75mg_per_L_min": 31.576845168320038
+ },
+ "rel_shift": {
+  "conc_port_30min_mg_per_L": -0.0027951453124099856,
+  "time_port_75mg_per_L_min": 0.0017951303057093249
+ },
+ "shift_over_tol": {
+  "conc_port_30min_mg_per_L": 0.0931715104136662,
+  "time_port_75mg_per_L_min": 0.059837676856977495
+ }
+}

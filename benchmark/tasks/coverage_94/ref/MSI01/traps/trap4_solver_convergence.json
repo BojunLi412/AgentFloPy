@@ -1,0 +1,31 @@
+{
+ "trap": "trap4_solver_convergence",
+ "wrong_setup": "IMS without closure criteria (MF6 defaults: head closure 1e-3 m, residual 0.1 m3/d): normal termination, but the flow budget is several per cent off",
+ "options": {
+  "tight": false
+ },
+ "answer": {
+  "toe_year40_m": 131.348,
+  "toe_year50_m": 161.835,
+  "cl_mw_year50_mgL": 10476.735
+ },
+ "reference": {
+  "toe_year40_m": 131.528,
+  "toe_year50_m": 176.809,
+  "cl_mw_year50_mgL": 12271.284
+ },
+ "shift_in_units_of_tol": {
+  "toe_year40_m": -0.03,
+  "toe_year50_m": -1.69,
+  "cl_mw_year50_mgL": -1.46
+ },
+ "normal_termination": true,
+ "diag": {
+  "mf6_seconds": 6.3,
+  "flow_max_pct_discrepancy": 6.08,
+  "head_min_m": -0.017253702806522993,
+  "head_max_m": 0.9393942160258383,
+  "conc_min": 1.7324746248327374e-33,
+  "conc_max": 18978.935192750807
+ }
+}

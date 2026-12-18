@@ -1,0 +1,42 @@
+{
+ "runtime_reference_s": 129.1,
+ "difference_wellfield_minus_base_end_2045_m3d": {
+  "new_wells": -2400.0,
+  "less_discharge_to_sea": -601.2237204440221,
+  "less_creek_outflow": -1535.3124856149007,
+  "less_drain_flow": -298.09260719606254,
+  "more_inland_inflow": 263.0373501448662,
+  "note": "new pumping 2400 m3/d = less sea discharge + less creek and drain flow + more inland inflow + storage"
+ },
+ "states": {
+  "base": {
+   "hmin": -0.009189825126647337,
+   "hmax": 2.5690092162170908,
+   "cmin": -0.0015027799748819244,
+   "cmax": 32.37608510112343,
+   "flow_budget_discrepancy_pct": 0.0,
+   "mass_budget_discrepancy_pct": 0.0,
+   "concentration_in_new_well_cells_kgm3": [
+    1.5118672069788836e-15,
+    2.030144100097917e-15
+   ]
+  },
+  "wellfield": {
+   "hmin": -0.050697082031494575,
+   "hmax": 2.5690092162170908,
+   "cmin": -0.013691297072023089,
+   "cmax": 33.32776661855937,
+   "flow_budget_discrepancy_pct": 0.0,
+   "mass_budget_discrepancy_pct": 0.0,
+   "concentration_in_new_well_cells_kgm3": [
+    1.181476907153525e-14,
+    2.4777458838481505e-14
+   ]
+  }
+ },
+ "mw3": {
+  "native_head_m": 0.023883963955434174,
+  "concentration_kgm3": 28.49969787092154,
+  "freshwater_head_m": 0.7877549324670383
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "frac_captured": 0.0,
+  "median_travel_time_yr": NaN
+ },
+ "info": {
+  "status": {
+   "5": 400
+  },
+  "term_layers": {
+   "1": 400
+  }
+ },
+ "shift": {
+  "frac_captured": 0.56,
+  "median_travel_time_yr": NaN
+ }
+}

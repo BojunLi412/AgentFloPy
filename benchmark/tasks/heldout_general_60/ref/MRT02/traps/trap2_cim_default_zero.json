@@ -1,0 +1,20 @@
+{
+ "override": {
+  "cim_equilibrium": false
+ },
+ "answer": {
+  "perchlorate_extracted_1yr_ug_per_L": 92.84514866532476,
+  "perchlorate_extracted_8yr_ug_per_L": 4.227646423148584,
+  "mass_removed_8yr_kg": 32.98907377980104
+ },
+ "rel_shift": {
+  "perchlorate_extracted_1yr_ug_per_L": -0.7043846223933523,
+  "perchlorate_extracted_8yr_ug_per_L": -0.8090123445658253,
+  "mass_removed_8yr_kg": -0.7204929946878977
+ },
+ "shift_over_tol": {
+  "perchlorate_extracted_1yr_ug_per_L": 14.087692447867045,
+  "perchlorate_extracted_8yr_ug_per_L": 16.180246891316504,
+  "mass_removed_8yr_kg": 14.409859893757954
+ }
+}

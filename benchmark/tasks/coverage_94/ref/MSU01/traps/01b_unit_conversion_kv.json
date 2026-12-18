@@ -1,0 +1,29 @@
+{
+ "trap": "aquitard Kv 2e-8 m/s converted to m/h (x3600) instead of m/d (x86400)",
+ "trap_type": "unit_conversion",
+ "answer": {
+  "drawdown_ow7_m": 11.348362823437768,
+  "depletion_Ls": 6.120349955471119,
+  "css_drawdown_kchannel_m": -0.47883916538040694,
+  "css_drawdown_kvaquitard_m": -10.41019421808187,
+  "css_depletion_sy_Ls": -4.788596523873689,
+  "css_depletion_criv_Ls": 3.3288390309385463
+ },
+ "reference": {
+  "drawdown_ow7_m": 0.9913576477821806,
+  "depletion_Ls": 7.358665293142781,
+  "css_drawdown_kchannel_m": -0.25278787458589136,
+  "css_drawdown_kvaquitard_m": -0.5928344231755034,
+  "css_depletion_sy_Ls": -5.411256361399985,
+  "css_depletion_criv_Ls": 4.012264040938884
+ },
+ "shift_over_tol": {
+  "drawdown_ow7_m": 348.243145778445,
+  "depletion_Ls": 3.3655976684402105,
+  "css_drawdown_kchannel_m": 14.90388539962114,
+  "css_drawdown_kvaquitard_m": 276.00061138825,
+  "css_depletion_sy_Ls": 1.9177919628421962,
+  "css_depletion_criv_Ls": 2.129175083653063
+ },
+ "moves_a_key_beyond_tol": true
+}

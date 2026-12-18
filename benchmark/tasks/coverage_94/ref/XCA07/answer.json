@@ -1,0 +1,11 @@
+{
+ "phi_min": 0.163781,
+ "kd_L_per_kg": 0.247692,
+ "half_life_yr": 3.17784,
+ "mass_discharge_line_2024_g_per_d": 4.0796,
+ "conc_mw2_2030_ug_per_L": 423.274,
+ "verified": true,
+ "issues": [
+  "the sampling round of one date is listed twice in benzene_monitoring.csv (identical rows); the repeated rows were dropped"
+ ]
+}

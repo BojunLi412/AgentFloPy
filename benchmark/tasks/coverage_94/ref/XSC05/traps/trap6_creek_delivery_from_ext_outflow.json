@@ -1,0 +1,16 @@
+{
+ "what": "creek water reaching the lake taken from the EXT-OUTFLOW term of the last creek reach (zero, the water leaves through the mover: TO-MVR)",
+ "keys": {
+  "creek_to_lake_change_acft": {
+   "reference": -10268.8313,
+   "trap": 0.0,
+   "shift_in_tol": 33.33
+  }
+ },
+ "max_abs_shift_in_tol": 33.33,
+ "min_cut_pct": {
+  "reference": null,
+  "trap": "same runs as the reference: null",
+  "changes": false
+ }
+}

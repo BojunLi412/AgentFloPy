@@ -1,0 +1,48 @@
+{
+ "trap": "4_exchange_cfact_area",
+ "description": "CHF-GWF CFACT entered as reach length x top width (area); MF6 multiplies CFACT by the wetted perimeter itself.",
+ "answer": {
+  "headgate_volume_acft": 270.0571233376899,
+  "seepage_volume_acft": 102.73468673487598,
+  "headgate_q_hour72_cfs": 37.62769025753214,
+  "gauge_depth_hour72_ft": 2.2182528318452484,
+  "tail_depth_hour72_ft": 0.7356206490862576
+ },
+ "shifts": {
+  "headgate_volume_acft": {
+   "value": 270.0571233376899,
+   "reference": 202.00925719932994,
+   "shift": 0.3368551871423133,
+   "shift_over_tol": 11.22850623807711
+  },
+  "seepage_volume_acft": {
+   "value": 102.73468673487598,
+   "reference": 29.418410465891448,
+   "shift": 2.4921902681992125,
+   "shift_over_tol": 19.170694370763172
+  },
+  "headgate_q_hour72_cfs": {
+   "value": 37.62769025753214,
+   "reference": 34.37121221735779,
+   "shift": 0.09474434650663262,
+   "shift_over_tol": 4.737217325331631
+  },
+  "gauge_depth_hour72_ft": {
+   "value": 2.2182528318452484,
+   "reference": 2.1731977631422694,
+   "shift": 0.02073215308202458,
+   "shift_over_tol": 0.6910717694008194
+  },
+  "tail_depth_hour72_ft": {
+   "value": 0.7356206490862576,
+   "reference": 0.7341147512842241,
+   "shift": 0.0020513111872484924,
+   "shift_over_tol": 0.06837703957494976
+  }
+ },
+ "moved_beyond_tol": [
+  "headgate_volume_acft",
+  "seepage_volume_acft",
+  "headgate_q_hour72_cfs"
+ ]
+}

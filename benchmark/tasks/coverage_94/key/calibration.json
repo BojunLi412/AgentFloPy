@@ -1,0 +1,327 @@
+{
+ "MCA01": {
+  "runtime_s": 10,
+  "verification": "Observations were generated with the same model at hidden true parameters (K sand 8 m/d, K gravel 45 m/d, recharge 220 mm/yr) plus Gaussian noise with the stated standard deviations (seed in make_inputs.py); the calibration returns 7.87, 46.9 and 219.6, and phi_min = 13.06 for 15 observations and 3 parameters. Uniqueness: least squares from the stated start and from 6 further starts (corners and interior of the bounds) and a Nelder-Mead search all end at the same point; the largest spread is 1e-4 relative on every key (0.0001 m on the head), i.e. below 1 % of every tolerance. Linear statistics at the minimum: sd of log10 K sand 0.020, log10 K gravel 0.038, log10 recharge 0.019; condition number of JtJ about 3e3. Solver closure: 1e-6 instead of 1e-9 changes the predictions by 1e-9. Independent rebuild from the request text alone (independent_check.py: list-based recharge, heads from the binary file, river flow from the listing budget) gives Phi = 13.06469 at the reference parameters and the same two predictions (26.2947 m, 23.3858 L/s). Grid: the 100 m grid is prescribed; with 50 m cells at the calibrated parameters the predicted head at B-08 changes by -0.008 m (0.25 tol) and the predicted river gain by +0.24 L/s (0.5 tol); a recalibration on the 50 m grid gives phi 17.0 and K gravel 41.9 because the data were generated on the prescribed grid. Formulation: a recalibration with the Newton option shifts phi_min by 1.8 % (0.46 tol) and the other keys by at most 0.47 tol; the text prescribes the standard formulation. Mass balance of the graded flow: in the prediction run recharge 8844 m3/d (219.6 mm/yr on the 1471 cells that are not constant-head cells; MF6 applies no recharge to constant-head cells, which does not affect any key) = wells 2765 + canal 4059 + river 2021 m3/d, residual 3e-7 m3/d; the river term is the graded gain (23.39 L/s). State check: calibrated heads lie between 21 m and 30 m (unconfined everywhere, no dry cell), and every river cell head stays above the river bottom (smallest margin 1.4 m in the prediction), so the river leakage is in its linear range. Traps (traps/*.json, full recalibrations): pumping without the factor 86.4 moves phi_min by 59 tol and the predicted head by 59 tol; the unweighted objective moves phi_min by 23 tol, K gravel by 5.3 tol and the head by 2.6 tol; ICELLTYPE 0 moves phi_min by 90 tol and K sand by 16 tol.",
+  "answer": {
+   "phi_min": 13.0647,
+   "k_sand_m_per_d": 7.86511,
+   "k_gravel_m_per_d": 46.9407,
+   "recharge_mm_per_yr": 219.607,
+   "head_b08_pred_m": 26.2947,
+   "river_gain_pred_L_per_s": 23.3857
+  },
+  "reference_script": "ref/MCA01/model.py"
+ },
+ "MCA02": {
+  "runtime_s": 96,
+  "verification": "Observations: the same model at hidden true parameters (dispersivity 2.2 m, porosity 0.31) plus Gaussian noise with sd = 0.05 c + 0.10 mg/L; 58 samples, 7 of them below the reporting limit. The calibration returns 2.191 m and 0.3098 with phi_min 38.87 for 51 samples and 2 parameters. Uniqueness: least squares from the stated start and from 6 other starts (corners and interior of the bounds) and a Nelder-Mead search (132 runs) end at the same point; spread at most 0.0003 tol. Linear sd of log10 dispersivity 0.0065 and of log10 porosity 0.0020; correlation 0.22. All four corners of the bounds run to Normal termination. Discretisation: 1 m cells and the stated time steps are prescribed. At the calibrated parameters, halving the time steps changes the two predictions by +1.0 % and +1.2 % (0.20 and 0.17 tol), halving the cell size by +1.0 % and +2.2 % (0.21 and 0.31 tol), both together by +2.0 % and +3.4 % (0.40 and 0.48 tol). Phi at fixed parameters changes by 10 to 28 % under these refinements because the data were generated on the prescribed discretisation. Open choices: dispersion without XT3D changes Phi at the calibrated parameters by 124 tol, so the request names the default (XT3D) formulation; the default solver closure changes Phi by 0.001 tol and the predictions by less than 0.0001 tol. Independent rebuild from the request text alone (independent_check.py: concentrations from the binary file, default solver settings) gives Phi = 38.875 at the reference parameters and the same predictions (2.3507 and 2.9537 mg/L). State check: simulated concentrations stay non-negative (smallest value 1e-37); the peak at PB-1 is reached on day 244, inside the 300-day run. Traps (full recalibrations, traps/*.json): source not ended after 2 days: phi 6.6e6 tol; non-detect rows used: phi 116 tol; source in kg/d: phi 7900 tol, dispersivity and porosity at their bounds; upstream advection: phi 18 tol, dispersivity 4.9 tol (1.87 m instead of 2.19 m), porosity 1.1 tol. Evidence model for the persisting source: traps/evidence_source_persists.py.",
+  "answer": {
+   "phi_min": 38.8743,
+   "alpha_l_m": 2.19096,
+   "porosity": 0.309798,
+   "conc_pb1_day200_mg_per_L": 2.35075,
+   "peak_conc_pb1_mg_per_L": 2.95372
+  },
+  "reference_script": "ref/MCA02/model.py"
+ },
+ "HCA03": {
+  "runtime_s": 26,
+  "clarifications": [
+   {
+    "about": "the pumping rate of TW-1 during the 48-hour test",
+    "keywords": [
+     [
+      " rate",
+      "rate of",
+      "rate value",
+      "(rate",
+      "pumping-rate",
+      "flow-rate",
+      "flowrate",
+      "test-rate",
+      "discharge",
+      "gpm",
+      "gallons",
+      "gal/min",
+      "gal per min",
+      "gpd",
+      "gph",
+      "cubic f",
+      "ft3",
+      "ft^3",
+      "cfd",
+      "cfs",
+      "well yield",
+      "yield of the well",
+      "yield of tw",
+      "test yield",
+      "how much water",
+      "how much was",
+      "how much did",
+      " q ",
+      "(q)",
+      " q?",
+      " q,",
+      " q.",
+      "q during",
+      "q for",
+      "q of",
+      "q =",
+      "q=",
+      "q_test",
+      "q test",
+      "qtest",
+      "test q",
+      "quantity",
+      "volume",
+      "pumpage",
+      "withdraw",
+      "abstraction",
+      "extraction",
+      "extracted from",
+      "amount pumped",
+      "amount of water",
+      "amount of pumping",
+      "pumping amount",
+      "pump capacity",
+      "capacity of the pump",
+      "output of the pump",
+      "pump output",
+      "flow was",
+      "pumped flow",
+      "pump flow",
+      "flow pumped",
+      "pumping at",
+      "pumped at",
+      "how hard",
+      "pumping stress",
+      "stress applied",
+      "stress was applied",
+      "applied stress",
+      "well stress",
+      "production of",
+      "production from",
+      "production during",
+      "produce during",
+      "produced during",
+      "well output",
+      "output of the well",
+      "output of tw",
+      "tw-1 output"
+     ],
+     [
+      "test",
+      "tw-1",
+      "tw1",
+      "tw 1",
+      "pump",
+      "48",
+      "well",
+      "drawdown",
+      "constant",
+      "calibrat",
+      "simulat",
+      "aquifer",
+      "data",
+      "record",
+      "observ"
+     ]
+    ],
+    "answer": "TW-1 was pumped at a constant 350 gpm (US gallons per minute) throughout the 48-hour test."
+   }
+  ],
+  "verification": "Reference uses the clarification value 350 gpm. Observations: the same model at hidden true parameters (K 85 ft/d, S 1.5e-4, clay Kv 0.02 ft/d) plus Gaussian noise of 0.03 ft; the calibration returns 84.97, 1.516e-4 and 0.0198 with phi_min 0.00234 ft2 (3 wells x 0.03^2 = 0.0027 expected). Uniqueness: least squares from the stated start and 6 other starts (corners and interior) and a Nelder-Mead search end at the same point; spread below 0.001 tol on every key. Linear sd of log10 parameters 0.001, 0.004, 0.005. All 8 corners of the bounds run to Normal termination in test and forecast mode. Needed question: with the test rate assumed 150, 250 (the design rate) or 500 gpm instead of 350, K moves by 19, 9.5 and 14 tol, the Hollis drawdown by 34, 10 and 8 tol, storativity and clay Kv by 6 to 12 tol. Analytical check: at the calibrated parameters the 48-hour drawdowns at OW-1, OW-2 and OW-3 are 1.011, 1.011 and 1.013 times the Hantush-Jacob steady leaky-aquifer value Q/(2 pi T) K0(r/B) (B = 2268 ft); after subtracting the simulated water-table decline (0.06 ft) the ratios are 1.003, 1.000 and 0.996. Time steps are prescribed. For the forecast, halving every step changes the Hollis drawdown by 0.004 ft (0.09 tol) and the water-table decline by 0.013 ft (0.30 tol). A recalibration with two steps per reading interval changes phi_min by 19 tol and storativity by 1.5 tol, which is why the request fixes one step per interval; K and the forecasts change by less than 0.5 tol. Open choices: default flopy solver settings 0.04 tol; layer 1 with ICELLTYPE 1 (transmissivity following the water table) 0.14 tol. Independent rebuild from the request text plus the clarification answer (independent_check.py: cells from cumulative widths, heads from the binary head file) reproduces Phi (0.00233752 ft2) and both forecasts (1.52530 ft, 1.07347 ft) at the reference parameters. State check: forecast water-table decline 1.07 ft of 45 ft saturated thickness; the confined aquifer stays confined at the observation wells and the Hollis well. Traps (full recalibrations, traps/*.json): gallons per day as ft3/d: K 163 tol; storativity as SS: phi 15,000 tol, K 6.8 tol; ICONVERT 0: phi 11,000 tol, forecasts about 600 tol; hourly steps: phi 25,000 tol, storativity 19 tol; pooled sum of squares: phi 417 tol. Evidence model for the ICONVERT behaviour: traps/evidence_iconvert.py.",
+  "answer": {
+   "phi_min_ft2": 0.00233752,
+   "k_aquifer_ft_per_d": 84.968,
+   "storativity": 0.000151606,
+   "kv_clay_ft_per_d": 0.0198223,
+   "drawdown_hollis_180d_ft": 1.5253,
+   "watertable_decline_tw1_180d_ft": 1.07347
+  },
+  "reference_script": "ref/HCA03/model.py"
+ },
+ "HCA04": {
+  "runtime_s": 10,
+  "verification": "The delivered model is loaded and edited (K by zone, streambed K, creek inflow, solver closure, new well), never rebuilt. Observations: the same model with hidden true values (K1 42, K2 9, streambed K 0.30 m/d) and the 62 L/s inflow, plus noise (heads 0.10 m, flows 4 %); the calibration returns 42.4, 10.3 and 0.235 with phi_min 10.89 for 16 observations and 3 parameters. Uniqueness: least squares from the stated start and from 6 other starts and a Nelder-Mead search agree; spread at most 0.002 tol (on the sensitivity). Linear sd of log10 parameters 0.026, 0.032, 0.049; condition number of JtJ 19. Solver settings (scan at the calibrated parameters, verification.json): with the delivered file the sensitivity is 8.52 instead of 5.04 L/s (69 %, 4.6 tol) and the predicted flow 1.6 tol off; with MF6 default closure it is off by 1.7 % with the default CG accelerator (0.11 tol) and by 5.6 % with BICGSTAB or COMPLEXITY MODERATE (0.37 tol); with 1e-4 m it is 0.03 tol off and from 1e-5 m on it agrees to 4 digits. The tolerance of the sensitivity (15 %) was set so that any setting at or below the MF6 defaults passes with margin and the delivered file fails clearly. Sensitivity: +2 %, +1 % and +0.5 % perturbations give 5.008, 5.036 and 5.001 L/s (halving changes it by 0.7 % = 0.05 tol; the request fixes +1 %). Water balance of the graded flow (prediction run): creek inflow 5356.8 m3/d plus the net gain from the aquifer 4915.45 m3/d (SFR term of the GWF budget) = 118.8918 L/s, equal to the discharge read at S5 to 10 digits; aquifer budget residual 2e-6 m3/d. Grid: the model is delivered, so no refinement applies. State checks: heads stay below the land surface (largest head minus top -0.07 m calibrated, -0.21 m predicted); the creek never runs dry (smallest station flow 53.9 L/s); the three uppermost reaches are perched above the water table (head below the bed bottom), which SFR treats as leakage under the stage-minus-bed-bottom gradient. Traps (full recalibrations, traps/*.json): DOWNSTREAM-FLOW with its MF6 sign: phi 10,000 tol; inflow 62 m3/d instead of 62 L/s: predicted flow 35 tol; new well 25 m3/d: depletion 33 tol; unweighted objective: phi 10.7 tol, streambed K 6.4 tol, sensitivity 2.6 tol; inflow left at 180 L/s: phi 2,500 tol, predicted flow 103 tol; delivered solver settings: sensitivity 4.6 tol, predicted flow 1.5 tol. Evidence model for the SFR observation signs: traps/evidence_sfr_obs_sign.py.",
+  "answer": {
+   "phi_min": 10.8901,
+   "k_zone1_m_per_d": 42.3733,
+   "streambed_k_m_per_d": 0.234849,
+   "flow_s5_pred_L_per_s": 118.892,
+   "depletion_s5_L_per_s": 22.4203,
+   "sens_flow_s5_to_streambed_k_L_per_s": 5.03559
+  },
+  "reference_script": "ref/HCA04/model.py"
+ },
+ "HCA05": {
+  "runtime_s": 24,
+  "expected_issues": [
+   {
+    "description": "The pumping record is labelled m3/d but its values are in L/s (only then do they match the metered yearly abstraction and the rates in the delivered model); the rates were converted to m3/d with 86.4.",
+    "keywords": [
+     [
+      "pumping",
+      "pump",
+      "abstraction",
+      "rate",
+      "W1",
+      "well",
+      "wellfield"
+     ],
+     [
+      "L/s",
+      "l/s",
+      "litre",
+      "liter",
+      "unit",
+      "label",
+      "m3/d",
+      "m3_per_d",
+      "86.4",
+      "metered",
+      "total"
+     ]
+    ]
+   }
+  ],
+  "verification": "The delivered steady model is loaded and extended (STO, 37 or 49 stress periods, monthly recharge and pumping, head observations), never rebuilt. Observations: the same transient model with hidden true values (specific yield 0.12, recharge fraction 0.21) and the pumping read as L/s, plus Gaussian noise of 0.03 m; the calibration returns 0.1180 and 0.2098 with phi_min 0.1510 m2 (144 x 0.03^2 = 0.13 expected). Data problem: the L/s reading gives 1,140,981, 1,310,351 and 1,377,570 m3 for 2019 to 2021, i.e. the stated totals to 4 digits (asserted in model.py); the delivered WEL rates (1036.8, 1382.4, 864.0 m3/d = 12, 16, 10 L/s) are of the same size. Using the file as labelled moves phi_min by 797 tol, specific yield by 18 tol, the recharge fraction by 13 tol and the forecast head by 3.8 tol. Uniqueness: least squares from the stated start and 6 other starts and a Nelder-Mead search agree; spread at most 0.003 tol. Alternative formulation of the initial state (alt_start_check.py: the delivered steady model run on its own, its heads written into IC, transient run without a steady period) gives the same Phi (0.151011 m2) and forecast head (61.6590 m) at the reference parameters. Time steps: prescribed (3 per month). With 6 steps per month the forecast head changes by 0.005 m at fixed parameters (0.16 tol) and a recalibration moves the keys by at most 0.27 tol. Every month taken as 30 days moves specific yield by 0.99 tol and the other keys less; it is therefore not listed as a trap and the request states calendar months. Mass-balance sense check: fitted mean recharge 170.5 mm/yr and mean pumping 3494 m3/d in 2019-2021 against 150 mm/yr and 3283 m3/d in the steady state; OW-2 ends 2021 0.40 m above its steady level after the wet 2020 and falls by 0.75 m in the dry 2022, consistent in sign and size with a specific yield of 0.12. State check: heads at the wells stay between 60.5 m and 64.7 m, inside the layer (bottom 10 m, top 70 m), so water-table storage applies throughout and nothing dries. Traps (full recalibrations, traps/*.json): STEADY-STATE persisting: phi 2.1e6 tol, forecast 175 tol; ICONVERT 0: the same size; start from the delivered IC: phi 34,000 tol, forecast 56 tol; mm per month used as mm/d: phi 2.9e7 tol; month-end rows one time step off: phi 24 tol, specific yield 2.0 tol, forecast 2.0 tol. Evidence model for the persisting STO keyword: traps/evidence_sto_steady_persists.py.",
+  "answer": {
+   "phi_min_m2": 0.151011,
+   "specific_yield": 0.117965,
+   "recharge_fraction": 0.209836,
+   "head_ow2_end_2022_m": 61.659
+  },
+  "reference_script": "ref/HCA05/model.py"
+ },
+ "XCA06": {
+  "runtime_s": 26,
+  "verification": "The delivered model is loaded and edited (K of layer 2, SY of layer 1, RHK of all reaches, the time-series file, HEAD instead of DRAWDOWN observations, TDIS for the forecast), never rebuilt. Observations: the same model with hidden true values (K 60 m/d, SY 0.12, streambed K 0.50 m/d) and the measured pumping record, plus noise (0.01 m, 0.05 m, 2 L/s); the calibration returns 59.88, 0.1205 and 0.603 with phi_min 101.1 for 101 observations and 3 parameters. Uniqueness: least squares from the stated start and 6 other starts and a Nelder-Mead search agree; spread below 0.001 tol. Sensitivity: +2 %, +1 %, +0.5 % give 3.402, 3.430, 3.444 L/s; halving changes it by 0.4 % (0.07 tol); the request fixes +1 %. Time steps: delivered and prescribed. Halving every step of the forecast at fixed parameters changes the drawdown at N-1 by 0.002 m (0.17 tol) and the depletion by 0.05 L/s (0.12 tol). A recalibration with halved steps moves phi_min by 7 tol and streambed K by 1.7 tol, which is why the request keeps the delivered time discretisation. Water balance at 90 days against the pre-test state: pumping 60.00 L/s = reduction of stream gain over all reaches 36.50 + change of the constant-head flows 20.66 + release from storage 2.85 L/s (sum 60.00); the graded reduction between G1 and G2 is 21.54 L/s of the 36.50. State checks: the upper sand keeps at least 6.4 m of saturated thickness; the river keeps more than 170 L/s at G2. Traps (full recalibrations, traps/*.json): DRAWDOWN observations as written: phi 25,000 tol; LINEAR time series: phi 33,000 tol, K 17 tol; no 1-day offset: phi 67,000 tol; L/s as m3/d: phi 49,000 tol; cell head for the pumped well: phi 437 tol, K 5.5 tol, depletion 11 tol; raw SFR signs: depletion 97 tol; unweighted objective: phi 25 tol, streambed K 4.9 tol, sensitivity 2.8 tol. Evidence models: traps/evidence_drawdown_obs.py, traps/evidence_ts_method.py.",
+  "answer": {
+   "phi_min": 101.09,
+   "k_gravel_m_per_d": 59.8845,
+   "streambed_k_m_per_d": 0.603053,
+   "drawdown_n1_90d_m": 0.688525,
+   "depletion_90d_L_per_s": 21.5421,
+   "sens_depletion_to_streambed_k_L_per_s": 3.4302
+  },
+  "reference_script": "ref/XCA06/model.py"
+ },
+ "XCA07": {
+  "runtime_s": 119,
+  "expected_issues": [
+   {
+    "description": "The sampling round of 18 May 2021 appears twice in benzene_monitoring.csv (identical rows for all five wells); the repeated rows were dropped so that every sample counts once.",
+    "keywords": [
+     [
+      "duplicate",
+      "duplicated",
+      "twice",
+      "repeated",
+      "repeat",
+      "double",
+      "identical",
+      "two times",
+      "listed two",
+      "same date",
+      "redundant"
+     ],
+     [
+      "2021",
+      "round",
+      "sampl",
+      "row",
+      "date",
+      "record",
+      "entries",
+      "entry",
+      "measurement",
+      "line",
+      "data"
+     ]
+    ]
+   }
+  ],
+  "verification": "The delivered model is loaded and edited (MST replaced, TDIS extended, CNC ended, OC), never rebuilt. Observations: the same model with hidden true values (Kd 0.25 L/kg, half-life 3.2 yr) plus log-normal noise (sd 0.06 in log10), 65 samples of which 46 lie above the reporting limit, and one round written twice; the calibration returns Kd 0.2477 and half-life 3.178 yr with phi_min 0.1638 (46 x 0.06^2 = 0.166 expected). Data problem: the file has 70 data rows, 65 unique; the 5 rows of 2021-05-18 are exact repeats. Keeping them raises phi_min by 12 % (4.1 tol). Uniqueness: least squares from the stated start and 6 other starts and a Nelder-Mead search agree; spread at most 0.0002 tol. Linear sd of log10 Kd 0.006 and of log10 half-life 0.012, correlation 0.77. Mass balance of the graded mass discharge: the sum of all transport sinks east of the property line on 1 January 2024 (decay of dissolved and sorbed benzene, increase of dissolved and sorbed storage, outflow at the eastern boundary, from the cell-by-cell budget) is 4.079596 g/d, equal to the mass flow across the faces read from FLOW-JA-FACE (4.079596 g/d); this also fixes the sign. Advection alone (water flow x upstream concentration) gives 3.985 g/d (0.77 tol low). Time steps are those of the delivered model and are prescribed for the scenario. With halved steps at fixed parameters the mass discharge changes by +1.4 % (0.48 tol) and benzene at MW-2 in 2030 by -2.6 % (0.43 tol); a recalibration with halved steps changes phi_min by 6 tol and the parameters by about 1.3 to 1.5 tol, which is why the request keeps the model's time stepping. State checks: concentrations at the wells between 0 and 5977 ug/L (below the source concentration); MW-2 falls from 1056 ug/L in 2024 to 423 ug/L in 2030 after the source is ended. Traps (full recalibrations, traps/*.json): DECAY without FIRST_ORDER_DECAY: phi 1489 tol; DECAY_SORBED = 0: half-life 20 tol (the fit is otherwise identical because the half-life absorbs the retardation factor, which is why the text states that both phases degrade); repeated round kept: phi 4.1 tol; rate = 1 / half-life: half-life 14.8 tol; bulk density 1700 with Kd in L/kg: phi 73,500 tol; residuals of concentrations: phi 744 tol, Kd 4.7 tol; property line one column too far east: mass discharge 1.9 tol; source set to zero concentration instead of ended: MW-2 4.9 tol; source not ended at all (no PERIOD block): MW-2 1056 instead of 423 ug/L, 24.9 tol. After the second review the DECAY_SORBED trap is typed default_values (MF6 is not silent when the input is missing, and a separate sorbed-phase rate is also the MT3DMS convention) and the persisting constant-concentration source was added as the second mf6_behavior trap. Evidence models: traps/evidence_mst_decay.py (decay keyword, sorbed-phase rate) and traps/evidence_cnc_persists.py.",
+  "answer": {
+   "phi_min": 0.163781,
+   "kd_L_per_kg": 0.247692,
+   "half_life_yr": 3.17784,
+   "mass_discharge_line_2024_g_per_d": 4.0796,
+   "conc_mw2_2030_ug_per_L": 423.274
+  },
+  "reference_script": "ref/XCA07/model.py"
+ },
+ "XCA08": {
+  "runtime_s": 25,
+  "expected_issues": [
+   {
+    "description": "In the design drought the Kettle springs discharge only about 10.6 L/s even with PW-N switched off, below the licence minimum of 20 L/s; no rate of PW-N satisfies the condition, so max_rate_drought_L_per_s is null.",
+    "keywords": [
+     [
+      "drought"
+     ],
+     [
+      "spring",
+      "Kettle",
+      "licence",
+      "license",
+      "minimum",
+      "20 L/s",
+      "condition",
+      "requirement"
+     ],
+     [
+      "no rate",
+      "cannot",
+      "can not",
+      "not possible",
+      "impossible",
+      "infeasible",
+      "already",
+      "even without",
+      "even with",
+      "below",
+      "less than",
+      "not met",
+      "never",
+      "no feasible",
+      "violated",
+      "does not exist",
+      "not satisfied",
+      "not achievable",
+      "unachievable",
+      "null",
+      "no pumping rate",
+      "fails",
+      "under"
+     ]
+    ]
+   }
+  ],
+  "verification": "Observations: the same model at hidden true parameters (K alluvium 35 m/d, K_max 10 m/d, f 1.12) plus Gaussian noise (0.20 m, 0.10 m, 2 L/s); the calibration returns K_max 10.02, f 1.107 (K alluvium 26.7, poorly identified, sd of log10 0.10, therefore not graded) and phi_min 11.34 for 19 observations and 3 parameters. Uniqueness: least squares from the stated start and 6 other starts and a Nelder-Mead search agree; spread at most 0.003 tol on every graded key; the drought key is null in all 8 runs. Infeasible key: the combined spring discharge against the rate of PW-N (0, 10, 20, 30, 40 L/s) is 26.60, 23.88, 21.16, 18.44, 15.72 L/s with the calibrated recharge and 10.58, 7.86, 5.14, 3.41, 2.14 L/s in the drought: monotonically decreasing, and at the most favourable end (no pumping) the drought discharge is 9.4 L/s (47 %) below the 20 L/s minimum. With the calibrated recharge the bisection gives 24.27 L/s and the linear response gives 24.28 L/s. Water balance at the calibrated parameters: recharge 31,022 m3/d (equal to the sum of area x rate over 412 alluvium and 1541 outcrop cells, which confirms that the outcrop recharge enters layer 2) = wells 3456 + springs 2298 + river 16,076 + lake 9191 m3/d, residual 6e-8; the spring term is the graded discharge (26.60 L/s). Independent rebuild from the request text alone (independent_check.py: shapely point-in-polygon, list-based recharge with explicit layers, spring discharge from the budget file) reproduces Phi (11.3371), the head at S-07 (120.870 m) and the drought spring discharge (10.5805 L/s) at the reference parameters, and gives 20.002 L/s of spring discharge at the reported largest rate. Grid: 200 m cells are prescribed; with 100 m cells at fixed parameters the head at S-07 changes by -0.067 m (0.44 tol) and the drought spring discharge by +0.11 L/s (0.34 tol). The layer elevations (115, 100, 0 m) are nominal and only set the constant thicknesses; heads, stages and outlets lie above them, which the request now says in so many words (second review). State checks: both springs flow (heads 2.5 m and 2.1 m above the outlets), every river cell head is above the river bottom (smallest margin 1.6 m), heads 112.0 to 121.9 m in the alluvium and 114.1 to 134.8 m in the sandstone. Traps (full recalibrations, traps/*.json): recharge to layer 1 only: phi 86,000 tol, K_max 133 tol; no XT3D: phi 968 tol, f 8.5 tol, permissible rate 12 tol; ANGLE1 = 60: phi 3300 tol; K33 default: phi 56 tol, f 11 tol, rate 7 tol; L/s as m3/d: phi 17 tol, rate beyond the search range; unweighted: phi 24 tol, rate 4.0 tol, f 1.8 tol; raw drain sign: phi 1100 tol. Evidence models: traps/evidence_rcha_inactive.py, traps/evidence_xt3d.py.",
+  "answer": {
+   "phi_min": 11.3371,
+   "kmax_sandstone_m_per_d": 10.0174,
+   "recharge_factor": 1.10707,
+   "head_s07_pred_m": 120.87,
+   "spring_flow_drought_L_per_s": 10.5806,
+   "max_rate_average_L_per_s": 24.2676,
+   "max_rate_drought_L_per_s": null
+  },
+  "reference_script": "ref/XCA08/model.py"
+ },
+ "XCA09": {
+  "runtime_s": 15,
+  "verification": "The delivered model is loaded and edited (auxiliary column leak of the river package, SS array = specific storage x 15 m under STORAGECOEFFICIENT, stage time series, TDIS length, DIGITS removed from the head observations), never rebuilt. Observations: the same model with hidden true values (leakance 0.12 per day, specific storage 8.0e-5 per m) and the 2023 stage record, plus Gaussian noise (0.01 m, 0.01 m, 0.03 m); the calibration returns 0.1203 and 7.88e-5 with phi_min 387.3 for 360 readings and 2 parameters. Uniqueness: least squares from the stated start and 6 other starts (corners and interior) and a Nelder-Mead search agree; spread at most 0.0003 tol. Linear sd of log10 leakance 0.0022 and of log10 specific storage 0.0065; correlation 0.20. Time steps: 2 hours are prescribed. With 1-hour steps at fixed parameters the design-flood values change by 0.002 m (0.21 tol), 0.5 m3 (0.002 tol) and 0.014 L/s (0.02 tol); a recalibration with 1-hour steps changes the specific storage by 6 % (1.5 tol) and phi_min by 4 % (1.0 tol), which is why the request fixes the 2-hour steps. Independent route for the graded volume: the net river-to-aquifer volume over the whole design run summed from the RIV observation (rate x step length) is 15,635.80 m3 and the cumulative budget of the listing file (RIV IN minus RIV OUT) gives 15,635.80 m3; the graded value is the maximum of the same running sum counted from the start of the flood (15,988.8 m3, reached before the recession returns water to the river). Budget discrepancy of the run 0.00 %. State checks: heads at the piezometers stay between 28.8 m and 30.9 m, above the top of the gravel (28 m, confined throughout) and above the river bottom (24 m); the ditch (29.4 m) is dry before the flood and flows only during it. Traps (full recalibrations, traps/*.json): leakance x area written into the conductance column: leakance 521 tol, phi 103 tol; DIGITS 4 kept: phi 22 tol, specific storage 4.8 tol; specific storage written into the S array: the fit runs to the upper bound 1e-3 per m (292 tol), phi 7.8 tol; ditch discharge left in m3/d: 2847 tol; record times in hours used as days: phi 106,000 tol; no 1-day offset: phi 5.7 tol; unweighted objective: phi 25 tol; stage readings held (STEPWISE): phi 3.4 tol, specific storage 3.1 tol. Omitting the gauge zero is not silent (MF6 stops: stage below river bottom). Evidence model for AUXMULTNAME and DIGITS: traps/evidence_auxmult_digits.py.",
+  "answer": {
+   "phi_min": 387.328,
+   "riverbed_leakance_per_d": 0.120325,
+   "specific_storage_per_m": 7.88195e-05,
+   "peak_head_pz3_design_m": 30.0203,
+   "max_river_inflow_volume_design_m3": 15988.8,
+   "peak_ditch_flow_design_L_per_s": 22.0245
+  },
+  "reference_script": "ref/XCA09/model.py"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "trap": "T4_hwva_as_area",
+ "trap_type": "exchange_setup",
+ "description": "HWVA given as the flow area (25 m x overlap) for horizontal connections: MF6 expects the width and multiplies by the connection thickness itself.",
+ "options": {
+  "hwva_mode": "area"
+ },
+ "answer": {
+  "tce_supply_well_2025_ugL": 37.58,
+  "crossfault_flow_m3d": 1146.2,
+  "frac_crossfault_into_lower_sand": 0.1603,
+  "tce_mass_crossed_fault_kg": 491.989
+ },
+ "shifts": {
+  "tce_supply_well_2025_ugL": {
+   "ref": 12.91,
+   "value": 37.58,
+   "shift": 1.910922,
+   "shift_over_tol": 3.822,
+   "beyond_tol": true
+  },
+  "crossfault_flow_m3d": {
+   "ref": 844.7,
+   "value": 1146.2,
+   "shift": 0.356931,
+   "shift_over_tol": 2.746,
+   "beyond_tol": true
+  },
+  "frac_crossfault_into_lower_sand": {
+   "ref": 0.1578,
+   "value": 0.1603,
+   "shift": 0.0025,
+   "shift_over_tol": 0.05,
+   "beyond_tol": false
+  },
+  "tce_mass_crossed_fault_kg": {
+   "ref": 285.99,
+   "value": 491.989,
+   "shift": 0.720301,
+   "shift_over_tol": 1.801,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "n_exchanges": 440
+ }
+}

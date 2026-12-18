@@ -1,0 +1,26 @@
+{
+ "reference": {
+  "frac_captured": 0.5435435435435435,
+  "mean_travel_time_d": 1577.5997539641958
+ },
+ "steps_x3": {
+  "answer": {
+   "frac_captured": 0.5435435435435435,
+   "mean_travel_time_d": 1577.6608998178779
+  },
+  "diff": {
+   "frac_captured": 0.0,
+   "mean_travel_time_d": 0.06114585368209191
+  }
+ },
+ "capture_any_entry_of_cell(sensitivity)": {
+  "answer": {
+   "frac_captured": 0.5435435435435435,
+   "mean_travel_time_d": 1577.4583021466651
+  },
+  "diff": {
+   "frac_captured": 0.0,
+   "mean_travel_time_d": 0.14145181753065117
+  }
+ }
+}

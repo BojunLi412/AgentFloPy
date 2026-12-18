@@ -1,0 +1,20 @@
+{
+ "answer": {
+  "frac_well_A": 0.5234375,
+  "frac_well_B": 0.35546875,
+  "median_travel_time_A_yr": 8.380555867880567
+ },
+ "info": {
+  "status": {
+   "3": 234,
+   "10": 22
+  },
+  "n": 256,
+  "frac_river": 0.03515625
+ },
+ "shift": {
+  "frac_well_A": 0.03515625,
+  "frac_well_B": 0.0,
+  "median_travel_time_A_yr": 0.1711608462510874
+ }
+}

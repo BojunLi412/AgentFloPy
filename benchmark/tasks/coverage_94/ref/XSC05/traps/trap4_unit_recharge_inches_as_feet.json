@@ -1,0 +1,50 @@
+{
+ "what": "drought recharge arrays (inches per quarter) divided by 91.25 d but not by 12",
+ "keys": {
+  "stage_base_end_ft": {
+   "reference": 4196.2237,
+   "trap": 4196.2237,
+   "shift_in_tol": 0.0
+  },
+  "stage_drop_drought_ft": {
+   "reference": 2.6267,
+   "trap": -0.0526,
+   "shift_in_tol": -26.79
+  },
+  "stage_gain_cut_ft": {
+   "reference": 1.2493,
+   "trap": 0.0006,
+   "shift_in_tol": -12.49
+  },
+  "lake_tds_rise_mgL": {
+   "reference": 1536.3799,
+   "trap": 661.5293,
+   "shift_in_tol": -18.98
+  },
+  "creek_to_lake_change_acft": {
+   "reference": -10268.8313,
+   "trap": -5175.2485,
+   "shift_in_tol": 16.53
+  },
+  "diverted_change_acft": {
+   "reference": -1482.704,
+   "trap": -1189.3913,
+   "shift_in_tol": 6.59
+  }
+ },
+ "max_abs_shift_in_tol": 26.79,
+ "min_cut_pct": {
+  "reference": null,
+  "trap": 100.0,
+  "changes": true
+ },
+ "note": {
+  "lowest_drought_stage_ft": 4194.91,
+  "base_end_stage_ft": 4196.224,
+  "lowest_drought_stage_by_cut_ft": {
+   "0.0": 4194.91,
+   "0.5": 4195.01,
+   "1.0": 4195.546
+  }
+ }
+}

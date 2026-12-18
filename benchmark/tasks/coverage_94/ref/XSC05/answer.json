@@ -1,0 +1,9 @@
+{
+ "stage_base_end_ft": 4196.2237,
+ "stage_drop_drought_ft": 2.6267,
+ "stage_gain_cut_ft": 1.2493,
+ "lake_tds_rise_mgL": 1536.3799,
+ "creek_to_lake_change_acft": -10268.8313,
+ "diverted_change_acft": -1482.704,
+ "min_cut_pct": null
+}

@@ -1,0 +1,44 @@
+{
+ "variant": "volumetric_finf",
+ "trap": "basin inflow (m3/d) entered as the UZF infiltration rate per cell instead of a flux per unit area",
+ "trap_type": "unit_conversion",
+ "keys": {
+  "rise_centre_40d_m": {
+   "reference": 4.120207750384253,
+   "trap_value": 6.719236641662768,
+   "abs_shift": 2.5990288912785147,
+   "rel_shift": 0.6308004471464158,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 21.026681571547194
+  },
+  "rise_obs160_120d_m": {
+   "reference": 0.3231495306680543,
+   "trap_value": 0.5261933822216989,
+   "abs_shift": 0.20304385155364457,
+   "rel_shift": 0.6283278553240893,
+   "tol": [
+    "rel",
+    0.05
+   ],
+   "shift_over_tol": 12.566557106481785
+  }
+ },
+ "keys_outside_tol": [
+  "rise_centre_40d_m",
+  "rise_obs160_120d_m"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "peak_rise_centre_m": 6.719236641662768,
+  "t_peak_centre_d": 40.0,
+  "rise_obs160_40d_m": 2.913667137877617,
+  "max_head": 44.71923664166277,
+  "cum_infiltration_m3": 96000000.0,
+  "cum_recharge_m3": 399525.79747920367,
+  "cum_rejected_m3": 95600000.0,
+  "first_recharge_d": 1.0
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "trap": "SFE INFLOW temperature of the creek not set (creek inflow defaults to 0 degC)",
+ "kwargs": {
+  "sfe_inflow": false
+ },
+ "keys": {
+  "lake_temp_45d_C": {
+   "value": 2.228036436556883,
+   "ref": 18.74255473990125,
+   "shift": -16.514518303344367,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 55.048394344481224
+  },
+  "temp_mw_east_layer1_45d_C": {
+   "value": 9.999900082193655,
+   "ref": 10.000225045214243,
+   "shift": -0.00032496302058859783,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 0.0010832100686286594
+  }
+ },
+ "any_key_outside_tol": true
+}

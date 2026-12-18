@@ -1,0 +1,41 @@
+{
+ "variant": "maw_single_connection",
+ "trap": "one MAW connection (layer 2) with screen -2..-10 m: MF6 resets the THIEM screen to that 2 m cell",
+ "trap_type": "package_geometry",
+ "keys": {
+  "transmissivity_m2_per_d": {
+   "reference": 359.97228620701804,
+   "trap_value": 402.9963377796006,
+   "abs_shift": 43.02405157258255,
+   "rel_shift": 0.11952045538261148,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "shift_over_tol": 2.988011384565287
+  },
+  "storativity": {
+   "reference": 0.00011964439869374742,
+   "trap_value": 6.347369503372418e-05,
+   "abs_shift": -5.617070366002323e-05,
+   "rel_shift": -0.4694804292828018,
+   "tol": [
+    "rel",
+    0.08
+   ],
+   "shift_over_tol": 5.868505366035023
+  }
+ },
+ "keys_outside_tol": [
+  "transmissivity_m2_per_d",
+  "storativity"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "Kh": 13.43321125932002,
+  "Ss": 2.1157898344574727e-06,
+  "cost": 6852.256379320635,
+  "nfev": 13,
+  "max_abs_resid_mm": 62.76660185642613
+ }
+}

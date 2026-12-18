@@ -1,0 +1,14 @@
+{
+ "reference": {
+  "travel_time_d": 1616.111657442298
+ },
+ "series_velocity_integration_d": 1633.1644344727135,
+ "rel_diff_series": 0.010441555467696095,
+ "half_plane_one_image_for_orientation_d": 2134.1467214366185,
+ "grid_x3_d": 1630.928172642464,
+ "grid_x5_d": 1632.400511840856,
+ "rel_diff_grid_x3": 0.009168002180997226,
+ "rel_diff_grid_x5": 0.01007904022197148,
+ "rel_diff_default_solver": 0.0001428466721355992,
+ "one_day_period_with_extend_tracking_d": 1616.111657442298
+}

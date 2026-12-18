@@ -1,0 +1,920 @@
+[
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "development",
+  "by": "all",
+  "group": "all",
+  "right": 117,
+  "n": 146
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "development",
+  "by": "set",
+  "group": "bench3",
+  "right": 104,
+  "n": 132
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "development",
+  "by": "set",
+  "group": "bench5",
+  "right": 13,
+  "n": 14
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "development",
+  "by": "tier",
+  "group": "E",
+  "right": 35,
+  "n": 38
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "development",
+  "by": "tier",
+  "group": "H",
+  "right": 30,
+  "n": 46
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "development",
+  "by": "tier",
+  "group": "M",
+  "right": 46,
+  "n": 56
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "development",
+  "by": "tier",
+  "group": "S",
+  "right": 6,
+  "n": 6
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "all",
+  "group": "all",
+  "right": 112,
+  "n": 164
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "set",
+  "group": "bench4",
+  "right": 45,
+  "n": 60
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "set",
+  "group": "bench5",
+  "right": 61,
+  "n": 80
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "set",
+  "group": "expert",
+  "right": 6,
+  "n": 24
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "E",
+  "right": 18,
+  "n": 20
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "H",
+  "right": 24,
+  "n": 41
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "M",
+  "right": 17,
+  "n": 23
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "S",
+  "right": 24,
+  "n": 24
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "X",
+  "right": 29,
+  "n": 56
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "development",
+  "by": "all",
+  "group": "all",
+  "right": 139,
+  "n": 146
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "development",
+  "by": "set",
+  "group": "bench3",
+  "right": 128,
+  "n": 132
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "development",
+  "by": "set",
+  "group": "bench5",
+  "right": 11,
+  "n": 14
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "development",
+  "by": "tier",
+  "group": "E",
+  "right": 38,
+  "n": 38
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "development",
+  "by": "tier",
+  "group": "H",
+  "right": 42,
+  "n": 46
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "development",
+  "by": "tier",
+  "group": "M",
+  "right": 53,
+  "n": 56
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "development",
+  "by": "tier",
+  "group": "S",
+  "right": 6,
+  "n": 6
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "all",
+  "group": "all",
+  "right": 144,
+  "n": 164
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "set",
+  "group": "bench4",
+  "right": 59,
+  "n": 60
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "set",
+  "group": "bench5",
+  "right": 67,
+  "n": 80
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "set",
+  "group": "expert",
+  "right": 18,
+  "n": 24
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "E",
+  "right": 20,
+  "n": 20
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "H",
+  "right": 37,
+  "n": 41
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "M",
+  "right": 22,
+  "n": 23
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "S",
+  "right": 24,
+  "n": 24
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "X",
+  "right": 41,
+  "n": 56
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "development",
+  "by": "all",
+  "group": "all",
+  "right": 140,
+  "n": 146
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "development",
+  "by": "set",
+  "group": "bench3",
+  "right": 127,
+  "n": 132
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "development",
+  "by": "set",
+  "group": "bench5",
+  "right": 13,
+  "n": 14
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "development",
+  "by": "tier",
+  "group": "E",
+  "right": 36,
+  "n": 38
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "development",
+  "by": "tier",
+  "group": "H",
+  "right": 44,
+  "n": 46
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "development",
+  "by": "tier",
+  "group": "M",
+  "right": 54,
+  "n": 56
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "development",
+  "by": "tier",
+  "group": "S",
+  "right": 6,
+  "n": 6
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "all",
+  "group": "all",
+  "right": 152,
+  "n": 164
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "set",
+  "group": "bench4",
+  "right": 59,
+  "n": 60
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "set",
+  "group": "bench5",
+  "right": 73,
+  "n": 80
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "set",
+  "group": "expert",
+  "right": 20,
+  "n": 24
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "E",
+  "right": 19,
+  "n": 20
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "H",
+  "right": 38,
+  "n": 41
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "M",
+  "right": 23,
+  "n": 23
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "S",
+  "right": 24,
+  "n": 24
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "X",
+  "right": 48,
+  "n": 56
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "development",
+  "by": "all",
+  "group": "all",
+  "right": 142,
+  "n": 146
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "development",
+  "by": "set",
+  "group": "bench3",
+  "right": 128,
+  "n": 132
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "development",
+  "by": "set",
+  "group": "bench5",
+  "right": 14,
+  "n": 14
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "development",
+  "by": "tier",
+  "group": "E",
+  "right": 36,
+  "n": 38
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "development",
+  "by": "tier",
+  "group": "H",
+  "right": 44,
+  "n": 46
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "development",
+  "by": "tier",
+  "group": "M",
+  "right": 56,
+  "n": 56
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "development",
+  "by": "tier",
+  "group": "S",
+  "right": 6,
+  "n": 6
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "held-out",
+  "by": "all",
+  "group": "all",
+  "right": 160,
+  "n": 164
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "held-out",
+  "by": "set",
+  "group": "bench4",
+  "right": 58,
+  "n": 60
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "held-out",
+  "by": "set",
+  "group": "bench5",
+  "right": 78,
+  "n": 80
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "held-out",
+  "by": "set",
+  "group": "expert",
+  "right": 24,
+  "n": 24
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "E",
+  "right": 20,
+  "n": 20
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "H",
+  "right": 40,
+  "n": 41
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "M",
+  "right": 22,
+  "n": 23
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "S",
+  "right": 24,
+  "n": 24
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "X",
+  "right": 54,
+  "n": 56
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "development",
+  "by": "all",
+  "group": "all",
+  "right": 106,
+  "n": 146
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "development",
+  "by": "set",
+  "group": "bench3",
+  "right": 94,
+  "n": 132
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "development",
+  "by": "set",
+  "group": "bench5",
+  "right": 12,
+  "n": 14
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "development",
+  "by": "tier",
+  "group": "E",
+  "right": 35,
+  "n": 38
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "development",
+  "by": "tier",
+  "group": "H",
+  "right": 25,
+  "n": 46
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "development",
+  "by": "tier",
+  "group": "M",
+  "right": 40,
+  "n": 56
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "development",
+  "by": "tier",
+  "group": "S",
+  "right": 6,
+  "n": 6
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "all",
+  "group": "all",
+  "right": 109,
+  "n": 164
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "set",
+  "group": "bench4",
+  "right": 48,
+  "n": 60
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "set",
+  "group": "bench5",
+  "right": 53,
+  "n": 80
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "set",
+  "group": "expert",
+  "right": 8,
+  "n": 24
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "E",
+  "right": 19,
+  "n": 20
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "H",
+  "right": 23,
+  "n": 41
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "M",
+  "right": 15,
+  "n": 23
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "S",
+  "right": 24,
+  "n": 24
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "held-out",
+  "by": "tier",
+  "group": "X",
+  "right": 28,
+  "n": 56
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "development",
+  "by": "all",
+  "group": "all",
+  "right": 132,
+  "n": 146
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "development",
+  "by": "set",
+  "group": "bench3",
+  "right": 120,
+  "n": 132
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "development",
+  "by": "set",
+  "group": "bench5",
+  "right": 12,
+  "n": 14
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "development",
+  "by": "tier",
+  "group": "E",
+  "right": 36,
+  "n": 38
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "development",
+  "by": "tier",
+  "group": "H",
+  "right": 41,
+  "n": 46
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "development",
+  "by": "tier",
+  "group": "M",
+  "right": 49,
+  "n": 56
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "development",
+  "by": "tier",
+  "group": "S",
+  "right": 6,
+  "n": 6
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "all",
+  "group": "all",
+  "right": 142,
+  "n": 164
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "set",
+  "group": "bench4",
+  "right": 60,
+  "n": 60
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "set",
+  "group": "bench5",
+  "right": 69,
+  "n": 80
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "set",
+  "group": "expert",
+  "right": 13,
+  "n": 24
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "E",
+  "right": 20,
+  "n": 20
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "H",
+  "right": 37,
+  "n": 41
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "M",
+  "right": 22,
+  "n": 23
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "S",
+  "right": 24,
+  "n": 24
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "held-out",
+  "by": "tier",
+  "group": "X",
+  "right": 39,
+  "n": 56
+ },
+ {
+  "model": "opus",
+  "arm": "full",
+  "role": "published",
+  "by": "all",
+  "group": "all",
+  "right": 16,
+  "n": 17
+ },
+ {
+  "model": "opus",
+  "arm": "bare",
+  "role": "published",
+  "by": "all",
+  "group": "all",
+  "right": 15,
+  "n": 17
+ },
+ {
+  "model": "sonnet55",
+  "arm": "full",
+  "role": "published",
+  "by": "all",
+  "group": "all",
+  "right": 16,
+  "n": 17
+ },
+ {
+  "model": "sonnet55",
+  "arm": "bare",
+  "role": "published",
+  "by": "all",
+  "group": "all",
+  "right": 15,
+  "n": 17
+ },
+ {
+  "model": "haiku55",
+  "arm": "full",
+  "role": "published",
+  "by": "all",
+  "group": "all",
+  "right": 12,
+  "n": 17
+ },
+ {
+  "model": "haiku55",
+  "arm": "bare",
+  "role": "published",
+  "by": "all",
+  "group": "all",
+  "right": 15,
+  "n": 17
+ }
+]

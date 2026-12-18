@@ -1,0 +1,41 @@
+{
+ "task": "HSS05",
+ "trap": 2,
+ "name": "manning_units",
+ "trap_type": "unit_conversion",
+ "description": "Manning's equation with the time conversion only (3600 s per hour) and no length conversion for feet (the factor 1.486 is missing); with no conversion at all the stage is absurd (see note).",
+ "keys": {
+  "peak_head_rw4_ft": {
+   "ref": 21.6340181102,
+   "value": 21.6340181102,
+   "shift": 0.0,
+   "tol_abs": 0.25,
+   "ratio": 0.0
+  },
+  "peak_relief_flow_gpm": {
+   "ref": 2010.4298046747833,
+   "value": 2010.4298046747833,
+   "shift": 0.0,
+   "tol_abs": 80.41719218699133,
+   "ratio": 0.0
+  },
+  "peak_channel_stage_ft": {
+   "ref": 8.289421707168573,
+   "value": 8.726274038000925,
+   "shift": 0.43685233083235175,
+   "tol_abs": 0.04,
+   "ratio": 10.921308270808794
+  },
+  "relief_volume_acre_ft": {
+   "ref": 12.337438995142582,
+   "value": 12.337438995142582,
+   "shift": 0.0,
+   "tol_abs": 0.4934975598057033,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 10.921308270808794,
+ "proven": true,
+ "comfortable": true,
+ "note": "no_conversion_at_all: peak_head_rw4_ft 21.6340 (0.0 tol), peak_relief_flow_gpm 2010.4298 (0.0 tol), peak_channel_stage_ft 294.8113 (7163.0 tol), relief_volume_acre_ft 12.3374 (0.0 tol)"
+}

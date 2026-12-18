@@ -1,0 +1,154 @@
+{
+ "EHD01": {
+  "answer": {
+   "temp_1m_90d_C": 37.327,
+   "temp_2p5m_90d_C": 27.177
+  },
+  "reference_script": "ref/EHD01/model.py",
+  "verification": "Closed-form erfc (k_b = n ktw + (1-n) kts, C_b = n rho_w c_w + (1-n) rho_s c_s): 37.335 / 27.189 °C vs model 37.327 / 27.177; refined (dz 1.25 cm, dt 0.125 d) 37.331 / 27.183. Trap runs: W/m/K entered with days: temp_1m_90d_C 37.327 -> 12.000 (-25.3; tol abs 0.4; OUTSIDE); temp_2p5m_90d_C 27.177 -> 12.000 (-15.2; tol abs 0.4; OUTSIDE)."
+ },
+ "EHD02": {
+  "answer": {
+   "temp_x50m_65d_C": 16.254,
+   "temp_x50m_80d_C": 25.973
+  },
+  "reference_script": "ref/EHD02/model.py",
+  "verification": "Third-type-inlet Ogata-Banks with thermal retardation (van Genuchten & Alves 1982): 16.177 / 26.119 °C; model at the prescribed 0.1 m / 0.1 d / TVD 16.254 / 25.973; refined 0.05 m / 0.05 d 16.217 / 26.045; a Dirichlet inlet would give 16.741 / 26.517 (hence the explicit flux-inlet statement). Trap runs: dry bulk density used as grain density: temp_x50m_65d_C 16.254 -> 25.380 (+9.13; tol abs 0.4; OUTSIDE); temp_x50m_80d_C 25.973 -> 29.619 (+3.65; tol abs 0.4; OUTSIDE)."
+ },
+ "EHD03": {
+  "answer": {
+   "temp_100m_C": 19.691,
+   "temp_150m_C": 23.123
+  },
+  "reference_script": "ref/EHD03/model.py",
+  "verification": "Bredehoeft-Papadopulos (1965) closed form 19.692 / 23.125 °C; model dz 0.5 m 19.691 / 23.123, dz 0.1 m 19.691 / 23.123, dz 2 m 19.689 / 23.122, 50,000-yr transient 19.692 / 23.125; purely conductive profile would be 18.667 / 22.000 (outside tol). Trap runs: W/m/K entered with days: temp_100m_C 19.691 -> 31.963 (+12.3; tol abs 0.15; OUTSIDE); temp_150m_C 23.123 -> 31.972 (+8.85; tol abs 0.15; OUTSIDE)."
+ },
+ "EHD04": {
+  "answer": {
+   "subsidence_yr12_ft": 0.8675,
+   "subsidence_yr20_ft": 0.8439
+  },
+  "reference_script": "ref/EHD04/model.py",
+  "verification": "Closed form (linear head-based storage with preconsolidation) 0.8675 / 0.8439 ft vs model 0.8675 / 0.8439; alternative formulation (absolute preconsolidation head 220 ft, SPECIFIED_INITIAL_PRECONSOLIDATION_STRESS) 0.8675 / 0.8439; weekly steps 0.8675 / 0.8439. Trap runs: PCS0 = +30 ft (wrong sign): subsidence_yr12_ft 0.868 -> 1.214 (+39.9%; tol rel 0.02; OUTSIDE); subsidence_yr20_ft 0.844 -> 1.190 (+41.1%; tol rel 0.02; OUTSIDE) | PCS0 = -13 (psi not converted): subsidence_yr12_ft 0.868 -> 1.064 (+22.6%; tol rel 0.02; OUTSIDE); subsidence_yr20_ft 0.844 -> 1.040 (+23.3%; tol rel 0.02; OUTSIDE)."
+ },
+ "EHD05": {
+  "answer": {
+   "subsidence_100d_mm": 41.311,
+   "subsidence_365d_mm": 62.014
+  },
+  "reference_script": "ref/EHD05/model.py",
+  "verification": "Terzaghi closed form (double drainage, c_v = Kv/(Ssv + n gamma_w beta)) 41.354 / 62.032 mm vs model (79 delay cells, 0.5-d steps) 41.311 / 62.014; 39 cells / 1 d 41.256 / 61.993; 19 cells / 10 d 40.526 / 61.670. Trap runs: one 10-m bed, rnb 1: subsidence_100d_mm 41.311 -> 11.133 (-73.1%; tol rel 0.03; OUTSIDE); subsidence_365d_mm 62.014 -> 20.433 (-67.1%; tol rel 0.02; OUTSIDE)."
+ },
+ "MHD01": {
+  "answer": {
+   "production_temp_20yr_C": 53.01,
+   "head_rise_obs_20yr_m": 7.354
+  },
+  "reference_script": "ref/MHD01/model.py",
+  "verification": "Half-month steps 53.006 °C / 7.3566 m (reference 53.010 / 7.3540). Grid refinement to 6.67-m cells (the 20-m grid is prescribed): 53.054 °C / 7.3286 m. Without VSC 50.464 °C / 4.5600 m. Yearly production temperature: [60.0, 60.0, 60.0, 59.96, 59.71, 59.1, 58.27, 57.42, 56.68, 56.04, 55.53, 55.1, 54.72, 54.4, 54.12, 53.86, 53.62, 53.41, 53.2, 53.01]. Trap runs: T1 injection well not in SSM: production_temp_20yr_C 53.010 -> 51.101 (-1.91; tol abs 0.2; OUTSIDE); head_rise_obs_20yr_m 7.354 -> 12.069 (+64.1%; tol rel 0.03; OUTSIDE) | T2 VSC reference 20 °C: production_temp_20yr_C 53.010 -> 53.010 (-8.09e-05; tol abs 0.2; inside); head_rise_obs_20yr_m 7.354 -> 3.394 (-53.9%; tol rel 0.03; OUTSIDE) | T3 bulk conductivity used as kts: production_temp_20yr_C 53.010 -> 52.707 (-0.303; tol abs 0.2; OUTSIDE); head_rise_obs_20yr_m 7.354 -> 7.433 (+1.1%; tol rel 0.03; inside)."
+ },
+ "MHD02": {
+  "answer": {
+   "outlet_stream_temp_5yr_C": 13.351,
+   "well_temp_5yr_C": 11.803
+  },
+  "reference_script": "ref/MHD02/model.py",
+  "verification": "Monthly steps 13.351 / 11.799 °C; upstream advection 13.351 / 11.788 °C. Energy (mixing) check at the outfall reach: flow-weighted mix of the reach-14 outflow (7663.9 m3/d at 9.107 °C) and the effluent gives 13.629 °C vs simulated 13.627 °C (2-yr state). Trap runs: T1 upstream SFE inflow temperature left at 0: outlet_stream_temp_5yr_C 13.351 -> 7.802 (-5.55; tol abs 0.15; OUTSIDE); well_temp_5yr_C 11.803 -> 8.817 (-2.99; tol abs 0.15; OUTSIDE) | T2 no SFR TIME_CONVERSION: outlet_stream_temp_5yr_C 13.351 -> 9.984 (-3.37; tol abs 0.15; OUTSIDE); well_temp_5yr_C 11.803 -> 15.466 (+3.66; tol abs 0.15; OUTSIDE) | T3 recharge missing from SSM: outlet_stream_temp_5yr_C 13.351 -> 13.283 (-0.0676; tol abs 0.15; inside); well_temp_5yr_C 11.803 -> 11.404 (-0.399; tol abs 0.15; OUTSIDE)."
+ },
+ "MHD03": {
+  "answer": {
+   "toe_distance_from_outcrop_m": 462.228,
+   "tds_obs_g_per_L": 26.222
+  },
+  "reference_script": "ref/MHD03/model.py",
+  "verification": "10-day steps 462.3 m / 26.224 g/L; 300 years 465.2 / 26.400 (quasi-steady); 5 m x 0.5 m grid 479.2 / 28.144 (the 10 m x 1 m grid is prescribed). Sharp-interface (Strack) estimate of the confined toe length K B^2 (drho/rho)/(2q) = 560 m; the dispersive toe is shorter, as expected. Trap runs: T1 GHB aux name not matching BUY (sea treated as fresh): toe_distance_from_outcrop_m 462.228 -> 0.000 (-100.0%; tol rel 0.05; OUTSIDE); tds_obs_g_per_L 26.222 -> 0.000 (-26.2; tol abs 2.0; OUTSIDE) | T2 GHB missing from SSM: toe_distance_from_outcrop_m 462.228 -> 0.000 (-100.0%; tol rel 0.05; OUTSIDE); tds_obs_g_per_L 26.222 -> 0.000 (-26.2; tol abs 2.0; OUTSIDE) | T3 ATH2 left equal to ATH1: toe_distance_from_outcrop_m 462.228 -> 300.430 (-35.0%; tol rel 0.05; OUTSIDE); tds_obs_g_per_L 26.222 -> 12.507 (-13.7; tol abs 2.0; OUTSIDE)."
+ },
+ "MHD04": {
+  "answer": {
+   "subsidence_well_20yr_cm": 43.805,
+   "subsidence_obs_20yr_cm": 36.203
+  },
+  "reference_script": "ref/MHD04/model.py",
+  "verification": "Half-month steps + 39 delay cells 43.886 / 36.250 cm; alternative preconsolidation input (absolute head 88 m, INITIAL_PRECONSOLIDATION_HEAD + SPECIFIED_INITIAL_PRECONSOLIDATION_STRESS) 43.805 / 36.203 cm; top z-displacement equals the layer sum (43.805 cm); head in the pumped cell 55.84 m stays above the aquifer top (40 m). Trap runs: T1 SGM/SGS defaults: subsidence_well_20yr_cm 43.805 -> 46.966 (+7.2%; tol rel 0.03; OUTSIDE); subsidence_obs_20yr_cm 36.203 -> 38.858 (+7.3%; tol rel 0.03; OUTSIDE) | T2 delay beds lumped (10 m, rnb 1): subsidence_well_20yr_cm 43.805 -> 33.452 (-23.6%; tol rel 0.03; OUTSIDE); subsidence_obs_20yr_cm 36.203 -> 27.389 (-24.3%; tol rel 0.03; OUTSIDE) | T3 head 88 m used as stress offset: subsidence_well_20yr_cm 43.805 -> 7.126 (-83.7%; tol rel 0.03; OUTSIDE); subsidence_obs_20yr_cm 36.203 -> 6.244 (-82.8%; tol rel 0.03; OUTSIDE)."
+ },
+ "MHD05": {
+  "answer": {
+   "pumped_temp_end_C": 17.168,
+   "heat_recovery_fraction": 0.7074
+  },
+  "reference_script": "ref/MHD05/model.py",
+  "verification": "1-h steps 17.185 °C / 0.7061; 15-min steps 17.160 °C / 0.7081. MAW connection flows at the end (layer 1, 2): [79.8, 179.4] m3/d, in the 160:360 transmissivity ratio; MWE well temperature equals the flow-weighted mean of the two cell temperatures (17.141, 17.171). Trap runs: T1 MWE TEMPERATURE instead of RATE: pumped_temp_end_C 17.168 -> 9.303 (-7.86; tol abs 0.1; OUTSIDE); heat_recovery_fraction 0.707 -> -0.369 (-152.2%; tol rel 0.02; OUTSIDE) | T2 solids heat capacity 0.85 (kJ as J): pumped_temp_end_C 17.168 -> 17.205 (+0.0365; tol abs 0.1; inside); heat_recovery_fraction 0.707 -> 0.765 (+8.1%; tol rel 0.02; OUTSIDE)."
+ },
+ "HHD01": {
+  "answer": {
+   "q_max_W_per_m": 47.686010245361985,
+   "tmin_bhe_at_40Wpm_C": 3.450616058091919
+  },
+  "reference_script": "ref/HHD01/model_corrected.py",
+  "verification": "Secant iteration on q (TVD makes the response slightly nonlinear); history (q, Tmin): [(30.0, 5.218), (46.7, 2.148), (47.5, 2.0)]; check run at q* gives Tmin = 2.0000 °C (minimum reached at day 2008.9). Different starting load (60 W/m): q* = 47.500 W/m. Time-step refinement (5-d steps): q* = 47.902 W/m, Tmin(40 W/m) = 3.456 °C. Sensitivity (not a listed trap): assigning the whole volumetric heat capacity to the solids gives q* = 48.660 W/m, Tmin(40) = 3.557 °C (inside tolerance). Energy check: ESL rate per BHE cell = q x 30 m x 86,400 J/d (e.g. 40 W/m -> 1.0368e8 J/d). Trap runs: T1 ESL without the 30-m length: q_max_W_per_m 47.500 -> 1424.942 (+2899.9%; tol rel 0.03; OUTSIDE); tmin_bhe_at_40Wpm_C 3.379 -> 10.490 (+7.11; tol abs 0.2; OUTSIDE) | T2 west inflow not in SSM: q_max_W_per_m 47.500 -> -90.724 (-291.0%; tol rel 0.03; OUTSIDE); tmin_bhe_at_40Wpm_C 3.379 -> -6.557 (-9.94; tol abs 0.2; OUTSIDE) | T3 bulk conductivity used as kts: q_max_W_per_m 47.500 -> 43.364 (-8.7%; tol rel 0.03; OUTSIDE); tmin_bhe_at_40Wpm_C 3.379 -> 2.677 (-0.702; tol abs 0.2; OUTSIDE) | T4 positive ESL sign: q_max_W_per_m 47.500 -> inf (no finite answer; tol rel 0.03; OUTSIDE); tmin_bhe_at_40Wpm_C 3.379 -> 11.393 (+8.01; tol abs 0.2; OUTSIDE).",
+  "original_answer": {
+   "q_max_W_per_m": 47.5,
+   "tmin_bhe_at_40Wpm_C": 3.379
+  },
+  "correction": {
+   "date": "2026-11-10",
+   "class": "B1",
+   "register": "docs/reviews/adjudications.json",
+   "register_decided": "2026-11-10",
+   "evidence": [
+    "docs/reviews/correction_2026-11-10/HHD01/DETAILS_FOR_OWNER.txt",
+    "docs/reviews/correction_2026-11-10/HHD01/CORRECTION.txt",
+    "docs/reviews/correction_2026-11-10/HHD01/model_corrected.py",
+    "/opt/agentflopy/bench4_runs/_correction_2026-11-10/_reconcile_HHD01/README_reconcile.txt",
+    "/opt/agentflopy/bench4_runs/_correction_2026-11-10/_reconcile_HHD01/all_results.json",
+    "/opt/agentflopy/bench4_runs/_correction_2026-11-10/_reconcile_HHD01/clean_test/",
+    "/opt/agentflopy/bench4_runs/_correction_2026-11-10/_reconcile_HHD01/diag_q0.json",
+    "/opt/agentflopy/bench4_runs/_correction_2026-11-10/_reconcile_HHD01/analytic_check.json",
+    "docs/reviews/refcheck_2026-11-10/maintainer/DETAILS_FOR_OWNER.txt",
+    "docs/reviews/refcheck_2026-11-10/maintainer2/DETAILS_convergence_FOR_OWNER.txt"
+   ],
+   "applies_to_text_sha1": [
+    "474d5278a68e6bd581f120fe85412b111bb97654"
+   ],
+   "text_fix_for_future_use": "State that the heads are 20.0 m at x = 0 and 18.8 m at x = 600 m (20.0 - 0.002 x at the centres of the fixed-head columns), ask for a converged steady flow field (water-budget error of the flow model below 0.001 %), and give BHE coordinates that are cell centres of the 2-m zone (x = 291, 299, 307 m; y = 197, 205 m).",
+   "corrected_script": true,
+   "note": "ref/HHD01/model_corrected.py writes answer_corrected.json with the corrected values (ref/HHD01/CORRECTION.txt); the original workflow (model.py, cases.py) is kept",
+   "text_fixed": "2026-11-16",
+   "text_fix_record": "docs/reviews/textfix_2026-11-16/HHD01/"
+  },
+  "reference_script_original": "ref/HHD01/model.py"
+ },
+ "HHD02": {
+  "answer": {
+   "time_to_250mgL_Cl_yr": 13.618,
+   "pumped_Cl_20yr_mg_per_L": 790.7
+  },
+  "reference_script": "ref/HHD02/model.py",
+  "verification": "1000-yr spin-up: 13.618 yr / 790.7 mg/L. half time steps: 13.622 yr / 790.7 mg/L. Threshold times of the individual screened cells {'cell_layer1_time_yr': 25.82, 'cell_layer2_time_yr': 15.41, 'cell_layer3_time_yr': 12.99, 'cell_layer4_time_yr': 12.23} bracket the flow-weighted MWT result. Reference spin-up 600 yr (90-d steps), pumping 10-d steps. Trap runs: T1 limit applied to TDS: time_to_250mgL_Cl_yr 13.618 -> 12.178 (-10.6%; tol rel 0.05; OUTSIDE) | T2 time from start of spin-up: time_to_250mgL_Cl_yr 13.618 -> 613.618 (+4405.9%; tol rel 0.05; OUTSIDE) | T3 deepest screened cell instead of MWT: time_to_250mgL_Cl_yr 13.618 -> 12.231 (-10.2%; tol rel 0.05; OUTSIDE); pumped_Cl_20yr_mg_per_L 790.700 -> 1464.019 (+85.2%; tol rel 0.05; OUTSIDE) | T4 TDS density slope with chloride: time_to_250mgL_Cl_yr 13.618 -> nan (no finite answer; tol rel 0.05; OUTSIDE); pumped_Cl_20yr_mg_per_L 790.700 -> 0.009 (-100.0%; tol rel 0.05; OUTSIDE) | T5 no pre-development spin-up: time_to_250mgL_Cl_yr 13.618 -> 25.425 (+86.7%; tol rel 0.05; OUTSIDE); pumped_Cl_20yr_mg_per_L 790.700 -> 2.250 (-99.7%; tol rel 0.05; OUTSIDE)."
+ },
+ "HHD03": {
+  "answer": {
+   "q_max_gpm": 1811.8,
+   "subsidence_well_at_qmax_ft": 0.7589
+  },
+  "reference_script": "ref/HHD03/model.py",
+  "verification": "Regula-falsi/bisection on the rate; history (gpm, building subsidence ft): [(300.0, 0.0226), (3000.0, 0.9922), (1629.4, 0.4286), (1803.0, 0.4966), (2401.5, 0.7348), (2102.3, 0.6115), (1952.7, 0.5544), (1811.8, 0.5), (1807.4, 0.4983), (1809.6, 0.4992), (1810.7, 0.4996), (1811.3, 0.4998), (1811.8, 0.5), (1811.5, 0.4999)]; at q* the building subsidence is 0.5000 ft and the deep head at the well 393.4 ft (above the aquifer top, 300 ft). Time-step refinement (360 steps): q* = 1808.1 gpm, well subsidence 0.7606 ft. Trap runs: T1 unit weights ignored (SGM/SGS defaults): q_max_gpm 1811.800 -> 1607.974 (-11.2%; tol rel 0.03; OUTSIDE); subsidence_well_at_qmax_ft 0.759 -> 0.759 (-0.0%; tol rel 0.03; inside) | T2 9 psi entered as 9 ft: q_max_gpm 1811.800 -> 1366.594 (-24.6%; tol rel 0.03; OUTSIDE); subsidence_well_at_qmax_ft 0.759 -> 0.728 (-4.1%; tol rel 0.03; OUTSIDE) | T3 lenses lumped (48 ft, rnb 1): q_max_gpm 1811.800 -> 2190.800 (+20.9%; tol rel 0.03; OUTSIDE); subsidence_well_at_qmax_ft 0.759 -> 0.771 (+1.6%; tol rel 0.03; inside) | T4 gpm converted with the m3/d factor: q_max_gpm 1811.800 -> 63982.420 (+3431.4%; tol rel 0.03; OUTSIDE); subsidence_well_at_qmax_ft 0.759 -> 0.759 (-0.0%; tol rel 0.03; inside) | T5 deep-layer compaction only: q_max_gpm 1811.800 -> 2814.026 (+55.3%; tol rel 0.03; OUTSIDE); subsidence_well_at_qmax_ft 0.759 -> 1.321 (+74.0%; tol rel 0.03; OUTSIDE)."
+ },
+ "HHD04": {
+  "answer": {
+   "recovery_efficiency_cycle2": 0.669,
+   "production_temp_end_cycle2_C": 41.329
+  },
+  "reference_script": "ref/HHD04/model.py",
+  "verification": "Cycle 1: efficiency 0.6197, end temperature 36.415 °C. half-day steps: 0.6696 / 41.274 °C. 2.5-m inner cells (grid is prescribed): 0.6697 / 41.320 °C. no buoyancy: 0.7670 / 43.147 °C. no viscosity variation: 0.7155 / 41.525 °C. Trap runs: T1 drho/dT entered as -beta: recovery_efficiency_cycle2 0.669 -> 0.767 (+14.6%; tol rel 0.02; OUTSIDE); production_temp_end_cycle2_C 41.329 -> 43.147 (+1.82; tol abs 0.5; OUTSIDE) | T2 MWE TEMPERATURE instead of RATE: recovery_efficiency_cycle2 0.669 -> -0.191 (-128.5%; tol rel 0.02; OUTSIDE); production_temp_end_cycle2_C 41.329 -> 7.968 (-33.4; tol abs 0.5; OUTSIDE) | T3 top well cell instead of MWE temperature (post-processing of the reference run): recovery_efficiency_cycle2 0.669 -> 0.812 (+21.4%; tol rel 0.02; OUTSIDE); production_temp_end_cycle2_C 41.329 -> 53.678 (+12.3; tol abs 0.5; OUTSIDE) | T4 efficiency relative to 0 °C (post-processing of the reference run): recovery_efficiency_cycle2 0.669 -> 0.735 (+9.9%; tol rel 0.02; OUTSIDE). (Unlisted sensitivity, VSC reference 20 °C instead of 15 °C: 0.6836 / 41.660 °C.) (Unlisted sensitivity, volumetric heat capacity assigned to the solids: 0.6736 / 41.494 °C.)"
+ },
+ "HHD05": {
+  "answer": {
+   "pond_temp_3yr_C": 24.202,
+   "well_temp_3yr_C": 18.622,
+   "seepage_m3_per_d": 5182.8
+  },
+  "reference_script": "ref/HHD05/model.py",
+  "verification": "Water balance at 3 yr: inflow 34,560 m3/d = weir 28837.2 + seepage 5182.8 + evaporation 540 m3/d (stage 101.929 m). Energy: latent-heat loss 15.334 MW (= 4.5 mm/d x 120,000 m2 x 1000 kg/m3 x 2.4535 MJ/kg); advective seepage energy 6.074 MW; bed conduction 0.0218 MW. 6-h steps: 24.202 / 18.624 °C / 5182.8 m3/d. (Sensitivity: west-edge inflow without SSM changes nothing within 3 yr: well 18.622 °C.) Trap runs: T1 EXT-INFLOW temperature left at 0: pond_temp_3yr_C 24.202 -> -9.285 (-33.5; tol abs 0.2; OUTSIDE); well_temp_3yr_C 18.622 -> 0.449 (-18.2; tol abs 0.25; OUTSIDE); seepage_m3_per_d 5182.800 -> 5182.761 (-0.0%; tol rel 0.03; inside) | T2 no LAK TIME_CONVERSION: pond_temp_3yr_C 24.202 -> 24.216 (+0.0137; tol abs 0.2; inside); well_temp_3yr_C 18.622 -> 24.197 (+5.58; tol abs 0.25; OUTSIDE); seepage_m3_per_d 5182.800 -> 32869.782 (+534.2%; tol rel 0.03; OUTSIDE) | T3 BEDLEAK = K (0.1): pond_temp_3yr_C 24.202 -> 24.203 (+0.00149; tol abs 0.2; inside); well_temp_3yr_C 18.622 -> 19.436 (+0.814; tol abs 0.25; OUTSIDE); seepage_m3_per_d 5182.800 -> 5786.784 (+11.7%; tol rel 0.03; OUTSIDE) | T4 solids heat capacity 0.85 (kJ as J): pond_temp_3yr_C 24.202 -> 24.214 (+0.012; tol abs 0.2; inside); well_temp_3yr_C 18.622 -> 21.516 (+2.89; tol abs 0.25; OUTSIDE); seepage_m3_per_d 5182.800 -> 5182.761 (-0.0%; tol rel 0.03; inside)."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "trap": "absolute temperatures (initial 11 C) but no temperature for the water entering through the fixed-head boundary: it enters at 0 C",
+ "trap_type": "missing_ssm",
+ "answer": {
+  "dT_well_K": -11.856680650983,
+  "t_half_kelvin_d": 793.8451899328986,
+  "energy_deficit_GJ": 9814.941499222787,
+  "css_dT_hk_K": -0.3658401292000235,
+  "css_dT_lambda_K": 0.30769185599996973,
+  "css_thalf_heatcap_d": 994.0188956232305,
+  "css_dT_porosity_K": 4.800000397153781e-08,
+  "css_energy_hk_GJ": -178.77421958000923
+ },
+ "reference": {
+  "dT_well_K": -0.920117609773,
+  "t_half_kelvin_d": 793.8452357691874,
+  "energy_deficit_GJ": 194.41904681973813,
+  "css_dT_hk_K": 0.7452288803999951,
+  "css_dT_lambda_K": 0.22736370429999875,
+  "css_thalf_heatcap_d": 994.0189682452569,
+  "css_dT_porosity_K": 0.0,
+  "css_energy_hk_GJ": -226.23778824609246
+ },
+ "shift_over_tol": {
+  "dT_well_K": 237.7209809930305,
+  "t_half_kelvin_d": 1.1547915569907376e-06,
+  "energy_deficit_GJ": 989.668719168552,
+  "css_dT_hk_K": 18.636371972790126,
+  "css_dT_lambda_K": 3.533024408943509,
+  "css_thalf_heatcap_d": 9.132374325446053e-07,
+  "css_dT_porosity_K": 4.800000397153781e-06,
+  "css_energy_hk_GJ": 2.622438156443954
+ },
+ "moves_a_key_beyond_tol": true
+}

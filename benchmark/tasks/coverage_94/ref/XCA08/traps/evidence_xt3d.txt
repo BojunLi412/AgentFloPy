@@ -1,0 +1,9 @@
+drawdown (m) around a well of 50 m3/d, K11 = 10 m/d along 30 degrees from the x axis, K22 = 2 m/d:
+  40 m along the major axis (NE of the well)    with XT3D 0.2336   without XT3D 0.2602
+  40 m across it (NW of the well)               with XT3D 0.1249   without XT3D 0.2404
+  40 m east                                     with XT3D 0.1729   without XT3D 0.2634
+  40 m north                                    with XT3D 0.1308   without XT3D 0.2093
+  largest difference between the two head fields: 0.2729 m; warnings: False False
+  with XT3D the cone is elongated along the rotated major axis (NE - SW points differ from NW - SE points);
+  without XT3D the field is symmetric about the grid axes: the rotation of the tensor is lost.
+  symmetry check |h(NE) - h(NW)| at 3 cells diagonal: with XT3D 0.0925  without 0.0

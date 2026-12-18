@@ -1,0 +1,32 @@
+{
+ "answers_from_hand_written_files": {
+  "age_wellfield_yr": 100.27435003035751,
+  "age_pw3_yr": 106.4418275658351,
+  "age_mw_r7_yr": 145.1835375716267,
+  "age_mw_w2_yr": 78.42791498248947
+ },
+ "cells": {
+  "MW-R7": [
+   "regional",
+   6,
+   12,
+   14
+  ],
+  "MW-W2": [
+   "wellfield",
+   6,
+   9,
+   11
+  ]
+ },
+ "delivered_flow_budget_discrepancy_percent": {
+  "regional": "-2.70",
+  "wellfield": "-3.79"
+ },
+ "budget_discrepancy_after_changes_percent": {
+  "regional": "0.00",
+  "wellfield": "0.00",
+  "age_reg": "0.00",
+  "age_wf": "0.00"
+ }
+}

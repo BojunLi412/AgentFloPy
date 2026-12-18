@@ -1,0 +1,29 @@
+{
+ "what": "DSP with ALH = 10, ATH1 = 1 and ATV = 0.05 only: ATH2 silently equals ATH1 = 1 m.",
+ "options": {
+  "dsp": {
+   "ath2": null,
+   "atv": 0.05
+  }
+ },
+ "answer": {
+  "mass_removed_kg": 4.900453409692628,
+  "c_ew1_15yr_ug_L": 9.401159060842776,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": 4.0
+ },
+ "reference": {
+  "mass_removed_kg": 6.4943,
+  "c_ew1_15yr_ug_L": 15.5581,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": 11.0
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 3.07,
+  "c_ew1_15yr_ug_L": 4.95,
+  "fraction_to_fw2": 0.0,
+  "q_min_m3_per_h": 3.5
+ },
+ "fails": true,
+ "searched": true
+}

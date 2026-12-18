@@ -1,0 +1,41 @@
+{
+ "task": "XSS12",
+ "trap": 7,
+ "name": "river_gain_not_net",
+ "trap_type": "output_extraction",
+ "description": "River gain read as the sum of the outflows to the river only (the RIV 'OUT' total of the budget): the river also loses water in its upper reach and next to the wellfield (RIV 'IN'), which the net gain must subtract.",
+ "keys": {
+  "median_travel_time_yr": {
+   "ref": 26.03153201557977,
+   "value": 26.03153201557977,
+   "shift": 0.0,
+   "tol_abs": 1.5618919209347861,
+   "ratio": 0.0
+  },
+  "fraction_older_50yr": {
+   "ref": 0.26397919375812745,
+   "value": 0.26397919375812745,
+   "shift": 0.0,
+   "tol_abs": 0.012,
+   "ratio": 0.0
+  },
+  "wellfield_capture_fraction": {
+   "ref": 0.3842652795838752,
+   "value": 0.3842652795838752,
+   "shift": 0.0,
+   "tol_abs": 0.03,
+   "ratio": 0.0
+  },
+  "river_net_gain_m3_per_d": {
+   "ref": 3498.5910760507545,
+   "value": 4429.25202747703,
+   "shift": 930.6609514262759,
+   "tol_abs": 104.95773228152264,
+   "ratio": 8.867007043654608
+  }
+ },
+ "max_shift_over_tol": 8.867007043654608,
+ "proven": true,
+ "comfortable": true,
+ "note": "reference run: gross gain 4429.3, loss 930.7 m3/d"
+}

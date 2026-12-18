@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "bore_downflow_m3_per_d": 127.7286,
+  "wellbore_head_m": 43.1507,
+  "conc_mw_10yr_ug_per_L": 30.213
+ },
+ "reference_script": "ref/HPK05/model.py",
+ "verification": "Hand check: CUMULATIVE conductances C1 = 19.52 m2/d (sand, Ks 0.1) and C3 = 2775 m2/d (gravel) from eq. 14-4 with r0 = sqrt(A/8pi); Q = (h1-h3)/(1/C1+1/C3) = 127.729 m3/d and h_well = 43.1507 m reproduce MF6 (127.729, 43.1507). Time-step halving: changes < 0.01 %. Grid 10 m -> 3.33 m (well and MW stay at cell centres): bore flow +0.02 %, well head -0.0051 m, MW conc +9.4 % (the last exceeds tol/2 because the bore discharge spreads over the receiving cell, so the 10 m grid is stated in the text). Trap shifts (tol: flow 5 % rel, head 0.03 m abs, conc 8 % rel): diameter_as_radius: flow +61.6 % (12.3 tol), head +0.082 m (2.7 tol), conc +35.8 % (4.5 tol); thiem_no_pack: flow +615.7 % (123.1 tol), head +1.016 m (33.9 tol), conc +94.9 % (11.9 tol); no_mwt: flow +0.0 % (0.0 tol), head +0.000 m (0.0 tol), conc -99.9 % (12.5 tol); cell_head: flow +0.0 % (0.0 tol), head +6.544 m (218.1 tol), conc +0.0 % (0.0 tol). Reporting the layer-3 cell head instead of the well head is also caught (0.046 m = 1.5 tol). All trap runs Normal termination."
+}

@@ -1,0 +1,33 @@
+{
+ "trap": "2_mf6_behavior_steady_persists",
+ "type": "mf6_behavior",
+ "what": "STO: STEADY-STATE declared for period 1 and no TRANSIENT keyword for period 2: MF6 keeps every later period steady.",
+ "runs": {
+  "steady_persists": {
+   "keys": {
+    "phi_min_m2": {
+     "trap": 9506.5129316909,
+     "reference": 0.15101064401288278,
+     "shift_over_tol": 2098386.72
+    },
+    "specific_yield": {
+     "trap": 0.2,
+     "reference": 0.1179652286781074,
+     "shift_over_tol": 34.77
+    },
+    "recharge_fraction": {
+     "trap": 0.1462469942845675,
+     "reference": 0.20983559873601146,
+     "shift_over_tol": 15.15
+    },
+    "head_ow2_end_2022_m": {
+     "trap": 56.421828437052,
+     "reference": 61.659012980572,
+     "shift_over_tol": 174.57
+    }
+   },
+   "max_shift_over_tol": 2098386.72
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

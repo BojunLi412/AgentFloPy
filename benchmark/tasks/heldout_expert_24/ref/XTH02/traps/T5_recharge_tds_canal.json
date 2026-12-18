@@ -1,0 +1,54 @@
+{
+ "trap": "T5_recharge_tds_canal",
+ "trap_type": "inlet_type",
+ "description": "recharge TDS set to the canal TDS instead of the root-zone leachate TDS",
+ "variant": {
+  "rch_tds_equals_canal": true
+ },
+ "keys": {
+  "drain_tds_2045_mg_per_L": {
+   "value": 971.639220405996,
+   "shift": -847.681777100531,
+   "shift_over_tol": 11.64832619233113
+  },
+  "drain_salt_2045_tonnes": {
+   "value": 442.47145626181197,
+   "shift": -386.02290076716844,
+   "shift_over_tol": 11.648326192331128
+  },
+  "salt_storage_gain_2026_2045_tonnes": {
+   "value": 3660.833103087578,
+   "shift": -6701.066270616953,
+   "shift_over_tol": 10.778375065775906
+  },
+  "mw3_tds_end2045_mg_per_L": {
+   "value": 2045.0863393684388,
+   "shift": -0.002922915524777636,
+   "shift_over_tol": 3.573090400847972e-05
+  }
+ },
+ "keys_beyond_tol": [
+  "drain_tds_2045_mg_per_L",
+  "drain_salt_2045_tonnes",
+  "salt_storage_gain_2026_2045_tonnes"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "drain_tds_2045_mg_per_L": [
+   "rel",
+   0.04
+  ],
+  "drain_salt_2045_tonnes": [
+   "rel",
+   0.04
+  ],
+  "salt_storage_gain_2026_2045_tonnes": [
+   "rel",
+   0.06
+  ],
+  "mw3_tds_end2045_mg_per_L": [
+   "rel",
+   0.04
+  ]
+ }
+}

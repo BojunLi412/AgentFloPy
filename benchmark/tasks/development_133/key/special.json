@@ -1,0 +1,392 @@
+{
+ "ESP01": {
+  "answer": {
+   "flow_m3_per_d_per_m": 0.21851108756825247
+  },
+  "reference_script": "ref/ESP01/model.py",
+  "verification": "Closed form K*(rho/rho0)*(mu0/mu)*b*dh/L = 0.218511 m3/d/m; MF6 (BUY+VSC+GWT) = 0.218511. Trap runs (shift vs tol): [no_buy_no_vsc] flow_m3_per_d_per_m: 0.27806 (+27.3 %, 13.6x tol) | [buy_only] flow_m3_per_d_per_m: 0.30531 (+39.7 %, 19.9x tol)."
+ },
+ "ESP02": {
+  "answer": {
+   "interbed_compaction_m": 0.04989599999999936
+  },
+  "reference_script": "ref/ESP02/model.py",
+  "verification": "Closed form b*(Sske*12 + Sskv*18) = 0.049896 m; MF6 = 0.049896 m. Trap runs (shift vs tol): [pcs0_positive] interbed_compaction_m: 0.081 (+62.3 %, 31.2x tol)."
+ },
+ "ESP03": {
+  "answer": {
+   "seam_flow_m3_per_d": 263.87434554923175,
+   "head_terrace_last_cell_m": 44.774869109947545
+  },
+  "reference_script": "ref/ESP03/model.py",
+  "verification": "Closed form (series resistances between CHD cell centres) 263.874 m3/d and 44.7749 m; MF6 263.874, 44.7749. Trap runs (shift vs tol): [hwva200] seam_flow_m3_per_d: 273.17 (+3.5 %, 3.5x tol); head_terrace_last_cell_m: 44.661 (-0.114, 3.8x tol)."
+ },
+ "ESP04": {
+  "answer": {
+   "head_rise_obs_day1p5_m": 0.6868558104901941,
+   "head_rise_obs_day4_m": 1.666113663623227
+  },
+  "reference_script": "ref/ESP04/model.py",
+  "verification": "Closed-form ramp superposition: 0.68922 m (1.5 d) and 1.66698 m (4 d). Verification runs: closed_form: head_rise_obs_day1p5_m=0.68922, head_rise_obs_day4_m=1.667 | dx12.5_dt0.005: head_rise_obs_day1p5_m=0.68804, head_rise_obs_day4_m=1.6665 | dx50_dt0.05: head_rise_obs_day1p5_m=0.67747, head_rise_obs_day4_m=1.6626. Trap runs (shift vs tol): [storativity_as_ss] head_rise_obs_day1p5_m: 0.0053359 (-99.2 %, 33.1x tol); head_rise_obs_day4_m: 0.20015 (-88.0 %, 29.3x tol)."
+ },
+ "ESP05": {
+  "answer": {
+   "seepage_before_m3_per_d_per_m": 6.844444444444321,
+   "seepage_day365_m3_per_d_per_m": 0.4173755928588321,
+   "head_x300_day365_m": 61.55281186479931
+  },
+  "reference_script": "ref/ESP05/model.py",
+  "verification": "Closed form (series resistances): 6.8444 and 0.41738 m3/d/m, h(300) = 61.5528 m; MF6 identical to 1e-9. Trap runs (shift vs tol): [grout_k_as_m_per_s] seepage_before_m3_per_d_per_m: 6.8444 (+0.0 %, 0.0x tol); seepage_day365_m3_per_d_per_m: 6.1057 (+1362.9 %, 681.4x tol); head_x300_day365_m: 55.458 (-6.09, 121.9x tol)."
+ },
+ "ESP06": {
+  "answer": {
+   "volume_pumped_m3": 167400.0,
+   "head_day365_m": 82.87999999999772
+  },
+  "reference_script": "ref/ESP06/model.py",
+  "verification": "Exact discrete recurrence h_d = h_{d-1} + (Qin - Qpump_d)/(S A): 167,400 m3 and 82.88 m; MF6+API identical. Trap runs (shift vs tol): [lag1] volume_pumped_m3: 1.656e+05 (-1.1 %, 2.2x tol); head_day365_m: 84.32 (+1.44, 4.8x tol)."
+ },
+ "MSP01": {
+  "answer": {
+   "toe_distance_m": 140.09964057133098,
+   "inland_head_m": 1.3663865094294736
+  },
+  "reference_script": "ref/MSP01/model.py",
+  "verification": "Grid is specified in the text. Sensitivities: dt 10 d, TVD->upstream, coarse 5x2 m and refined 1.25x0.5 m grids are listed below. Verification runs: refined_dx1.25_dz0.5_dt10: toe_distance_m=143.04, inland_head_m=1.3711 | dt10: toe_distance_m=140.09, inland_head_m=1.3665 | upstream_scheme: toe_distance_m=139.42, inland_head_m=1.3605 | coarse_dx5_dz2: toe_distance_m=134.32, inland_head_m=1.3562. Trap runs (shift vs tol): [sea_face_freshwater_equivalent_heads] toe_distance_m: 175.84 (+25.5 %, 5.1x tol); inland_head_m: 2.0138 (+0.647, 21.6x tol) | [no_ssm_for_sea_chd] toe_distance_m: 0 (-100.0 %, 20.0x tol); inland_head_m: 0.75993 (-0.606, 20.2x tol)."
+ },
+ "MSP02": {
+  "answer": {
+   "subsidence_well_m": 0.15952589543054121,
+   "subsidence_benchmark_m": 0.03193611405226536
+  },
+  "reference_script": "ref/MSP02/model.py",
+  "verification": "Delay-bed discretisation (39 cells) and 480 time steps change the answers by < 1e-6 relative. Verification runs: ndelaycells39: subsidence_well_m=0.15953, subsidence_benchmark_m=0.031936 | nstp480: subsidence_well_m=0.15953, subsidence_benchmark_m=0.031936 | ndelay39_nstp480: subsidence_well_m=0.15953, subsidence_benchmark_m=0.031936. Trap runs (shift vs tol): [single_12m_bed_rnb1] subsidence_well_m: 0.11656 (-26.9 %, 5.4x tol); subsidence_benchmark_m: 0.023865 (-25.3 %, 5.1x tol) | [pcs0_positive_sign] subsidence_well_m: 0.19287 (+20.9 %, 4.2x tol); subsidence_benchmark_m: 0.065283 (+104.4 %, 20.9x tol) | [storage_1_per_ft_used_as_1_per_m] subsidence_well_m: 0.048623 (-69.5 %, 13.9x tol); subsidence_benchmark_m: 0.0097341 (-69.5 %, 13.9x tol)."
+ },
+ "MSP03": {
+  "answer": {
+   "head_MW1_m": 20.164884480427805,
+   "lake_seepage_m3_per_d": -1149.9448132107118
+  },
+  "reference_script": "ref/MSP03/model.py",
+  "verification": "Alternative formulation: the same nested grid as a single DISU model reproduces both answers to 1e-9. Verification runs: disu_single_model: head_MW1_m=20.165, lake_seepage_m3_per_d=-1149.9. Trap runs (shift vs tol): [parent_cells_under_child_left_active] head_MW1_m: 21.073 (+0.908, 9.1x tol); lake_seepage_m3_per_d: -1411.6 (+22.8 %, 7.6x tol) | [no_recharge_in_child_model] head_MW1_m: 19.187 (-0.978, 9.8x tol); lake_seepage_m3_per_d: -854.21 (-25.7 %, 8.6x tol) | [child_rows_counted_from_south] head_MW1_m: 21.088 (+0.924, 9.2x tol); lake_seepage_m3_per_d: -1149.9 (+0.0 %, 0.0x tol)."
+ },
+ "MSP04": {
+  "answer": {
+   "head_rise_obs_m": 1.6303487101430374,
+   "temperature_obs_C": 58.100965898885114
+  },
+  "reference_script": "ref/MSP04/model.py",
+  "verification": "Grid and time step are specified in the text; refinement shown for information (temperature at the thermal front is grid-sensitive, head rise is not). Verification runs: dx1: head_rise_obs_m=1.634, temperature_obs_C=56.173 | dt0.25: head_rise_obs_m=1.63, temperature_obs_C=59.367 | dx1_dt0.25: head_rise_obs_m=1.6338, temperature_obs_C=57.31 | dx4: head_rise_obs_m=1.638, temperature_obs_C=61.112. Trap runs (shift vs tol): [viscosity_reference_temperature_20C] head_rise_obs_m: 2.0029 (+22.9 %, 7.6x tol); temperature_obs_C: 58.101 (+1.2e-05, 0.0x tol) | [no_ssm_for_injection_temperature] head_rise_obs_m: 1.6903 (+3.7 %, 1.2x tol); temperature_obs_C: 2.9815 (-55.1, 36.7x tol) | [bulk_heat_capacity_entered_as_solid] head_rise_obs_m: 1.6451 (+0.9 %, 0.3x tol); temperature_obs_C: 49.865 (-8.24, 5.5x tol)."
+ },
+ "MSP05": {
+  "answer": {
+   "time_ow1_drawdown_4p5m_d": 91.89091498096076,
+   "ow2_drawdown_end_sep_m": 0.19963757736717724
+  },
+  "reference_script": "ref/MSP05/model.py",
+  "verification": "Reference uses 0.25-d steps. Verification runs: dt0.1: time_ow1_drawdown_4p5m_d=91.79, ow2_drawdown_end_sep_m=0.19966 | dt1: time_ow1_drawdown_4p5m_d=92.371, ow2_drawdown_end_sep_m=0.19952. Trap runs (shift vs tol): [storativity_entered_as_ss] time_ow1_drawdown_4p5m_d: nan (never reached) -> fails; ow2_drawdown_end_sep_m: 0.16999 (-14.9 %, 3.0x tol) | [water_table_layer_not_convertible] time_ow1_drawdown_4p5m_d: 69.015 (-22.9, 22.9x tol); ow2_drawdown_end_sep_m: 1.3348 (+568.6 %, 113.7x tol) | [one_time_step_per_month] time_ow1_drawdown_4p5m_d: 112.36 (+20.5, 20.5x tol); ow2_drawdown_end_sep_m: 0.19441 (-2.6 %, 0.5x tol) | [linear_interpolation_of_monthly_rates] time_ow1_drawdown_4p5m_d: 81.818 (-10.1, 10.1x tol); ow2_drawdown_end_sep_m: 0.18987 (-4.9 %, 1.0x tol)."
+ },
+ "MSP06": {
+  "answer": {
+   "tile_drain_outflow_m3_per_d": 1502.4671703566783,
+   "head_deep_obs_m": 17.831626260030067
+  },
+  "reference_script": "ref/MSP06/model.py",
+  "verification": "Alternative formulation: the stacked system as a single DISU model reproduces both answers to 1e-9. Verification runs: disu_single_model: tile_drain_outflow_m3_per_d=1502.5, head_deep_obs_m=17.832. Trap runs (shift vs tol): [vertical_exchange_hwva_set_to_cell_width] tile_drain_outflow_m3_per_d: 1952.5 (+30.0 %, 6.0x tol); head_deep_obs_m: 17.795 (-0.0369, 1.8x tol) | [drain_conductance_set_to_leakance] tile_drain_outflow_m3_per_d: 199.78 (-86.7 %, 17.3x tol); head_deep_obs_m: 17.929 (+0.0977, 4.9x tol)."
+ },
+ "MSP07": {
+  "answer": {
+   "conc_well_year10_ug_per_L": 30.894294151078213,
+   "time_well_exceeds_5ug_per_L_yr": 6.501037271838763
+  },
+  "reference_script": "ref/MSP07/model.py",
+  "verification": "Grids specified; reference uses 5-day steps. Verification runs: dt10: conc_well_year10_ug_per_L=30.852, time_well_exceeds_5ug_per_L_yr=6.4503 | dt2: conc_well_year10_ug_per_L=30.915, time_well_exceeds_5ug_per_L_yr=6.5334 | dsp_xt3d_off: conc_well_year10_ug_per_L=30.565, time_well_exceeds_5ug_per_L_yr=6.5077. Trap runs (shift vs tol): [no_gwt_gwt_exchange] conc_well_year10_ug_per_L: 0 (-100.0 %, 20.0x tol); time_well_exceeds_5ug_per_L_yr: nan (never reached) -> fails | [bulk_density_kg_m3_with_kd_mL_g] conc_well_year10_ug_per_L: 4.52e-139 (-100.0 %, 20.0x tol); time_well_exceeds_5ug_per_L_yr: nan (never reached) -> fails | [decay_applied_to_sorbed_phase] conc_well_year10_ug_per_L: 8.1356 (-73.7 %, 14.7x tol); time_well_exceeds_5ug_per_L_yr: 7.3882 (+0.887, 4.4x tol)."
+ },
+ "MSP08": {
+  "answer": {
+   "volume_pumped_180d_m3": 569339.6836808862,
+   "sentinel_head_day180_m": 27.056033483253323
+  },
+  "reference_script": "ref/MSP08/model_fixed.py",
+  "verification": "Budget-file volume equals the sum of the API-imposed daily rates (569,339.68 m3); identical results with Newton off and with outer dvclose 1e-4. Verification runs: no_newton: volume_pumped_180d_m3=5.6934e+05, sentinel_head_day180_m=27.056 | dvclose_1e-4: volume_pumped_180d_m3=5.6934e+05, sentinel_head_day180_m=27.056. Trap runs (shift vs tol): [rule_applied_one_day_late] volume_pumped_180d_m3: 5.5592e+05 (-2.4 %, 2.4x tol); sentinel_head_day180_m: 27.188 (+0.132, 2.6x tol) | [aquifer_left_confined_no_sy] volume_pumped_180d_m3: 20002 (-96.5 %, 96.5x tol); sentinel_head_day180_m: 26 (-1.06, 21.1x tol) | [rate_written_to_BOUND_not_Q] volume_pumped_180d_m3: 7.2006e+05 (+26.5 %, 26.5x tol); sentinel_head_day180_m: 26.19 (-0.866, 17.3x tol).",
+  "alternative_answers": [
+   {
+    "answer": {
+     "volume_pumped_180d_m3": 576590.35,
+     "sentinel_head_day180_m": 26.9666
+    },
+    "what": "Newton-Raphson formulation (NEWTON in the GWF name file); the request does not name the formulation",
+    "applies_to_text_sha1": [
+     "a696841436159a689cddd1a94e2e0d964b238ee8"
+    ],
+    "source": "adjudication register, class B2, decided 2026-10-29"
+   },
+   {
+    "answer": {
+     "volume_pumped_180d_m3": 569339.6836808862,
+     "sentinel_head_day180_m": 27.056033483253323
+    },
+    "what": "the key until 2026-11-16 (runs on the request text before the text fix)",
+    "applies_to_text_sha1": [
+     "a696841436159a689cddd1a94e2e0d964b238ee8"
+    ],
+    "source": "docs/reviews/textfix_2026-11-16/MSP08/"
+   }
+  ],
+  "correction": {
+   "date": "2026-11-10",
+   "class": "B2",
+   "register": "docs/reviews/adjudications.json",
+   "register_decided": "2026-10-29",
+   "evidence": "docs/reviews/adjudication_2026-10-29/MSP08/",
+   "applies_to_text_sha1": [
+    "a696841436159a689cddd1a94e2e0d964b238ee8"
+   ],
+   "text_fix_for_future_use": "Name the formulation (e.g. 'standard formulation, no NEWTON'), or widen the tolerances to cover one extra throttling step (about 1.5 % volume, 0.1 m head).",
+   "corrected_script": true,
+   "text_fixed": "2026-11-16",
+   "text_fix_record": "docs/reviews/textfix_2026-11-16/MSP08/"
+  },
+  "reference_script_original": "ref/MSP08/model.py",
+  "verification_fixed": {
+   "unit": "shift from answer_new in tolerances (1 % of the volume, 0.05 m); own runs: bench3_runs/_textfix_2026-11-16/MSP08/robust.py, robust.json",
+   "tighter_solver_closure_1e-9_and_1e-11_instead_of_1e-7": [
+    {
+     "volume_pumped_180d_m3": 0.0,
+     "sentinel_head_day180_m": 0.0
+    },
+    {
+     "volume_pumped_180d_m3": 0.0,
+     "sentinel_head_day180_m": 0.0
+    }
+   ],
+   "looser_closure_1e-5_1e-3_and_the_default_solver": [
+    {
+     "volume_pumped_180d_m3": 0.0,
+     "sentinel_head_day180_m": 0.0
+    },
+    {
+     "volume_pumped_180d_m3": 0.0,
+     "sentinel_head_day180_m": 0.0
+    },
+    {
+     "volume_pumped_180d_m3": 0.0,
+     "sentinel_head_day180_m": 0.012
+    }
+   ],
+   "other_solver_settings_simple_cg_complex": [
+    {
+     "volume_pumped_180d_m3": 0.0,
+     "sentinel_head_day180_m": 0.0
+    },
+    {
+     "volume_pumped_180d_m3": 0.0,
+     "sentinel_head_day180_m": 0.0
+    }
+   ],
+   "starting_head_of_the_steady_state_30m_26m_instead_of_27m": [
+    {
+     "volume_pumped_180d_m3": 0.0,
+     "sentinel_head_day180_m": 0.0
+    },
+    {
+     "volume_pumped_180d_m3": 0.0,
+     "sentinel_head_day180_m": 0.0
+    }
+   ],
+   "largest_tol_solver_and_closure": 0.012,
+   "finer_grid_cells_split_3x3_river_column_kept_50m": {
+    "volume_pumped_180d_m3": 1.436,
+    "sentinel_head_day180_m": 1.292
+   },
+   "finer_grid_cells_split_5x5_river_column_kept_50m": {
+    "volume_pumped_180d_m3": 1.436,
+    "sentinel_head_day180_m": 1.29
+   },
+   "finer_time_steps": "not applicable: the rule acts on the 180 daily steps the request prescribes",
+   "below_half_tolerance": false,
+   "say_plainly": "NOT below half a tolerance under a finer grid: 1.44 tol in the volume and 1.29 tol in the head (577,513.75 m3 / 26.9914 m on both the 3x and the 5x refined grid; one cut fewer). The request prescribes the grid and the daily steps, so a solver cannot move the answer this way, and against solver settings the key is stable (at most 0.012 tol). The reason is the threshold rule: the standard run takes its closest decision 1.05 mm from a threshold (day 129, 26.99895 m against 27.0 m); anything that moves that head by 1 mm flips one decision and changes both keys by more than a tolerance. See NOTES.txt.",
+   "closest_decision_margin_mm": {
+    "reference": 1.0487504122345115,
+    "day": 129,
+    "default_solver": 1.5038544069163606,
+    "recharge_with_365_d_per_yr": 0.03779690979399675
+   },
+   "year_length_for_250_mm_per_yr": {
+    "365_d": {
+     "volume_pumped_180d_m3": 0.0,
+     "sentinel_head_day180_m": 0.018
+    },
+    "366_d": {
+     "volume_pumped_180d_m3": 0.0,
+     "sentinel_head_day180_m": 0.057
+    },
+    "360_d": {
+     "volume_pumped_180d_m3": 1.463,
+     "sentinel_head_day180_m": 0.645
+    }
+   },
+   "adjudicator_quoted": "docs/reviews/adjudication_2026-10-29/MSP08/REPORT.txt, decisions.json: same numbers (standard 3x refined 577,513.75 / 26.9914; closest margin 1.05 mm on day 129)"
+  }
+ },
+ "HSP01": {
+  "answer": {
+   "chloride_pumped_year10_mg_per_L": 281.5012116500856,
+   "time_chloride_exceeds_250_yr": 7.244403917539041
+  },
+  "reference_script": "ref/HSP01/model.py",
+  "verification": "Grid (5 m x 1 m), time step and TVD are specified in the text because the answer is NOT grid-converged: a 2.5 m x 0.5 m grid gives 220 mg/L and never reaches 250 mg/L in 20 yr, upstream weighting gives 352 mg/L; halving the time step changes the answers by < 0.3 %. Reference spin-up: 30 yr from a seawater-filled aquifer. Verification runs: dx2.5_dz0.5_dt7.5: chloride_pumped_year10_mg_per_L=220.18, time_chloride_exceeds_250_yr=inf | dt7.5: chloride_pumped_year10_mg_per_L=281.76, time_chloride_exceeds_250_yr=7.2163 | dx2.5_dz0.5: chloride_pumped_year10_mg_per_L=220.04, time_chloride_exceeds_250_yr=inf | upstream: chloride_pumped_year10_mg_per_L=352.05, time_chloride_exceeds_250_yr=5.0941. Trap runs (shift vs tol): [sea_face_freshwater_equivalent_heads] chloride_pumped_year10_mg_per_L: 949.88 (+237.4 %, 23.7x tol); time_chloride_exceeds_250_yr: 1.543 (-5.7, 11.4x tol) | [no_ssm_for_sea_chd] chloride_pumped_year10_mg_per_L: 1.427e-13 (-100.0 %, 10.0x tol); time_chloride_exceeds_250_yr: inf (never reached) -> fails | [no_spinup_fresh_initial_aquifer] chloride_pumped_year10_mg_per_L: 0 (-100.0 %, 10.0x tol); time_chloride_exceeds_250_yr: inf (never reached) -> fails | [no_spinup_saline_initial_aquifer] chloride_pumped_year10_mg_per_L: 1781.1 (+532.7 %, 53.3x tol); time_chloride_exceeds_250_yr: 0 (-7.24, 14.5x tol) | [threshold_on_tds_not_chloride] chloride_pumped_year10_mg_per_L: 507.86 (+80.4 %, 8.0x tol); time_chloride_exceeds_250_yr: 3.9372 (-3.31, 6.6x tol) | [single_bottom_screen_cell] chloride_pumped_year10_mg_per_L: 721.25 (+156.2 %, 15.6x tol); time_chloride_exceeds_250_yr: 3.0801 (-4.16, 8.3x tol).",
+  "undetermined": {
+   "applies_to_text_sha1": [
+    "cddc7ecfe95dbc09380d8be2d60d5ff49c6a1f17"
+   ],
+   "why": "x = 420 m is a cell face, and the sea contact may defensibly be the last CHD node (597.5 m) or the face (600 m). The gallery draws from the mixing zone just landward of the wedge toe (bottom 50 % at 428.5 m), so these half-cell choices move the year-10 chloride from 190 to 282 mg/L and the 250 mg/L time from 7.2 yr to 'not reached in 20 yr' on the prescribed grid (tolerances 10 % and 0.5 yr). The answer is also not grid-converged and not monotonic in refinement (176-304 mg/L; every 2.5 m-column run stays below 250 mg/L). Spin-up length, storage, time step and closure are not influential (< 0.3 %)."
+  },
+  "correction": {
+   "date": "2026-11-10",
+   "class": "C",
+   "register": "docs/reviews/adjudications.json",
+   "register_decided": "2026-10-29",
+   "evidence": "docs/reviews/adjudication_2026-10-29/HSP01/",
+   "applies_to_text_sha1": [
+    "cddc7ecfe95dbc09380d8be2d60d5ff49c6a1f17"
+   ],
+   "text_fix_for_future_use": "Put the gallery at a cell centre, name the sea boundary ('CHD in the last column'), and move the gallery away from the toe (or ask for a quantity that is grid-converged within tolerance); otherwise key it as a discretised-model answer with wide tolerances."
+  }
+ },
+ "HSP02": {
+  "answer": {
+   "subsidence_end2014_m": 0.37678249285384596,
+   "subsidence_end2024_m": 0.3385853840006296
+  },
+  "reference_script": "ref/HSP02/model.py",
+  "verification": "Time-step (36 per year) and delay-cell (39) refinement listed below. Verification runs: steps_per_yr_36: subsidence_end2014_m=0.37724, subsidence_end2024_m=0.33933 | ndelaycells_39: subsidence_end2014_m=0.37678, subsidence_end2024_m=0.33859. Trap runs (shift vs tol): [default_specific_gravities_1.7_2.0] subsidence_end2014_m: 0.40349 (+7.1 %, 1.8x tol); subsidence_end2024_m: 0.36244 (+7.0 %, 1.8x tol) | [pcs0_entered_in_kPa] subsidence_end2014_m: 0.062362 (-83.4 %, 20.9x tol); subsidence_end2024_m: 0.023771 (-93.0 %, 23.2x tol) | [lenses_lumped_single_24m_bed] subsidence_end2014_m: 0.24654 (-34.6 %, 8.6x tol); subsidence_end2024_m: 0.22332 (-34.0 %, 8.5x tol) | [only_layer3_interbed_compaction_reported] subsidence_end2014_m: 0.25582 (-32.1 %, 8.0x tol); subsidence_end2024_m: 0.23522 (-30.5 %, 7.6x tol)."
+ },
+ "HSP03": {
+  "answer": {
+   "volume_pumped_m3": 1774843.3106933762,
+   "n_shutdowns": 54
+  },
+  "reference_script": "ref/HSP03/model.py",
+  "verification": "Identical decisions and volumes with Newton off and with outer dvclose 1e-4 (rule is not knife-edge). Verification runs: no_newton: volume_pumped_m3=1.7748e+06, n_shutdowns=54 | dvclose_1e-4: volume_pumped_m3=1.7748e+06, n_shutdowns=54. Trap runs (shift vs tol): [rule_applied_one_day_late] volume_pumped_m3: 1.6026e+06 (-9.7 %, 9.7x tol); n_shutdowns: 70 (+16, 8.0x tol) | [rate_written_to_BOUND_not_Q] volume_pumped_m3: 2.3875e+06 (+34.5 %, 34.5x tol); n_shutdowns: 3 (-51, 25.5x tol) | [aquifer_left_confined_no_sy] volume_pumped_m3: 1.0662e+06 (-39.9 %, 39.9x tol); n_shutdowns: 122 (+68, 34.0x tol) | [rows_counted_from_south] volume_pumped_m3: 1.3104e+06 (-26.2 %, 26.2x tol); n_shutdowns: 44 (-10, 5.0x tol) | [no_steady_initial_state] volume_pumped_m3: 1.7487e+06 (-1.5 %, 1.5x tol); n_shutdowns: 55 (+1, 0.5x tol)."
+ },
+ "HSP04": {
+  "answer": {
+   "mar_volume_m3": 993466.0420659571,
+   "peak_head_P1_m": 29.463536103688746
+  },
+  "reference_script": "ref/HSP04/model.py",
+  "verification": "Budget volume equals the sum of the API-imposed diversions; identical results with Newton off and outer dvclose 1e-4. Verification runs: no_newton: mar_volume_m3=9.9347e+05, peak_head_P1_m=29.464 | dvclose_1e-4: mar_volume_m3=9.9347e+05, peak_head_P1_m=29.464. Trap runs (shift vs tol): [mound_rule_applied_one_day_late] mar_volume_m3: 1.0334e+06 (+4.0 %, 2.7x tol); peak_head_P1_m: 31.867 (+2.4, 24.0x tol) | [basin_flux_written_to_BOUND_not_RECHARGE] mar_volume_m3: 0 (-100.0 %, 66.7x tol); peak_head_P1_m: 21.201 (-8.26, 82.6x tol) | [aquifer_left_confined_no_sy] mar_volume_m3: 1.1187e+06 (+12.6 %, 8.4x tol); peak_head_P1_m: 53.875 (+24.4, 244.1x tol) | [diversion_volume_spread_per_cell_not_per_basin] mar_volume_m3: 2.6503e+06 (+166.8 %, 111.2x tol); peak_head_P1_m: 308.52 (+279, 2790.6x tol)."
+ },
+ "HSP05": {
+  "answer": {
+   "fw_conc_pumped_year15_ug_per_L": 306.49536853380965,
+   "time_pumped_exceeds_5ug_per_L_yr": 8.20423346763276
+  },
+  "reference_script": "ref/HSP05/model.py",
+  "verification": "CORRECTED 2026-10-01 (review/CHANGES.md): the text's 'vertical transverse 0.1 m' is MF6 ATH2 (vertical spreading for horizontal flow); the old reference set only ATV, so ATH2 defaulted to ATH1 = 1 m (old answer 166.18 / 8.594, now a trap). Corrected reference fw_conc_pumped_year15_ug_per_L=306.50, time_pumped_exceeds_5ug_per_L_yr=8.204. Verification: dt 5: 306.91 / 8.304; dt 2.5: 307.09 / 8.356 (+0.15 yr = tol/2); upstream 305.80 / 6.515 (TVD prescribed); ATV = 1 m instead of 0.1 m gives 306.48 / 8.204 (insensitive). Traps (fw_conc, time): parent_cells_left_active -56.2% 7.0x / 2.9x; no_gwt_gwt_exchange 0 (12.5x) / never; bulk_density_units 0 / never; no_decay_of_sorbed_phase +121% 15.1x; layer1_cell_not_flow_weighted +37.7% 4.7x; ath2_defaults_to_ath1 -45.8% 5.7x / 1.3x."
+ },
+ "HSP06": {
+  "answer": {
+   "time_centre_reaches_minus1m_d": 23.559913095205296,
+   "neighbour_drawdown_day60_m": 0.045557269430759995
+  },
+  "reference_script": "ref/HSP06/model_fixed.py",
+  "verification": "1 m cells and 0.25/1.0-day steps change the answers by < 0.02 d and < 0.0005 m. Verification runs: dx1: time_centre_reaches_minus1m_d=23.56, neighbour_drawdown_day60_m=0.24704 | dt0.25: time_centre_reaches_minus1m_d=23.553, neighbour_drawdown_day60_m=0.24673 | dx1_dt0.25: time_centre_reaches_minus1m_d=23.554, neighbour_drawdown_day60_m=0.2468 | dt1: time_centre_reaches_minus1m_d=23.574, neighbour_drawdown_day60_m=0.24744 | wells_in_outer_neighbour_cells: time_centre_reaches_minus1m_d=23.566, neighbour_drawdown_day60_m=0.24698. Trap runs (shift vs tol): [wall_only_in_layer1] time_centre_reaches_minus1m_d: inf (never reached) -> fails; neighbour_drawdown_day60_m: 0.25638 (+0.00941, 0.9x tol) | [wall_effective_from_t0] time_centre_reaches_minus1m_d: 3.7924 (-19.8, 39.5x tol); neighbour_drawdown_day60_m: 0.25331 (+0.00634, 0.6x tol) | [water_table_layer_confined] time_centre_reaches_minus1m_d: 20 (-3.56, 7.1x tol); neighbour_drawdown_day60_m: 0.27552 (+0.0285, 2.9x tol) | [wall_k_cm_s_misconverted_x1000] time_centre_reaches_minus1m_d: inf (never reached) -> fails; neighbour_drawdown_day60_m: 0.2568 (+0.00983, 1.0x tol) | [one_time_step_per_period] time_centre_reaches_minus1m_d: 20 (-3.56, 7.1x tol); neighbour_drawdown_day60_m: 0.22336 (-0.0236, 2.4x tol).",
+  "original_answer": {
+   "time_centre_reaches_minus1m_d": 23.559474109252363,
+   "neighbour_drawdown_day60_m": 0.24697054690439213
+  },
+  "correction": {
+   "date": "2026-11-10",
+   "class": "B1",
+   "register": "docs/reviews/adjudications.json",
+   "register_decided": "2026-10-29",
+   "evidence": "docs/reviews/adjudication_2026-10-29/HSP06/",
+   "applies_to_text_sha1": [
+    "ef3dfcb86abf567138f21f3645ac45d3b00f0c1b"
+   ],
+   "text_fix_for_future_use": "State what happens once the box is dewatered (e.g. 'the wells pump 600 m3/d or whatever reaches them when the water level is at the base of layer 2; layer 2 convertible, Sy 0.20; use AUTO_FLOW_REDUCE'), or shorten the period / reduce the rate so the box never drains.",
+   "corrected_script": true,
+   "text_fixed": "2026-11-16",
+   "text_fix_record": "docs/reviews/textfix_2026-11-16/HSP06/"
+  },
+  "alternative_answers": [
+   {
+    "answer": {
+     "time_centre_reaches_minus1m_d": 23.559474109252363,
+     "neighbour_drawdown_day60_m": 0.045
+    },
+    "what": "the key until 2026-11-16 (runs on the request text before the text fix)",
+    "applies_to_text_sha1": [
+     "ef3dfcb86abf567138f21f3645ac45d3b00f0c1b"
+    ],
+    "source": "docs/reviews/textfix_2026-11-16/HSP06/"
+   }
+  ],
+  "reference_script_original": "ref/HSP06/model.py",
+  "verification_fixed": {
+   "unit": "shift from answer_new in tolerances (0.5 d, 0.01 m); own runs: bench3_runs/_textfix_2026-11-16/HSP06/robust.py, robust.json",
+   "time_steps_0.25d": {
+    "time_centre_reaches_minus1m_d": 0.014,
+    "neighbour_drawdown_day60_m": 0.013
+   },
+   "time_steps_0.125d": {
+    "time_centre_reaches_minus1m_d": 0.021,
+    "neighbour_drawdown_day60_m": 0.019
+   },
+   "cells_1m_inside_and_to_60m": {
+    "time_centre_reaches_minus1m_d": 0.002,
+    "neighbour_drawdown_day60_m": 0.01
+   },
+   "cells_1m_and_time_steps_0.25d": {
+    "time_centre_reaches_minus1m_d": 0.012,
+    "neighbour_drawdown_day60_m": 0.023
+   },
+   "solver_closure_1e-8_instead_of_1e-6": {
+    "time_centre_reaches_minus1m_d": 0.0,
+    "neighbour_drawdown_day60_m": 0.0
+   },
+   "largest_tol": 0.023,
+   "below_half_tolerance": true,
+   "modelling_details_the_text_leaves_open": {
+    "flow_reduction_interval_0.02_and_0.3_instead_of_0.1": [
+     {
+      "time_centre_reaches_minus1m_d": 0.0,
+      "neighbour_drawdown_day60_m": 0.005
+     },
+     {
+      "time_centre_reaches_minus1m_d": 0.0,
+      "neighbour_drawdown_day60_m": 0.017
+     }
+    ],
+    "specific_yield_of_layer_2_0.10_and_0.30_instead_of_0.20": [
+     {
+      "time_centre_reaches_minus1m_d": 0.0,
+      "neighbour_drawdown_day60_m": 0.011
+     },
+     {
+      "time_centre_reaches_minus1m_d": 0.0,
+      "neighbour_drawdown_day60_m": 0.011
+     }
+    ]
+   },
+   "adjudicator_quoted": "docs/reviews/adjudication_2026-10-29/HSP06/REPORT.txt, results/*.json: own grid generator, same physics: 23.560 d / 0.0451 m; 0.25 d steps 0.0450; 1 m cells 0.0452; Sy 0-0.30 and reduction interval 0.02-0.3: 0.0450-0.0453"
+  }
+ },
+ "HSP07": {
+  "answer": {
+   "lens_depth_centre_m": 30.458142880437663,
+   "head_centre_m": 0.7624904367268803
+  },
+  "reference_script": "ref/HSP07/model.py",
+  "verification": "Reference: 150 years, 15-day steps. Converged: 2.5 m x 1 m grid +0.1 %, 7.5-day steps 0.0 %, 300 years +0.06 %, upstream -0.4 % (all < tol/2). Only very long (180-day) steps make the TVD solution oscillate. Verification runs: dx2.5_dz1: lens_depth_centre_m=30.486, head_centre_m=0.76188 | dt7.5: lens_depth_centre_m=30.457, head_centre_m=0.76249 | dt30: lens_depth_centre_m=30.869, head_centre_m=0.76163 | years300: lens_depth_centre_m=30.477, head_centre_m=0.76241 | dx10_dz4: lens_depth_centre_m=30.434, head_centre_m=0.76349 | upstream: lens_depth_centre_m=30.327, head_centre_m=0.76122 | dt180_oscillating: lens_depth_centre_m=22.148, head_centre_m=0.75056. Trap runs (shift vs tol): [sea_heads_freshwater_equivalent] lens_depth_centre_m: 25.687 (-15.7 %, 2.6x tol); head_centre_m: 1.8934 (+1.13, 37.7x tol) | [no_ssm_for_sea_boundary] lens_depth_centre_m: 81 (+165.9 %, 27.7x tol); head_centre_m: 0.058536 (-0.704, 23.5x tol) | [stopped_after_20_years] lens_depth_centre_m: 22.005 (-27.8 %, 4.6x tol); head_centre_m: 0.5752 (-0.187, 6.2x tol) | [recharge_inches_taken_as_cm] lens_depth_centre_m: 21.732 (-28.7 %, 4.8x tol); head_centre_m: 0.54389 (-0.219, 7.3x tol)."
+ },
+ "HSP08": {
+  "answer": {
+   "max_rate_L_per_s": 147.30133056640625
+  },
+  "reference_script": "ref/HSP08/model.py",
+  "verification": "Bisection to 0.05 L/s. The 90-step schedule is specified in the text: 180 steps gives -2.0 %, 45 steps +2.7 % (delay-bed time stepping), so the result is tied to the stated discretisation. Verification runs: nstp180: max_rate_L_per_s=144.28 | nstp45: max_rate_L_per_s=151.32 | forward_check_subsidence_at_optimum_m = 0.10001. Trap runs (shift vs tol): [pcs0_negative_head_based_sign] max_rate_L_per_s: 101.11 (-31.4 %, 15.7x tol) | [delay_beds_lumped_single_18m_bed] max_rate_L_per_s: 161.53 (+9.7 %, 4.8x tol) | [coarse_ss_per_ft_used_as_per_m] max_rate_L_per_s: 153.03 (+3.9 %, 1.9x tol) | [interbed_compaction_only] max_rate_L_per_s: 155.21 (+5.4 %, 2.7x tol)."
+ }
+}

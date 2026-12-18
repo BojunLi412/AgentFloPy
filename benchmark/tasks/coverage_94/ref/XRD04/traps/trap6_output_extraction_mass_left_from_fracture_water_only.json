@@ -1,0 +1,27 @@
+{
+ "what": "Correct model, but the mass left is computed from the saved (fracture-water) concentration and the fracture porosity only; also shown: fracture + matrix pore water without the sorbed mass.",
+ "options": {},
+ "answer": {
+  "mass_removed_kg": 144.57223825196215,
+  "mass_left_at_shutdown_kg": 14.064979446897134,
+  "c_ew1_shutdown_ug_L": 361.8694782845617,
+  "c_ew1_rebound_peak_ug_L": 1769.1382929607912,
+  "t_compliance_yr": null
+ },
+ "reference": {
+  "mass_removed_kg": 144.5722,
+  "mass_left_at_shutdown_kg": 1742.6899,
+  "c_ew1_shutdown_ug_L": 361.8695,
+  "c_ew1_rebound_peak_ug_L": 1769.1383,
+  "t_compliance_yr": null
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 0.0,
+  "mass_left_at_shutdown_kg": 33.06,
+  "c_ew1_shutdown_ug_L": 0.0,
+  "c_ew1_rebound_peak_ug_L": 0.0,
+  "t_compliance_yr": "correct (null)"
+ },
+ "fails": true,
+ "also_without_sorbed_kg": 898.4777435106354
+}

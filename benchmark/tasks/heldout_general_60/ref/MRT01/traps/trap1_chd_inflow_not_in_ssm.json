@@ -1,0 +1,17 @@
+{
+ "override": {
+  "ssm_chd": false
+ },
+ "answer": {
+  "chloride_well_2yr_mg_per_L": 57.44692757817227,
+  "chloride_well_15yr_mg_per_L": 29.74971001012623
+ },
+ "rel_shift": {
+  "chloride_well_2yr_mg_per_L": -0.0003477409545675769,
+  "chloride_well_15yr_mg_per_L": -0.4582303066828425
+ },
+ "shift_over_tol": {
+  "chloride_well_2yr_mg_per_L": 0.006954819091351538,
+  "chloride_well_15yr_mg_per_L": 9.164606133656848
+ }
+}

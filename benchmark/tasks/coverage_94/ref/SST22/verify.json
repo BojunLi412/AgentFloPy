@@ -1,0 +1,23 @@
+{
+ "reference": {
+  "conc_200m_mg_per_L": 54.210703239061225
+ },
+ "retardation_factor": 2.0,
+ "ogata_banks_mg_per_L": 54.40652680922191,
+ "rel_diff_ogata_banks": 0.0035992661477426413,
+ "variants_mg_per_L": {
+  "grid_x3_300_steps": 53.87078477168803,
+  "400_steps": 54.91157905596863,
+  "50_steps": 53.40745309326518,
+  "tvd_scheme": 54.530130502822495,
+  "default_closure_bicgstab": 54.210703239060656
+ },
+ "rel_diff_variants": {
+  "grid_x3_300_steps": 0.006270320196257284,
+  "400_steps": 0.012928735010439674,
+  "50_steps": 0.014817187341286231,
+  "tvd_scheme": 0.005892328353547471,
+  "default_closure_bicgstab": 1.0436096431476471e-14
+ },
+ "ogata_banks_without_retardation_mg_per_L": 99.94975956660966
+}

@@ -1,0 +1,25 @@
+{
+ "what": "TVK lists only K for the grout cells: the vertical conductivity of the window keeps its old value and the window still leaks (identical to no grouting at all, see trap1b).",
+ "options": {
+  "tvk_k33": false
+ },
+ "answer": {
+  "mass_removed_lb": 7.386485884068734,
+  "c_ew1_10yr_ug_L": 21.60350078432048,
+  "c_mw5_10yr_ug_L": 3.2799840134443112,
+  "capture_fraction_ew1": 0.3125
+ },
+ "reference": {
+  "mass_removed_lb": 7.314,
+  "c_ew1_10yr_ug_L": 23.6891,
+  "c_mw5_10yr_ug_L": 37.5748,
+  "capture_fraction_ew1": 0.3438
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_lb": 0.1,
+  "c_ew1_10yr_ug_L": 1.1,
+  "c_mw5_10yr_ug_L": 9.13,
+  "capture_fraction_ew1": 0.63
+ },
+ "fails": true
+}

@@ -1,0 +1,20 @@
+{
+ "override": {
+  "prod_in_cnc": false
+ },
+ "answer": {
+  "dce_well_25yr_ug_per_L": 493.8361855081053,
+  "time_tce_well_exceeds_5_ug_per_L_yr": 9.11803407737722,
+  "pce_well_25yr_ug_per_L": 3.3657959132563744
+ },
+ "rel_shift": {
+  "dce_well_25yr_ug_per_L": -0.27162088038928744,
+  "time_tce_well_exceeds_5_ug_per_L_yr": 0.03249083358181437,
+  "pce_well_25yr_ug_per_L": 0.0
+ },
+ "shift_over_tol": {
+  "dce_well_25yr_ug_per_L": 4.527014673154791,
+  "time_tce_well_exceeds_5_ug_per_L_yr": 0.8122708395453593,
+  "pce_well_25yr_ug_per_L": 0.0
+ }
+}

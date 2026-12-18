@@ -1,0 +1,15 @@
+{
+ "reference": {
+  "peak_atrazine_well_ug_per_L": 0.2203297432537685,
+  "time_well_exceeds_0p1_ug_per_L_yr": 8.686002344185235,
+  "_time_of_peak_yr": 14.292226254868613
+ },
+ "alt_units_mg_per_L": {
+  "peak_atrazine_well_ug_per_L": 0.22032911775392114,
+  "time_well_exceeds_0p1_ug_per_L_yr": 8.686042989265308
+ },
+ "rel_diff_alt_units_mg_per_L": {
+  "peak_atrazine_well_ug_per_L": -2.838926048354118e-06,
+  "time_well_exceeds_0p1_ug_per_L_yr": 4.67937705539434e-06
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "trap": "trap1_mf6_behavior",
+ "wrong_setup": "new vertical transverse dispersivity 0.15 m written to ATV only: the vertical spreading of the (mostly horizontal) flow is governed by ATH2, which stays at the delivered 0.02 m",
+ "options": {
+  "dsp": "atv_only"
+ },
+ "answer": {
+  "lens_depth_mw1_today_m": 8.201,
+  "lens_thinning_mw1_drought_m": 2.232,
+  "lens_depth_mw1_month60_m": 7.729,
+  "gallery_chloride_peak_mgL": 817.699,
+  "gallery_chloride_month60_mgL": 118.615,
+  "lens_thinning_mw2_channel_m": 1.419
+ },
+ "reference": {
+  "lens_depth_mw1_today_m": 8.886,
+  "lens_thinning_mw1_drought_m": 2.476,
+  "lens_depth_mw1_month60_m": 8.241,
+  "gallery_chloride_peak_mgL": 1970.622,
+  "gallery_chloride_month60_mgL": 713.35,
+  "lens_thinning_mw2_channel_m": 1.514
+ },
+ "shift_in_units_of_tol": {
+  "lens_depth_mw1_today_m": -1.54,
+  "lens_thinning_mw1_drought_m": -0.99,
+  "lens_depth_mw1_month60_m": -1.24,
+  "gallery_chloride_peak_mgL": -5.85,
+  "gallery_chloride_month60_mgL": -8.34,
+  "lens_thinning_mw2_channel_m": -0.62
+ },
+ "mf6_error": null,
+ "diag": {
+  "today": {
+   "mf6_seconds": 134.9,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_m": -0.015141950680697158,
+   "head_max_m": 0.2393131694788732,
+   "c_min": -0.0004610676654049548,
+   "c_max": 1.0439781999951205
+  },
+  "drought": {
+   "mf6_seconds": 33.7,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  "channel": {
+   "mf6_seconds": 68.4,
+   "flow_max_pct_discrepancy": 0.0,
+   "channel_cells": 19
+  },
+  "mw1_cell_1based": 291,
+  "mw2_cell_1based": 392,
+  "gallery_chloride_today_mgL": 8.390095486585036,
+  "lens_depth_mw2_today_m": 7.866084574090512,
+  "gallery_chloride_month": 24,
+  "lens_depth_mw1_by_6_months": [
+   7.676,
+   7.052,
+   6.429,
+   5.969,
+   6.274,
+   6.645,
+   7.032,
+   7.332,
+   7.556,
+   7.729
+  ],
+  "gallery_chloride_by_6_months": [
+   24.6,
+   57.2,
+   393.2,
+   817.7,
+   502.2,
+   335.5,
+   239.9,
+   182.0,
+   144.6,
+   118.6
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "pcs0_negative_head_based_sign": {
+  "max_rate_L_per_s": 101.10748291015625
+ },
+ "delay_beds_lumped_single_18m_bed": {
+  "max_rate_L_per_s": 161.52679443359375
+ },
+ "coarse_ss_per_ft_used_as_per_m": {
+  "max_rate_L_per_s": 153.02886962890625
+ },
+ "interbed_compaction_only": {
+  "max_rate_L_per_s": 155.20782470703125
+ },
+ "reference": {
+  "max_rate_L_per_s": 147.30133056640625
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "ERT01": {
+  "answer": {
+   "conc_port_30min_mg_per_L": 69.78857716131915,
+   "time_port_75mg_per_L_min": 31.520262190418116
+  },
+  "reference_script": "ref/ERT01/model.py",
+  "verification": "Analytic: Lindstrom et al. (1967) third-type semi-infinite solution. Refinement: dx 0.125 cm, dt 0.0625 min. Results: [verification.json] analytic conc_port_30min_mg_per_L 70.0993, time_port_75mg_per_L_min 31.4133 | vs_analytic: conc_port_30min_mg_per_L -0.44 %, time_port_75mg_per_L_min +0.34 %; refined: conc_port_30min_mg_per_L +0.32 %, time_port_75mg_per_L_min -0.24 %",
+  "trap_runs": [
+   "info_central_scheme: conc_port_30min_mg_per_L -0.28 %, time_port_75mg_per_L_min +0.18 %",
+   "info_upstream_scheme: conc_port_30min_mg_per_L -0.56 %, time_port_75mg_per_L_min +0.73 %",
+   "trap1_dirichlet_inlet: conc_port_30min_mg_per_L +32.95 %, time_port_75mg_per_L_min -20.39 %"
+  ]
+ },
+ "ERT02": {
+  "answer": {
+   "conc_well_20yr_ug_per_L": 15.767225552614832,
+   "time_well_10ug_per_L_yr": 5.576951315560364
+  },
+  "reference_script": "ref/ERT02/model.py",
+  "verification": "Analytic: van Genuchten & Alves (1982) third-type solution with retardation and first-order decay (effective rate lambda_w + rho_b*Kd/theta*lambda_s). Refinement: dx 0.25 m / dt 1.25 d and dx 1 m / dt 5 d. Results: [verification.json] analytic conc_well_20yr_ug_per_L 15.7669, time_well_10ug_per_L_yr 5.56127 | vs_analytic: conc_well_20yr_ug_per_L +0.00 %, time_well_10ug_per_L_yr +0.28 %; refined: conc_well_20yr_ug_per_L -0.00 %, time_well_10ug_per_L_yr -0.21 %; coarse: conc_well_20yr_ug_per_L +0.01 %, time_well_10ug_per_L_yr -0.01 %",
+  "trap_runs": [
+   "trap1_rhob_gcm3_with_kd_m3kg: conc_well_20yr_ug_per_L +192.24 %, time_well_10ug_per_L_yr -82.41 %",
+   "trap1b_rhob_kgm3_with_kd_Lkg: conc_well_20yr_ug_per_L -100.00 %, time_well_10ug_per_L_yr threshold never reached"
+  ]
+ },
+ "ERT03": {
+  "answer": {
+   "time_breakthrough_25mg_per_L_h": 58.5628506781139,
+   "time_after_switch_5mg_per_L_h": 144.71385779762986
+  },
+  "reference_script": "ref/ERT03/model.py",
+  "verification": "Analytic: Langmuir shock speed q*C0/(theta*C0+rho_b*S(C0)) plus the travelling-wave offset of the C0/2 point; desorption by the method of characteristics (velocity v/(1+rho_b/theta*dS/dC)). Refinement: dx 0.125 cm, dt 0.025 h. Results: [verification.json] analytic time_breakthrough_25mg_per_L_h 58.7301, time_after_switch_5mg_per_L_h 144.261 | vs_analytic: time_breakthrough_25mg_per_L_h -0.28 %, time_after_switch_5mg_per_L_h +0.31 %; refined: time_breakthrough_25mg_per_L_h -0.05 %, time_after_switch_5mg_per_L_h -0.07 %",
+  "trap_runs": [
+   "info_rhob_in_g_per_cm3: time_breakthrough_25mg_per_L_h -94.90 %, time_after_switch_5mg_per_L_h -97.35 %",
+   "trap1_langmuir_params_swapped: time_breakthrough_25mg_per_L_h -59.78 %, time_after_switch_5mg_per_L_h -60.55 %"
+  ]
+ },
+ "ERT04": {
+  "answer": {
+   "conc_centerline_150m_ug_per_L": 40.27173653538023,
+   "conc_offaxis_150m_15m_ug_per_L": 26.279154744620243
+  },
+  "reference_script": "ref/ERT04/model.py",
+  "verification": "Analytic: Wilson & Miller (1978) steady 2-D point-source solution with decay (K0 form). Refinement: 1.25-m grid; XT3D off; 30-year run (steady-state check). Results: [verification.json] analytic conc_centerline_150m_ug_per_L 40.1707, conc_offaxis_150m_15m_ug_per_L 26.3286 | xt3d_off: conc_centerline_150m_ug_per_L -0.00 %, conc_offaxis_150m_15m_ug_per_L -0.00 %; xt3d_off_30yr: conc_centerline_150m_ug_per_L -0.00 %, conc_offaxis_150m_15m_ug_per_L -0.00 %; fine_dx1.25_dt5_xt3doff: conc_centerline_150m_ug_per_L -0.19 %, conc_offaxis_150m_15m_ug_per_L +0.14 %; analytic: conc_centerline_150m_ug_per_L -0.25 %, conc_offaxis_150m_15m_ug_per_L +0.19 %",
+  "trap_runs": [
+   "trap1_mass_rate_kg_not_g: conc_centerline_150m_ug_per_L -99.90 %, conc_offaxis_150m_15m_ug_per_L -99.90 %",
+   "trap1b_per_year_as_per_day: conc_centerline_150m_ug_per_L +36425.00 %, conc_offaxis_150m_15m_ug_per_L +36425.00 %"
+  ]
+ },
+ "ERT05": {
+  "answer": {
+   "conc_0p30m_25yr_mg_per_L": 23.308729067451473,
+   "mass_into_clay_25yr_g_per_m2": 39.75826555375513
+  },
+  "reference_script": "ref/ERT05/model.py",
+  "verification": "Analytic: semi-infinite diffusion with first-order decay (erfc form) and the integral of its surface flux. Refinement: dz 0.25 cm, dt 2.5 d; the +/- half-cell boundary placement is within 0.7 %. Results: [verification.json] analytic conc_0p30m_25yr_mg_per_L 23.1551, mass_into_clay_25yr_g_per_m2 40.0743 | vs_analytic: conc_0p30m_25yr_mg_per_L +0.66 %, mass_into_clay_25yr_g_per_m2 -0.79 %; refined: conc_0p30m_25yr_mg_per_L -0.33 %, mass_into_clay_25yr_g_per_m2 +0.40 %",
+  "trap_runs": [
+   "trap1_De_as_diffc: conc_0p30m_25yr_mg_per_L -32.88 %, mass_into_clay_25yr_g_per_m2 -33.18 %"
+  ]
+ },
+ "MRT01": {
+  "answer": {
+   "chloride_well_2yr_mg_per_L": 57.46691117672091,
+   "chloride_well_15yr_mg_per_L": 54.91209710896553
+  },
+  "reference_script": "ref/MRT01/model.py",
+  "verification": "Time-step refinement (5 d), XT3D off, and a chloride mass balance at 15 yr (well concentration = net SSM mass inflow / Q from the GWT budget). Results: [verification_dt.json] dt5: chloride_well_2yr_mg_per_L +0.23 %, chloride_well_15yr_mg_per_L -0.00 % [verification_mb.json] mass_balance_15yr: -0.00 % | mass_balance: -0.00 % [verification_xt3d.json] xt3d_off: chloride_well_2yr_mg_per_L +0.06 %, chloride_well_15yr_mg_per_L -0.02 %",
+  "trap_runs": [
+   "trap1_chd_inflow_not_in_ssm: chloride_well_2yr_mg_per_L -0.03 %, chloride_well_15yr_mg_per_L -45.82 %",
+   "trap2_river_inflow_not_in_ssm: chloride_well_2yr_mg_per_L -29.95 %, chloride_well_15yr_mg_per_L -33.01 %",
+   "trap3_initial_conc_default_zero: chloride_well_2yr_mg_per_L -51.64 %, chloride_well_15yr_mg_per_L -0.30 %"
+  ]
+ },
+ "MRT02": {
+  "answer": {
+   "perchlorate_extracted_1yr_ug_per_L": 314.07415073266776,
+   "perchlorate_extracted_8yr_ug_per_L": 22.135705124699392,
+   "mass_removed_8yr_kg": 118.02592834109784
+  },
+  "reference_script": "ref/MRT02/model.py",
+  "verification": "Time-step refinement (5 d) and an alternative IST parameterisation (immobile volume fraction 0.5 with porosities rescaled to keep theta_m and theta_im) that must give identical results. Results: [verification_alt.json] alt_volfrac_0.5: perchlorate_extracted_1yr_ug_per_L -0.00 %, perchlorate_extracted_8yr_ug_per_L -0.00 %, mass_removed_8yr_kg -0.00 % [verification_dt.json] dt5: perchlorate_extracted_1yr_ug_per_L +0.22 %, perchlorate_extracted_8yr_ug_per_L -1.56 %, mass_removed_8yr_kg +0.05 %",
+  "trap_runs": [
+   "trap1_porosity_per_aquifer_volume: perchlorate_extracted_1yr_ug_per_L -12.32 %, perchlorate_extracted_8yr_ug_per_L -95.47 %, mass_removed_8yr_kg -41.78 %",
+   "trap2_cim_default_zero: perchlorate_extracted_1yr_ug_per_L -70.44 %, perchlorate_extracted_8yr_ug_per_L -80.90 %, mass_removed_8yr_kg -72.05 %",
+   "trap3_zeta_not_scaled: perchlorate_extracted_1yr_ug_per_L +10.99 %, perchlorate_extracted_8yr_ug_per_L -74.06 %, mass_removed_8yr_kg +2.42 %"
+  ]
+ },
+ "MRT03": {
+  "answer": {
+   "tce_shallow_1to2m_12yr_ug_per_L": 44.59739354578152,
+   "tce_deep_7to8m_12yr_ug_per_L": 19.927571488467684
+  },
+  "reference_script": "ref/MRT03/model.py",
+  "verification": "Time-step refinement (7.5 d), XT3D off, and vertical refinement to 0.5-m layers (screen averages). Results: [verification_dt.json] dt7.5: tce_shallow_1to2m_12yr_ug_per_L +0.72 %, tce_deep_7to8m_12yr_ug_per_L +0.45 % [verification_vref.json] vertical_refined_0.5m: tce_shallow_1to2m_12yr_ug_per_L +2.15 %, tce_deep_7to8m_12yr_ug_per_L -0.14 % [verification_xt3d.json] xt3d_off: tce_shallow_1to2m_12yr_ug_per_L -0.00 %, tce_deep_7to8m_12yr_ug_per_L -0.00 %",
+  "trap_runs": [
+   "trap1_vertical_transverse_in_ATV: tce_shallow_1to2m_12yr_ug_per_L -50.70 %, tce_deep_7to8m_12yr_ug_per_L -10.02 %",
+   "trap2_koc_mLg_not_converted: tce_shallow_1to2m_12yr_ug_per_L -100.00 %, tce_deep_7to8m_12yr_ug_per_L -100.00 %",
+   "trap2b_rhob_left_in_gcm3: tce_shallow_1to2m_12yr_ug_per_L +275.44 %, tce_deep_7to8m_12yr_ug_per_L +377.77 %",
+   "trap3_K_ft_per_d_not_converted: tce_shallow_1to2m_12yr_ug_per_L +585.65 %, tce_deep_7to8m_12yr_ug_per_L +853.55 %"
+  ]
+ },
+ "MRT04": {
+  "answer": {
+   "peak_atrazine_well_ug_per_L": 0.2203297432537685,
+   "time_well_exceeds_0p1_ug_per_L_yr": 8.686002344185235
+  },
+  "reference_script": "ref/MRT04/model.py",
+  "verification": "Alternative unit system (model in mg/L with bulk density in kg/L and Kf unchanged), time-step refinement (7.5 d), XT3D off. Results: [verification_alt.json] alt_units_mg_per_L: peak_atrazine_well_ug_per_L -0.00 %, time_well_exceeds_0p1_ug_per_L_yr +0.00 % [verification_dt.json] dt7.5: peak_atrazine_well_ug_per_L +0.35 %, time_well_exceeds_0p1_ug_per_L_yr -0.06 % [verification_xt3d.json] xt3d_off: peak_atrazine_well_ug_per_L +1.19 %, time_well_exceeds_0p1_ug_per_L_yr -0.19 %",
+  "trap_runs": [
+   "trap1_freundlich_kf_not_converted: peak_atrazine_well_ug_per_L -100.00 %, time_well_exceeds_0p1_ug_per_L_yr threshold never reached",
+   "trap1b_freundlich_kf_ug_per_kg_with_rhob_kgm3: peak_atrazine_well_ug_per_L -100.00 %, time_well_exceeds_0p1_ug_per_L_yr threshold never reached",
+   "trap1c_freundlich_kf_linear_conversion: peak_atrazine_well_ug_per_L +30.08 %, time_well_exceeds_0p1_ug_per_L_yr -40.52 %",
+   "trap2_particle_density_as_bulk_density: peak_atrazine_well_ug_per_L -15.32 %, time_well_exceeds_0p1_ug_per_L_yr +25.46 %"
+  ]
+ },
+ "MRT05": {
+  "answer": {
+   "tds_drain_outflow_25yr_mg_per_L": 886.7258103162636,
+   "tds_obs_well_25yr_mg_per_L": 1240.8502570137496
+  },
+  "reference_script": "ref/MRT05/model.py",
+  "verification": "Time-step refinement (15 d), XT3D off, and salt balance (flow-weighted drain TDS = DRN mass outflow / drain water outflow from the GWT budget). Results: [verification_dt.json] dt15: tds_drain_outflow_25yr_mg_per_L +0.07 %, tds_obs_well_25yr_mg_per_L +0.00 % [verification_mb.json] mass_balance_25yr: -0.00 % [verification_xt3d.json] xt3d_off: tds_drain_outflow_25yr_mg_per_L -0.14 %, tds_obs_well_25yr_mg_per_L +0.03 %",
+  "trap_runs": [
+   "trap1_et_removes_salt_default_ssm: tds_drain_outflow_25yr_mg_per_L -32.12 %, tds_obs_well_25yr_mg_per_L -56.24 %",
+   "trap2_unweighted_drain_average: tds_drain_outflow_25yr_mg_per_L +13.53 %, tds_obs_well_25yr_mg_per_L +0.00 %",
+   "trap3_canal_seepage_not_in_ssm: tds_drain_outflow_25yr_mg_per_L -29.08 %, tds_obs_well_25yr_mg_per_L -55.46 %"
+  ]
+ },
+ "HRT01": {
+  "answer": {
+   "dce_well_25yr_ug_per_L": 677.9933309620951,
+   "time_tce_well_exceeds_5_ug_per_L_yr": 8.83110414234463,
+   "pce_well_25yr_ug_per_L": 3.3657959132563744
+  },
+  "reference_script": "ref/HRT01/model.py",
+  "verification": "API coupling checked three ways: (1) single-cell batch run vs Bateman solution (dt 10 d and 1 d), (2) sequential non-API coupling (PCE run first, daughters with per-step SRC stress periods), (3) time-step refinement (5 d); a lagged (explicit) coupling changes the answers < 0.3 %. Results: [verification_batch.json] batch_bateman_dt10.0: pce_10yr +1.64 %, tce_10yr +0.46 %, dce_10yr -0.18 % | batch_bateman_dt1.0: pce_10yr +0.16 %, tce_10yr +0.05 %, dce_10yr -0.02 % [verification_dt.json] dt5: dce_well_25yr_ug_per_L +0.01 %, time_tce_well_exceeds_5_ug_per_L_yr +0.62 %, pce_well_25yr_ug_per_L +0.10 % [verification_seq.json] sequential_src: dce_well_25yr_ug_per_L +0.00 %, time_tce_well_exceeds_5_ug_per_L_yr -0.00 %, pce_well_25yr_ug_per_L +0.00 %",
+  "trap_runs": [
+   "info_lagged_coupling: dce_well_25yr_ug_per_L -0.00 %, time_tce_well_exceeds_5_ug_per_L_yr +0.31 %, pce_well_25yr_ug_per_L +0.00 %",
+   "trap1_mass_yield_unity: dce_well_25yr_ug_per_L +71.06 %, time_tce_well_exceeds_5_ug_per_L_yr -2.07 %, pce_well_25yr_ug_per_L +0.00 %",
+   "trap2_no_production_from_sorbed_parent: dce_well_25yr_ug_per_L -75.31 %, time_tce_well_exceeds_5_ug_per_L_yr +10.06 %, pce_well_25yr_ug_per_L +0.00 %",
+   "trap3_foc_percent_as_fraction: dce_well_25yr_ug_per_L -100.00 %, time_tce_well_exceeds_5_ug_per_L_yr threshold never reached, pce_well_25yr_ug_per_L -100.00 %",
+   "trap4_no_production_in_source_cells: dce_well_25yr_ug_per_L -27.16 %, time_tce_well_exceeds_5_ug_per_L_yr +3.25 %, pce_well_25yr_ug_per_L +0.00 %"
+  ]
+ },
+ "HRT02": {
+  "answer": {
+   "no3N_pumped_15yr_mg_per_L": 5.328808060117953,
+   "time_pumped_exceeds_6_mgN_per_L_yr": 17.30817652241995
+  },
+  "reference_script": "ref/HRT02/model.py",
+  "verification": "Time-step refinement (15 d); flow-weighted mixture of the two screened cells from MAW connection flows vs the MWT well concentration; XT3D off (default XT3D is prescribed in the text). Results: [verification_dt.json] dt15: no3N_pumped_15yr_mg_per_L -0.01 %, time_pumped_exceeds_6_mgN_per_L_yr -0.01 % [verification_fw.json] MAW-flow-weighted cells vs MWT: +0.00 % [verification_xt3d.json] xt3d_off: no3N_pumped_15yr_mg_per_L -3.73 %, time_pumped_exceeds_6_mgN_per_L_yr +4.04 %",
+  "trap_runs": [
+   "trap1_nitrate_as_NO3_used_as_N: no3N_pumped_15yr_mg_per_L +334.73 %, time_pumped_exceeds_6_mgN_per_L_yr -74.33 %",
+   "trap2_unweighted_mean_of_screened_cells: no3N_pumped_15yr_mg_per_L +31.82 %, time_pumped_exceeds_6_mgN_per_L_yr -34.25 %",
+   "trap3_river_infiltration_not_in_ssm: no3N_pumped_15yr_mg_per_L -17.27 %, time_pumped_exceeds_6_mgN_per_L_yr +18.65 %",
+   "trap4_zero_order_rate_per_aquifer_volume_entered_directly: no3N_pumped_15yr_mg_per_L +34.83 %, time_pumped_exceeds_6_mgN_per_L_yr -32.42 %",
+   "trap5_initial_nitrate_default_zero: no3N_pumped_15yr_mg_per_L -15.91 %, time_pumped_exceeds_6_mgN_per_L_yr +15.06 %",
+   "trap6_layer1_confined_default_icelltype: no3N_pumped_15yr_mg_per_L -4.09 %, time_pumped_exceeds_6_mgN_per_L_yr +7.20 %"
+  ]
+ },
+ "HRT03": {
+  "answer": {
+   "min_interception_rate_m3_per_d": 312.18772510313056
+  },
+  "reference_script": "ref/HRT03/model.py",
+  "verification": "Bracketing at 0.97 Q* and 1.03 Q* (max concentration above / below 5 ug/L) and the full bisection repeated with 7.5-d steps. Results: [verification_bracket.json] bracket max conc: 0.97Q* 5.459 ug/L, 1.00Q* 5.000 ug/L, 1.03Q* 4.582 ug/L [verification_dt.json] Q* with 7.5-d steps: +0.01 %",
+  "trap_runs": [
+   "info_decay_in_sorbed_phase_too: min_interception_rate_m3_per_d -17.89 %",
+   "trap1_confined_icelltype_default: min_interception_rate_m3_per_d +20.47 %",
+   "trap2_koc_L_per_kg_not_converted: min_interception_rate_m3_per_d -100.00 %",
+   "trap3_end_of_horizon_instead_of_max: min_interception_rate_m3_per_d -100.00 %",
+   "trap4_mgd_as_million_litres: min_interception_rate_m3_per_d -49.15 %"
+  ]
+ },
+ "HRT04": {
+  "answer": {
+   "influent_tce_3yr_ug_per_L": 439.5219533066271,
+   "time_influent_below_100_ug_per_L_yr": 9.682996379928765,
+   "tce_mass_in_clay_10yr_kg": 27.286798879782424
+  },
+  "reference_script": "ref/HRT04/model.py",
+  "verification": "Time-step refinement (5 d) and an alternative IST parameterisation (immobile fraction 0.40, porosities and bulk densities rescaled to keep theta and f*rho_b) that must give identical results. Results: [verification_alt.json] alt_volfrac_0.40: influent_tce_3yr_ug_per_L +0.00 %, time_influent_below_100_ug_per_L_yr +0.00 %, tce_mass_in_clay_10yr_kg +0.00 % [verification_dt.json] dt5: influent_tce_3yr_ug_per_L -0.03 %, time_influent_below_100_ug_per_L_yr -0.15 %, tce_mass_in_clay_10yr_kg -0.83 %",
+  "trap_runs": [
+   "trap1_bulk_porosities_entered_as_domain_porosities: influent_tce_3yr_ug_per_L -13.17 %, time_influent_below_100_ug_per_L_yr -17.87 %, tce_mass_in_clay_10yr_kg -51.54 %",
+   "trap2_cim_default_zero: influent_tce_3yr_ug_per_L -87.18 %, time_influent_below_100_ug_per_L_yr -86.43 %, tce_mass_in_clay_10yr_kg -90.05 %",
+   "trap3_domain_bulk_density_scaled_by_volfrac: influent_tce_3yr_ug_per_L -19.17 %, time_influent_below_100_ug_per_L_yr -28.37 %, tce_mass_in_clay_10yr_kg -77.32 %",
+   "trap4_unweighted_influent: influent_tce_3yr_ug_per_L -26.00 %, time_influent_below_100_ug_per_L_yr -12.66 %, tce_mass_in_clay_10yr_kg +0.00 %",
+   "trap5_clay_mass_without_sorbed: influent_tce_3yr_ug_per_L +0.00 %, time_influent_below_100_ug_per_L_yr +0.00 %, tce_mass_in_clay_10yr_kg -65.96 %"
+  ]
+ },
+ "HRT05": {
+  "answer": {
+   "lake_sulfate_30yr_mg_per_L": 794.642085821724,
+   "time_lake_exceeds_600_mg_per_L_yr": 21.371821746412362
+  },
+  "reference_script": "ref/HRT05/model.py",
+  "verification": "Time-step refinement (15 d) and a lake sulfate mass balance from the LKT budget (V*C0 + integral of net mass inflow = V*C(30 yr)). Results: [verification_dt.json] dt15: lake_sulfate_30yr_mg_per_L +0.00 %, time_lake_exceeds_600_mg_per_L_yr -0.00 % [verification_mb.json] mass_balance: +0.00 %",
+  "trap_runs": [
+   "trap1_runoff_concentration_not_set_in_LKT: lake_sulfate_30yr_mg_per_L -52.59 %, time_lake_exceeds_600_mg_per_L_yr threshold never reached",
+   "trap2_east_boundary_inflow_conc_missing: lake_sulfate_30yr_mg_per_L -9.25 %, time_lake_exceeds_600_mg_per_L_yr +9.63 %",
+   "trap3_aquifer_initial_sulfate_default_zero: lake_sulfate_30yr_mg_per_L -22.58 %, time_lake_exceeds_600_mg_per_L_yr +36.53 %",
+   "trap4_lake_wall_connections_omitted: lake_sulfate_30yr_mg_per_L +11.45 %, time_lake_exceeds_600_mg_per_L_yr -11.92 %",
+   "trap5_runoff_Ls_not_converted: lake_sulfate_30yr_mg_per_L -43.64 %, time_lake_exceeds_600_mg_per_L_yr threshold never reached"
+  ]
+ }
+}

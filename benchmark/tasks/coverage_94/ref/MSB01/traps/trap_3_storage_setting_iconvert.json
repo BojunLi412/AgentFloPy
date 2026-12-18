@@ -1,0 +1,25 @@
+{
+ "trap": "3_storage_setting_iconvert",
+ "description": "STO ICONVERT left at 0 for layer 1 (Sy never used; layer 1 has no storage because SS must be 0 with CSUB)",
+ "changed": {
+  "l1_iconvert": 0
+ },
+ "keys": {
+  "subsidence_end_pumping_mm": {
+   "reference": 38.88979360029911,
+   "trap": 56.209407171000215,
+   "shift_over_tol": 14.85
+  },
+  "residual_subsidence_mm": {
+   "reference": 35.28083600248138,
+   "trap": 51.61343625797762,
+   "shift_over_tol": 15.43
+  },
+  "drawdown_l3_hospital_m": {
+   "reference": 15.90140314534542,
+   "trap": 18.457531025445707,
+   "shift_over_tol": 5.36
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

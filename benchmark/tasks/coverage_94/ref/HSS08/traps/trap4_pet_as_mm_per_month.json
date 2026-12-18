@@ -1,0 +1,41 @@
+{
+ "task": "HSS08",
+ "trap": 4,
+ "name": "pet_as_mm_per_month",
+ "trap_type": "unit_conversion",
+ "description": "The potential-ET column (mm/d) converted like the two mm/month columns (divided by the days of the month).",
+ "keys": {
+  "ditch_outflow_2025_m3": {
+   "ref": 21739.165694398573,
+   "value": 30064.340733776102,
+   "shift": 8325.17503937753,
+   "tol_abs": 1086.9582847199288,
+   "ratio": 7.659148613529944
+  },
+  "fen_et_2027_m3": {
+   "ref": 30677.19657109289,
+   "value": 1319.9599779109767,
+   "shift": -29357.23659318191,
+   "tol_abs": 1227.0878628437156,
+   "ratio": 23.92431502431127
+  },
+  "p1_depth_31aug2026_m": {
+   "ref": 0.3968163248943668,
+   "value": 0.12987038905518133,
+   "shift": -0.26694593583918547,
+   "tol_abs": 0.015,
+   "ratio": 17.796395722612367
+  },
+  "p1_depth_31aug2027_m": {
+   "ref": 0.2196912463969909,
+   "value": -0.002176834404249206,
+   "shift": -0.2218680808012401,
+   "tol_abs": 0.015,
+   "ratio": 14.79120538674934
+  }
+ },
+ "max_shift_over_tol": 23.92431502431127,
+ "proven": 1.0,
+ "comfortable": 1.0,
+ "note": ""
+}

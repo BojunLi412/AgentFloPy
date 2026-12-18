@@ -1,0 +1,10 @@
+{
+ "q_min": 344.11865234375,
+ "capture_at_1.01q": 1.0,
+ "capture_at_0.99q": 0.985,
+ "capture_at_0.97q": 0.975,
+ "q_min_no_newton": 343.7548828125,
+ "rel_diff_no_newton": 0.0010571049513660776,
+ "q_min_lattice_20x40": 341.93603515625,
+ "rel_diff_lattice": 0.006342629708196466
+}

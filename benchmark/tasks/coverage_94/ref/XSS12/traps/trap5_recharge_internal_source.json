@@ -1,0 +1,41 @@
+{
+ "task": "XSS12",
+ "trap": 5,
+ "name": "recharge_internal_source",
+ "trap_type": "mf6_behavior",
+ "description": "RCH written without IFLOWFACE (default 0): recharge is a source spread inside the cell, the vertical velocity at the water table is zero and particles released on it stay near the top of the aquifer.",
+ "keys": {
+  "median_travel_time_yr": {
+   "ref": 26.03153201557977,
+   "value": 37.69245117330434,
+   "shift": 11.660919157724571,
+   "tol_abs": 1.5618919209347861,
+   "ratio": 7.465893767313655
+  },
+  "fraction_older_50yr": {
+   "ref": 0.26397919375812745,
+   "value": 0.35240572171651496,
+   "shift": 0.08842652795838751,
+   "tol_abs": 0.012,
+   "ratio": 7.368877329865626
+  },
+  "wellfield_capture_fraction": {
+   "ref": 0.3842652795838752,
+   "value": 0.2893368010403121,
+   "shift": -0.09492847854356307,
+   "tol_abs": 0.03,
+   "ratio": 3.164282618118769
+  },
+  "river_net_gain_m3_per_d": {
+   "ref": 3498.5910760507545,
+   "value": 3498.5910760507545,
+   "shift": 0.0,
+   "tol_abs": 104.95773228152264,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 7.465893767313655,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

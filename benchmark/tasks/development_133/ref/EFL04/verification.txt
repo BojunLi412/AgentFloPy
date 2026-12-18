@@ -1,0 +1,1 @@
+Analytical series resistance (1960 m / 12 m/d + 0.6 m / 0.004 m/d = 313.33 d): Q = 239.3617 m3/d, h(1180) = 38.45745 m, h(1220) = 36.01064 m. Reference MF6: identical to 1e-6. 10-row version: identical. Trap (HYDCHR = 0.004 instead of 0.00667): Q = 181.45 (-24.2 %, 24x tol), h1180 = 38.831 (+0.373 m, 7.5x tol), h1220 = 35.766 (-0.245 m, 4.9x tol).

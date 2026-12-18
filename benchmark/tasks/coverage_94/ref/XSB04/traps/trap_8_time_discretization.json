@@ -1,0 +1,27 @@
+{
+ "trap": "8_time_discretization",
+ "description": "one time step per year",
+ "changed": {
+  "nstp": 1
+ },
+ "keys": {
+  "subsidence_design_mm": {
+   "reference": 84.62342466779822,
+   "trap": 84.11412965170237,
+   "shift_over_tol": 0.2
+  },
+  "years_to_limit_design": {
+   "reference": 8.958419346941191,
+   "trap": 9.537656274742764,
+   "shift_over_tol": 2.16
+  },
+  "drawdown_town_design_m": {
+   "reference": 5.2976047762407745,
+   "trap": 5.280271542967512,
+   "shift_over_tol": 0.11
+  }
+ },
+ "note": "",
+ "max_abs_budget_discrepancy_pct": 0.0,
+ "moves_a_key_beyond_tol": true
+}

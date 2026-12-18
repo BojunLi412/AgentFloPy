@@ -1,0 +1,11 @@
+{
+ "what": "stored heat computed with the heat capacity of the pore water only (solids left out)",
+ "keys": {
+  "heat_stored_east_change_MWh": {
+   "reference": 2523.8436,
+   "trap": 1001.4949,
+   "shift_in_tol": -12.06
+  }
+ },
+ "max_abs_shift_in_tol": 12.06
+}

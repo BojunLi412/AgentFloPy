@@ -1,0 +1,46 @@
+{
+ "trap": "1_mf6_cdb_gravity_not_converted_ft_s",
+ "description": "Model in ft and seconds, correct DFW LENGTH_CONVERSION 3.28081, CDB width = 20-ft cell edge as documented. MF6 CDB hard-wires g = 9.80665 (it ignores the DFW conversions), so in feet the brink discharge is too small by sqrt(32.174/9.807).",
+ "answer": {
+  "peak_outflow_cfs": 17.1426006996644,
+  "time_of_peak_min": 65.0,
+  "runoff_depth_in": 0.9513153209496819,
+  "infiltration_depth_in": 1.4787713766941353,
+  "max_depth_outlet_in": 1.8779387783874881
+ },
+ "shifts": {
+  "peak_outflow_cfs": {
+   "value": 17.1426006996644,
+   "reference": 17.167404914059517,
+   "shift": 0.001444843557852145,
+   "shift_over_tol": 0.02064062225503064
+  },
+  "time_of_peak_min": {
+   "value": 65.0,
+   "reference": 65.0,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "runoff_depth_in": {
+   "value": 0.9513153209496819,
+   "reference": 0.9516495459808262,
+   "shift": 0.0003512060007340818,
+   "shift_over_tol": 0.011706866691136061
+  },
+  "infiltration_depth_in": {
+   "value": 1.4787713766941353,
+   "reference": 1.4784225488507798,
+   "shift": 0.00023594597067434536,
+   "shift_over_tol": 0.011797298533717268
+  },
+  "max_depth_outlet_in": {
+   "value": 1.8779387783874881,
+   "reference": 1.2476768569690648,
+   "shift": 0.5051483626533678,
+   "shift_over_tol": 4.209569688778065
+  }
+ },
+ "moved_beyond_tol": [
+  "max_depth_outlet_in"
+ ]
+}

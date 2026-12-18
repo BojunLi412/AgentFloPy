@@ -1,0 +1,58 @@
+{
+  "sto_confined": {
+    "answer": {
+      "max_daily_mean_flow_m3s": 1.5174360248332306,
+      "seepage_volume_m3": 129433.43838408374
+    },
+    "rel_shift": {
+      "max_daily_mean_flow_m3s": 7.539926053130342,
+      "seepage_volume_m3": 5.9901389887767476
+    },
+    "shift_over_tol": {
+      "max_daily_mean_flow_m3s": 251.33086843767808,
+      "seepage_volume_m3": 119.80277977553494
+    }
+  },
+  "no_time_conversion": {
+    "answer": {
+      "max_daily_mean_flow_m3s": 0.17847066556268024,
+      "seepage_volume_m3": 444642.15983655286
+    },
+    "rel_shift": {
+      "max_daily_mean_flow_m3s": 0.004408925065391069,
+      "seepage_volume_m3": 23.013195788744426
+    },
+    "shift_over_tol": {
+      "max_daily_mean_flow_m3s": 0.14696416884636895,
+      "seepage_volume_m3": 460.2639157748885
+    }
+  },
+  "no_steady_start": {
+    "answer": {
+      "max_daily_mean_flow_m3s": 0.14273880361795882,
+      "seepage_volume_m3": 20687.603888444643
+    },
+    "rel_shift": {
+      "max_daily_mean_flow_m3s": -0.19668519274568397,
+      "seepage_volume_m3": 0.1172478173365806
+    },
+    "shift_over_tol": {
+      "max_daily_mean_flow_m3s": 6.556173091522799,
+      "seepage_volume_m3": 2.3449563467316117
+    }
+  },
+  "seepage_drn_term_only": {
+    "answer": {
+      "max_daily_mean_flow_m3s": 0.17768725576692887,
+      "seepage_volume_m3": 0.013762264701188166
+    },
+    "rel_shift": {
+      "max_daily_mean_flow_m3s": 0.0,
+      "seepage_volume_m3": -0.9999992567597349
+    },
+    "shift_over_tol": {
+      "max_daily_mean_flow_m3s": 0.0,
+      "seepage_volume_m3": 19.999985135194695
+    }
+  }
+}

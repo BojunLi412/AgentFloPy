@@ -1,0 +1,10 @@
+{
+  "fitted_k": 0.029906758462819472,
+  "forward_stage": 98.3776959596168,
+  "obs_stage": 98.377696,
+  "stage_residual_m": -4.038319900701026e-08,
+  "secant_fit_k": 0.029906754083241383,
+  "secant_iterations": 8,
+  "k_if_reading_plus_0.005ft": 0.029737795592718174,
+  "k_if_reading_minus_0.005ft": 0.030077459771670745
+}

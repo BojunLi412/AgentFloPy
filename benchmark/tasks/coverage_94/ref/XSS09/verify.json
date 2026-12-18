@@ -1,0 +1,661 @@
+{
+ "balance": {
+  "sump_volume": {
+   "reference_ML": 3721.9391745474773,
+   "listing_cumulative_DRN_plus_DRN_TO_MVR_ML": 3721.93925,
+   "from_all_other_budget_terms_ML": 3721.9414696716667,
+   "mover_budget_PIT_to_SFR_ML": 2419.2577154626774,
+   "mover_volume_over_share_ML": 3721.9349468656574,
+   "rel_diff_listing": 2.0272368545719094e-08,
+   "rel_diff_other_terms": 6.166474200207535e-07,
+   "rel_diff_mover": -1.1358814912385887e-06
+  },
+  "creek_flow_at_gauge": {
+   "end_of_pumping": {
+    "reference_ML_d": 4.697765675998678,
+    "reach_balance_ML_d": 4.697765675998677,
+    "of_which_upstream_inflow": 2.6,
+    "from_mover_ML_d": 1.6566350528986684,
+    "groundwater_gain_ML_d": 0.4411306231000081,
+    "rel_diff": -1.8906401062911916e-16
+   },
+   "day_6940": {
+    "reference_ML_d": 3.16010002721252,
+    "reach_balance_ML_d": 3.1601000272125197,
+    "from_mover_ML_d": 0.0,
+    "groundwater_gain_ML_d": 0.560100027212521,
+    "rel_diff": -1.405301117135167e-16
+   }
+  },
+  "pit_lake_time": {
+   "reference_days": 1202.0801712711232,
+   "days_from_the_volume_that_entered_the_deep_void": 1201.9881818017452,
+   "rel_diff": -7.652523648291837e-05,
+   "deep_void_area_m2": 93750.0,
+   "deep_void_volume_140_to_165m_m3": 2343750.0,
+   "all_void_cells_at_the_step_nearest_the_crossing": {
+    "day_after_stop": 1254.129902263579,
+    "inflow_since_stop_m3": 2500056.203502875,
+    "change_of_stored_water_from_heads_m3": 2499900.866999933,
+    "of_which_on_the_benches_layer1_m3": 68493.93504191458,
+    "mean_water_depth_on_the_benches_m": 0.10890961099832382
+   }
+  },
+  "budget_terms_at_end_of_pumping_m3": {
+   "STO-SS_IN": 29588.47265625,
+   "STO-SY_IN": 3709885.0,
+   "WEL_IN": 0.0,
+   "DRN_IN": 0.0,
+   "DRN-TO-MVR_IN": 0.0,
+   "GHB_IN": 9267.671875,
+   "RCH_IN": 3605757.25,
+   "MAW_IN": 0.15770000219345093,
+   "SFR_IN": 40041.80859375,
+   "TOTAL_IN": 7394540.5,
+   "STO-SS_OUT": 26.32670021057129,
+   "STO-SY_OUT": 29799.939453125,
+   "WEL_OUT": 95030.0,
+   "DRN_OUT": 1302681.5,
+   "DRN-TO-MVR_OUT": 2419257.75,
+   "GHB_OUT": 641720.625,
+   "RCH_OUT": 0.0,
+   "MAW_OUT": 1262299.625,
+   "SFR_OUT": 1643722.375,
+   "TOTAL_OUT": 7394538.0,
+   "IN-OUT": 2.397599935531616,
+   "PERCENT_DISCREPANCY": 0.0,
+   "tslen": 7.652490913677826e-42
+  }
+ },
+ "solver": {
+  "closure_10x_tighter": {
+   "sump_volume_ML": {
+    "value": 3721.94060547507,
+    "rel_change": 3.844575436166341e-07,
+    "change_over_tol": 1.2815251453887802e-05
+   },
+   "creek_flow_gauge_end_of_pumping_ML_per_d": {
+    "value": 4.697765567076834,
+    "rel_change": -2.3185882715519027e-08,
+    "change_over_tol": 1.1592941357759513e-06
+   },
+   "creek_flow_gauge_2046_ML_per_d": {
+    "value": 3.160099326228782,
+    "rel_change": -2.2182327525402897e-07,
+    "change_over_tol": 1.1091163762701448e-05
+   },
+   "drawdown_mb3_end_of_pumping_m": {
+    "value": 22.596121974939365,
+    "rel_change": -7.391015911743386e-08,
+    "change_over_tol": 2.4636719705811285e-06
+   },
+   "pit_lake_days_to_165m": {
+    "value": 1202.081241159312,
+    "rel_change": 8.900306438491389e-07,
+    "change_over_tol": 1.7800612876982775e-05
+   },
+   "run_s": 17.02624225616455,
+   "non_converged_steps": 0,
+   "max_abs_percent_discrepancy": 0.0
+  },
+  "closure_at_the_limit_of_the_text_1mm": {
+   "sump_volume_ML": {
+    "value": 3721.963927385604,
+    "rel_change": 6.6505219365720505e-06,
+    "change_over_tol": 0.0002216840645524017
+   },
+   "creek_flow_gauge_end_of_pumping_ML_per_d": {
+    "value": 4.697779828609277,
+    "rel_change": 3.0126259109330004e-06,
+    "change_over_tol": 0.00015063129554665
+   },
+   "creek_flow_gauge_2046_ML_per_d": {
+    "value": 3.1601877313249678,
+    "rel_change": 2.7753587447354036e-05,
+    "change_over_tol": 0.0013876793723677017
+   },
+   "drawdown_mb3_end_of_pumping_m": {
+    "value": 22.596213870219913,
+    "rel_change": 3.992950245410542e-06,
+    "change_over_tol": 0.00013309834151368471
+   },
+   "pit_lake_days_to_165m": {
+    "value": 1201.9460128708115,
+    "rel_change": -0.00011160520198066182,
+    "change_over_tol": 0.0022321040396132362
+   },
+   "run_s": 11.558629751205444,
+   "non_converged_steps": 0,
+   "max_abs_percent_discrepancy": 0.009999999776482582
+  },
+  "flopy_complex_preset_closure_1mm": {
+   "sump_volume_ML": {
+    "value": 3721.963927385604,
+    "rel_change": 6.6505219365720505e-06,
+    "change_over_tol": 0.0002216840645524017
+   },
+   "creek_flow_gauge_end_of_pumping_ML_per_d": {
+    "value": 4.697779828609277,
+    "rel_change": 3.0126259109330004e-06,
+    "change_over_tol": 0.00015063129554665
+   },
+   "creek_flow_gauge_2046_ML_per_d": {
+    "value": 3.1601877313249678,
+    "rel_change": 2.7753587447354036e-05,
+    "change_over_tol": 0.0013876793723677017
+   },
+   "drawdown_mb3_end_of_pumping_m": {
+    "value": 22.596213870219913,
+    "rel_change": 3.992950245410542e-06,
+    "change_over_tol": 0.00013309834151368471
+   },
+   "pit_lake_days_to_165m": {
+    "value": 1201.9460128708115,
+    "rel_change": -0.00011160520198066182,
+    "change_over_tol": 0.0022321040396132362
+   },
+   "run_s": 11.465373277664185,
+   "non_converged_steps": 0,
+   "max_abs_percent_discrepancy": 0.009999999776482582
+  },
+  "backtracking_off_theta_0p6": {
+   "failed": "od:     2    Time step:    40\n    Solving:  Stress period:     3    Time step:     1\n \n Run end date and time (yyyy/mm/dd hh:mm:ss): 2026/10/07 20:30:00\n Elapsed run time: 11.153 Seconds\n \n\nERROR REPORT:\n\n  1.  Simulation convergence failure occurred 1 time(s).\n Premature termination of simulation.\n"
+  }
+ },
+ "open": {
+  "newton_without_under_relaxation_keyword": {
+   "sump_volume_ML": {
+    "value": 3721.941231906483,
+    "rel_change": 5.527653487655719e-07,
+    "change_over_tol": 1.8425511625519064e-05
+   },
+   "creek_flow_gauge_end_of_pumping_ML_per_d": {
+    "value": 4.697765711117766,
+    "rel_change": 7.475700259273515e-09,
+    "change_over_tol": 3.7378501296367576e-07
+   },
+   "creek_flow_gauge_2046_ML_per_d": {
+    "value": 3.160099830199881,
+    "rel_change": -6.234379842252523e-08,
+    "change_over_tol": 3.117189921126262e-06
+   },
+   "drawdown_mb3_end_of_pumping_m": {
+    "value": 22.59612331425211,
+    "rel_change": -1.4638366880830248e-08,
+    "change_over_tol": 4.879455626943416e-07
+   },
+   "pit_lake_days_to_165m": {
+    "value": 1202.0799791382237,
+    "rel_change": -1.59833681663158e-07,
+    "change_over_tol": 3.1966736332631602e-06
+   },
+   "run_s": 15.204235792160034,
+   "non_converged_steps": 0,
+   "max_abs_percent_discrepancy": 0.0
+  },
+  "steady_period_0p001_day": {
+   "sump_volume_ML": {
+    "value": 3721.9391745474773,
+    "rel_change": 0.0,
+    "change_over_tol": 0.0
+   },
+   "creek_flow_gauge_end_of_pumping_ML_per_d": {
+    "value": 4.697765675998678,
+    "rel_change": 0.0,
+    "change_over_tol": 0.0
+   },
+   "creek_flow_gauge_2046_ML_per_d": {
+    "value": 3.160100027191691,
+    "rel_change": -6.591283829699074e-12,
+    "change_over_tol": 3.295641914849537e-10
+   },
+   "drawdown_mb3_end_of_pumping_m": {
+    "value": 22.59612364502246,
+    "rel_change": 0.0,
+    "change_over_tol": 0.0
+   },
+   "pit_lake_days_to_165m": {
+    "value": 1202.0801712711227,
+    "rel_change": -3.7830035113681127e-16,
+    "change_over_tol": 7.566007022736225e-15
+   },
+   "run_s": 14.418347835540771,
+   "non_converged_steps": 0,
+   "max_abs_percent_discrepancy": 0.0
+  },
+  "initial_well_head_170": {
+   "sump_volume_ML": {
+    "value": 3721.9390817972903,
+    "rel_change": -2.4919855637904712e-08,
+    "change_over_tol": 8.306618545968238e-07
+   },
+   "creek_flow_gauge_end_of_pumping_ML_per_d": {
+    "value": 4.697765642790773,
+    "rel_change": -7.068872132137766e-09,
+    "change_over_tol": 3.534436066068883e-07
+   },
+   "creek_flow_gauge_2046_ML_per_d": {
+    "value": 3.160100000061921,
+    "rel_change": -8.591689778329033e-09,
+    "change_over_tol": 4.295844889164517e-07
+   },
+   "drawdown_mb3_end_of_pumping_m": {
+    "value": 22.596123187987672,
+    "rel_change": -2.0226247390247347e-08,
+    "change_over_tol": 6.742082463415782e-07
+   },
+   "pit_lake_days_to_165m": {
+    "value": 1202.0799533750123,
+    "rel_change": -1.8126587230472817e-07,
+    "change_over_tol": 3.625317446094563e-06
+   },
+   "run_s": 14.458653688430786,
+   "non_converged_steps": 0,
+   "max_abs_percent_discrepancy": 0.0
+  },
+  "recovery_steps_geometric_1p2_x40": {
+   "sump_volume_ML": {
+    "value": 3721.9391745474773,
+    "rel_change": 0.0,
+    "change_over_tol": 0.0
+   },
+   "creek_flow_gauge_end_of_pumping_ML_per_d": {
+    "value": 4.697765675998678,
+    "rel_change": 0.0,
+    "change_over_tol": 0.0
+   },
+   "creek_flow_gauge_2046_ML_per_d": {
+    "value": 3.159219726686568,
+    "rel_change": -0.000278567297987911,
+    "change_over_tol": 0.01392836489939555
+   },
+   "drawdown_mb3_end_of_pumping_m": {
+    "value": 22.59612364502246,
+    "rel_change": 0.0,
+    "change_over_tol": 0.0
+   },
+   "pit_lake_days_to_165m": {
+    "value": 1203.8887300369984,
+    "rel_change": 0.0015045242481312783,
+    "change_over_tol": 0.03009048496262556
+   },
+   "run_s": 14.311273336410522,
+   "non_converged_steps": 0,
+   "max_abs_percent_discrepancy": 0.0
+  }
+ },
+ "info": {
+  "void_K_5000": {
+   "sump_volume_ML": {
+    "value": 3724.644671012238,
+    "rel_change": 0.0007269050722973913,
+    "change_over_tol": 0.02423016907657971
+   },
+   "creek_flow_gauge_end_of_pumping_ML_per_d": {
+    "value": 4.698476598395874,
+    "rel_change": 0.00015133202595180346,
+    "change_over_tol": 0.007566601297590173
+   },
+   "creek_flow_gauge_2046_ML_per_d": {
+    "value": 3.159877303480874,
+    "rel_change": -7.047996257339179e-05,
+    "change_over_tol": 0.0035239981286695897
+   },
+   "drawdown_mb3_end_of_pumping_m": {
+    "value": 22.610116081224504,
+    "rel_change": 0.0006192405574452347,
+    "change_over_tol": 0.020641351914841156
+   },
+   "pit_lake_days_to_165m": {
+    "value": 1220.2213985010608,
+    "rel_change": 0.01509152855483376,
+    "change_over_tol": 0.30183057109667516
+   },
+   "run_s": 12.804269552230835,
+   "non_converged_steps": 0,
+   "max_abs_percent_discrepancy": 0.0
+  },
+  "void_K_20000": {
+   "sump_volume_ML": {
+    "value": 3718.5853267056414,
+    "rel_change": -0.0009011022707655225,
+    "change_over_tol": 0.030036742358850753
+   },
+   "creek_flow_gauge_end_of_pumping_ML_per_d": {
+    "value": 4.699417545073388,
+    "rel_change": 0.0003516286653353901,
+    "change_over_tol": 0.017581433266769506
+   },
+   "creek_flow_gauge_2046_ML_per_d": {
+    "value": 3.1603224136390207,
+    "rel_change": 7.037322381743858e-05,
+    "change_over_tol": 0.003518661190871929
+   },
+   "drawdown_mb3_end_of_pumping_m": {
+    "value": 22.587086914435673,
+    "rel_change": -0.00039992393070376997,
+    "change_over_tol": 0.013330797690125665
+   },
+   "pit_lake_days_to_165m": {
+    "value": 1188.6572057064664,
+    "rel_change": -0.011166447867169188,
+    "change_over_tol": 0.22332895734338376
+   },
+   "run_s": 16.119605779647827,
+   "non_converged_steps": 0,
+   "max_abs_percent_discrepancy": 0.0
+  },
+  "void_K_1000": {
+   "sump_volume_ML": {
+    "value": 3729.266369452326,
+    "rel_change": 0.0019686498250578812,
+    "change_over_tol": 0.0656216608352627
+   },
+   "creek_flow_gauge_end_of_pumping_ML_per_d": {
+    "value": 4.69806181362804,
+    "rel_change": 6.303797374882994e-05,
+    "change_over_tol": 0.003151898687441497
+   },
+   "creek_flow_gauge_2046_ML_per_d": {
+    "value": 3.159287245406707,
+    "rel_change": -0.0002572012907231223,
+    "change_over_tol": 0.012860064536156115
+   },
+   "drawdown_mb3_end_of_pumping_m": {
+    "value": 22.635599753078054,
+    "rel_change": 0.0017470300957700378,
+    "change_over_tol": 0.05823433652566793
+   },
+   "pit_lake_days_to_165m": {
+    "value": 1294.81272755713,
+    "rel_change": 0.07714340399438428,
+    "change_over_tol": 1.5428680798876857
+   },
+   "run_s": 11.442302942276001,
+   "non_converged_steps": 0,
+   "max_abs_percent_discrepancy": 0.0
+  },
+  "no_ghost_nodes": {
+   "sump_volume_ML": {
+    "value": 3717.5263355392153,
+    "rel_change": -0.0011856289964218586,
+    "change_over_tol": 0.039520966547395286
+   },
+   "creek_flow_gauge_end_of_pumping_ML_per_d": {
+    "value": 4.693349605025489,
+    "rel_change": -0.0009400364508922181,
+    "change_over_tol": 0.047001822544610904
+   },
+   "creek_flow_gauge_2046_ML_per_d": {
+    "value": 3.158679254857881,
+    "rel_change": -0.00044959727299916384,
+    "change_over_tol": 0.02247986364995819
+   },
+   "drawdown_mb3_end_of_pumping_m": {
+    "value": 22.563342482117747,
+    "rel_change": -0.0014507427654270701,
+    "change_over_tol": 0.04835809218090234
+   },
+   "pit_lake_days_to_165m": {
+    "value": 1201.5169379750619,
+    "rel_change": -0.0004685488618165252,
+    "change_over_tol": 0.009370977236330503
+   },
+   "run_s": 13.565345287322998,
+   "non_converged_steps": 0,
+   "max_abs_percent_discrepancy": 0.0
+  },
+  "drain_conductance_x2": {
+   "sump_volume_ML": {
+    "value": 3736.6473015116035,
+    "rel_change": 0.003951737595473863,
+    "change_over_tol": 0.13172458651579544
+   },
+   "creek_flow_gauge_end_of_pumping_ML_per_d": {
+    "value": 4.6967384782414685,
+    "rel_change": -0.00021865666107133332,
+    "change_over_tol": 0.010932833053566666
+   },
+   "creek_flow_gauge_2046_ML_per_d": {
+    "value": 3.15946067181079,
+    "rel_change": -0.00020232125446177418,
+    "change_over_tol": 0.010116062723088709
+   },
+   "drawdown_mb3_end_of_pumping_m": {
+    "value": 22.627912836577053,
+    "rel_change": 0.001406842698065908,
+    "change_over_tol": 0.046894756602196934
+   },
+   "pit_lake_days_to_165m": {
+    "value": 1208.177638147407,
+    "rel_change": 0.0050724294618686525,
+    "change_over_tol": 0.10144858923737304
+   },
+   "run_s": 14.335109233856201,
+   "non_converged_steps": 0,
+   "max_abs_percent_discrepancy": 0.0
+  },
+  "state": {
+   "0": {
+    "head_min": 181.18055358123294,
+    "head_max": 197.56559666686368,
+    "rock_cells_dry_by_layer": [
+     0,
+     0,
+     0
+    ],
+    "rock_cells_partly_drained_by_layer": [
+     578,
+     0,
+     0
+    ],
+    "void_cells_dry": 0,
+    "void_cells": 185,
+    "void_head_range": [
+     189.91608335468206,
+     193.46177227296226
+    ]
+   },
+   "365": {
+    "head_min": 169.35184623288842,
+    "head_max": 197.5580523147036,
+    "rock_cells_dry_by_layer": [
+     0,
+     0,
+     0
+    ],
+    "rock_cells_partly_drained_by_layer": [
+     578,
+     0,
+     0
+    ],
+    "void_cells_dry": 6,
+    "void_cells": 185,
+    "void_head_range": [
+     170.00372513529967,
+     181.8569488943313
+    ]
+   },
+   "912": {
+    "head_min": 140.05301149726714,
+    "head_max": 197.32271889450286,
+    "rock_cells_dry_by_layer": [
+     1,
+     0,
+     0
+    ],
+    "rock_cells_partly_drained_by_layer": [
+     577,
+     56,
+     0
+    ],
+    "void_cells_dry": 59,
+    "void_cells": 185,
+    "void_head_range": [
+     140.05301149726714,
+     180.12972693024798
+    ]
+   },
+   "1461": {
+    "head_min": 140.02458400754512,
+    "head_max": 196.7647206992583,
+    "rock_cells_dry_by_layer": [
+     5,
+     0,
+     0
+    ],
+    "rock_cells_partly_drained_by_layer": [
+     573,
+     115,
+     0
+    ],
+    "void_cells_dry": 112,
+    "void_cells": 185,
+    "void_head_range": [
+     140.02458400754512,
+     170.10420197394026
+    ]
+   },
+   "3287": {
+    "head_min": 171.03671133495374,
+    "head_max": 194.5584992294268,
+    "rock_cells_dry_by_layer": [
+     0,
+     0,
+     0
+    ],
+    "rock_cells_partly_drained_by_layer": [
+     578,
+     0,
+     0
+    ],
+    "void_cells_dry": 0,
+    "void_cells": 185,
+    "void_head_range": [
+     171.03671133495374,
+     171.05786678297645
+    ]
+   },
+   "6940": {
+    "head_min": 179.33390744557232,
+    "head_max": 192.9595396412497,
+    "rock_cells_dry_by_layer": [
+     0,
+     0,
+     0
+    ],
+    "rock_cells_partly_drained_by_layer": [
+     578,
+     0,
+     0
+    ],
+    "void_cells_dry": 0,
+    "void_cells": 185,
+    "void_head_range": [
+     179.33390744557232,
+     179.33540546117175
+    ]
+   }
+  },
+  "lake": {
+   "level_at_days_after_stop": {
+    "0": 140.02458400754512,
+    "365": 147.14117284188174,
+    "1000": 160.80186294054158,
+    "1295": 166.9062255844669,
+    "2000": 171.70584857497286,
+    "3650": 175.77953970722416,
+    "5479": 179.3339371127981
+   },
+   "monotone_rising": true,
+   "rise_rate_at_crossing_m_per_d": 0.02050459384881409
+  },
+  "wells": {
+   "lowest_well_heads_m": [
+    159.70704488161175,
+    158.19399582536914
+   ],
+   "screen_bottom_m": 100.0
+  },
+  "creek": {
+   "pre_mining_ML_d": 4.092242850338794,
+   "minimum_ML_d": 2.970679378976056
+  }
+ },
+ "refine": {
+  "time_steps_halved": {
+   "sump_volume_ML": {
+    "value": 3727.6550076613303,
+    "rel_change": 0.0015357137357162663,
+    "change_over_tol": 0.05119045785720888
+   },
+   "creek_flow_gauge_end_of_pumping_ML_per_d": {
+    "value": 4.687958079016751,
+    "rel_change": -0.002087715237061394,
+    "change_over_tol": 0.10438576185306968
+   },
+   "creek_flow_gauge_2046_ML_per_d": {
+    "value": 3.160441228807541,
+    "rel_change": 0.0001079717705397423,
+    "change_over_tol": 0.005398588526987115
+   },
+   "drawdown_mb3_end_of_pumping_m": {
+    "value": 22.630637053650105,
+    "rel_change": 0.001527403955202231,
+    "change_over_tol": 0.0509134651734077
+   },
+   "pit_lake_days_to_165m": {
+    "value": 1202.7641247586284,
+    "rel_change": 0.0005689749351593085,
+    "change_over_tol": 0.011379498703186169
+   },
+   "run_s": 19.08673667907715,
+   "non_converged_steps": 0,
+   "max_abs_percent_discrepancy": 0.0
+  },
+  "refined_grid_cells_split_in_four": {
+   "sump_volume_ML": {
+    "value": 3706.1066221962033,
+    "rel_change": -0.0042538450008922975,
+    "change_over_tol": 0.14179483336307658
+   },
+   "creek_flow_gauge_end_of_pumping_ML_per_d": {
+    "value": 4.689937920704399,
+    "rel_change": -0.0016662719756907443,
+    "change_over_tol": 0.08331359878453722
+   },
+   "creek_flow_gauge_2046_ML_per_d": {
+    "value": 3.148501526887671,
+    "rel_change": -0.003670295315012607,
+    "change_over_tol": 0.18351476575063036
+   },
+   "drawdown_mb3_end_of_pumping_m": {
+    "value": 22.780205782545607,
+    "rel_change": 0.008146624634163687,
+    "change_over_tol": 0.2715541544721229
+   },
+   "pit_lake_days_to_165m": {
+    "value": 1210.7632764323544,
+    "rel_change": 0.007223399377804698,
+    "change_over_tol": 0.14446798755609397
+   },
+   "run_s": 109.98656606674194,
+   "non_converged_steps": 0,
+   "max_abs_percent_discrepancy": 0.0
+  },
+  "refined_grid_info": {
+   "nodes": 8127,
+   "reaches": 86,
+   "pit_area_ha_stage1_2_3": [
+    30.95703125,
+    9.375,
+    63.18359375
+   ],
+   "delivered_pit_area_ha_stage1_2_3": [
+    30.46875,
+    9.375,
+    62.890625
+   ]
+  }
+ }
+}

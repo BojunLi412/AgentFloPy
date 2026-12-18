@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "lakebed_k_m_per_d": 0.029906758462819472,
+  "lake_seepage_loss_m3_per_d": 2228.4934955074827
+ },
+ "reference_script": "ref/HPK07/model.py",
+ "verification": "Grid fixed in text. Brentq fit in ln K: K = 0.0299068 m/d; forward stage residual -4.0e-08 m vs obs 98.377696 m; independent secant fit from K=0.2 gives 0.0299068 m/d. Gauge resolution +/-0.005 ft -> K 0.03008 to 0.02974 m/d (+/-0.6%, tol 5%). Seepage loss 2228.49 m3/d equals creek + rain - evaporation (closed steady lake). Traps (tol K 5%, seepage 2%): deep basin till cells left active -> no K in [1e-4, 10] m/d reaches the observed stage (stage >= 99.5 m even at high K), fit pegs at 10 m/d (+33,300%, 6,667x tol); isotropic K33 -> K 0.00469 (-84%, 16.9x); reporting leakance -> 0.0498 (+67%, 13.3x); pan coefficient ignored -> K 0.0111 (-63%, 12.6x) and seepage 1696.9 (-23.9%, 11.9x). All trap forward runs reach Normal termination."
+}

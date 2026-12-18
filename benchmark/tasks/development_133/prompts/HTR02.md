@@ -1,0 +1,10 @@
+An underground storage tank leaked 1,2-dichloroethane (DCA) for four years before it was found. We must keep DCA at the property-line monitoring well at or below 5 ug/L at all times and want the smallest interception-well rate that achieves this. Use MODFLOW 6 (GWF + GWT) through FloPy. Use a one-layer confined plan-view model 1000 m (x) by 500 m (y), 12 m thick, 10 m cells. K = 18 m/d except: 6 m/d where 300 < x < 600 m and y > 300 m; 40 m/d where 250 < x < 750 m and 200 < y < 300 m; 8 m/d where 500 < x < 700 m and y < 150 m (cell centres). West and east columns are constant heads of 25.0 m and 22.0 m with DCA-free inflow; north and south are no-flow. Porosity 0.28, dry bulk density 1850 kg/m3. DCA sorption: Koc = 38 mL/g, foc = 0.4 %. DCA biodegrades with a half-life of 3.0 years, in solution and on the sediment alike. The leak added about 3 kg of DCA per year to the aquifer in the cell centred at (205, 255) m from t = 0 to t = 4 years (treat it as a pure mass loading - the leaked volume is negligible), and nothing afterwards. The interception well, in the cell centred at (445, 245) m, pumps at a constant rate from t = 0 for the whole period; the monitoring well is the cell centred at (655, 255) m. Dispersivities 8 m (longitudinal) and 0.8 m (transverse), no diffusion; TVD advection; 15-day time steps; simulate 30 years from the start of the leak and check the monitoring-well concentration at every time step. Use years of 365.25 days. Find the minimum interception rate (L/s, to within 0.5 %) for which the monitoring-well DCA never exceeds 5 ug/L, and also report the maximum DCA at the monitoring well if there were no pumping. Report answer.json with keys min_interception_rate_L_per_s (L/s) and max_dca_mw_no_pumping_ug_per_L (ug/L).
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `min_interception_rate_L_per_s`
+- `max_dca_mw_no_pumping_ug_per_L`
+
+Compute every value from MODFLOW 6 output written by your own model run.

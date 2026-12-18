@@ -1,0 +1,41 @@
+{
+ "1_mf6_wel_bound_ignored": [
+  "total_pumped_acft",
+  "min_spring_cfs",
+  "spring_jul31_cfs",
+  "factor_week_aug04",
+  "spring_dec31_cfs"
+ ],
+ "2_mf6_ts_overwrites_api_change": [
+  "total_pumped_acft",
+  "min_spring_cfs",
+  "spring_jul31_cfs",
+  "factor_week_aug04",
+  "spring_dec31_cfs"
+ ],
+ "3_mf6_persisting_api_change_compounds": [
+  "total_pumped_acft",
+  "min_spring_cfs"
+ ],
+ "4_data_gallons_record_not_corrected": [
+  "total_pumped_acft",
+  "min_spring_cfs",
+  "spring_jul31_cfs",
+  "factor_week_aug04",
+  "spring_dec31_cfs"
+ ],
+ "5_sign_spring_simvals_not_negated": [
+  "total_pumped_acft",
+  "min_spring_cfs",
+  "spring_jul31_cfs",
+  "factor_week_aug04",
+  "spring_dec31_cfs"
+ ],
+ "6_units_spring_in_ft3_per_day": [
+  "total_pumped_acft",
+  "min_spring_cfs",
+  "spring_jul31_cfs",
+  "factor_week_aug04",
+  "spring_dec31_cfs"
+ ]
+}

@@ -1,0 +1,4137 @@
+{
+ "format": "pitfall_checks/1",
+ "note": "Per pitfall line of every skills_v2/<skill>/SKILL.md: the check that catches it (a FAIL or WARN of check_all's skill checks, audit_defaults rules, check_recipes, or a finish-check item) or 'advice only'. 'checked (opt-in)': only with the option named (an intended value, an analytical comparison) or on the toolkit's run log. Made by scratch/gate_eval_v27/make_pitfall_checks.py (citation-based, reviewed by hand): a check counts only where its code cites the pitfall on a line that FAILs or WARNs. tools/test_pitfall_checks.py keeps it consistent with the SKILL.md lines.",
+ "pitfalls": [
+  {
+   "skill": "api-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "WEL's rate is Q (RCH: RECHARGE); BOUND is listed but not read",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "api-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "get_value returns a copy, get_value_ptr a live view",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "api-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "Set stresses after prepare_time_step, before the step converges",
+   "tag": "checked (opt-in)",
+   "check": "check_api (on api_log.json)",
+   "verified": "check_api.py:20 (Checks list): 4. API-set stresses reach the budget: for every declared package, the budget-file rate of every step (mf6_read.budget_te; runs only on a workspace with api_log.json (tools_api.ApiLog)"
+  },
+  {
+   "skill": "api-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "NODELIST is 1-based; X is indexed by 0-based REDUCED node",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "api-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "API-set values are not in the input files: write them back",
+   "tag": "checked (opt-in)",
+   "check": "check_api (on api_log.json)",
+   "verified": "check_api.py:25 (Checks list): 6. input files reproduce the API run: the plain mf6 (--exe, default <repo>/.bin/mf6) on a copy of the input files gives ; runs only on a workspace with api_log.json (tools_api.ApiLog)"
+  },
+  {
+   "skill": "api-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "Call finalize() (in a finally)",
+   "tag": "checked (opt-in)",
+   "check": "check_api (on api_log.json)",
+   "verified": "check_api.py:14 (Checks list): 1. finalize called: log finalized = true AND mfsim.lst ends with Normal termination (P6); runs only on a workspace with api_log.json (tools_api.ApiLog)"
+  },
+  {
+   "skill": "api-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "The dt argument is ignored and the clock is at the END of the step",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "api-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "An unconverged step does not stop an API run",
+   "tag": "checked (opt-in)",
+   "check": "check_api (on api_log.json)",
+   "verified": "check_api.py:16 (Checks list): 2. every time step converged: log converged flags AND no \"FAILED TO MEET SOLVER CONVERGENCE CRITERIA\" in the model .lst ; runs only on a workspace with api_log.json (tools_api.ApiLog)"
+  },
+  {
+   "skill": "api-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "Evaluate rules on converged heads inside the step; keep iterating while q changes",
+   "tag": "checked (opt-in)",
+   "check": "check_api (on api_log.json)",
+   "verified": "check_api.py:21 (Checks list): 5. budget: |IN - OUT| of every step <= --max-disc % of the run's largest TOTAL IN (P9: a stress changed after convergenc; runs only on a workspace with api_log.json (tools_api.ApiLog)"
+  },
+  {
+   "skill": "api-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "modflowapi callbacks: kper/kstp 0-based, no convergence flag, data None at initialize",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "api-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "The API has no units (get_var_units not implemented)",
+   "tag": "checked (opt-in)",
+   "check": "check_api (on api_log.json)",
+   "verified": "check_api.py:20 (Checks list): 4. API-set stresses reach the budget: for every declared package, the budget-file rate of every step (mf6_read.budget_te; runs only on a workspace with api_log.json (tools_api.ApiLog)"
+  },
+  {
+   "skill": "api-builder",
+   "p": 12,
+   "kind": "Loud",
+   "title": "initialize() needs the simulation folder; an input error ends Python",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "api-builder",
+   "p": 13,
+   "kind": "Loud",
+   "title": "One open simulation per libmf6 file",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "api-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "Addresses are \"MODEL/PACKAGE/VAR\" in upper case with the name-file pname",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "api-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "modflowapi 1.0.1 + MF6 6.8.1: sim.totim raises AttributeError",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "api-builder",
+   "p": 16,
+   "kind": "Silent",
+   "title": "Writing K11 during a run changes nothing; flag NODEKCHANGE + KCHANGEPER/KCHANGESTP (as TVK)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "The EOS slope must match the concentration unit",
+   "tag": "checked",
+   "check": "check_buy",
+   "verified": "check_buy.py:315 results.append() at line 311: + (\"\" if ok else \" -> not physical: C in mg/L with DRHODC 0.7? (P1)\")))"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "Density needs BUY *and* a GWF-GWT (GWF-GWE) exchange in one simulation",
+   "tag": "checked",
+   "check": "check_buy",
+   "verified": "check_buy.py:257 results.append() at line 256: \"\" if coupled else \"no GWF6-GWT6/GWE6 exchange: density never updates (P2)\"))"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "The sea boundary must be in SSM",
+   "tag": "checked",
+   "check": "check_buy",
+   "verified": "check_buy.py:298 results.append() at line 297: f\"{pname} has aux {sorted(aux & want)} but no SSM entry: its inflow enters at 0 (P3)\"))"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "GHB/RIV/DRN need the boundary density",
+   "tag": "checked",
+   "check": "check_buy",
+   "verified": "check_buy.py:266 results.append() at line 263: f\"{sorted(aux_species)} or DENSITY (P4)\")))"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "A CHD sea boundary sits at the cell centre and its C is simulated",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_buy.py:15 item 4 cites P2-P5 but none of its lines tests a CHD sea boundary's position or C"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "MF6 BUY uses hydraulic heads: the sea boundary is sea level at every depth",
+   "tag": "checked",
+   "check": "check_buy",
+   "verified": "check_buy.py:280 results.append() at line 278: \"heads? MF6 BUY wants the hydraulic head (sea level) at every depth (P6). \""
+  },
+  {
+   "skill": "buy-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "MF6 GWT multiplies DIFFC by porosity",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "IMS closure: rclose must be small against cell flows",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "Know which result is grid- and dispersion-sensitive",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "Steady state takes long",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "Density lags one step; keep the buoyancy Courant number Cr_b ≲ 20",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_buy.py:354: the density lag is INFO"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 12,
+   "kind": "Silent",
+   "title": "VSC: K is the conductivity at cviscref; LINEAR is in viscref units",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 13,
+   "kind": "Silent",
+   "title": "Never set the solution-group MXITER > 1 on MF6 6.8.1",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "Absurd density",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "BUY species not coupled",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 16,
+   "kind": "Loud",
+   "title": "CG on the transport IMS",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 17,
+   "kind": "Loud",
+   "title": "GWE CND with alh but no ath1",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 18,
+   "kind": "Loud",
+   "title": "IMS order",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "buy-builder",
+   "p": 19,
+   "kind": "Silent",
+   "title": "Follow a stated sea-boundary convention; near the toe report both",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "chf-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "Manning's n needs DFW TIME_CONVERSION 86400 in a model in days",
+   "tag": "checked",
+   "check": "check_chf",
+   "verified": "check_chf.py:275 out() at line 274: f\"(n in s/m^(1/3)); without it the nightly gave depth x482 at cell 10 (128.70 vs 0.267 m), Normal termination "
+  },
+  {
+   "skill": "chf-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "Cells connect only through a shared vertex NUMBER, and all cells at a junction connect",
+   "tag": "checked",
+   "check": "check_chf",
+   "verified": "check_chf.py:238 out() at line 237: \"the cells are NOT connected there (P2)\")"
+  },
+  {
+   "skill": "chf-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "IC STRT is a stage, not a depth",
+   "tag": "checked",
+   "check": "check_chf",
+   "verified": "hand review: check_chf.py:338 FAILs STRT below the bottom (a depth given as a stage)"
+  },
+  {
+   "skill": "chf-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "No CXS → R = d (0.2669567 m); walled CXS → R = A/P (0.2726878 m); ZDG IDCXS must match DFW's",
+   "tag": "checked",
+   "check": "check_chf",
+   "verified": "check_chf.py:315 bad.append() at line 315: bad.append(\"CROSSSECTIONDATA rows need 4 values: ifno xfraction height manfraction (P4)\")"
+  },
+  {
+   "skill": "chf-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "Outlets: ZDG = normal depth, CDB = critical depth, CHD = fixed stage; rows read only at run time",
+   "tag": "checked",
+   "check": "check_chf",
+   "verified": "check_chf.py:366 out() at line 366: out(\"FAIL\", \"outflow boundary\", \"inflow but no ZDG/CDB/CHD outlet: the water has nowhere to go (P5)\")"
+  },
+  {
+   "skill": "chf-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "Exchange: C = BEDLEAK·CFACT with FIXED_CONDUCTANCE, else BEDLEAK·CFACT·WIDTH; into channel = C(h − stage)",
+   "tag": "checked",
+   "check": "check_chf",
+   "verified": "check_chf.py:498 out() at line 497: \"\" if same else \"put both model names on ONE IMS6 line of the SOLUTIONGROUP ('Models must be in same solution'"
+  },
+  {
+   "skill": "chf-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "Waves: numerical diffusion from upstream weighting and dt",
+   "tag": "checked (opt-in)",
+   "check": "check_chf --wave X C D",
+   "verified": "hand review: check_chf.py:623 FAILs a flood wave off Hayami (numerical diffusion) only with --wave"
+  },
+  {
+   "skill": "chf-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "flopy cannot read CHF output; the QOUTFLOW file holds the STAGE",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "chf-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "\"Accepted by the loader\" is not \"correct\"",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "chf-builder",
+   "p": 10,
+   "kind": "Loud",
+   "title": "The MF6 6.8.1 release refuses CHF; the nightly runs it",
+   "tag": "checked",
+   "check": "check_chf",
+   "verified": "check_chf.py:169 out() at line 169: out(\"FAIL\", \"normal termination\", \"release MF6 build refuses CHF (P10); run with a develop build, or use \""
+  },
+  {
+   "skill": "chf-builder",
+   "p": 11,
+   "kind": "Loud",
+   "title": "Loader errors",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "chf-builder",
+   "p": 12,
+   "kind": "Loud",
+   "title": "ZDG and CDB ignore DFW TIME_CONVERSION",
+   "tag": "checked",
+   "check": "check_chf",
+   "verified": "check_chf.py:176 out() at line 175: (\"convergence failure (P3 initial stage? P12 ZDG/CDB conversion?) | \" if conv else \"\") + tail)"
+  },
+  {
+   "skill": "chf-builder",
+   "p": 13,
+   "kind": "Silent",
+   "title": "No bottom cap; a dry channel over a deep water table sinks below its bed",
+   "tag": "checked",
+   "check": "check_chf",
+   "verified": "check_chf.py:555 out() at line 554: + (\"\" if w < 0.1 else \" (dry channel over a deep water table? P13)\"))"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "pcs0 is an OFFSET from the initial effective stress; under HEAD_BASED its sign flips",
+   "tag": "checked",
+   "check": "check_csub",
+   "verified": "check_csub.py:438 warn() at line 434: \"keeps the bed elastic (P1)\")"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "Without HEAD_BASED, Ss scales as σ'0/σ' (centre, end of step)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "COMPRESSION_INDICES makes ssv/sse/cg_ske_cr dimensionless Cc/Cr",
+   "tag": "checked",
+   "check": "check_csub",
+   "verified": "check_csub.py:356 add() at line 356: add(False, f\"strain <= {a.max_strain}\", info + \" -> Cc typed as Ss, Ss in wrong units? (P3, P15)\")"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "packagedata order is ssv (inelastic) before sse (elastic)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_csub.py:24 lists P4 among causes of a strain FAIL; no line tests the ssv/sse order itself"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "CSUB stores water compressibility θβγw (CSUB-WATERCOMP); it is not compaction",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "cg_ske_cr applies to every cell; coarse thickness = cell − interbeds (thick×rnb for delay)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "Omitted cg_ske_cr/cg_theta become 1e-5 and 0.2 (flopy defaults)",
+   "tag": "checked",
+   "check": "check_csub",
+   "verified": "check_csub.py:383 warn() at line 383: warn(\"cg_ske_cr = 1e-5 and cg_theta = 0.2 everywhere\", \"flopy defaults: state the values or set them (P7)\")"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "thick_frac is a thickness unless CELL_FRACTION; rnb is ignored for no-delay beds",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "Delay thick_frac is ONE bed drained both sides (H = thick/2); rnb scales magnitude only",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "Delay h0 is an offset from the aquifer head",
+   "tag": "checked",
+   "check": "check_csub",
+   "verified": "check_csub.py:456 warn() at line 455: \"aquifer head: h0 is an OFFSET unless SPECIFIED_INITIAL_DELAY_HEAD (P10)\")"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "ndelaycells and time steps set delay accuracy",
+   "tag": "checked",
+   "check": "check_csub",
+   "verified": "check_csub.py:458 warn() at line 458: warn(f\"ndelaycells = {ndc}\", \"Terzaghi RMSE 0.078 with 3 cells, 0.040 with 5; use >= 19 (P11)\")"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 12,
+   "kind": "Silent",
+   "title": "Convertible water-table cells compact with the wrong sign; sgm/sgs act only via the water table",
+   "tag": "checked",
+   "check": "check_csub",
+   "verified": "check_csub.py:420 warn() at line 419: \"of their compaction (falling water table -> expansion, P12); keep compressible units below the \""
+  },
+  {
+   "skill": "csub-builder",
+   "p": 13,
+   "kind": "Silent",
+   "title": "CHD cells get no compaction",
+   "tag": "checked",
+   "check": "check_csub",
+   "verified": "check_csub.py:375 add() at line 374: f\"{len(in_chd)} interbeds in CHD cells get NO compaction (P13), e.g. {in_chd[:3]}\" if in_chd else \"\")"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 14,
+   "kind": "Silent",
+   "title": "Geostatic stress counts only model cells: add overburden as sig0",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 15,
+   "kind": "Silent",
+   "title": "gammaw/beta are SI; kv is m/d",
+   "tag": "checked",
+   "check": "check_csub",
+   "verified": "check_csub.py:356 add() at line 356: add(False, f\"strain <= {a.max_strain}\", info + \" -> Cc typed as Ss, Ss in wrong units? (P3, P15)\")"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 16,
+   "kind": "Silent",
+   "title": "A transient first period takes initial stress from strt",
+   "tag": "checked",
+   "check": "check_csub",
+   "verified": "check_csub.py:381 warn() at line 380: \"compacts/swells at step 1 (P16): start with a steady period\")"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 17,
+   "kind": "Silent",
+   "title": "Compaction is only in CSUB files/OBS; land subsidence = z-displacement of layer 1",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 18,
+   "kind": "Silent",
+   "title": "outer_dvclose alone leaves a budget imbalance; ~0-flow steps print 200 %",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 19,
+   "kind": "Loud",
+   "title": "STO ss must be 0 with CSUB (flopy STO default is 1e-5)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 20,
+   "kind": "Loud",
+   "title": "CSUB convergence failure with outer_dvclose 1e-8 and delay beds",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 21,
+   "kind": "Loud",
+   "title": "Input limits",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "csub-builder",
+   "p": 22,
+   "kind": "Loud",
+   "title": "OBS/flopy input",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "HWVA is the face width for IHC=1 and the horizontal AREA for IHC=0",
+   "tag": "checked",
+   "check": "check_disu",
+   "verified": "check_disu.py:17 (Checks list): - vertical HWVA <= the smaller AREA; with VERTICES/CELL2D: = the overlap of the two footprints (P1)"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "A removed (pinched-out) cell needs a direct connection above-below",
+   "tag": "checked",
+   "check": "check_disu",
+   "verified": "check_disu.py:19 (Checks list): - every node is connected to the nodes below it over the whole overlapping footprint (a pinched-out cell removed without"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "MF6 does not check GNC weights or the n/m order",
+   "tag": "checked",
+   "check": "check_disu",
+   "verified": "check_disu.py:28 (Checks list): 4. GNC: each n-m pair connected, n the coarser cell, 0 < sum(alpha) < 1, and the ghost node (1 - sum a) c_n + sum a_j c_"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "Coarse-fine faces without GNC or XT3D bias heads",
+   "tag": "checked",
+   "check": "check_disu",
+   "verified": "check_disu.py:333 res.append() at line 332: info + \" -> heads biased (P4: linear field 0.0185 m without GNC, 4e-15 with); add GNC or justify\"))"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "Refinement that differs by layer: keep layers in contact within ~1 level",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "AREA is per node and feeds RCH/EVT/STO",
+   "tag": "checked",
+   "check": "check_disu",
+   "verified": "check_disu.py:21 (Checks list): 2. geometry, when VERTICES/CELL2D are given (SKIP if not: plotting, intersect and tools_disu need them, P12): AREA = pol"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "CL12 = node centre to the shared face; vertical CL12 is ignored",
+   "tag": "checked",
+   "check": "check_disu",
+   "verified": "check_disu.py:22 (Checks list): 2. geometry, when VERTICES/CELL2D are given (SKIP if not: plotting, intersect and tools_disu need them, P12): AREA = pol"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "ANGLDEGX = outward normal from +x, counter-clockwise (0 E, 90 N)",
+   "tag": "checked",
+   "check": "check_disu",
+   "verified": "check_disu.py:23 (Checks list): 2. geometry, when VERTICES/CELL2D are given (SKIP if not: plotting, intersect and tools_disu need them, P12): AREA = pol"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "IDOMAIN 0 keeps user node numbers; the grb holds the reduced connections",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "A 2-tuple cellid on DISU is cut to its first number",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "Readers that assume layers: old mf6_read cellid(layer=k) gave a wrong 2-tuple on DISU",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 12,
+   "kind": "Loud",
+   "title": "Give VERTICES and CELL2D",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_disu.py:239 is a SKIP (vertices missing), not a FAIL"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 13,
+   "kind": "Loud",
+   "title": "ANGLDEGX is required for XT3D, specific discharge and GWT/GWE dispersion",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_disu.py:321 is INFO (Loud anyway: MF6 stops)"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "HWVA must be symmetric",
+   "tag": "checked",
+   "check": "check_disu",
+   "verified": "check_disu.py:13 (Checks list): - JA symmetric (m in n's list <=> n in m's list), IHC and HWVA symmetric (P14)"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "JA: own node first, then neighbours ascending, and symmetric",
+   "tag": "checked",
+   "check": "check_disu",
+   "verified": "check_disu.py:12 (Checks list): - IAC/JA: sum(IAC) = NJA, each node's own number first, the others ascending and unique (P15)"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 16,
+   "kind": "Loud",
+   "title": "DISU has no IDOMAIN −1",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 17,
+   "kind": "Loud",
+   "title": "Gridgen get_gridprops_gnc6() defaults to dis_type=\"disv\"",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 18,
+   "kind": "Loud",
+   "title": "GNC + XT3D is rejected; implicit GNC needs BICGSTAB",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 19,
+   "kind": "Loud",
+   "title": "TOP/BOT are per node, and a lower node's top may not be above its upper node",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disu-builder",
+   "p": 20,
+   "kind": "Loud",
+   "title": "IHC=1 on a vertical connection crashes MF6",
+   "tag": "checked",
+   "check": "check_disu",
+   "verified": "check_disu.py:16 (Checks list): - IHC matches the elevations: IHC=0 only between cells that do not overlap vertically, IHC>0 only between cells that do "
+  },
+  {
+   "skill": "disu-builder",
+   "p": 21,
+   "kind": "Loud",
+   "title": "PRT has no DISU",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "A DIS-style (k, i, j) cellid is silently truncated",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "A coarse cell must list its neighbours' hanging (mid-edge) vertex",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "Non-orthogonal grids bias heads without NPF XT3D (isotropic K)",
+   "tag": "checked",
+   "check": "check_disv",
+   "verified": "check_disv.py:228 res.append() at line 227: info + \"  -> non-orthogonal grid without XT3D: heads biased (P3); turn XT3D on or justify\"))"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "Anisotropic K on a DISV grid needs XT3D",
+   "tag": "checked",
+   "check": "check_disv",
+   "verified": "check_disv.py:225 res.append() at line 224: info + \"  -> anisotropic K on this grid needs XT3D (P4: Voronoi 0.092 m error without it)\"))"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "Keep the Voronoi generator as the CELL2D centre",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "A point on a shared edge or vertex goes to one cell without a warning",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "The well-cell head is the Thiem head at r_eq, which depends on the cell shape",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "A CHD fixes the head at the cell centre, not the domain edge",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "PRT on DISV: check travel times on your grid",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "GWT/GWE on DISV: never set DSP xt3d_off",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 11,
+   "kind": "Loud",
+   "title": "Counter-clockwise vertices",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 12,
+   "kind": "Loud",
+   "title": "1-based numbers passed to flopy",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 13,
+   "kind": "Loud",
+   "title": "XT3D + anisotropy on triangles needs IMS COMPLEX",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "A 2-tuple that is not (k, icell2d)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "Python helpers that assume DIS",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 16,
+   "kind": "Loud",
+   "title": "PRT on DISV",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 17,
+   "kind": "Loud",
+   "title": "GridIntersect: pass geo_dataframe explicitly",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 18,
+   "kind": "Silent",
+   "title": "import flopy appends its get-modflow folder to PATH",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 19,
+   "kind": "Silent",
+   "title": "Gridgen: refine with polygons, not one point; give model_ws",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 20,
+   "kind": "Silent",
+   "title": "Triangle: a global maximum_area overrides add_region areas",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 21,
+   "kind": "Silent",
+   "title": "GridIntersect line lengths: keep return_all_intersections=False",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 22,
+   "kind": "Silent",
+   "title": "XT3D + HFB on non-orthogonal faces leaks through the wall (from hfb-builder P9)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "disv-builder",
+   "p": 23,
+   "kind": "Silent",
+   "title": "GNC is an alternative to XT3D at coarse-fine faces on DISV too (from disu-builder)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "Cellid of model 1 (exgmnamea) first in every row",
+   "tag": "checked",
+   "check": "check_exchange",
+   "verified": "check_exchange.py:15 (Checks list): - geometry of every row (DIS/DISV grids, world coordinates from the .grb XORIGIN/YORIGIN): cellids active in their own m"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "HWVA = face width (IHC>0), CL1/CL2 = centre-to-face, IHC 1 sideways, every face listed",
+   "tag": "checked",
+   "check": "check_exchange",
+   "verified": "check_exchange.py:18 (Checks list): - geometry of every row (DIS/DISV grids, world coordinates from the .grb XORIGIN/YORIGIN): cellids active in their own m"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "Coarse-fine LGR faces need GNC or XT3D on the exchange",
+   "tag": "checked",
+   "check": "check_exchange",
+   "verified": "check_exchange.py:465 report() at line 464: msg + \": plain CVFD biases heads (P3)\")"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "Parent IDOMAIN must be 0 under the child (Lgr refine_mask)",
+   "tag": "checked",
+   "check": "check_exchange",
+   "verified": "check_exchange.py:24 (Checks list): - no active cell of one GWF model overlaps an active cell of another (parent IDOMAIN 0 under the child, P4); child place"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "GWF-GWF without the GWT-GWT (GWE-GWE) exchange: nothing crosses",
+   "tag": "checked",
+   "check": "check_exchange",
+   "verified": "check_exchange.py:511 report() at line 510: \"but nothing crosses the interface (solute/heat piles up on the upstream side, P5)\")"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "The GWT/GWE exchange ADV scheme defaults to UPSTREAM",
+   "tag": "checked",
+   "check": "check_exchange",
+   "verified": "check_exchange.py:527 report() at line 526: f\"exchange {xs}{' (default)' if 'ADV_SCHEME' not in x.options else ''}, models {sorted(ms)} (P6)\")"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "flopy 3.11 Lgr CDIST is wrong when xllp/yllp ≠ 0",
+   "tag": "checked",
+   "check": "check_exchange",
+   "verified": "check_exchange.py:436 report() at line 435: \"specific discharge of the exchange cells is somewhat off (P7)\")"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "Each model has its own head, budget and grb file",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "MF6 ignores XORIGIN/YORIGIN, every reader uses them",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_exchange.py:394 reports the origins as INFO"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "PRT does not cross a GWF-GWF exchange",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 11,
+   "kind": "Loud",
+   "title": "Both models of an exchange in ONE solution (IMS)",
+   "tag": "checked",
+   "check": "check_exchange",
+   "verified": "check_exchange.py:13 (Checks list): - every exchange names models of mfsim.nam, and both models are in ONE solution (P11, P16)"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 12,
+   "kind": "Loud",
+   "title": "Aux ANGLDEGX is required for XT3D on the exchange and for specific discharge",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_exchange.py:420 is a comment"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 13,
+   "kind": "Loud",
+   "title": "flopy ModflowGwfgwf(gncdata={...}) raises TypeError",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "GNC on an exchange needs BICGSTAB, and not with XT3D",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "GWT-GWT rows must equal the GWF-GWF rows (value, order) with gwfmodelname1/2 in order",
+   "tag": "checked",
+   "check": "check_exchange",
+   "verified": "check_exchange.py:520 report() at line 519: f\"gwfmodelname1/2 {g1n.lower()}/{g2n.lower()} (MF6 needs identical rows in the same order, P15)\")"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 16,
+   "kind": "Loud",
+   "title": "Exchange model names must be models of mfsim.nam",
+   "tag": "checked",
+   "check": "check_exchange",
+   "verified": "check_exchange.py:13 (Checks list): - every exchange names models of mfsim.nam, and both models are in ONE solution (P11, P16)"
+  },
+  {
+   "skill": "exchange-builder",
+   "p": 17,
+   "kind": "Silent",
+   "title": "flopy Mf6Splitter: split_model() drops GWT; split_multi_model() omits ADV_SCHEME and SAVE_FLOWS",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "ktf is J/d/m/°C with DAYS (W/m/°C × 86400), like KTW/KTS",
+   "tag": "checked",
+   "check": "check_gwe_adv",
+   "verified": "check_gwe_adv.py:330 add() at line 328: (\" looks like W/m/C: multiply by 86400 (P1)\" if tu == \"DAYS\" and wlike else \"\") +"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "Every feature inflow needs its temperature (INFLOW, EXT-INFLOW, RAINFALL, RUNOFF, injection RATE, INFILTRATION); unset = 0 °C",
+   "tag": "checked",
+   "check": "check_gwe_adv",
+   "verified": "check_gwe_adv.py:350 add() at line 349: (\"unset -> enters at 0 C (P2): \" + \", \".join(missing[:8])) if missing else \"all set\")"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "The feature strt is its own IC; GWE ic never reaches SFE/LKE/MWE",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "Without SFE/LKE/MWE/UZE, SFR/LAK/MAW/UZF water enters the aquifer at 0 °C",
+   "tag": "checked",
+   "check": "check_gwe_adv",
+   "verified": "check_gwe_adv.py:304 add() at line 303: f\"max water into the aquifer from {pn}: {into:.4g} L3/T enters at 0 C (P4)\" if into > 0 else"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "Feature temperatures are not in gwe.ucn (UZE is: it equals its cell)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_gwe_adv.py:324: missing feature files only make checks SKIP"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "Evaporation removes latent heat (default L = 2.4535e6 J/kg) and nothing adds heat back",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "Conduction = ktf · FLOW-AREA / rbthcnd (fthk); the feature stores heat only in its water",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "UZE heat front moves at finf ρw cw / ((θ − θr) ρw cw + (1 − n) ρs cs): residual water holds no heat",
+   "tag": "checked (opt-in)",
+   "check": "check_gwe_adv --front",
+   "verified": "check_gwe_adv.py:614 add() at line 612 [only with --front]: f\"theta {pred_tot:.5f} (P8); theta_eq {the:.4f}, finf {finf:g}\")"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "The UZE budget THERMAL-EQUIL record is not a per-cell residual",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_gwe_adv.py:23 only explains why it does not use the THERMAL-EQUIL record; nothing flags a solver who does"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 10,
+   "kind": "Loud",
+   "title": "flow_package_name must be the flow pname (or the feature pname equal to it)",
+   "tag": "checked",
+   "check": "check_gwe_adv",
+   "verified": "check_gwe_adv.py:315 add() at line 315: add(f\"{lab}: flow package found\", False, f\"no GWF package named {f.flow_pname} (P10)\")"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 11,
+   "kind": "Loud",
+   "title": "With FMI, list (\"SFR-1\", \"gwf.sfr.cbc\") in FMI packagedata",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 12,
+   "kind": "Loud",
+   "title": "MVR in GWF needs MVE in GWE",
+   "tag": "checked",
+   "check": "check_gwe_adv",
+   "verified": "check_gwe_adv.py:307 add() at line 307: add(\"GWF MVR has a GWE MVE package\", any(p[0] == \"MVE6\" for p in gwe_pk), \"P12\")"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 13,
+   "kind": "Loud",
+   "title": "rbthcnd / fthk must be > 0",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "No atmospheric heat exchange in LKE/SFE",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-adv-builder",
+   "p": 15,
+   "kind": "Silent",
+   "title": "SFE starts the first time step from an empty channel: strt is ignored in step 1",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_gwe_adv.py:425 reports step 1 as INFO (an MF6 behaviour)"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "KTW, KTS and ESL senerrate are per model time unit (× 86400 for W with DAYS)",
+   "tag": "checked",
+   "check": "finish request trace",
+   "verified": "hand review: trace_request.py: W/m/K etc. found unconverted (UNCONVERTED / CONVERSION) blocks the finish check"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "Every inflow package needs aux TEMPERATURE and an SSM entry, ambient too",
+   "tag": "checked",
+   "check": "audit ssm-missing",
+   "verified": "audit_defaults.py docstring ssm-missing: assumed) (gwt P1, gwe P2). exp_ssm: RCH left out C(81 m) 3.37 -> 0.39, GWE 10.09 -> 5.62 C; the"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "Set GWE IC strt explicitly",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "heat_capacity_solid is J/kg/°C and density_solid is GRAIN density",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "Heat moves at v/R, not v",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "Omitting KTS makes the solid non-conducting",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "Omitting ADV with flow is not an error",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "GWE DIS must equal GWF DIS; MF6 does not check",
+   "tag": "checked",
+   "check": "check_recipes",
+   "verified": "check_recipes.py:343 say() at line 342: \"\" if same else \"MF6 does not check this: the transport grid differs (gwt P7, gwe P8)\")"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "ModflowGweadv defaults to UPSTREAM; use TVD, Pe ≤ ~2, Courant ≤ 1",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "Use printrecord=[(\"BUDGET\",\"ALL\")] in both OC packages",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "The template's xt3d_off=True is only for 1D grid-aligned flow",
+   "tag": "checked",
+   "check": "audit dsp-xt3d-off",
+   "verified": "hand review: audit_defaults.py rule_dsp_xt3d WARNs CND XT3D_OFF in a 2-D / 3-D model with ALH != ATH1 (1-D models are skipped, as P11 says)"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 12,
+   "kind": "Silent",
+   "title": "flopy DIS defaults nrow=ncol=2; pass nlay, nrow and ncol",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 13,
+   "kind": "Loud",
+   "title": "Create the GWF IMS object before the GWE IMS",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "SSM is mandatory when GWF has any boundary package, even CTP-only",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "The WEL aux name must equal the SSM auxname",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 16,
+   "kind": "Loud",
+   "title": "EST needs heat_capacity_solid and density_solid",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 17,
+   "kind": "Loud",
+   "title": "FMI needs save_saturation=True (plus save_flows) in GWF NPF",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwe-builder",
+   "p": 18,
+   "kind": "Silent",
+   "title": "\"Vertical transverse dispersivity\" is CND ath2, not atv",
+   "tag": "checked",
+   "check": "audit dsp-ath2",
+   "verified": "audit_defaults.py docstring dsp-ath2: vertical flow -> WARN (gwt P12, gwe P18). exp_dsp_ath2: ath2 unset == ath2 = ath1; C 5 m above a"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "\"Unconfined\" needs NPF icelltype=1",
+   "tag": "checked",
+   "check": "check_gwf",
+   "verified": "hand review: check_gwf.py:227 WARNs confined (ICELLTYPE 0) cells that fell below their bottom (P1)"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "Transient unconfined also needs STO iconvert=1 and an explicit sy",
+   "tag": "checked",
+   "check": "audit sto-iconvert",
+   "verified": "audit_defaults.py docstring sto-iconvert: FAIL if the head fell below the cell top, else WARN (gwf P2). exp_sto A: drawdown at r = 100 m"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "Only STO decides steady vs transient; write transient={0: True}",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "TDIS time_units is only a label (mf6io rule)",
+   "tag": "checked (opt-in)",
+   "check": "check_gwf --time-units U / --theis",
+   "verified": "hand review: check_gwf.py:15 FAILs a TDIS unit that differs from --time-units; :408 names T/S with --theis"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "Map side names to rows/columns, not to a layer",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "WEL q < 0 pumps, q > 0 injects (mf6io rule)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "The well-cell head is not the well-bore head",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "An unconfined well asking for more than the aquifer gives dries its cell",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "RIV caps leakage at C·(stage − rbot) once head < rbot (mf6io rule)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "Zoned recharge must be an array",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "Omitted arrays are not errors: flopy writes defaults (k, strt 1.0, sy 0.15, ss 1e-5)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 12,
+   "kind": "Silent",
+   "title": "Set OC printrecord=[(\"BUDGET\",\"ALL\")]",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 13,
+   "kind": "Loud",
+   "title": "Tighten inner_dvclose with outer_dvclose",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "botm ≥ top or K ≤ 0 stops MF6",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "Cellids are 0-based in FloPy, 1-based in MF6 messages",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 16,
+   "kind": "Loud",
+   "title": "RIV stage < rbot stops MF6",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 17,
+   "kind": "Silent",
+   "title": "A storativity S is not SS: SS = S/b (or storagecoefficient=True)",
+   "tag": "checked",
+   "check": "audit sto-ss",
+   "verified": "audit_defaults.py docstring sto-ss: a storativity typed as SS -> WARN (gwf P17); STORAGECOEFFICIENT with S < 1e-6 -> WARN; the S per"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 18,
+   "kind": "Silent",
+   "title": "With STO, MF6 runs TRANSIENT unless STEADY-STATE says otherwise; transient={0: False} is not steady",
+   "tag": "checked",
+   "check": "audit sto-transient",
+   "verified": "audit_defaults.py docstring sto-transient: after period 1; else INFO (gwf P18). exp_sto A: transient={0: False}, steady_state={0: False},"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 19,
+   "kind": "Silent",
+   "title": "Never override a setting the request fixes; report the alternative as a sensitivity",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 20,
+   "kind": "Silent",
+   "title": "Rotated anisotropy needs NPF XT3D",
+   "tag": "checked",
+   "check": "audit npf-angle-xt3d",
+   "verified": "hand review: audit_defaults.py rule_npf_angle FAILs ANGLE1 off the grid axes with K22 != K (or ANGLE2/3 with anisotropic K) and no NPF XT3D"
+  },
+  {
+   "skill": "gwf-builder",
+   "p": 21,
+   "kind": "Silent",
+   "title": "List input persists into later periods",
+   "tag": "checked",
+   "check": "audit list-persist",
+   "verified": "hand review: audit_defaults.py rule_list_persist WARNs RCH / EVT / WEL rows given only in a steady period 1 of a run with later transient periods"
+  },
+  {
+   "skill": "gwt-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "Every inflow package needs an SSM entry with matching pname and aux name",
+   "tag": "checked",
+   "check": "audit ssm-missing",
+   "verified": "audit_defaults.py docstring ssm-missing: assumed) (gwt P1, gwe P2). exp_ssm: RCH left out C(81 m) 3.37 -> 0.39, GWE 10.09 -> 5.62 C; the"
+  },
+  {
+   "skill": "gwt-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "Convert every input to the model time unit",
+   "tag": "checked",
+   "check": "finish request trace",
+   "verified": "hand review: trace_request.py: a request quantity found in the model only unconverted (UNCONVERTED / CONVERSION) blocks the finish check until fixed or answered"
+  },
+  {
+   "skill": "gwt-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "ModflowGwtadv defaults to UPSTREAM; use scheme=\"TVD\"",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwt-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "Keep grid Pe = Δx/α_L ≤ about 2 and Courant v·Δt/Δx ≤ 1",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwt-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "The plume moves at v = q/θ, not the Darcy flux",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwt-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "Match the analytical solution to the source type",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwt-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "GWT DIS must match GWF DIS exactly; MF6 does not check",
+   "tag": "checked",
+   "check": "check_recipes",
+   "verified": "check_recipes.py:343 say() at line 342: \"\" if same else \"MF6 does not check this: the transport grid differs (gwt P7, gwe P8)\")"
+  },
+  {
+   "skill": "gwt-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "flopy fills in defaults for anything you omit",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwt-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "Set printrecord=[(\"BUDGET\",\"ALL\")]",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwt-builder",
+   "p": 10,
+   "kind": "Loud",
+   "title": "Create the GWF IMS before the GWT IMS",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwt-builder",
+   "p": 11,
+   "kind": "Loud",
+   "title": "One simulation: ModflowGwfgwt exchange; FMI needs NPF save_saturation and save_specific_discharge",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "gwt-builder",
+   "p": 12,
+   "kind": "Silent",
+   "title": "\"Vertical transverse dispersivity\" of a horizontal plume is DSP ath2, not atv",
+   "tag": "checked",
+   "check": "audit dsp-ath2",
+   "verified": "audit_defaults.py docstring dsp-ath2: vertical flow -> WARN (gwt P12, gwe P18). exp_dsp_ath2: ath2 unset == ath2 = ath1; C 5 m above a"
+  },
+  {
+   "skill": "gwt-builder",
+   "p": 13,
+   "kind": "Silent",
+   "title": "An outlet CHD/GHB can become an inlet: give every inflow its concentration on purpose",
+   "tag": "checked",
+   "check": "audit ssm-ledger",
+   "verified": "audit_defaults.py docstring ssm-ledger: WARN (gwt P13). bench3 HTR07 (east CHD = 40 % of the pumped water at C 0 vs 3.0: 12.47 vs 17.81"
+  },
+  {
+   "skill": "gwt-builder",
+   "p": 14,
+   "kind": "Silent",
+   "title": "Keep DSP XT3D on in 2-D / 3-D models (no xt3d_off)",
+   "tag": "checked",
+   "check": "audit dsp-xt3d-off",
+   "verified": "hand review: audit_defaults.py rule_dsp_xt3d WARNs DSP / CND XT3D_OFF in a 2-D / 3-D model with ALH != ATH1"
+  },
+  {
+   "skill": "hfb-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "A negative hydchr is a conductance multiplier, not a wall",
+   "tag": "checked",
+   "check": "check_hfb",
+   "verified": "check_hfb.py:233 res.append() at line 233: res.append((\"FAIL\", \"negative hydchr multiplier <= 1\", few(negup) + \": this INCREASES the conductance (P1)\"))"
+  },
+  {
+   "skill": "hfb-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "hydchr is K_wall / b_wall (1/d), not K_wall",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "hfb-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "Convert K to per day; b and K in the same length",
+   "tag": "checked",
+   "check": "check_hfb",
+   "verified": "check_hfb.py:238 res.append() at line 237: \"(< 1e-7 1/d): K in m/s not converted? hydchr = K/b in the model's units (P3)\"))"
+  },
+  {
+   "skill": "hfb-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "A face listed twice is two walls in series; cellid order does not matter",
+   "tag": "checked",
+   "check": "check_hfb",
+   "verified": "check_hfb.py:231 res.append() at line 230: few(dups) + \" -> two walls in series, resistance doubled (P4)\" if dups else \"\"))"
+  },
+  {
+   "skill": "hfb-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "A diagonal or curved wall is a staircase: both faces of every step, each with hydchr × |n_trace·n_face|",
+   "tag": "checked",
+   "check": "check_hfb",
+   "verified": "check_hfb.py:146 res.append() at line 146: res.append((\"FAIL\", \"hydchr is a finite number\", f\"{len(bad_h)} HFB entries are NaN/inf (see above, P5)\"))"
+  },
+  {
+   "skill": "hfb-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "Vertically adjacent pairs are accepted and block vertical flow",
+   "tag": "checked",
+   "check": "check_hfb",
+   "verified": "check_hfb.py:240 res.append() at line 240: res.append((\"WARN\", \"vertical barrier pairs\", few(vert) + \": they block VERTICAL flow (P6): intended?\"))"
+  },
+  {
+   "skill": "hfb-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "Unconfined: the wall scales with saturated thickness (mean; upstream with NEWTON)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: converge.py:145 says the formulation across an HFB is NOT looked for"
+  },
+  {
+   "skill": "hfb-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "A partially penetrating wall is bypassed underneath",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "hfb-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "XT3D + HFB on skewed faces is wrong",
+   "tag": "checked",
+   "check": "check_hfb",
+   "verified": "check_hfb.py:243 res.append() at line 242: few(skewed) + \": XT3D + HFB on skewed faces leaks through the wall; turn XT3D off (P9)\""
+  },
+  {
+   "skill": "hfb-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "A low-K cell is a wall only if it is as thin as the wall",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "hfb-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "A barrier touching an inactive cell is dropped with only a WARNING",
+   "tag": "checked",
+   "check": "check_hfb",
+   "verified": "check_hfb.py:229 res.append() at line 227: + \" -> the barrier does nothing: move it to the active face (P11)\" if (bad_act or warn_inact) else \"\"))"
+  },
+  {
+   "skill": "hfb-builder",
+   "p": 12,
+   "kind": "Silent",
+   "title": "flopy period keys are 0-based; an empty list removes all barriers",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "hfb-builder",
+   "p": 13,
+   "kind": "Silent",
+   "title": "HFB has no budget term",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "hfb-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "Pairs that do not share a face stop MF6",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "MST and IST porosities are per DOMAIN volume: θm = MST por × (1 − Σvolfrac), θim = IST por × volfrac",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "volfrac must be < 1 but 1.0 is accepted",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "zetaim is 1/d per CELL volume (vG&W α), not 1/s and not α/θim",
+   "tag": "checked (opt-in)",
+   "check": "check_ist --zeta",
+   "verified": "hand review: check_ist.py:295 FAILs IST zetaim that differs from --zeta (only with --zeta)"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "IST decay/sorption rates are separate from MST",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "bulk_density is per DOMAIN volume: give the aquifer ρb to both packages",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "GWT IC sets the mobile domain only; immobile starts at IST cim (default 0)",
+   "tag": "checked",
+   "check": "audit ist-cim",
+   "verified": "hand review: audit_defaults.py:1205 WARNs IST without CIM when the mobile IC is > 0"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "The .ucn is the mobile C; the immobile C needs cim_filerecord (text \"CIM\")",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_ist.py:178 is a SKIP"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "The IST binary budget file stays empty (0 bytes); use budgetcsv_filerecord or the .lst IST table",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "SRC smassrate is mass/time in the mass unit of C (g/d for mg/L)",
+   "tag": "checked (opt-in)",
+   "check": "check_ist --mdot",
+   "verified": "check_ist.py:260 add() at line 259 [only with --mdot]: f\"mean input rate {got:.6g} vs {a.mdot:.6g} mass/time (units: g/d when C is g/m3, P9)\")"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "SRC adds mass without water; nothing caps the cell C",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "SRC has no concentration column: an aux CONCENTRATION is ignored unless auxmultname (then it multiplies the rate)",
+   "tag": "checked",
+   "check": "check_ist",
+   "verified": "check_ist.py:254 warn() at line 254: warn(f\"{pk.package_name} has an aux CONCENTRATION\", \"SRC ignores it: the rate is mass/time (P11)\")"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 12,
+   "kind": "Silent",
+   "title": "SRC, CNC and WEL+SSM give different mass fluxes",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 13,
+   "kind": "Silent",
+   "title": "A CNC cell's content is outside the budget",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 14,
+   "kind": "Silent",
+   "title": "An SRC in a dry cell takes no mass",
+   "tag": "checked",
+   "check": "check_reactive",
+   "verified": "check_reactive.py:367 add() at line 365: \"ist-builder P14)\"))"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "Sorption and decay must be switched on identically in MST and IST",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 16,
+   "kind": "Loud",
+   "title": "IST first-order decay needs decay_sorbed even without sorption",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 17,
+   "kind": "Loud",
+   "title": "IST needs porosity, volfrac (new since 6.4.1) and zetaim; negative zetaim fails",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "ist-builder",
+   "p": 18,
+   "kind": "Loud",
+   "title": "SRC in an inactive cell (idomain 0)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "iterate-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "A failed run leaves output that looks valid",
+   "tag": "checked (opt-in)",
+   "check": "check_iterate (on iterate_log.json)",
+   "verified": "check_iterate.py:14 (Checks list): 1. every logged run terminated normally AND rewrote its output files (P1: a failed run leaves the previous run's files i; runs only on a workspace with iterate_log.json (tools_iterate.IterLog)"
+  },
+  {
+   "skill": "iterate-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "The FD step must beat the solver closure",
+   "tag": "checked (opt-in)",
+   "check": "check_iterate (on iterate_log.json)",
+   "verified": "check_iterate.py:37 (Checks list): 14. each FD step changes some output by >= --min-change x the solver closure outer_dvclose (P2); runs only on a workspace with iterate_log.json (tools_iterate.IterLog)"
+  },
+  {
+   "skill": "iterate-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "Several answers can fit (local minima, non-unique)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "iterate-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "Bisection assumes a monotone response",
+   "tag": "checked (opt-in)",
+   "check": "check_iterate (on iterate_log.json)",
+   "verified": "check_iterate.py:23 (Checks list): 7. no evaluated run on the feasible side of x violates the constraint (FAIL), and the evaluated responses are monotone (; runs only on a workspace with iterate_log.json (tools_iterate.IterLog)"
+  },
+  {
+   "skill": "iterate-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "Do not state precision beyond the grid accuracy",
+   "tag": "checked (opt-in)",
+   "check": "check_iterate (on iterate_log.json)",
+   "verified": "check_iterate.py:28 (Checks list): 9. analytical inverse (if logged) within --analytical-rtol; grid check (if logged): WARN when the stated precision xtol ; runs only on a workspace with iterate_log.json (tools_iterate.IterLog)"
+  },
+  {
+   "skill": "iterate-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "Parallel runs in one workspace collide",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "iterate-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "Evaluate the constraint at the point, not the cell centre",
+   "tag": "checked (opt-in)",
+   "check": "check_iterate (on iterate_log.json)",
+   "verified": "check_iterate.py:26 (Checks list): 8. the constrained quantity recomputed from the FINAL model with mf6_read (drawdown_at the point, pumped_concentration, ; runs only on a workspace with iterate_log.json (tools_iterate.IterLog)"
+  },
+  {
+   "skill": "iterate-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "flopy set_data changes memory only; write the changed package",
+   "tag": "checked (opt-in)",
+   "check": "check_iterate (on iterate_log.json)",
+   "verified": "check_iterate.py:18 (Checks list): 4. the outputs change when the parameters change (P8: set_data without .write() reruns the old file); runs only on a workspace with iterate_log.json (tools_iterate.IterLog)"
+  },
+  {
+   "skill": "iterate-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "Non-identifiable parameters still fit perfectly",
+   "tag": "checked (opt-in)",
+   "check": "check_iterate (on iterate_log.json)",
+   "verified": "check_iterate.py:32 (Checks list): 11. identifiable: condition number of the weighted log-parameter Jacobian <= --cond-max (P9) and finite confidence inter; runs only on a workspace with iterate_log.json (tools_iterate.IterLog)"
+  },
+  {
+   "skill": "iterate-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "Report the feasible end of the bracket, not the midpoint",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "iterate-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "Superposition (one run) holds only for linear models",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "iterate-builder",
+   "p": 12,
+   "kind": "Loud",
+   "title": "Fit log10 K, not K",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "iterate-builder",
+   "p": 13,
+   "kind": "Silent",
+   "title": "Budget the time before you loop: secant/brentq, one run per convergence check, a provisional answer.json first",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "The connection type sets the geometry: VERTICAL under, HORIZONTAL at the sides",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "Set idomain = 0 in cells the lake occupies",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "bedleak is K_bed/b_bed (1/d), not K",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "HORIZONTAL belev/telev window, connlen = edge → centre, connwidth = face",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "Lake strt is an ELEVATION, not a depth",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "A lake table sets area and volume but not the vertical conductance",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "rainfall/evaporation are m/d, runoff/withdrawal m³/d; evaporation is a maximum",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "The lake stage is not in the head file",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "Leakage and storage signs differ by file; perched cap Q = C·(stage − bottom)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "6.8.1 implicit gave wrong answers with Normal termination",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "Outlets need time_conversion=86400; flopy lakeout external = −1",
+   "tag": "checked",
+   "check": "audit lak-sfr-units",
+   "verified": "hand review: audit_defaults.py:1120 FAILs WEIR/MANNING outlets without TIME_CONVERSION; check_lak.py:440 WARNs too"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 12,
+   "kind": "Silent",
+   "title": "LKT is its own model of the lake",
+   "tag": "checked",
+   "check": "check_lak",
+   "verified": "check_lak.py:352 res.append() at line 350: \"(the cell under the lake read 0.40 vs lake 84.9, P12) and the lake mass balance is not \""
+  },
+  {
+   "skill": "lak-builder",
+   "p": 13,
+   "kind": "Silent",
+   "title": "OC needs printrecord=[(\"BUDGET\",\"ALL\")]",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "obs lak / conductance with an integer id need id2 = iconn",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "Connection data: belev/telev within the cell, connlen > 0, EMBEDDED nlakeconn 1",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 16,
+   "kind": "Loud",
+   "title": "The default lake solver converges linearly",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 17,
+   "kind": "Loud",
+   "title": "implicit with CG stops MF6",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 18,
+   "kind": "Loud",
+   "title": "flopy 3.11 tables takes [(ifno, filename)]",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 19,
+   "kind": "Loud",
+   "title": "LKT wiring: flow_package_name, an SSM package, LAK not in SSM",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 20,
+   "kind": "Loud",
+   "title": "MVR provider id out of range",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "lak-builder",
+   "p": 21,
+   "kind": "Silent",
+   "title": "A model in feet also needs length_conversion=3.28081 for WEIR/MANNING outlets",
+   "tag": "checked",
+   "check": "audit lak-sfr-units",
+   "verified": "audit_defaults.py docstring lak-sfr-units: every SFR reach has rhk 0 (no exchange: only the stage is wrong; bench3 EPK07) (lak P11/P21, sfr"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "The well-bore head is not in gwf.hds (that is the cell head at r_eq ≈ 0.2·Δx)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "Pick condeqn by purpose: THIEM, CUMULATIVE (skin), MEAN (partial screen), SPECIFIED (measured loss)",
+   "tag": "checked",
+   "check": "audit maw-skin",
+   "verified": "hand review: audit_defaults.py:1319 WARNs CONDEQN SKIN (formation loss dropped)"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "radius is the radius and must be ≪ 0.2·Δx",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "THIEM, SKIN, CUMULATIVE ignore scrn_top/scrn_bot; THIEM also ignores the skin",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "MAW splits Q by conductance × (h_cell − h_w), not by T",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "An idle MAW (rate 0) is a conduit",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "rate_scaling, head_limit and shut_off cut the rate with no message",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "A dry connected cell carries nothing; the rest of the screen takes Q",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "A flowing well needs flowing_wells=True",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "Well strt and bore storage matter in transient runs",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "MAW in GWT needs MWT (or at least SSM)",
+   "tag": "checked",
+   "check": "check_recipes",
+   "verified": "hand review: check_recipes.py:111 FAILs a MAW (or other advanced package) with neither its transport package nor an SSM entry"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 12,
+   "kind": "Silent",
+   "title": "flopy MAW obs ids are 0-based and flopy adds 1; icon is not the layer",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 13,
+   "kind": "Silent",
+   "title": "Signs differ by file; constant wells book discharge in CONSTANT",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "Over-pumping without rate reduction fails to converge",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "r_w ≥ r_eq or SKIN with hk_skin ≥ K stops MF6",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 16,
+   "kind": "Loud",
+   "title": "strt or constant well_head below the typed well bottom stops MF6",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 17,
+   "kind": "Loud",
+   "title": "Connection count and duplicate cells",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 18,
+   "kind": "Loud",
+   "title": "Flowing wells with fwrlen = 0 crash with no ERROR REPORT",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 19,
+   "kind": "Loud",
+   "title": "Obs id off by one with a single well",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "maw-builder",
+   "p": 20,
+   "kind": "Silent",
+   "title": "The well cell must be square among equal neighbours",
+   "tag": "checked",
+   "check": "check_maw",
+   "verified": "hand review: check_maw.aspect_check WARNs a THIEM / SKIN / CUMULATIVE well cell with dx/dy outside 0.67-1.5 or a neighbour more than 1.5 x larger or smaller"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "FACTOR is a fraction, EXCESS/THRESHOLD/UPTO values are rates",
+   "tag": "checked",
+   "check": "check_mvr",
+   "verified": "check_mvr.py:417 add() at line 417: add(\"FACTOR values are fractions 0..1 (P1)\", not val_bad,"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "EXCESS moves only the part above Qs, THRESHOLD all or nothing, UPTO a cap; the rest stays on the provider's route",
+   "tag": "checked",
+   "check": "check_mvr",
+   "verified": "check_mvr.py:485 add() at line 483: f\"{', '.join(sorted(e['rules']))}, largest available {e['qa']:g}): intended? (P1, P2, P6)\")"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "MVR period data persists",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_mvr.py:275 prints a note"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "Movers from one provider run in order: FACTOR on the total (capped), others on what is left",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "A WEL/DRN provider id is the list ROW of the current period",
+   "tag": "checked",
+   "check": "check_mvr",
+   "verified": "check_mvr.py:507 add() at line 507: add(\"reused movers still point at the same WEL/DRN/RIV/GHB row (P5)\", not row_bad, \"; \".join(sorted(set(row_ba"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "A WEL provider moves only what it pumps",
+   "tag": "checked",
+   "check": "check_mvr",
+   "verified": "check_mvr.py:485 add() at line 483: f\"{', '.join(sorted(e['rules']))}, largest available {e['qa']:g}): intended? (P1, P2, P6)\")"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "Budgets split the moved part off, with signs that differ per file",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "The MVR budget file has one record per package pair, mostly empty",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "MVT/MVE need SFT/LKT/MWT/UZT (SFE/...) on BOTH ends; a WEL carries the cell value",
+   "tag": "checked",
+   "check": "check_mvr",
+   "verified": "check_mvr.py:542 add() at line 542: add(f\"every advanced MVR package has its {'SFE/LKE/MWE/UZE' if heat else 'SFT/LKT/MWT/UZT'} (P9)\", not missing"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "UZF provides only rejected infiltration (+ seepage); water it receives is rejected above vks·A",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 11,
+   "kind": "Loud",
+   "title": "mover=True on every provider AND receiver",
+   "tag": "checked",
+   "check": "check_mvr",
+   "verified": "check_mvr.py:263 bad.append() at line 263: bad.append(f\"{pn} has no MOVER option (P11)\")"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 12,
+   "kind": "Loud",
+   "title": "MVR pnames must match the name file; give every package an explicit pname",
+   "tag": "checked",
+   "check": "check_mvr",
+   "verified": "check_mvr.py:261 bad.append() at line 261: bad.append(f\"{pn} is not a package of {gname} (pnames: {', '.join(sorted(by_pname))}) (P12)\")"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 13,
+   "kind": "Loud",
+   "title": "ids out of range",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "GWT/GWE coupled to a GWF with MVR need MVT/MVE",
+   "tag": "checked",
+   "check": "check_mvr",
+   "verified": "check_mvr.py:524 add() at line 524: add(f\"{tname} has {'MVE' if heat else 'MVT'}\", False, \"MF6 stops without it (P14)\")"
+  },
+  {
+   "skill": "mvr-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "MVR needs ≥ 2 outer iterations",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "DFW needs TIME_CONVERSION 86400; ZDG and CDB ignore it",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:161 say() at line 160: f\"x{tc / want:.3g} (plane: outflow 2.6 instead of 120 m3/d after 2 h) (P1)\")"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "IC STRT is a stage, not a depth",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:233 say() at line 231: \"(plane STRT = 0: outflow 12 instead of 120 m3/d) (P2)\")"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "Storage has no floor",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:467 say() at line 464: \"below land is water from nothing (P3; FIXED_CONDUCTANCE keeps draining dry cells, P7)\")"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "PCP is a rate (m/d) on the full cell area, dry or wet",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:261 say() at line 260: + \" (> 2 m/d = 83 mm/h): mm/h or mm/d typed in the model's length/time units? (P4)\")"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "Exchange CFACT for OLF is the cell AREA",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:308 say() at line 306: \"scales with it: cfact 0.5 on 1 m2 halves it) (P5)\")"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "The exchange has no RBOT; the GWF top is ignored",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:313 say() at line 312: \"GWF top (same 5.10 m3/d with the top 2 m below land) (P6)\")"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "Dry surface over a deeper water table: exchange 0; FIXED_CONDUCTANCE: −0.99 m³/d",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:467 say() at line 464: \"below land is water from nothing (P3; FIXED_CONDUCTANCE keeps draining dry cells, P7)\")"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "No depression-storage or wet/dry parameter; ponding comes from BOTTOM only",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "ZDG width/slope/rough are inputs",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:189 say() at line 188: \"ponds without an error (plane: 0.432 m deep) (P9)\")"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "CDB = critical depth, width·d·√(g d), ignores n",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:221 say() at line 219: \"below the spill: 540 vs 482 m3) (P1, P10)\")"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "DIS2D: BOTTOM = land surface; a 3-integer cellid runs",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:250 say() at line 249: \"3-integer DIS2D cellid runs silently with the 3rd integer as the rate (P11)\")"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 12,
+   "kind": "Loud",
+   "title": "DIS2D arrays are read one grid row per READ",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:330 say() at line 329: \"(MF6 reads one row per READ: 'end-of-file during read' or shifted values, P12)\")"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 13,
+   "kind": "Loud",
+   "title": "The release MF6 6.8.1 refuses OLF (exit 2, also -m validate)",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:583 say() at line 582: \"('OLF is still under development', P13); use the nightly or --parse-only\")"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 14,
+   "kind": "Silent",
+   "title": "Output is STAGE (elevation); depth = stage − BOTTOM",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_olf.py:31: OC items are INFO"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 15,
+   "kind": "Silent",
+   "title": "Exchange flows are only in the list files (OLF-GWF_1 row)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_olf.py:31: OC items are INFO"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 16,
+   "kind": "Silent",
+   "title": "An extra integer in EXCHANGEDATA shifts bedleak/cfact",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:289 say() at line 287: \"shifts bedleak/cfact without an error (P16)\")"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 17,
+   "kind": "Silent",
+   "title": "Compare kinematic-wave depth at the downstream face",
+   "tag": "checked (opt-in)",
+   "check": "check_olf --plane RAIN S0 N",
+   "verified": "hand review: check_olf.py:486 FAILs the depth vs the kinematic wave only with --plane"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 18,
+   "kind": "Loud",
+   "title": "A dry surface over a water table makes the exchange stiff",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:587 say() at line 587: say(\"FAIL\", f\"OLF ran: {first}\" + (\" (convergence: ATS / smaller steps, P18, P20)\" if \"convergence\" in first e"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 19,
+   "kind": "Silent",
+   "title": "Exchange at a GWF CHD cell is a separate FLOW-JA-FACE-CHD row",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_olf.py:40 counts the FLOW-JA-FACE-CHD row in its own balance; nothing flags a solver who leaves it out of a reading"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 20,
+   "kind": "Loud",
+   "title": "Draining a flat pond needs IMS INNER_MAXIMUM 1000",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:587 say() at line 587: say(\"FAIL\", f\"OLF ran: {first}\" + (\" (convergence: ATS / smaller steps, P18, P20)\" if \"convergence\" in first e"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 21,
+   "kind": "Silent",
+   "title": "Hydrograph timing needs Δt ≤ t_e/15",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "olf-builder",
+   "p": 22,
+   "kind": "Silent",
+   "title": "EVP on a dried cell keeps 3.4e-6 m³/d",
+   "tag": "checked",
+   "check": "check_olf",
+   "verified": "check_olf.py:335 say() at line 334: \"-200 %, cumulative -0.39 % after 10 dry days); compare the EVP total with the ponded volume (P22)\")"
+  },
+  {
+   "skill": "props-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "TVK values persist, also through an empty block; only listed cells change",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "props-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "TVK k changes K only; k33 and a GIVEN k22 keep their start values (also defaulted k33 or K33OVERK ratios); an omitted k22 follows k",
+   "tag": "checked",
+   "check": "check_props",
+   "verified": "check_props.py:182 say() at line 180: \"when K33 is defaulted from k or given as a ratio (K33OVERK) (P2). List them too if the change is \""
+  },
+  {
+   "skill": "props-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "TVS acts only in periods where STO has its own PERIOD block",
+   "tag": "checked",
+   "check": "check_props",
+   "verified": "check_props.py:272 say() at line 271: f\"unchanged (P3). Write STO transient={{..., {p}: True}}\")"
+  },
+  {
+   "skill": "props-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "TVS storage-change integration (default) conserves Ss·V·h from elevation 0: heads jump",
+   "tag": "checked",
+   "check": "check_props",
+   "verified": "check_props.py:279 say() at line 278: \"sy*A*(h - bot), so heads jump when ss/sy change (P4); checked below\")"
+  },
+  {
+   "skill": "props-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "Water-table cells store by sy, steady periods not at all",
+   "tag": "checked",
+   "check": "check_props",
+   "verified": "check_props.py:274 say() at line 274: say(\"WARN\", f\"TVS PERIOD {p + 1} is a steady-state period: no storage effect in it (P5)\")"
+  },
+  {
+   "skill": "props-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "RCHA on inactive top cells (idomain 0/−1) is dropped, FIXED_CELL or not",
+   "tag": "checked",
+   "check": "check_props",
+   "verified": "check_props.py:492 say() at line 488: \"): inactive top cells under READASARRAYS (P6), dry top cells with FIXED_CELL (P7), or cells \""
+  },
+  {
+   "skill": "props-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "Dry top cells pass recharge down unless FIXED_CELL",
+   "tag": "checked",
+   "check": "check_props",
+   "verified": "check_props.py:492 say() at line 488: \"): inactive top cells under READASARRAYS (P6), dry top cells with FIXED_CELL (P7), or cells \""
+  },
+  {
+   "skill": "props-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "flopy irch / ievt are 0-based (written +1)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "props-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "flopy defaults: RCHA recharge 0.001; EVTA surface 0, rate 0.001, depth 1",
+   "tag": "checked",
+   "check": "check_props",
+   "verified": "check_props.py:540 say() at line 539: \"EVTA arrays (P9)\")"
+  },
+  {
+   "skill": "props-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "EVTA surface is an ELEVATION, depth > 0, linear only",
+   "tag": "checked",
+   "check": "check_props",
+   "verified": "check_props.py:544 say() at line 543: f\"(min {np.nanmin(de):g}); MF6 accepts it silently (P10). depth is a positive length\")"
+  },
+  {
+   "skill": "props-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "Grid packages: only 3.0e30 means \"no boundary\"",
+   "tag": "checked",
+   "check": "check_props",
+   "verified": "check_props.py:612 say() at line 611: \"3.0e30 means no boundary (P11)\")"
+  },
+  {
+   "skill": "props-builder",
+   "p": 12,
+   "kind": "Silent",
+   "title": "In grid packages the first array (head/q/stage/bhead/elev) decides; 3.0e30 left in the others is a value",
+   "tag": "checked",
+   "check": "check_props",
+   "verified": "check_props.py:607 say() at line 605: f\"with 3.0e30 used as a value (P12). Set every array or none\")"
+  },
+  {
+   "skill": "props-builder",
+   "p": 13,
+   "kind": "Silent",
+   "title": "OBS writes every time step, whatever OC saves",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "props-builder",
+   "p": 14,
+   "kind": "Silent",
+   "title": "Recharge / ET on CHD cells is booked as 0",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_props.py:449 explains a balance, it does not flag CHD cells"
+  },
+  {
+   "skill": "props-builder",
+   "p": 15,
+   "kind": "Silent",
+   "title": "OBS cellids: flopy 0-based, file 1-based",
+   "tag": "checked",
+   "check": "check_props",
+   "verified": "check_props.py:651 say() at line 650: \"cell is dry); MF6 does not stop (P21). Check the cellid (flopy 0-based, P15)\")"
+  },
+  {
+   "skill": "props-builder",
+   "p": 16,
+   "kind": "Silent",
+   "title": "OBS head is the cell head",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "props-builder",
+   "p": 17,
+   "kind": "Silent",
+   "title": "OBS drawdown = strt − h, not relative to an earlier period",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_props.py:31 checks that the OBS csv equals the binary output, not how the solver reads the drawdown"
+  },
+  {
+   "skill": "props-builder",
+   "p": 18,
+   "kind": "Silent",
+   "title": "flow-ja-face(ID, ID2) > 0 = into ID; package obs > 0 = into the aquifer",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_props.py:32: as P17 (sign of the OBS flow)"
+  },
+  {
+   "skill": "props-builder",
+   "p": 19,
+   "kind": "Silent",
+   "title": "Grid input writes every cell: it pays only for dense boundaries",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "props-builder",
+   "p": 20,
+   "kind": "Silent",
+   "title": "OBS DIGITS truncates (default ~16 digits, not 6)",
+   "tag": "checked",
+   "check": "check_props",
+   "verified": "check_props.py:646 say() at line 645: \"obs values lose accuracy (P20)\")"
+  },
+  {
+   "skill": "props-builder",
+   "p": 21,
+   "kind": "Silent",
+   "title": "OBS on a cell without that boundary writes 3.0e30, no error",
+   "tag": "checked",
+   "check": "check_props",
+   "verified": "check_props.py:651 say() at line 650: \"cell is dry); MF6 does not stop (P21). Check the cellid (flopy 0-based, P15)\")"
+  },
+  {
+   "skill": "props-builder",
+   "p": 22,
+   "kind": "Loud",
+   "title": "TVK K ≤ 0",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "props-builder",
+   "p": 23,
+   "kind": "Loud",
+   "title": "List RCH on an idomain ≤ 0 cell",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "props-builder",
+   "p": 24,
+   "kind": "Loud",
+   "title": "Grid MAXBOUND below the boundary count",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "props-builder",
+   "p": 25,
+   "kind": "Loud",
+   "title": "RCHA/EVTA budget terms are \"RCHA\"/\"EVTA\"",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "props-builder",
+   "p": 26,
+   "kind": "Loud",
+   "title": "NaN in a grid array; RIVG rbot left at 3.0e30",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "props-builder",
+   "p": 27,
+   "kind": "Loud",
+   "title": "OBS 1-based cellid in a 1-layer model",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "Particles pass through weak-sink wells by default; always use a stop zone",
+   "tag": "checked",
+   "check": "check_recipes",
+   "verified": "hand review: check_recipes.py:325 FAILs an extracting well cell not in an istopzone zone (prt P1-P3)"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "izone alone does nothing; PRP istopzone must name the zone",
+   "tag": "checked",
+   "check": "check_recipes",
+   "verified": "hand review: check_recipes.py:325 FAILs an extracting well cell not in an istopzone zone (prt P1-P3)"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "Every well needs WEL and IZONE entries",
+   "tag": "checked",
+   "check": "check_recipes",
+   "verified": "hand review: check_recipes.py:325 FAILs an extracting well cell not in an istopzone zone (prt P1-P3)"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "The release z is an ELEVATION and MF6 does not check it against cellid",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "Do not use local_z=True; compute absolute z",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "PRT DIS must equal GWF DIS; a mismatch is not an error",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "Set extend_tracking=True (needs a steady last period, mf6io rule)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "Travel time is t - trelease; a particle is (iprp, irpt, trelease), not irpt",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "Compare capture width with the dividing streamline, not the asymptote Q/(bq)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 10,
+   "kind": "Loud",
+   "title": "FMI paths are relative to the PRT sim_ws",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 11,
+   "kind": "Loud",
+   "title": "FMI needs NPF save_specific_discharge AND save_saturation",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 12,
+   "kind": "Loud",
+   "title": "PRT is solved by EMS, never IMS",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 13,
+   "kind": "Loud",
+   "title": "One simulation: the GWF IMS must be listed before the PRT EMS",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "MIP porosity has no default",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "(x, y) must lie in cellid; row 0 is the NORTH edge; derive cellid with grid.intersect",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 16,
+   "kind": "Silent",
+   "title": "No backward tracking; a release inside a sink cell is useless",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 17,
+   "kind": "Silent",
+   "title": "A release at the water table or on a riverbed needs IFLOWFACE = -1 on that RCH / RIV",
+   "tag": "checked",
+   "check": "audit prt-iflowface",
+   "verified": "audit_defaults.py docstring prt-iflowface: within 10 % of the saturated thickness) -> WARN; one layer -> INFO (prt P17). exp_prt_iflowface"
+  },
+  {
+   "skill": "prt-builder",
+   "p": 18,
+   "kind": "Silent",
+   "title": "Classify end points by icell, izone and istatus, never by coordinates",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: answer.capture / travel_times use icell and izone; nothing flags a solver's own coordinate classification"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "ρb·Kd must be dimensionless (kg/m³ × m³/kg)",
+   "tag": "checked",
+   "check": "audit mst-kd-units",
+   "verified": "hand review: audit_defaults.py:1194 WARNs a retardation above 1000 or R-1 below 1e-3 (Kd units)"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "bulk_density is the dry bulk density (1 − n)ρs, not the grain density 2650",
+   "tag": "checked (opt-in)",
+   "check": "check_reactive --sorption",
+   "verified": "check_reactive.py:456 add() at line 454 [only with --sorption]: intended(p[\"rho\"], a.rhob, \"bulk_density\", \"(dry bulk density (1 - n) rho_s, P2)\")"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "Freundlich Kf and Langmuir KL, SBAR carry the C and S units (C g/m³, S g/kg)",
+   "tag": "checked (opt-in)",
+   "check": "check_reactive --sorption",
+   "verified": "check_reactive.py:457 add() at line 454 [only with --sorption]: intended(p[\"kd\"], a.kd, \"distcoef\", \"(rho_b Kd dimensionless: kg/m3 x m3/kg, P1, P3)\")"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "sp2 is the Freundlich EXPONENT but the Langmuir CAPACITY (distcoef = KL)",
+   "tag": "checked",
+   "check": "check_reactive",
+   "verified": "check_reactive.py:329 warn() at line 328: \"(1 = linear; > 1 unfavourable isotherm, spreading front; sp2 is the EXPONENT, P4)\")"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "decay is the aqueous phase only; decay_sorbed = decay for both phases",
+   "tag": "advice only",
+   "check": "",
+   "verified": "hand review: check_reactive.py:24 / audit mst-decay-sorbed: INFO (a modelling choice)"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "MF6 wants λ = ln2/t½, not 1/t½ or t½",
+   "tag": "checked (opt-in)",
+   "check": "check_reactive --lam / --halflife",
+   "verified": "hand review: check_reactive.py:465 compares the decay rate with --lam / --halflife only"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "FIRST_ORDER_DECAY + ZERO_ORDER_DECAY: MF6 applies zero-order, no warning",
+   "tag": "checked",
+   "check": "check_reactive",
+   "verified": "check_reactive.py:319 add() at line 318: \"ZERO-order (rates read as M/L3/T), P7\")"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "decay arrays without a decay keyword are ignored",
+   "tag": "checked",
+   "check": "check_reactive",
+   "verified": "check_reactive.py:322 add() at line 321: \"ZERO_ORDER_DECAY keyword: MF6 ignores them (P8)\")"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "Zero-order decay is g/m³/d of water, decay_sorbed g/kg/d of solid; C stops at 0",
+   "tag": "checked (opt-in)",
+   "check": "check_reactive --zero",
+   "verified": "check_reactive.py:476 add() at line 472 [only with --zero]: intended(p[\"lams\"], a.zero[1], \"decay_sorbed (zero-order)\", \"M/M/T of solid (P9)\")"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "MF6 does not decay C < 0, so undershoots let decay remove more than exists",
+   "tag": "checked",
+   "check": "check_reactive",
+   "verified": "check_reactive.py:293 add() at line 291: (\"\" if -dec <= avail * (1 + 1e-4) + 1e-12 else \" (undershoots C < 0 are not decayed, P10)\"))"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "Chain: the daughter's SRC must be the parent's decay of the SAME step",
+   "tag": "checked (opt-in)",
+   "check": "check_reactive --yield",
+   "verified": "hand review: check_reactive.py:413 FAILs a one-step lag only with --yield; without it :431 WARNs that it cannot tell"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 12,
+   "kind": "Silent",
+   "title": "The daughter comes from DECAY-AQUEOUS + DECAY-SORBED of the parent",
+   "tag": "checked (opt-in)",
+   "check": "check_reactive --yield",
+   "verified": "hand review: check_reactive.py:416 FAILs a lost sorbed-phase decay only with --yield"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 13,
+   "kind": "Silent",
+   "title": "Rates set through the API are not in the input: write them back",
+   "tag": "checked",
+   "check": "check_reactive",
+   "verified": "check_reactive.py:366 add() at line 365: (\"\" if ok else \" (rates changed through the API but not written back to the input? P13; dry cell? \""
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 14,
+   "kind": "Silent",
+   "title": "strt is the aqueous C; the sorbed phase starts in equilibrium S(strt)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 15,
+   "kind": "Silent",
+   "title": "Nonlinear isotherms need Courant ≤ 1",
+   "tag": "checked",
+   "check": "check_reactive",
+   "verified": "check_reactive.py:346 add() at line 345: f\"Courant {cou:.3g} (dt max {dts.max():g}) > 4: the self-sharpening front is smeared (P15)\")"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 16,
+   "kind": "Loud",
+   "title": "decay_sorbed is required when sorption and decay are on",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 17,
+   "kind": "Loud",
+   "title": "sorption takes \"linear\", \"freundlich\" or \"langmuir\"",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 18,
+   "kind": "Loud",
+   "title": "Each option needs its arrays",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 19,
+   "kind": "Loud",
+   "title": "Freundlich/Langmuir fail with the SIMPLE IMS; use MODERATE",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "reactive-builder",
+   "p": 20,
+   "kind": "Silent",
+   "title": "Each species of a chain needs its own source column and the same flow field",
+   "tag": "checked",
+   "check": "finish species chain",
+   "verified": "hand review: finish_gate.chain_check: a blocking item for transport models reading the same non-zero aux of one package (chain:aux) and for transport passes on different flow models (chain:gwf)"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "Every advanced flow package needs its transport counterpart in every transport model",
+   "tag": "checked",
+   "check": "check_recipes",
+   "verified": "check_recipes.py:112 say() at line 111: \" or is solute-free (P1)\")"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "One counterpart per flow package: a copied SFT that still names SFR-1 is accepted",
+   "tag": "checked",
+   "check": "check_recipes",
+   "verified": "check_recipes.py:102 say() at line 101: f\"{p.pname}: a copied block? the other flow package has none (P2)\")"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "Rain on a lake is LAK RAINFALL; MF6 drops RCH in cells under a VERTICAL lake connection",
+   "tag": "checked",
+   "check": "check_recipes",
+   "verified": "check_recipes.py:179 say() at line 177: f\"the lake gets none; give rain/ET to the lake as LAK RAINFALL/EVAPORATION (P3)\")"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "No INFLOW on a reach fed by MVR (lake outlet, diversion)",
+   "tag": "checked",
+   "check": "check_recipes",
+   "verified": "check_recipes.py:209 say() at line 209: say(\"WARN\", \"SFR reaches fed by MVR have no INFLOW\", f\"{sorted(set(hit))}: intended? (P4, sfr P5)\")"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "Read each answer from its feature file, not from a cell",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "GWT porosity must equal STO sy where the water table moves",
+   "tag": "checked",
+   "check": "check_recipes",
+   "verified": "check_recipes.py:272 say() at line 271: \"the GWT mass and its budget disagree where the water table moves (tested 3.8 %, P6); \""
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "With UZF, start the DRN seepage face at top - surfdep",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "PRT stop-zone capture of a weak sink is an upper bound",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "Seasonal injection: set the injection temperature of each well in the period it injects",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "Convert W to J/d in every package and report J/d as W",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "Start the stressed run from the spin-up's final heads AND concentrations",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 12,
+   "kind": "Silent",
+   "title": "Stress-period data persist: write a block for every season",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 13,
+   "kind": "Silent",
+   "title": "Seasons restart the delay-bed load: keep the first step of every period short",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "A model coupled by FMI must use the flow run's time steps when that run has several",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "A one-reach SFR with SFT crashes MF6 after the last step",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "recipes-builder",
+   "p": 16,
+   "kind": "Loud",
+   "title": "Size the solver for the most demanding package in the combination",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "Manning's n needs time_conversion=86400 in a model in days",
+   "tag": "checked",
+   "check": "audit lak-sfr-units",
+   "verified": "hand review: audit_defaults.py:1120 FAILs SFR Manning without the TDIS unit conversion"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "rtp is the channel-bottom elevation, not the DEM or cell top",
+   "tag": "checked",
+   "check": "check_sfr",
+   "verified": "hand review: check_sfr.rtp_check FAILs a streambed top rtp above its cell top (the message names the fix, v2.7); check_chf.py:545 only cites it by analogy"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "Streambed C = rhk·rwid·rlen/rbth; leakage capped at C·(stage − rbot)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "rwid is the channel width, not the cell width",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "INFLOW is per reach, added, and persists into later periods",
+   "tag": "checked",
+   "check": "check_recipes",
+   "verified": "check_recipes.py:209 say() at line 209: say(\"WARN\", \"SFR reaches fed by MVR have no INFLOW\", f\"{sorted(set(hit))}: intended? (P4, sfr P5)\")"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "A dry stream leaks nothing; RIV always leaks",
+   "tag": "checked",
+   "check": "check_sfr",
+   "verified": "check_sfr.py:33 (Checks list): 7. dry reaches (last step): FAIL unless --allow-dry  (P6)"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "OBS downstream-flow, outflow, ext-outflow are negative and include diversions; flopy does not convert OBS ids",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "Three sign conventions for the same leakage",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "Stream depletion needs a no-pumping baseline and Hunt when there is a streambed",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "SFT: no SFT, no INFLOW C, SSM for SFR, aux-only, dry-reach strt all lose solute",
+   "tag": "checked",
+   "check": "check_sfr",
+   "verified": "check_sfr.py:498 res.append() at line 497: f\"{a.sfr.upper()} ({names_of}): copied SFT block? (P10)\"))"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 11,
+   "kind": "Loud",
+   "title": "Connection sign: + = upstream reach, − = downstream reach",
+   "tag": "checked",
+   "check": "check_sfr",
+   "verified": "check_sfr.py:20 (Checks list): 4. network: every connection is mirrored with the opposite sign, no reach is its own neighbour; INFLOW on a reach that h"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 12,
+   "kind": "Loud",
+   "title": "ncon, ustrf and diversions must be consistent",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 13,
+   "kind": "Loud",
+   "title": "Bed bottom below the cell bottom, unit_conversion + time_conversion, or no Manning conversion with an ordinary bed",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "OBS reach id 0",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "SFT linking: flow_package_name, FMI packagedata for the SFR budget, SSM aux",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "sfr-builder",
+   "p": 16,
+   "kind": "Silent",
+   "title": "A model in feet also needs length_conversion=3.28081",
+   "tag": "checked",
+   "check": "audit lak-sfr-units",
+   "verified": "hand review: audit_defaults.py:1144 FAILs a feet model without LENGTH_CONVERSION"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "STEPWISE and LINEAR apply the step AVERAGE (volume exact); LINEAREND the END-of-step value",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "Heads and stages are states: use LINEAREND",
+   "tag": "checked",
+   "check": "check_timeseries",
+   "verified": "check_timeseries.py:296 out() at line 294: \"use LINEAREND for heads and stages (P2)\")"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "TS times are simulation times, not period-relative",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "TAS STEPWISE = stress periods; TAS LINEAR interpolates between months",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "ATS needs one row per period; flopy iperats is 0-based; nstp/tsmult are ignored",
+   "tag": "checked",
+   "check": "check_timeseries",
+   "verified": "check_timeseries.py:641 out() at line 640: \"(flopy iperats is 0-based: iperats=1 is period 2) (P5)\")"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "ATS accuracy is dtadj (early) and dtmax (late); dt grows only with few outer iterations",
+   "tag": "checked",
+   "check": "check_timeseries",
+   "verified": "check_timeseries.py:646 out() at line 645: f\"({len(dts)} steps) (P6)\")"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "ATS saved times are irregular: value_at(time=40) returned t = 45.5",
+   "tag": "checked (opt-in)",
+   "check": "check_timeseries --report-times T",
+   "verified": "hand review: check_timeseries.py:750 FAILs a requested time that is not a saved time"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "ATS ignores the transport Courant number unless ADV ats_percel",
+   "tag": "checked",
+   "check": "check_timeseries",
+   "verified": "check_timeseries.py:682 out() at line 681: f\"ats_percel = {percel}\" + (\"\" if percel else \" not set: ATS ignores the transport Courant number (P8)\"))"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "Integrate budgets between step ENDS",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "SPC rows follow the flow-package ROW; a row without SPC enters at C = 0",
+   "tag": "checked",
+   "check": "check_timeseries",
+   "verified": "check_timeseries.py:537 out() at line 536: f\"period {k}: {pname} rows {lack} have none -> they enter at C = 0 (SPC is numbered by ROW: P10)\")"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "Inflow C multiplies Q: LINEAR; Q and C both varying use the product of step averages",
+   "tag": "checked",
+   "check": "check_timeseries",
+   "verified": "check_timeseries.py:587 out() at line 581: note = \"  (Q and C both vary within steps: MF6 multiplies their step averages; shorten the steps: P11)\""
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 12,
+   "kind": "Silent",
+   "title": "The GWT cbc lumps all SSM terms (CHD outflow too)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 13,
+   "kind": "Loud",
+   "title": "The series must cover [0, t_end]; no extrapolation",
+   "tag": "checked",
+   "check": "check_timeseries",
+   "verified": "check_timeseries.py:215 out() at line 213: \"\" if ok else \"  (TS times are SIMULATION times from 0; MF6 stops outside them: P13)\"))"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 14,
+   "kind": "Loud",
+   "title": "A TS name replaces a number; case-insensitive; a typo stops MF6",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 15,
+   "kind": "Loud",
+   "title": "One method and one sfac per name (or *_single)",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 16,
+   "kind": "Loud",
+   "title": "TAS: READASARRAYS only, no LINEAREND",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 17,
+   "kind": "Loud",
+   "title": "ATS dtadj must be 0 or ≥ 1; dtfailadj ≤ 1 never retries",
+   "tag": "checked",
+   "check": "check_timeseries",
+   "verified": "check_timeseries.py:653 out() at line 653: out(\"WARN\", f\"ATS period {k} dtfailadj = {dtfail:g}\", \"<= 1: a failed step is not retried (P17)\")"
+  },
+  {
+   "skill": "timeseries-builder",
+   "p": 18,
+   "kind": "Loud",
+   "title": "flopy SSM fileinput is (\"WEL-1\", \"wel.spc\"); one block per package; maxbound ≥ rows",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 1,
+   "kind": "Silent",
+   "title": "Stacked UZF cells need NEWTON",
+   "tag": "checked (opt-in)",
+   "check": "check_uzf --kw ...",
+   "verified": "hand review: check_uzf.py:460 FAILs the wetting front vs the kinematic wave (names P1 / P16) only with --kw"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 2,
+   "kind": "Silent",
+   "title": "UZF uses vks, not NPF k",
+   "tag": "checked (opt-in)",
+   "check": "check_uzf --kw ...",
+   "verified": "hand review: check_uzf.py:472 compares --kw VKS with the input"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 3,
+   "kind": "Silent",
+   "title": "Brooks-Corey parameters set the delay; give thti deliberately",
+   "tag": "checked (opt-in)",
+   "check": "check_uzf --kw ...",
+   "verified": "hand review: check_uzf.py:472 compares --kw EPS / THTI"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 4,
+   "kind": "Silent",
+   "title": "STO sy must equal thts − thtr",
+   "tag": "checked",
+   "check": "check_uzf",
+   "verified": "check_uzf.py:389 res.append() at line 386: \"P4). Keep them if the problem states both, else set sy = thts - thtr\"))"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 5,
+   "kind": "Silent",
+   "title": "landflag = 1 only in the top cell of a column",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 6,
+   "kind": "Silent",
+   "title": "flopy ivertcon is a 0-based ifno; −1 = none",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 7,
+   "kind": "Silent",
+   "title": "finf is m/d",
+   "tag": "checked (opt-in)",
+   "check": "check_uzf --kw ...",
+   "verified": "hand review: check_uzf.py:472 compares --kw FINF; the finish check's request trace flags an unconverted finf too"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 8,
+   "kind": "Silent",
+   "title": "surfdep controls rejection near land surface",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 9,
+   "kind": "Silent",
+   "title": "ET needs the right keywords",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 10,
+   "kind": "Silent",
+   "title": "extwc above the wet water content switches UZ ET off",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 11,
+   "kind": "Silent",
+   "title": "A steady-state period does not fill the unsaturated zone",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 12,
+   "kind": "Silent",
+   "title": "The water table rises above land surface with no outlet",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 13,
+   "kind": "Silent",
+   "title": "UZT: each UZF cell is one mixed reservoir; solute rides the wetting front",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 14,
+   "kind": "Silent",
+   "title": "RCH and UZF add up",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 15,
+   "kind": "Silent",
+   "title": "INFILTRATION is the applied finf, not recharge",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 16,
+   "kind": "Silent",
+   "title": "ntrailwaves too small changes the answer",
+   "tag": "checked (opt-in)",
+   "check": "check_uzf --kw ...",
+   "verified": "hand review: check_uzf.py:460 (as P1)"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 17,
+   "kind": "Silent",
+   "title": "The UZF budget table reads 200 % on steps with ~zero flow",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 18,
+   "kind": "Loud",
+   "title": "Input limits",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 19,
+   "kind": "Loud",
+   "title": "finf < 0 crashes with NO ERROR REPORT",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 20,
+   "kind": "Loud",
+   "title": "unsat_etae crashes when θ falls to extwc",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 21,
+   "kind": "Loud",
+   "title": "Convergence failures",
+   "tag": "advice only",
+   "check": "",
+   "verified": "no check cites it with a FAIL / WARN"
+  },
+  {
+   "skill": "uzf-builder",
+   "p": 22,
+   "kind": "Silent",
+   "title": "With ET on, give EXTDP to every stacked UZF cell",
+   "tag": "checked",
+   "check": "check_uzf",
+   "verified": "hand review: check_uzf.py WARNs stacked UZF cells inside the land cell's extinction depth with EXTDP = 0 when SIMULATE_ET is on"
+  }
+ ]
+}

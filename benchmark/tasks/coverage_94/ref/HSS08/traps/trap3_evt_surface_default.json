@@ -1,0 +1,41 @@
+{
+ "task": "HSS08",
+ "trap": 3,
+ "name": "evt_surface_default",
+ "trap_type": "default_values",
+ "description": "Array-based EVT with the ET surface left at its default elevation 0 instead of the land surface: every valley-floor cell evaporates at the full potential rate whatever the depth to water.",
+ "keys": {
+  "ditch_outflow_2025_m3": {
+   "ref": 21739.165694398573,
+   "value": 8530.537179464707,
+   "shift": -13208.628514933866,
+   "tol_abs": 1086.9582847199288,
+   "ratio": 12.151918524028057
+  },
+  "fen_et_2027_m3": {
+   "ref": 30677.19657109289,
+   "value": 44424.00000000006,
+   "shift": 13746.80342890717,
+   "tol_abs": 1227.0878628437156,
+   "ratio": 11.202786569047818
+  },
+  "p1_depth_31aug2026_m": {
+   "ref": 0.3968163248943668,
+   "value": 0.8554904583714666,
+   "shift": 0.45867413347709984,
+   "tol_abs": 0.015,
+   "ratio": 30.57827556513999
+  },
+  "p1_depth_31aug2027_m": {
+   "ref": 0.2196912463969909,
+   "value": 0.7281210233175557,
+   "shift": 0.5084297769205648,
+   "tol_abs": 0.015,
+   "ratio": 33.89531846137099
+  }
+ },
+ "max_shift_over_tol": 33.89531846137099,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

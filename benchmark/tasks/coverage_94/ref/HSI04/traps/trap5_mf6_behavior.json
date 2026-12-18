@@ -1,0 +1,77 @@
+{
+ "trap": "trap5_mf6_behavior",
+ "wrong_setup": "lake-face heads entered as SEAWAT-style equivalent freshwater heads",
+ "options": {
+  "lake": "chd_efh"
+ },
+ "answer": {
+  "toe_1996_m": 669.69,
+  "toe_2020_m": 122.14,
+  "years_to_half_brine_mw": null
+ },
+ "reference": {
+  "toe_1996_m": 137.782,
+  "toe_2020_m": 67.663,
+  "years_to_half_brine_mw": 4.685
+ },
+ "shift_in_units_of_tol": {
+  "toe_1996_m": 77.21,
+  "toe_2020_m": 10.06,
+  "years_to_half_brine_mw": "undefined (no crossing)"
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 23.8,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": -419.03937083333335,
+  "head_max_m": -405.4,
+  "inland_inflow_1996_m3d": -0.07872511645301938,
+  "toe_5yr_before_1996_m": 623.5471035057368,
+  "mw_tds_1996_gL": 298.117195679,
+  "mw_tds_2020_gL": 177.947136354,
+  "toe_every_4yr_from_1996": [
+   669.69,
+   701.83,
+   614.22,
+   250.32,
+   151.36,
+   133.48,
+   122.14
+  ],
+  "years_to_half_at_x": {
+   "75.0": NaN,
+   "85.0": NaN,
+   "95.0": NaN,
+   "105.0": NaN,
+   "115.0": NaN,
+   "125.0": 22.969937807764126
+  },
+  "mw_tds_each_year_gL": [
+   298.12,
+   298.18,
+   298.24,
+   298.27,
+   298.21,
+   298.04,
+   297.62,
+   296.7,
+   295.24,
+   292.29,
+   287.2,
+   281.93,
+   276.75,
+   271.56,
+   262.16,
+   251.62,
+   241.9,
+   231.41,
+   221.47,
+   213.99,
+   208.61,
+   203.54,
+   196.78,
+   189.62,
+   177.95
+  ]
+ }
+}

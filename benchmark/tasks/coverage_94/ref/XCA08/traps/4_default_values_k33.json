@@ -1,0 +1,48 @@
+{
+ "trap": "4_default_values_k33",
+ "type": "default_values",
+ "what": "K33 not given: MF6 then uses K33 = K (vertical K equal to horizontal K) instead of 0.2 and 0.05 m/d.",
+ "runs": {
+  "k33_default": {
+   "keys": {
+    "phi_min": {
+     "trap": 36.58291769223472,
+     "reference": 11.33712091179806,
+     "shift_over_tol": 55.67
+    },
+    "kmax_sandstone_m_per_d": {
+     "trap": 12.289465819504434,
+     "reference": 10.017446669974136,
+     "shift_over_tol": 7.56
+    },
+    "recharge_factor": {
+     "trap": 1.3480539565920002,
+     "reference": 1.1070729950651084,
+     "shift_over_tol": 10.88
+    },
+    "head_s07_pred_m": {
+     "trap": 120.9066830958,
+     "reference": 120.87013570024,
+     "shift_over_tol": 0.73
+    },
+    "spring_flow_drought_L_per_s": {
+     "trap": 10.520272917105254,
+     "reference": 10.580570940847725,
+     "shift_over_tol": 0.19
+    },
+    "max_rate_average_L_per_s": {
+     "trap": 27.744140625,
+     "reference": 24.267578125,
+     "shift_over_tol": 6.95
+    },
+    "max_rate_drought_L_per_s": {
+     "trap": null,
+     "reference": null,
+     "shift_over_tol": 0.0
+    }
+   },
+   "max_shift_over_tol": 55.67
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

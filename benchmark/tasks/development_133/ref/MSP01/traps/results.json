@@ -1,0 +1,14 @@
+{
+ "sea_face_freshwater_equivalent_heads": {
+  "toe_distance_m": 175.84057353553743,
+  "inland_head_m": 2.0137602156781713
+ },
+ "no_ssm_for_sea_chd": {
+  "toe_distance_m": 0.0,
+  "inland_head_m": 0.7599308977190562
+ },
+ "reference": {
+  "toe_distance_m": 140.09964057133098,
+  "inland_head_m": 1.3663865094294736
+ }
+}

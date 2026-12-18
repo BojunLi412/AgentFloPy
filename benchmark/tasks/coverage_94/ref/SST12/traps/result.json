@@ -1,0 +1,21 @@
+{
+ "trap": "unit_conversion",
+ "description": "K = 2e-4 m/s converted with 3600 s (m/h) instead of 86400 s/d; entering 2e-4 directly as m/d gives river gain -1137.9 m3/d and head -39566.3 m",
+ "keys": {
+  "river_gain_m3_per_d": {
+   "reference": 1090.0701563996645,
+   "trap": -1043.1115857583754,
+   "shift": -2133.18174215804,
+   "tolerance": 32.70210469198993,
+   "shift_over_tol": 65.23071717400937
+  },
+  "head_obs_m": {
+   "reference": 20.21281981376286,
+   "trap": 9.559021962153928,
+   "shift": -10.653797851608932,
+   "tolerance": 0.03,
+   "shift_over_tol": 355.1265950536311
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

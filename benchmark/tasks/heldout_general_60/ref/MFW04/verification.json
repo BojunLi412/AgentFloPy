@@ -1,0 +1,3 @@
+{
+ "text": "4x finer time steps: 4.1273 m (+0.17 %) and 0.3223 m (-0.26 %); water balance: 240000 m3 applied = 240000 m3 UZF infiltration, 239100 m3 reached the water table by day 120, none rejected (finf 0.6 m/d < vks 1.0 m/d). Trap runs (ref/MFW04/traps/): iconvert0: rise_centre_40d_m 4.12 -> 1.151 (24.0 x tol); uzf_persist: rise_obs160_120d_m 0.3231 -> 2.583 (139.9 x tol); volumetric_finf: rise_centre_40d_m 4.12 -> 6.719 (21.0 x tol)."
+}

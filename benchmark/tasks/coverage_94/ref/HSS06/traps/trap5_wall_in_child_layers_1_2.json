@@ -1,0 +1,55 @@
+{
+ "task": "HSS06",
+ "trap": 5,
+ "name": "wall_in_child_layers_1_2",
+ "trap_type": "package_geometry",
+ "description": "The wall placed in child layers 1-2 (the parent's layer numbers of the alluvium) instead of child layers 1-6 (surface to 79 m).",
+ "keys": {
+  "reservoir_seepage_L_per_min": {
+   "ref": 4882.908690592356,
+   "value": 5121.149727271915,
+   "shift": 238.24103667955933,
+   "tol_abs": 146.48726071777068,
+   "ratio": 1.6263601047094862
+  },
+  "trench_inflow_north_L_per_min": {
+   "ref": 2493.952945424587,
+   "value": 2562.480859284971,
+   "shift": 68.5279138603837,
+   "tol_abs": 74.81858836273761,
+   "ratio": 0.9159209677699974
+  },
+  "trench_inflow_south_L_per_min": {
+   "ref": 2388.9557451582,
+   "value": 2558.6688679578333,
+   "shift": 169.7131227996333,
+   "tol_abs": 71.668672354746,
+   "ratio": 2.3680238132441795
+  },
+  "head_pz_a_m": {
+   "ref": 101.1690319398568,
+   "value": 101.67272059736769,
+   "shift": 0.5036886575108923,
+   "tol_abs": 0.25,
+   "ratio": 2.0147546300435693
+  },
+  "head_pz_b_m": {
+   "ref": 111.22819078748991,
+   "value": 110.77373718972385,
+   "shift": -0.45445359776606153,
+   "tol_abs": 0.25,
+   "ratio": 1.8178143910642461
+  },
+  "head_pz_c_m": {
+   "ref": 108.98382337119507,
+   "value": 108.86847666738272,
+   "shift": -0.11534670381234946,
+   "tol_abs": 0.25,
+   "ratio": 0.46138681524939784
+  }
+ },
+ "max_shift_over_tol": 2.3680238132441795,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

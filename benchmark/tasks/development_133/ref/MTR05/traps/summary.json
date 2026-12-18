@@ -1,0 +1,34 @@
+{
+  "t1_no_molar_mass_yield": {
+    "nh4_well_steady_mg_per_L": {
+      "value": 5.514496449019263,
+      "shift": 0.0,
+      "rel_shift": 0.0,
+      "shift_over_tol": 0.0,
+      "outside_tol": false
+    },
+    "no3_well_steady_mg_per_L": {
+      "value": 17.572032239499553,
+      "shift": -42.83024555707482,
+      "rel_shift": -0.7090832849271105,
+      "shift_over_tol": 14.18166569854221,
+      "outside_tol": true
+    }
+  },
+  "t2_sorbed_nh4_nitrified": {
+    "nh4_well_steady_mg_per_L": {
+      "value": 0.0003722814130996506,
+      "shift": -5.514124167606163,
+      "rel_shift": -0.9999324904065963,
+      "shift_over_tol": 16.665541506776606,
+      "outside_tol": true
+    },
+    "no3_well_steady_mg_per_L": {
+      "value": 57.03030275649778,
+      "shift": -3.3719750400765847,
+      "rel_shift": -0.055825296049809264,
+      "shift_over_tol": 1.1165059209961852,
+      "outside_tol": true
+    }
+  }
+}

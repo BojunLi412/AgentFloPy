@@ -1,0 +1,586 @@
+{
+ "reference": {
+  "ditch_outflow_2025_m3": 21739.165694398573,
+  "fen_et_2027_m3": 30677.19657109289,
+  "p1_depth_31aug2026_m": 0.3968163248943668,
+  "p1_depth_31aug2027_m": 0.2196912463969909
+ },
+ "tol": {
+  "ditch_outflow_2025_m3": [
+   "rel",
+   0.05
+  ],
+  "fen_et_2027_m3": [
+   "rel",
+   0.04
+  ],
+  "p1_depth_31aug2026_m": [
+   "abs",
+   0.015
+  ],
+  "p1_depth_31aug2027_m": [
+   "abs",
+   0.015
+  ]
+ },
+ "wall_s_reference": 18.9,
+ "refinement": {
+  "dt_0.5d": {
+   "variant": {
+    "dt": 0.5
+   },
+   "values": {
+    "ditch_outflow_2025_m3": 21736.457762960577,
+    "fen_et_2027_m3": 30675.867530225125,
+    "p1_depth_31aug2026_m": 0.39677456158098323,
+    "p1_depth_31aug2027_m": 0.2196072465366825
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.002,
+    "fen_et_2027_m3": 0.001,
+    "p1_depth_31aug2026_m": 0.003,
+    "p1_depth_31aug2027_m": 0.006
+   },
+   "max": 0.006
+  },
+  "dt_5d": {
+   "variant": {
+    "dt": 5.0
+   },
+   "values": {
+    "ditch_outflow_2025_m3": 21760.691916879536,
+    "fen_et_2027_m3": 30686.078901997356,
+    "p1_depth_31aug2026_m": 0.3971247074141253,
+    "p1_depth_31aug2027_m": 0.2202777578371844
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.02,
+    "fen_et_2027_m3": 0.007,
+    "p1_depth_31aug2026_m": 0.021,
+    "p1_depth_31aug2027_m": 0.039
+   },
+   "max": 0.039
+  },
+  "dt_1_step_per_month": {
+   "variant": {
+    "dt": 31.0
+   },
+   "values": {
+    "ditch_outflow_2025_m3": 21867.22993270168,
+    "fen_et_2027_m3": 30680.8743549667,
+    "p1_depth_31aug2026_m": 0.39759234192741744,
+    "p1_depth_31aug2027_m": 0.22038046008984935
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.118,
+    "fen_et_2027_m3": 0.003,
+    "p1_depth_31aug2026_m": 0.052,
+    "p1_depth_31aug2027_m": 0.046
+   },
+   "max": 0.118
+  },
+  "grid_x2_dt5": {
+   "variant": {
+    "dp": 10.0,
+    "dt": 5.0
+   },
+   "values": {
+    "ditch_outflow_2025_m3": 22089.748715795904,
+    "fen_et_2027_m3": 30862.61697892976,
+    "p1_depth_31aug2026_m": 0.39728657745543217,
+    "p1_depth_31aug2027_m": 0.21903912066824738
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.323,
+    "fen_et_2027_m3": 0.151,
+    "p1_depth_31aug2026_m": 0.031,
+    "p1_depth_31aug2027_m": 0.043
+   },
+   "max": 0.323
+  },
+  "fen_cells_5m_dt5": {
+   "variant": {
+    "ncpp": 4,
+    "dt": 5.0
+   },
+   "values": {
+    "ditch_outflow_2025_m3": 21982.307155716095,
+    "fen_et_2027_m3": 30716.143111411624,
+    "p1_depth_31aug2026_m": 0.39871659175082996,
+    "p1_depth_31aug2027_m": 0.22071856351216557
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.224,
+    "fen_et_2027_m3": 0.032,
+    "p1_depth_31aug2026_m": 0.127,
+    "p1_depth_31aug2027_m": 0.068
+   },
+   "max": 0.224
+  }
+ },
+ "refinement_ok": true,
+ "open_choices": {
+  "no_newton": {
+   "variant": {
+    "newton": false
+   },
+   "values": {
+    "ditch_outflow_2025_m3": 21685.46781139192,
+    "fen_et_2027_m3": 30683.075469208634,
+    "p1_depth_31aug2026_m": 0.3964844898023614,
+    "p1_depth_31aug2027_m": 0.2198511353185424
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.049,
+    "fen_et_2027_m3": 0.005,
+    "p1_depth_31aug2026_m": 0.022,
+    "p1_depth_31aug2027_m": 0.011
+   },
+   "max": 0.049
+  },
+  "xt3d_tvk_k_k22": {
+   "variant": {
+    "xt3d": true,
+    "newton": false,
+    "tvk_names": [
+     "K",
+     "K22"
+    ]
+   },
+   "values": {
+    "ditch_outflow_2025_m3": 21713.7788434776,
+    "fen_et_2027_m3": 30712.840791933577,
+    "p1_depth_31aug2026_m": 0.39606600277717163,
+    "p1_depth_31aug2027_m": 0.21929978192726907
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.023,
+    "fen_et_2027_m3": 0.029,
+    "p1_depth_31aug2026_m": 0.05,
+    "p1_depth_31aug2027_m": 0.026
+   },
+   "max": 0.05
+  },
+  "tvk_k_k22_k33_standard": {
+   "variant": {
+    "tvk_names": [
+     "K",
+     "K22",
+     "K33"
+    ]
+   },
+   "values": {
+    "ditch_outflow_2025_m3": 21739.165694398573,
+    "fen_et_2027_m3": 30677.19657109289,
+    "p1_depth_31aug2026_m": 0.3968163248943668,
+    "p1_depth_31aug2027_m": 0.2196912463969909
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.0,
+    "fen_et_2027_m3": 0.0,
+    "p1_depth_31aug2026_m": 0.0,
+    "p1_depth_31aug2027_m": 0.0
+   },
+   "max": 0.0
+  },
+  "weir_left_in_place": {
+   "variant": {
+    "weir_stays": true
+   },
+   "values": {
+    "ditch_outflow_2025_m3": 21739.165694398573,
+    "fen_et_2027_m3": 30661.62563226925,
+    "p1_depth_31aug2026_m": 0.3968163248943668,
+    "p1_depth_31aug2027_m": 0.2196959779121812
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.0,
+    "fen_et_2027_m3": 0.013,
+    "p1_depth_31aug2026_m": 0.0,
+    "p1_depth_31aug2027_m": 0.0
+   },
+   "max": 0.013
+  }
+ },
+ "open_choices_failed": {
+  "xt3d_newton_tvk_k_k22": {
+   "variant": {
+    "xt3d": true,
+    "tvk_names": [
+     "K",
+     "K22"
+    ]
+   },
+   "error": "od:    24    Time step:     2\n    Solving:  Stress period:    24    Time step:     3\n \n Run end date and time (yyyy/mm/dd hh:mm:ss): 2026/10/07 20:07:38\n Elapsed run time: 25.414 Seconds\n \n\nERROR REPORT:\n\n  1.  Simulation convergence failure occurred 1 time(s).\n Premature termination of simulation.\n"
+  }
+ },
+ "open_choices_ok": true,
+ "extinction_depth": {
+  "ext_0.5": {
+   "variant": {
+    "ext": 0.5
+   },
+   "values": {
+    "ditch_outflow_2025_m3": 25111.632142824354,
+    "fen_et_2027_m3": 27926.99923193424,
+    "p1_depth_31aug2026_m": 0.3217476465474185,
+    "p1_depth_31aug2027_m": 0.14985392373980844
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 3.103,
+    "fen_et_2027_m3": 2.241,
+    "p1_depth_31aug2026_m": 5.005,
+    "p1_depth_31aug2027_m": 4.656
+   },
+   "max": 5.005
+  },
+  "ext_1.0": {
+   "variant": {
+    "ext": 1.0
+   },
+   "values": {
+    "ditch_outflow_2025_m3": 19170.387175035663,
+    "fen_et_2027_m3": 32628.032117148363,
+    "p1_depth_31aug2026_m": 0.4512595052831223,
+    "p1_depth_31aug2027_m": 0.27708486771017604
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 2.363,
+    "fen_et_2027_m3": 1.59,
+    "p1_depth_31aug2026_m": 3.63,
+    "p1_depth_31aug2027_m": 3.826
+   },
+   "max": 3.826
+  },
+  "ext_1.5": {
+   "variant": {
+    "ext": 1.5
+   },
+   "values": {
+    "ditch_outflow_2025_m3": 16103.047206457006,
+    "fen_et_2027_m3": 35219.43105230724,
+    "p1_depth_31aug2026_m": 0.5232876803368036,
+    "p1_depth_31aug2027_m": 0.36201943294248196
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 5.185,
+    "fen_et_2027_m3": 3.702,
+    "p1_depth_31aug2026_m": 8.431,
+    "p1_depth_31aug2027_m": 9.489
+   },
+   "max": 9.489
+  },
+  "ext_2.0": {
+   "variant": {
+    "ext": 2.0
+   },
+   "values": {
+    "ditch_outflow_2025_m3": 14327.322146870894,
+    "fen_et_2027_m3": 36862.63336142583,
+    "p1_depth_31aug2026_m": 0.5689918949098427,
+    "p1_depth_31aug2027_m": 0.4209237791958209
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 6.819,
+    "fen_et_2027_m3": 5.041,
+    "p1_depth_31aug2026_m": 11.478,
+    "p1_depth_31aug2027_m": 13.416
+   },
+   "max": 13.416
+  },
+  "ext_3.0": {
+   "variant": {
+    "ext": 3.0
+   },
+   "values": {
+    "ditch_outflow_2025_m3": 12325.87978232815,
+    "fen_et_2027_m3": 38844.85516787707,
+    "p1_depth_31aug2026_m": 0.6237400501080295,
+    "p1_depth_31aug2027_m": 0.4960565939141546
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 8.66,
+    "fen_et_2027_m3": 6.656,
+    "p1_depth_31aug2026_m": 15.128,
+    "p1_depth_31aug2027_m": 18.424
+   },
+   "max": 18.424
+  }
+ },
+ "extinction_depth_ok": true,
+ "extinction_depth_all_keys_move": {
+  "ditch_outflow_2025_m3": [
+   3.103,
+   2.363,
+   5.185,
+   6.819,
+   8.66
+  ],
+  "fen_et_2027_m3": [
+   2.241,
+   1.59,
+   3.702,
+   5.041,
+   6.656
+  ],
+  "p1_depth_31aug2026_m": [
+   5.005,
+   3.63,
+   8.431,
+   11.478,
+   15.128
+  ],
+  "p1_depth_31aug2027_m": [
+   4.656,
+   3.826,
+   9.489,
+   13.416,
+   18.424
+  ]
+ },
+ "independent": {
+  "ditch_outflow_2025_from_listing_m3": 21739.166015625,
+  "rel_diff": 1.4776391665805022e-08,
+  "model_balance_2025_m3": {
+   "in": 289649.6638870239,
+   "out": 289649.66522979736,
+   "error": -0.0013427734375,
+   "terms": {
+    "STO-SS_IN": 15.046699523925781,
+    "STO-SY_IN": 39066.9921875,
+    "DRN_IN": 0.0,
+    "DRN2_IN": 0.0,
+    "RCHA_IN": 250567.625,
+    "EVTA_IN": 0.0,
+    "CHD_IN": 0.0,
+    "TOTAL_IN": 289649.65625,
+    "STO-SS_OUT": 17.73310089111328,
+    "STO-SY_OUT": 45994.015625,
+    "DRN_OUT": 3172.81298828125,
+    "DRN2_OUT": 21739.166015625,
+    "RCHA_OUT": 0.0,
+    "EVTA_OUT": 83807.03125,
+    "CHD_OUT": 134918.90625,
+    "TOTAL_OUT": 289649.65625
+   }
+  },
+  "fen_et_2027_from_heads_m3": 30677.19657109279,
+  "fen_et_rel_diff": -3.219646771412954e-15,
+  "fen_balance_2027_m3": {
+   "recharge": 51983.99712000004,
+   "et": 30677.19657109289,
+   "seepage": 13107.291348447014,
+   "storage_gain": 25.208447833068586,
+   "net_lateral_outflow_by_difference": 8174.300752627065,
+   "precipitation_x_area": 51984.0
+  }
+ },
+ "independent_ok": true,
+ "states": {
+  "_head_above_top_max": 0.017731965644934178,
+  "_upland_min_depth": 0.20845447126977845,
+  "_valley_notfen_depth_range": [
+   -0.009664577600840829,
+   0.632457640425546
+  ],
+  "_fen_depth_range": [
+   -0.017731965644934178,
+   0.7782278413289987
+  ],
+  "_min_sat": 8.0,
+  "_max_pct_discrepancy": 0.0,
+  "_ncpl": 2319,
+  "_mf6_s": 13.434428453445435,
+  "p1_depth_month_ends": [
+   0.209,
+   0.224,
+   0.259,
+   0.346,
+   0.383,
+   0.399,
+   0.403,
+   0.398,
+   0.382,
+   0.329,
+   0.249,
+   0.177,
+   0.168,
+   0.211,
+   0.255,
+   0.344,
+   0.382,
+   0.397,
+   0.402,
+   0.397,
+   0.381,
+   0.177,
+   -0.002,
+   -0.002,
+   -0.002,
+   -0.001,
+   -0.0,
+   0.098,
+   0.181,
+   0.222,
+   0.237,
+   0.22,
+   0.168,
+   0.053,
+   -0.002,
+   -0.002
+  ]
+ },
+ "wall_s_total": 337.9,
+ "stated_values": {
+  "steady_start_with_january_values": {
+   "values": {
+    "ditch_outflow_2025_m3": 22905.36373261572,
+    "fen_et_2027_m3": 30701.428684180133,
+    "p1_depth_31aug2026_m": 0.3943363755709264,
+    "p1_depth_31aug2027_m": 0.21916183426741753
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 1.073,
+    "fen_et_2027_m3": 0.02,
+    "p1_depth_31aug2026_m": 0.165,
+    "p1_depth_31aug2027_m": 0.035
+   },
+   "max": 1.073
+  },
+  "weir_conductance_x10": {
+   "values": {
+    "ditch_outflow_2025_m3": 21784.149554962292,
+    "fen_et_2027_m3": 30677.105896288842,
+    "p1_depth_31aug2026_m": 0.3971248577745392,
+    "p1_depth_31aug2027_m": 0.2196931777615596
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.041,
+    "fen_et_2027_m3": 0.0,
+    "p1_depth_31aug2026_m": 0.021,
+    "p1_depth_31aug2027_m": 0.0
+   },
+   "max": 0.041
+  },
+  "weir_conductance_x0.1": {
+   "values": {
+    "ditch_outflow_2025_m3": 21298.190277000045,
+    "fen_et_2027_m3": 30678.078196015915,
+    "p1_depth_31aug2026_m": 0.39381344740164437,
+    "p1_depth_31aug2027_m": 0.21967246372386384
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.406,
+    "fen_et_2027_m3": 0.001,
+    "p1_depth_31aug2026_m": 0.2,
+    "p1_depth_31aug2027_m": 0.001
+   },
+   "max": 0.406
+  },
+  "open_ditch_K_x10": {
+   "values": {
+    "ditch_outflow_2025_m3": 21962.475636352086,
+    "fen_et_2027_m3": 30676.415223609318,
+    "p1_depth_31aug2026_m": 0.39915463905792237,
+    "p1_depth_31aug2027_m": 0.21970801287336528
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.205,
+    "fen_et_2027_m3": 0.001,
+    "p1_depth_31aug2026_m": 0.156,
+    "p1_depth_31aug2027_m": 0.001
+   },
+   "max": 0.205
+  },
+  "seepage_conductance_x10": {
+   "values": {
+    "ditch_outflow_2025_m3": 21713.705218493473,
+    "fen_et_2027_m3": 30632.35633212553,
+    "p1_depth_31aug2026_m": 0.3970137847293209,
+    "p1_depth_31aug2027_m": 0.22017875324365122
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.023,
+    "fen_et_2027_m3": 0.037,
+    "p1_depth_31aug2026_m": 0.013,
+    "p1_depth_31aug2027_m": 0.033
+   },
+   "max": 0.037
+  },
+  "seepage_conductance_x0.2": {
+   "values": {
+    "ditch_outflow_2025_m3": 21810.997182691703,
+    "fen_et_2027_m3": 30802.620577375958,
+    "p1_depth_31aug2026_m": 0.39623636980543964,
+    "p1_depth_31aug2027_m": 0.21820201693215324
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.066,
+    "fen_et_2027_m3": 0.102,
+    "p1_depth_31aug2026_m": 0.039,
+    "p1_depth_31aug2027_m": 0.099
+   },
+   "max": 0.102
+  },
+  "specific_storage_0": {
+   "values": {
+    "ditch_outflow_2025_m3": 21739.077408298384,
+    "fen_et_2027_m3": 30676.318913096773,
+    "p1_depth_31aug2026_m": 0.39682608228374505,
+    "p1_depth_31aug2027_m": 0.21970282069977287
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.0,
+    "fen_et_2027_m3": 0.001,
+    "p1_depth_31aug2026_m": 0.001,
+    "p1_depth_31aug2027_m": 0.001
+   },
+   "max": 0.001
+  },
+  "no_tvk_ditch_stays_open_water": {
+   "values": {
+    "ditch_outflow_2025_m3": 21739.165694398573,
+    "fen_et_2027_m3": 29773.838291439137,
+    "p1_depth_31aug2026_m": 0.3968163248943668,
+    "p1_depth_31aug2027_m": 0.2752213113135795
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.0,
+    "fen_et_2027_m3": 0.736,
+    "p1_depth_31aug2026_m": 0.0,
+    "p1_depth_31aug2027_m": 3.702
+   },
+   "max": 3.702
+  },
+  "ims_complexity_simple_defaults_no_newton": {
+   "values": {
+    "ditch_outflow_2025_m3": 21698.694176995195,
+    "fen_et_2027_m3": 30695.06076890546,
+    "p1_depth_31aug2026_m": 0.39627478441939346,
+    "p1_depth_31aug2027_m": 0.21955387239372115
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.037,
+    "fen_et_2027_m3": 0.015,
+    "p1_depth_31aug2026_m": 0.036,
+    "p1_depth_31aug2027_m": 0.009
+   },
+   "max": 0.037
+  },
+  "ims_complexity_moderate_defaults_newton": {
+   "values": {
+    "ditch_outflow_2025_m3": 21831.730352936313,
+    "fen_et_2027_m3": 30685.569863145873,
+    "p1_depth_31aug2026_m": 0.3965483178752969,
+    "p1_depth_31aug2027_m": 0.21956463632933776
+   },
+   "shift_over_tol": {
+    "ditch_outflow_2025_m3": 0.085,
+    "fen_et_2027_m3": 0.007,
+    "p1_depth_31aug2026_m": 0.018,
+    "p1_depth_31aug2027_m": 0.008
+   },
+   "max": 0.085
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "trap": "heat load computed as flow x rho c x temperature (reference 0 C, as in the MF6 energy budget) instead of the excess above 16 C",
+ "trap_type": "output_extraction",
+ "answer": {
+  "t_gauge_C": 17.6205298137,
+  "q_gauge_Ls": 165.54531776388887,
+  "excess_heat_GJ": 94649.79293068816,
+  "css_t_streambedk_K": -0.12641621999982533,
+  "css_t_bedconductivity_K": -0.2229231499999429,
+  "css_t_irrigationtemp_K": 2.08678840999994,
+  "css_q_streambedk_Ls": 3.156996643517118,
+  "css_excess_inflowtemp_GJ": 71136.14204490732
+ },
+ "reference": {
+  "t_gauge_C": 17.6205298137,
+  "q_gauge_Ls": 165.54531776388887,
+  "excess_heat_GJ": 8558.610420259682,
+  "css_t_streambedk_K": -0.12641621999982533,
+  "css_t_bedconductivity_K": -0.2229231499999429,
+  "css_t_irrigationtemp_K": 2.08678840999994,
+  "css_q_streambedk_Ls": 3.156996643517118,
+  "css_excess_inflowtemp_GJ": 71136.14204490822
+ },
+ "shift_over_tol": {
+  "t_gauge_C": 0.0,
+  "q_gauge_Ls": 0.0,
+  "excess_heat_GJ": 125.73767569008056,
+  "css_t_streambedk_K": 0.0,
+  "css_t_bedconductivity_K": 0.0,
+  "css_t_irrigationtemp_K": 0.0,
+  "css_q_streambedk_Ls": 0.0,
+  "css_excess_inflowtemp_GJ": 2.536597342007033e-13
+ },
+ "moves_a_key_beyond_tol": true
+}

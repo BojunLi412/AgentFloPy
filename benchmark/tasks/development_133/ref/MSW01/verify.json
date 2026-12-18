@@ -1,0 +1,32 @@
+{
+  "ref": {
+    "channel_leakage_m3_per_d": 5377.898171263143,
+    "discharge_to_lake_m3_per_s": 0.18775580820297288,
+    "head_obs_well_m": 10.378006644991581
+  },
+  "chf_lst_FLOW-JA-FACE(in,out)": [
+    0.0,
+    5377.8982
+  ],
+  "chf_lst_FLOW-JA-FACE-CHD(in,out)": [
+    0.0,
+    0.0
+  ],
+  "gwf_lst_RCH(in,out)": [
+    766.5982,
+    0.0
+  ],
+  "gwf_lst_CHD(in,out)": [
+    0.0,
+    6144.4964
+  ],
+  "gwf_balance_leak=CHDout-CHDin-RCH": 5377.8982,
+  "recomputed_leakage_m3_per_d": 5377.89817163386,
+  "manning_Q_upstream_m3_per_s": 0.24853424901754836,
+  "QIN_m3_per_s": 0.25,
+  "grid_25m": {
+    "channel_leakage_m3_per_d": 5309.8449085205575,
+    "discharge_to_lake_m3_per_s": 0.188543461706938,
+    "head_obs_well_m": 10.405829875034268
+  }
+}

@@ -1,0 +1,21 @@
+Minimal evidence model for the mf6_behavior trap of MSS02 (MF6 6.8.1): a rotated conductivity tensor is honoured
+only with XT3D.
+
+Vertical section of 30 columns x 20 layers (1 ft cells, one row). K11 = 10, K33 = 0.5 ft/d, tensor rotated in the
+x-z plane by ANGLE2 (ANGLE1 = ANGLE3 = 0, which MF6 demands together with ANGLE2). Fixed heads on all four sides
+follow the plane h = a x + b z, so the exact solution is that plane and the exact Darcy flux is q = -K grad h with
+    Kxx = K11 cos2 + K33 sin2,  Kzz = K11 sin2 + K33 cos2,  Kxz = (K11 - K33) sin cos   (angle = rise of the K11
+    axis toward +x).
+Result: with XT3D the specific discharge is exact and ANGLE2 > 0 means the K11 axis RISES toward +x (a bed that dips
+toward +x needs a negative ANGLE2).  Without XT3D the run ends normally, but the horizontal flux uses K11 unrotated
+(or, if K22 is given, a directional 'effective' K = 1 / (n K^-1 n)), the vertical flux uses an effective K, there
+are no cross terms, and the result is identical for +20 and -20 degrees.
+
+ANGLE2 = +20: exact qx = -0.14995, qz = -0.06276 ft/d (if positive ANGLE2 lifts the K11 axis toward +x)
+   XT3D on  K22 not given: qx = -0.14995, qz = -0.06276, max |h - plane| = 1.2e-09
+   XT3D off K22 not given: qx = -0.10000, qz = -0.01125, max |h - plane| = 4.7e-10
+   XT3D off K22 given: qx = -0.03103, qz = -0.01125, max |h - plane| = 1.1e-09
+ANGLE2 = -20: exact qx = -0.02782, qz = -0.00169 ft/d (if positive ANGLE2 lifts the K11 axis toward +x)
+   XT3D on  K22 not given: qx = -0.02782, qz = -0.00169, max |h - plane| = 2.5e-11
+   XT3D off K22 not given: qx = -0.10000, qz = -0.01125, max |h - plane| = 4.7e-10
+   XT3D off K22 given: qx = -0.03103, qz = -0.01125, max |h - plane| = 1.1e-09

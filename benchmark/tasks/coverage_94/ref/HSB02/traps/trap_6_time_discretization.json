@@ -1,0 +1,32 @@
+{
+ "trap": "6_time_discretization",
+ "description": "one time step per year",
+ "changed": {
+  "nstp_per_year": 1
+ },
+ "keys": {
+  "time_to_limit_days": {
+   "reference": 1910.244983737766,
+   "trap": 2028.4782409058753,
+   "shift_over_tol": 2.48
+  },
+  "subsidence_3yr_ft": {
+   "reference": 0.1125602963886258,
+   "trap": 0.1073160439560933,
+   "shift_over_tol": 1.86
+  },
+  "subsidence_25yr_ft": {
+   "reference": 0.4865633655300456,
+   "trap": 0.4824947773040424,
+   "shift_over_tol": 0.28
+  },
+  "drawdown_25yr_ft": {
+   "reference": 41.96094009658327,
+   "trap": 41.76357093986741,
+   "shift_over_tol": 0.16
+  }
+ },
+ "note": "",
+ "max_abs_budget_discrepancy_pct": 0.0,
+ "moves_a_key_beyond_tol": true
+}

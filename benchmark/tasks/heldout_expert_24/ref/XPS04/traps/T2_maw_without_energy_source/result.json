@@ -1,0 +1,93 @@
+{
+ "trap": "T2_maw_without_energy_source",
+ "trap_type": "missing_ssm",
+ "description": "MAW used for the injection but no MWE package and no SSM entry for it in the GWE model: MF6 gives the unlisted inflow zero temperature without any warning.",
+ "options": {
+  "mwe_setting": "none"
+ },
+ "answer": {
+  "maw_head_rise_m": 17.55,
+  "ow1_head_rise_m": 2.7834,
+  "temp_top_8m_C": 0.59,
+  "r_37p5C_mid_m": NaN,
+  "temp_caprock_4m_C": 14.46
+ },
+ "shifts": {
+  "maw_head_rise_m": {
+   "ref": 13.162,
+   "value": 17.55,
+   "shift": 0.333384,
+   "shift_over_tol": 6.668,
+   "beyond_tol": true
+  },
+  "ow1_head_rise_m": {
+   "ref": 3.102,
+   "value": 2.7834,
+   "shift": 0.102708,
+   "shift_over_tol": 1.712,
+   "beyond_tol": true
+  },
+  "temp_top_8m_C": {
+   "ref": 58.89,
+   "value": 0.59,
+   "shift": 58.3,
+   "shift_over_tol": 58.3,
+   "beyond_tol": true
+  },
+  "r_37p5C_mid_m": {
+   "ref": 20.45,
+   "value": NaN,
+   "shift_over_tol": null,
+   "beyond_tol": true
+  },
+  "temp_caprock_4m_C": {
+   "ref": 16.66,
+   "value": 14.46,
+   "shift": 2.2,
+   "shift_over_tol": 7.333,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "r375_top": NaN,
+  "r375_bottom": NaN,
+  "temp_bottom_8m_C": 0.33,
+  "T_top_profile": [
+   0.0,
+   0.0,
+   0.1,
+   0.1,
+   0.1,
+   0.2,
+   0.3,
+   0.4,
+   0.7,
+   1.1,
+   1.9,
+   3.3,
+   5.8,
+   9.3,
+   12.8,
+   14.6
+  ],
+  "T_bot_profile": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.1,
+   0.1,
+   0.2,
+   0.2,
+   0.4,
+   0.6,
+   1.1,
+   2.0,
+   3.8,
+   6.8,
+   10.8,
+   13.9
+  ]
+ }
+}

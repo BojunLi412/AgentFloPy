@@ -1,0 +1,116 @@
+{
+  "reference": {
+    "lake_stage_m": 27.271444189697863,
+    "gauge_flow_cfs": 4.39520940276339,
+    "wellbore_head_m": 14.697062043003003
+  },
+  "tol": {
+    "lake_stage_m": [
+      "abs",
+      0.01
+    ],
+    "gauge_flow_cfs": [
+      "rel",
+      0.02
+    ],
+    "wellbore_head_m": [
+      "abs",
+      0.05
+    ]
+  },
+  "no_outlet_mover": {
+    "lake_stage_m": {
+      "value": 27.27043192239991,
+      "shift": -0.0010122672979520075,
+      "shift_over_tol": -0.10122672979520075
+    },
+    "gauge_flow_cfs": {
+      "value": -0.0,
+      "shift": -1.0,
+      "shift_over_tol": -50.0
+    },
+    "wellbore_head_m": {
+      "value": 14.565712757641148,
+      "shift": -0.1313492853618552,
+      "shift_over_tol": -2.626985707237104
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  },
+  "lak_no_time_conversion": {
+    "lake_stage_m": {
+      "value": 30.928467503495195,
+      "shift": 3.657023313797332,
+      "shift_over_tol": 365.70233137973315
+    },
+    "gauge_flow_cfs": {
+      "value": 1.8073538687523298,
+      "shift": -0.5887900431738256,
+      "shift_over_tol": -29.439502158691276
+    },
+    "wellbore_head_m": {
+      "value": 16.050650343379864,
+      "shift": 1.3535883003768614,
+      "shift_over_tol": 27.071766007537228
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  },
+  "sfr_no_time_conversion": {
+    "lake_stage_m": {
+      "value": 27.230215631354792,
+      "shift": -0.0412285583430716,
+      "shift_over_tol": -4.12285583430716
+    },
+    "gauge_flow_cfs": {
+      "value": -0.0,
+      "shift": -1.0,
+      "shift_over_tol": -50.0
+    },
+    "wellbore_head_m": {
+      "value": 14.714497828159471,
+      "shift": 0.017435785156468597,
+      "shift_over_tol": 0.34871570312937195
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  },
+  "lake_cells_active": {
+    "lake_stage_m": {
+      "value": 27.273921897302028,
+      "shift": 0.0024777076041644364,
+      "shift_over_tol": 0.24777076041644364
+    },
+    "gauge_flow_cfs": {
+      "value": 4.659834025902077,
+      "shift": 0.060207512063545826,
+      "shift_over_tol": 3.010375603177291
+    },
+    "wellbore_head_m": {
+      "value": 14.705321103546197,
+      "shift": 0.008259060543194252,
+      "shift_over_tol": 0.16518121086388504
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  },
+  "cell_head_reported": {
+    "lake_stage_m": {
+      "value": 27.271444189697863,
+      "shift": 0.0,
+      "shift_over_tol": 0.0
+    },
+    "gauge_flow_cfs": {
+      "value": 4.39520940276339,
+      "shift": 0.0,
+      "shift_over_tol": 0.0
+    },
+    "wellbore_head_m": {
+      "value": 20.58383080174405,
+      "shift": 5.886768758741047,
+      "shift_over_tol": 117.73537517482093
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  }
+}

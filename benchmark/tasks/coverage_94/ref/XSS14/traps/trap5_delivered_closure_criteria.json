@@ -1,0 +1,48 @@
+{
+ "task": "XSS14",
+ "trap": 5,
+ "name": "delivered_closure_criteria",
+ "trap_type": "solver_convergence",
+ "description": "Flow solved once with the delivered closure criteria (OUTER_DVCLOSE 0.5 m, INNER_DVCLOSE 0.25 m, INNER_RCLOSE 2e5 m3/yr) after the wells are removed: normal termination after 3 outer iterations with a budget discrepancy of 7.52 % (the delivered run with wells starts from its own solution and shows 0.00 %).",
+ "keys": {
+  "age_mw3_yr": {
+   "ref": 10114.426561443213,
+   "value": 11019.784201445884,
+   "shift": 905.3576400026705,
+   "tol_abs": 303.4327968432964,
+   "ratio": 2.983717150622415
+  },
+  "age_mw9_yr": {
+   "ref": 74879.02991395428,
+   "value": 77735.1790829478,
+   "shift": 2856.149168993521,
+   "tol_abs": 2246.3708974186284,
+   "ratio": 1.27145039684925
+  },
+  "age_mw10_yr": {
+   "ref": 7432.798149119776,
+   "value": 7835.333404247795,
+   "shift": 402.53525512801934,
+   "tol_abs": 222.98394447359328,
+   "ratio": 1.8052208022344376
+  },
+  "mean_age_warm_springs_yr": {
+   "ref": 7026.75191555876,
+   "value": 7666.453873377137,
+   "shift": 639.7019578183772,
+   "tol_abs": 210.80255746676278,
+   "ratio": 3.0346024521986124
+  },
+  "playa_et_m3_per_yr": {
+   "ref": 3713794.903818965,
+   "value": 3585717.296154812,
+   "shift": -128077.60766415298,
+   "tol_abs": 74275.89807637931,
+   "ratio": 1.724349499381998
+  }
+ },
+ "max_shift_over_tol": 3.0346024521986124,
+ "proven": true,
+ "comfortable": true,
+ "note": "route: flow run first, transport from the saved budget (FMI). One simulation with a single long step: shift/tol {\"age_mw3_yr\": 2.98, \"age_mw9_yr\": 1.27, \"age_mw10_yr\": 1.81, \"mean_age_warm_springs_yr\": 3.03, \"playa_et_m3_per_yr\": 1.72} (discrepancy 7.52 %). One simulation with 40 time steps: shift/tol {\"age_mw3_yr\": 0.0, \"age_mw9_yr\": 0.0, \"age_mw10_yr\": 0.0, \"mean_age_warm_springs_yr\": 0.0, \"playa_et_m3_per_yr\": 0.0} (the flow solution is refined a little in every step, so this route does not show the trap)."
+}

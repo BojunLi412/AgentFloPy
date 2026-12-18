@@ -1,0 +1,20 @@
+{
+ "override": {
+  "foc": 0.1
+ },
+ "answer": {
+  "dce_well_25yr_ug_per_L": -1.0913525798137574e-22,
+  "time_tce_well_exceeds_5_ug_per_L_yr": NaN,
+  "pce_well_25yr_ug_per_L": -6.348749099659643e-51
+ },
+ "rel_shift": {
+  "dce_well_25yr_ug_per_L": -1.0,
+  "time_tce_well_exceeds_5_ug_per_L_yr": null,
+  "pce_well_25yr_ug_per_L": -1.0
+ },
+ "shift_over_tol": {
+  "dce_well_25yr_ug_per_L": 16.666666666666668,
+  "time_tce_well_exceeds_5_ug_per_L_yr": "threshold never reached",
+  "pce_well_25yr_ug_per_L": 20.0
+ }
+}

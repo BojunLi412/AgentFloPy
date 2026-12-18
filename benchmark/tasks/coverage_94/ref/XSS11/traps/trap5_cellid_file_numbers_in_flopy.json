@@ -1,0 +1,48 @@
+{
+ "task": "XSS11",
+ "trap": 5,
+ "name": "cellid_file_numbers_in_flopy",
+ "trap_type": "grid_numbering",
+ "description": "The 1-based (layer, cell2d) numbers of the text files are used as 0-based flopy indices for the TVK cells and for the piezometer: the liner lands in layer 2, one cell further, the head is read in the wrong cell.",
+ "keys": {
+  "stage_15may_ft": {
+   "ref": 5223.742746220956,
+   "value": 5223.742746220956,
+   "shift": 0.0,
+   "tol_abs": 0.1,
+   "ratio": 0.0
+  },
+  "stage_30sep_ft": {
+   "ref": 5218.575496134972,
+   "value": 5218.731418693327,
+   "shift": 0.15592255835508695,
+   "tol_abs": 0.1,
+   "ratio": 1.5592255835508695
+  },
+  "seepage_jul_sep_acft": {
+   "ref": 80.82547480100872,
+   "value": 60.44157038037089,
+   "shift": -20.383904420637833,
+   "tol_abs": 4.041273740050436,
+   "ratio": 5.043930634697227
+  },
+  "toe_drain_peak_gpm": {
+   "ref": 566.9995960027082,
+   "value": 566.9995960027082,
+   "shift": 0.0,
+   "tol_abs": 22.67998384010833,
+   "ratio": 0.0
+  },
+  "head_pzn2_31aug_ft": {
+   "ref": 5208.277273540946,
+   "value": 5207.906914952171,
+   "shift": -0.3703585887751615,
+   "tol_abs": 0.05,
+   "ratio": 7.40717177550323
+  }
+ },
+ "max_shift_over_tol": 7.40717177550323,
+ "proven": true,
+ "comfortable": true,
+ "note": "time steps reported as not converged in this trap run: 0 (the run ends with normal termination)"
+}

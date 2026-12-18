@@ -1,0 +1,38 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "proposed boat channel"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1115.0,
+       360.0
+      ],
+      [
+       1205.0,
+       360.0
+      ],
+      [
+       1235.0,
+       585.0
+      ],
+      [
+       1145.0,
+       585.0
+      ],
+      [
+       1115.0,
+       360.0
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

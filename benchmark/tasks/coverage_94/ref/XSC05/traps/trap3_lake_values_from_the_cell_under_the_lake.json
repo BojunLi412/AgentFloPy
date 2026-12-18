@@ -1,0 +1,26 @@
+{
+ "what": "lake stage and lake TDS read from the head and concentration of the layer-1 cell under the middle of the lake instead of the LAK stage and LKT concentration output",
+ "keys": {
+  "stage_base_end_ft": {
+   "reference": 4196.2237,
+   "trap": 4196.2988,
+   "shift_in_tol": 0.75
+  },
+  "stage_drop_drought_ft": {
+   "reference": 2.6267,
+   "trap": 2.6088,
+   "shift_in_tol": -0.18
+  },
+  "lake_tds_rise_mgL": {
+   "reference": 1536.3799,
+   "trap": 1.3007,
+   "shift_in_tol": -33.31
+  }
+ },
+ "max_abs_shift_in_tol": 33.31,
+ "min_cut_pct": {
+  "reference": null,
+  "trap": "same runs as the reference: null",
+  "changes": false
+ }
+}

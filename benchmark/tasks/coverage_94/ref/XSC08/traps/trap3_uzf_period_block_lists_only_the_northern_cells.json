@@ -1,0 +1,41 @@
+{
+ "what": "PERIOD 3 block of UZF gives the northern cells the new rate but does not list the southern cells: their old setting persists and they go on infiltrating",
+ "keys": {
+  "temp_mw1_permit_C": {
+   "reference": 15.1587,
+   "trap": 16.008,
+   "shift_in_tol": 4.25
+  },
+  "temp_change_mw1_C": {
+   "reference": -2.0143,
+   "trap": -2.3336,
+   "shift_in_tol": -3.19
+  },
+  "infiltrated_winter_1000m3": {
+   "reference": 547.5,
+   "trap": 902.28,
+   "shift_in_tol": 21.6
+  },
+  "heat_delivered_change_MWh": {
+   "reference": -2692.0437,
+   "trap": -3677.0619,
+   "shift_in_tol": -12.2
+  },
+  "head_change_basin_march_m": {
+   "reference": 1.4998,
+   "trap": 2.3039,
+   "shift_in_tol": 13.4
+  },
+  "river_volume_change_1000m3": {
+   "reference": -28.2713,
+   "trap": -14.8027,
+   "shift_in_tol": 7.94
+  },
+  "heat_stored_site_change_MWh": {
+   "reference": -5564.4333,
+   "trap": -5838.2541,
+   "shift_in_tol": -0.98
+  }
+ },
+ "max_abs_shift_in_tol": 21.6
+}

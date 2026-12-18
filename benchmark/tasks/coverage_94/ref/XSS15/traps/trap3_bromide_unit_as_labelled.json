@@ -1,0 +1,46 @@
+{
+ "task": "XSS15",
+ "trap": 3,
+ "name": "bromide_unit_as_labelled",
+ "trap_type": "data_issue",
+ "description": "The bromide column is used as labelled (0.12 mg/L) although the request states 120 mg/L and 10.8 g/m2: every concentration is 1000 times too small and the threshold is never reached.",
+ "keys": {
+  "recharge_plot_mm": {
+   "ref": 809.1710036470287,
+   "value": 809.1710036470287,
+   "shift": 0.0,
+   "tol_abs": 24.27513010941086,
+   "ratio": 0.0
+  },
+  "head_ow1_m": {
+   "ref": 4.966688764099746,
+   "value": 4.966688764099746,
+   "shift": 0.0,
+   "tol_abs": 0.02,
+   "ratio": 0.0
+  },
+  "bromide_cup_mg_per_L": {
+   "ref": 29.931573624096263,
+   "value": 0.02993157334723171,
+   "shift": -29.901642050749032,
+   "tol_abs": 1.1972629449638506,
+   "ratio": 24.975000000231248
+  },
+  "bromide_ow1_mg_per_L": {
+   "ref": 6.668066287951361,
+   "value": 0.006668071813470331,
+   "shift": -6.661398216137891,
+   "tol_abs": 0.3334033143975681,
+   "ratio": 19.97999998342692
+  },
+  "t_exceed_d": {
+   "ref": 307.92830927928384,
+   "value": null,
+   "ratio": 1e9
+  }
+ },
+ "max_shift_over_tol": 1e9,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

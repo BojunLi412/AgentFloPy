@@ -1,0 +1,21 @@
+{
+  "trap": "trap1_staircase_column_faces_only",
+  "kwargs": {
+    "faces": "col"
+  },
+  "answer": {
+    "h_obsW_m": 41.30517267101671,
+    "h_obsE_m": 37.06911209083187,
+    "q_river_m3_per_d": 5710.089268597952
+  },
+  "reference": {
+    "h_obsW_m": 42.10684498703528,
+    "h_obsE_m": 36.16472365081598,
+    "q_river_m3_per_d": 4929.743692947823
+  },
+  "shift": {
+    "h_obsW_m": -0.8016723160185677,
+    "h_obsE_m": 0.904388440015893,
+    "q_river_m3_per_d": 780.3455756501289
+  }
+}

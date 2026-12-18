@@ -1,0 +1,30 @@
+{
+ "trap": "streambed K given in m/s converted with 3,600 instead of 86,400 (model in metres and days)",
+ "trap_type": "unit_conversion",
+ "answer": {
+  "gauge_mean_Ls": 97.66346405672454,
+  "gauge_p5_Ls": 67.63889667645253,
+  "prob_below_min": 0.6666666666666666,
+  "drawdown_hollins_p95_m": 4.352212599066786,
+  "lake_outflow_mean_Ls": 378.9901815398109,
+  "max_wellfield_rate_Ls": null
+ },
+ "reference": {
+  "gauge_mean_Ls": 105.28139885922454,
+  "gauge_p5_Ls": 64.10889938939815,
+  "prob_below_min": 0.6333333333333333,
+  "drawdown_hollins_p95_m": 1.1883783513080544,
+  "lake_outflow_mean_Ls": 294.84332041036345,
+  "max_wellfield_rate_Ls": null
+ },
+ "shift_over_tol": {
+  "gauge_mean_Ls": 1.8089460448483903,
+  "gauge_p5_Ls": 1.101250316469526,
+  "prob_below_min": 0.8333333333333331,
+  "drawdown_hollins_p95_m": 53.246245091494345,
+  "lake_outflow_mean_Ls": 9.513172511684253,
+  "max_wellfield_rate_Ls": 0.0
+ },
+ "moves_a_key_beyond_tol": true,
+ "prob_below_min_without_wellfield": 0.6
+}

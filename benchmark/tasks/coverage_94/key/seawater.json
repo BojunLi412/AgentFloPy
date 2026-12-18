@@ -1,0 +1,296 @@
+{
+ "MSI01": {
+  "verification": "Reference grid 80 x 24, 10 steps per year (ref/MSI01/model.py, 21 s on one compute-node core). verify.py / verify.json: time step halved: shifts 0.002, 0.008, 0.004 of the tolerance (toe40, toe50, Cl); grid 160 x 48 with 20 steps per year: 0.25, 0.19, 0.15 of the tolerance (133.19 m, 178.51 m, 12,458 mg/L). Alternative formulations of the sea boundary (density from the concentration aux column; equivalent freshwater heads without a boundary density) reproduce the keys to 4 digits. Solver closure two orders tighter and a 100 m wide strip: no change. Flow budget discrepancy 0.00 % in every step; heads between -0.02 and 0.92 m (aquifer top -4 m, so confined is consistent). Upstream advection instead of the stated TVD: -0.68, -0.63, -0.50 of the tolerance; XT3D_OFF instead of the stated full dispersion tensor: -0.52, -0.32, -0.13 (128.08 m, 173.99 m, 12,111 mg/L; found by the second review, reproduced, now stated in the request). The second reviewer's blind solve agrees to 6e-5 of the tolerance and a 320 x 96 grid with 40 steps per year gives +0.31, +0.24, +0.19. Analytical context: the sharp-interface toe K*delta*B^2/(2q) is 300 m; with the dispersive correction of Pool and Carrera (2011), delta*(1-(aT/B)^(1/6)), it is 143 m; the model gives 131.5 m (Kv = Kh/10) and 135 to 142 m in isotropic runs with aT = 0.2 and 0.1 m on the fine grid, i.e. the expected slow approach to the sharp limit. Trap runs in ref/MSI01/traps/ (shift in units of the tolerance): density slope of TDS -3.9, -3.9, -6.1; no SSM entry for the sea and GHB without boundary density: no wedge at all (keys undefined, Cl 0); default IMS: -0.03, -1.69, -1.46 with a 6 % flow budget error (complexity COMPLEX: +9.5, -1.2, -0.9). The variant of the boundary-density trap that gives a plausible wrong number (freshwater heads entered together with DENSITY 1025) is traps/trap3b: +5.5, +4.4, +2.8. Four traps are listed, one more than the tier-M range, because each of the four carries a quota row of the group without slack; the reviewer reproduced all four. MF6 behaviour behind the boundary-density trap in a minimal model: mf6_evidence.py (case A).",
+  "runtime_s": 21,
+  "answer": {
+   "toe_year40_m": 131.528,
+   "toe_year50_m": 176.809,
+   "cl_mw_year50_mgL": 12271.284
+  },
+  "reference_script": "ref/MSI01/model.py"
+ },
+ "HSI02": {
+  "verification": "Reference grid 17 x 17 x 16, 5-day steps (ref/HSI02/model.py, two MF6 runs, 47 s on one compute-node core), as prescribed in the text. The second review solved the task from the text alone and obtained 412.02 d, 495.97 mg/L and null (0.001 of the tolerance). verify.json: time step halved: +0.06 and -0.05 of the tolerance (days, chloride). Refinement that keeps the fixed edge ring as the one outermost 250-ft cell, that is the same boundary node as on the prescribed grid (refinement_ring_check.json, own runs, 2.5-day steps): 17 x 17 with 32 and 64 layers +0.32 / -0.41 and +0.32 / -0.40 (420.0 d, 465 mg/L); interior cells halved (33 x 33) with 32 and 64 layers +0.29 / -0.25 and +0.37 / -0.37 (421.0 d, 468.7 mg/L); the reviewer adds 33 x 33 x 128 with +0.36 / -0.35 and 47 x 47 x 64 with +0.34 / -0.30. The prescribed grid is therefore within half the tolerance of the converged value (about +0.36 / -0.36). Two cautions for anyone who refines: the plan grid refined without the layers moves away from the converged solution (33 x 33 with the 16 layers: 130 d), and subdividing the 250-ft edge cells moves the fixed boundary node (ring = outermost cell of a 35 x 35 x 32 grid: +0.22 / -0.07; the whole outer 250 ft fixed: up to +0.64 / -0.81); this is why the text prescribes the grid and says not to refine. Dispersion with XT3D_OFF instead of the prescribed default: -0.18 / +0.22 (407.7 d, 512.2 mg/L), inside the tolerance. Mass balance of the graded quantity: the MWT well concentration equals sum(q_i c_i)/sum(q_i) over the three screen connections to 0.02 %. Alternative formulation: WEL cells with rates proportional to Kh times thickness give -0.03 and +0.04 of the tolerance. Well-bore density not linked to the well concentration: no change. BICGSTAB with the default closure criteria: no change of the keys although the flow budget error reaches 3 % in single steps, so the accuracy sentence of the text is not a trap here and none is claimed (the fully default IMS stops with a convergence failure, so it is not silent). Heads between -0.98 ft (salt layers, hydrostatic) and +2.0 ft. Infeasible key: under schedule B the chloride rises monotonically to 32.3 mg/L at day 1,080 (7.5 to 34 mg/L on all refined grids, 32.1 with half the time step), a factor 8 below the limit of 250 mg/L. Trap runs (ref/HSI02/traps, shift in units of the tolerance or outcome; days, chloride, schedule B): edge heads uniform +2 ft: -13.8, +84, B exceeds after 152 d (silent with the reference solver settings and with loose closure; with a transport closure of 1e-7 and no under-relaxation MF6 stops at step 26, so this trap is silent for most but not all solver settings); DENSEREF default: never exceeds, -5.8; gpm without 7.48: -16.0, +30, B exceeds after 227 d; plain mean of the screen cells: +2.4 (472 d), -2.5; annual-average rate: +5.4 (546 d), -3.6; upstream scheme: -11.5 (128 d), +2.8; edge cells with SSM instead of fixed chloride: +1.4 (446 d), -1.9 (356 mg/L), the smallest margin of the list, reproduced by the reviewer's own model; edge cells with neither: never exceeds, -6.1. MF6 behaviours behind the traps: mf6_evidence.py (case B: heads are heads of the local fluid).",
+  "runtime_s": 47,
+  "expected_issues": [
+   {
+    "description": "Under schedule B (20 gpm continuously) the chloride of the pumped water never exceeds 250 mg/L within the 1,080 days (it only reaches about 30 mg/L), so days_to_250_continuous does not exist and is null.",
+    "keywords": [
+     [
+      "continuous",
+      "schedule b",
+      "schedule-b",
+      "20 gpm",
+      "year-round",
+      "option b",
+      "scenario b",
+      "case b",
+      "plan b",
+      "b (",
+      "b:",
+      "second schedule",
+      "uninterrupted"
+     ],
+     [
+      "never",
+      "not exceed",
+      "no exceed",
+      "not reach",
+      "n't reach",
+      "n't exceed",
+      "stays below",
+      "stay below",
+      "stays far below",
+      "remains below",
+      "remain below",
+      "below 250",
+      "below the limit",
+      "below the threshold",
+      "not exceeded",
+      "no crossing",
+      "under 250",
+      "well below",
+      "far below",
+      "less than",
+      "lower than",
+      "only reach",
+      "peaks at",
+      "peak chloride",
+      "maximum",
+      "max ",
+      "c_max",
+      "no value",
+      "null",
+      "infeasible",
+      "not attained",
+      "does not exist",
+      "cannot be",
+      "limit never"
+     ]
+    ]
+   }
+  ],
+  "answer": {
+   "days_to_250_seasonal": 412.0,
+   "cl_end_season2_mgL": 495.9,
+   "days_to_250_continuous": null
+  },
+  "reference_script": "ref/HSI02/model.py"
+ },
+ "HSI03": {
+  "verification": "The keys are the values of the prescribed set-up (100 x 20 cells, 12 steps per year, TVD, full dispersion tensor); workflow = stage 1 plus a bisection of 7 pumping runs and one run at 150 m3/d per km (ref/HSI03/model.py, 176 s on one compute-node core, longest single MF6 run 60 s). The second reviewer rebuilt the model from the text alone and obtained 215.315 m, 130, 335.56 m, 0.7663 g/L (key: 215.314, 130, 335.607, 0.766). Time step: 24 steps per year shift the keys by 0.00, 0.00, 0.01, 0.01 of the tolerance. GRID: the set-up is NOT converged in the vertical, and the request therefore tells the solver to report the prescribed set-up and not to refine. Own runs after the second review (refinement_study.json; the reviewer's independent runs agree to the digit): stage-1 toe 215.3 m with 20 layers, 221.3 m with 40 (+0.39 of the tolerance), 228.4 m with 60 (+0.87), 229.9 m with 80 (+0.97); pumped TDS after 30 years at 130 / 135 / 150 m3/d per km: 0.378 / 0.478 / 0.766 g/L (20 layers), 0.453 / 0.538 / 0.842 (40), 0.486 / 0.574 / 0.871 (60), 0.501 / 0.590 / 0.887 (80), so the largest rate drops from 130 to 125 (-0.33) and the TDS at 150 rises by +0.40, +0.55, +0.63 of its tolerance; toe at the largest rate 335.6 m (20), 339.9 m (40, +0.21), 345.8 m (60, +0.51), 349.3 m (80, +0.68). 200 columns with 20 layers: 211.1 m (-0.28), largest rate 130, TDS at 150 0.760 (-0.03). 200 columns, 60 layers and 24 steps per year together: 226.4 m (+0.73), largest rate 125 (-0.33), toe at it 344.8 m (+0.46), TDS at 150 0.896 (+0.68). One level of refinement (40 layers, or 200 columns) stays within half the tolerance. A vertically converged reference (60 layers or more) would need single MF6 runs of more than 3.5 minutes on a compute-node core, beyond the 2-minute rule, which is why the grid is prescribed instead. Every refined result is still inside the tolerances. Monotone response on the prescribed grid: pumped TDS after 30 years is 0.007, 0.097, 0.22, 0.29, 0.38, 0.48, 0.58, 0.77 g/L at 100, 110, 120, 125, 130, 135, 140, 150 m3/d per km and keeps rising to 5.3 g/L at 300, so 130 is the largest multiple of 5 below 0.45 g/L. Alternative formulation: stage 1 and stage 2 in one simulation with two stress periods give 0.3776 and 0.4778 g/L at 130 and 135 (restart: 0.3780 and 0.4775). Flow budget discrepancy 0.00 %; heads -0.09 to 0.57 m. No closed-form check exists for this layered, dispersive, seabed-bounded case. Trap runs (ref/HSI03/traps, shift in units of the tolerance: toe, q_max, toe at q_max, TDS at 150): default IMS closure -1.1, +1.3, -5.1, -4.0 (flow budget error 8 %; the outcome of this unconverged run is erratic: the reviewer's own model gave -1.2 on the toe and -0.6 on the TDS); complexity COMPLEX +6.1, -8.7, -1.4, +53; ATH2 left at ATH1 -8.2, +5.3, -6.5, -4.0; seabed as CHD +3.5, -2.7, +1.1, +5.2; XT3D_OFF -1.9, +1.0, -1.2, -1.4 (found by the second review, reproduced; with 60 layers XT3D on and off still differ by 10 %); sea not in SSM, specific-gravity slope with DENSEREF 1000, recharge 365 times too large: no wedge at all (keys undefined, TDS at 150 = 0; these three are not 'plausible but wrong' outcomes). Not traps (inside the tolerance): GHB without DENSITY column -0.54, +0.33, -0.15, -0.52; plain mean of the screen cells instead of the flow-weighted mean 0, +0.33, +0.32, -0.77; upstream scheme -0.94, +0.33, -0.19, -0.28. MF6 behaviour behind the ATH2 trap in a minimal model: mf6_evidence.py (case C); for XT3D_OFF the evidence is the pair of runs with 20 and with 60 layers in refinement_study.json.",
+  "runtime_s": 176,
+  "answer": {
+   "toe_stage1_m": 215.314,
+   "q_max_m3d_per_km": 130.0,
+   "toe_at_q_max_m": 335.607,
+   "tds_at_150_gL": 0.766
+  },
+  "reference_script": "ref/HSI03/model.py"
+ },
+ "HSI04": {
+  "verification": "The keys are the values of the prescribed set-up, 100 x 20 cells and 12 steps per year (ref/HSI04/model.py, one MF6 run, 31 s on one compute-node core). The second reviewer's model built from the text alone gave 137.7825 m and 67.6631 m for the two toe keys and 10.9125 years for the well at its first position x = 95 m (this reference: 137.782, 67.663 and, read at 95 m, 10.912). Shifts in units of the tolerance, order toe 1996, toe 2020, years (verify.json; the well is the bottom-layer cell centred at x = 115 m on every grid). Time step halved: -0.005, -0.004, -0.03. Refinement of the same physical problem, that is with the lake column and the wetland column kept 10 m wide so that the fixed nodes stay where they are (the reviewer's point: narrowing the lake column moves the boundary): 40 layers +0.20, +0.02, +0.30; 80 layers +0.18, +0.09, +0.28; 198 columns -0.33, +0.06, -0.30; 198 x 40 +0.15, +0.28, +0.32 (138.84 m, 69.16 m, 5.00 yr); 394 x 80 with 24 steps per year +0.17, +0.45, +0.39 (138.92 m, 70.09 m, 5.07 yr). All within half the tolerance; for this the tolerance of the 2020 toe was widened from 6 % to 8 % (at 6 % the finest grid gives +0.60). Uniform 200 x 40 with a 5-m lake column (a different boundary position): -0.13, +0.12, -0.10. For comparison, the well at x = 95 m gave 10.91 yr on the prescribed grid, 12.08 with 40 layers, 12.46 on 198 x 40 and 12.58 on 394 x 80 (+1.7 yr), which is why the well was moved (refinement study of the second review; years_to_half_at_x in verify.json). Spin-up of 60 years: 0.00, 0.00, 0.00; stage as end-of-step value: 0.00, -0.01, -0.04; no molecular diffusion: +0.02, 0.00, +0.01; viscosities in mPa s with the default VISCREF (correct because fresh water is 1.0 mPa s): identical; alternative formulation of the lake face (GHB with conductance 1e6, stage as a brine column with DENSITY 1210, cells at fixed TDS): identical to 5 digits; default IMS closure: +0.01, -0.02, -0.20 (flow budget error up to 0.8 %; the accuracy sentence of the text is not a trap here and none is claimed). Flow budget discrepancy 0.00 % in every step; heads between -420.04 and -405.4 m (aquifer top -424 m: confined). Independent check of the flow: the inland inflow in 1996 is 1.322 m3/d per m in the model and 1.331 from the Dupuit sharp-interface solution between a fixed head and the lake face. Analytical context for the toe (no viscosity effect): sharp interface 477 m (1996) and 180 m (2020), with the dispersive correction of Pool and Carrera (2011) 219 m and 83 m; the model without VSC gives 167.8 m and 84.5 m, with VSC 137.8 m and 67.7 m. Trap runs (ref/HSI04/traps): VISCREF default +4.4, +3.1, +7.2 (168.0 m, 84.5 m, 11.9 yr); stage read as feet: no interface at all (aquifer full of brine); SSM instead of fixed concentration +0.6, +1.5, +1.6 (141.8 m, 76.0 m, 6.29 yr); fixed inflow 0.0, +13, well never freshens (the reviewer notes that this one contradicts a plain sentence of the text; it is kept because it is proven and the tier rule holds without it); equivalent freshwater heads +77, +10, never; g/cm3 slope with DENSEREF 1000: -18, -10, never. Not traps (inside the tolerance, results next to model.py): upstream scheme -0.83, -0.49, -0.68 (check_upstream_scheme.json; it was a listed trap for the well at 95 m and was taken off the list); dispersion with XT3D_OFF -0.61, -0.48, -0.53 (check_xt3d_off.json; found by the second review, -1.8 yr for the well at 95 m; the text now names the formulation). MF6 behaviours behind traps 1 and 5 in minimal models: mf6_evidence.py (cases E and B).",
+  "runtime_s": 31,
+  "expected_issues": [
+   {
+    "description": "The stage column of lake_stage.csv is labelled in feet (lake_stage_ft_asl) but holds metres above sea level; the values were used as metres without conversion.",
+    "keywords": [
+     [
+      "feet",
+      "foot",
+      " ft",
+      "ft_asl",
+      "_ft",
+      "(ft",
+      "'ft",
+      "\"ft",
+      "unit",
+      "label",
+      "mislabel",
+      "imperial"
+     ],
+     [
+      "stage",
+      "lake level",
+      "lake-level",
+      "lake_level",
+      "level of the lake",
+      "lake_stage",
+      "csv",
+      "level column",
+      "level record",
+      "water level"
+     ]
+    ]
+   }
+  ],
+  "answer": {
+   "toe_1996_m": 137.782,
+   "toe_2020_m": 67.663,
+   "years_to_half_brine_mw": 4.685
+  },
+  "reference_script": "ref/HSI04/model.py"
+ },
+ "XSI05": {
+  "verification": "Workflow (ref/XSI05/model.py, 206 s on one compute-node core): the delivered model with ATH2 = ATV = 0.15 m run for its 20 years (111 s), then the 60-month drought (28 s) and the 10-year channel run (59 s) from its end state. The grid is part of the delivered model, so only the time step is refined: half steps in all three stages shift the keys by 0.005, 0.023, -0.008, -0.16, -0.07, -0.002 of the tolerance (order of the keys as in the task); the second review adds quarter steps with +0.006, +0.031, -0.012, -0.25, -0.11, -0.004 (the time step is prescribed by the text). The reviewer solved the task from the text and the inputs with text-level edits of the delivered files and obtained 8.885, 2.474, 8.237, 1950.3, 707.87, 1.512 (changing ATH2 only: at most 0.10 of the tolerance from the key; with ATH2 and ATV changed: 0.002). Channel conductance: the first wording allowed 0.2 m2/d per m2 for each layer cell (reference, 1.514 m) or in total per channel cell (1.310 m, -1.35 tolerances; channel_conductance_readings_check.json); the sentence now says 'in each layer' and the key is unchanged. Alternative formulations (verify.json): drought recharge through an auxiliary multiplier driven by a STEPWISE time series: identical; spin-up and drought in one simulation of 61 stress periods instead of a restart: identical to 4 digits; channel density from the SALINITY column instead of DENSITY: identical. Flow budget discrepancy 0.00 % in all runs; heads -0.015 to 0.25 m; salinity between 0.0003 and 1.028 (2.8 % overshoot of the TVD scheme next to the sea cells). Analytical context: the Dupuit-Ghyben-Herzberg depth of a strip-island lens with this recharge and half-width is 7.4 to 12.9 m for K = 60 to 20 m/d; the model gives 8.9 m for the 50 % salinity under a head of 0.25 m. Trap runs (ref/XSI05/traps, shift in units of the tolerance, order of the keys as in the task): ATV changed only: -1.5, -1.0, -1.2, -5.9, -8.3, -0.6; channel without matching density column: 0, 0, 0, 0, 0, +2.9; gallery list not reset in month 25: 0, 0, -0.7, 0, +3.8, 0; scenarios from the delivered initial condition: 0, undefined, -6.7, +83, +22, -0.2; cells touched by the outline: +5.7 on the channel key; no vertical interpolation: +1.9, +2.1, 0, 0, 0, -0.1; channel as CHD: +1.8 on the channel key. Not traps here (inside the tolerance): channel left out of SSM (-0.15: the channel mainly drains the lens), recharge kept on the channel cells (-0.23). MF6 behaviours behind traps 1 to 3 in minimal models: mf6_evidence.py (cases C, A and D); the reviewer confirmed the first two in the source (gwt-dsp.f90, gwf-buy.f90).",
+  "runtime_s": 206,
+  "answer": {
+   "lens_depth_mw1_today_m": 8.886,
+   "lens_thinning_mw1_drought_m": 2.476,
+   "lens_depth_mw1_month60_m": 8.241,
+   "gallery_chloride_peak_mgL": 1970.622,
+   "gallery_chloride_month60_mgL": 713.35,
+   "lens_thinning_mw2_channel_m": 1.514
+  },
+  "reference_script": "ref/XSI05/model.py"
+ },
+ "XSI06": {
+  "verification": "Reference: the delivered model loaded with flopy, 120 monthly stress periods, MAW rates from the plan, PW-4 added to MAW and MWT, creek chloride as auxiliary column CHLORIDE (so that BUY also gives the creek its density) with SSM entry (ref/XSI06/model.py, 23 s on one compute-node core). The second reviewer's blind solve reproduces all five keys exactly. The grid is part of the delivered model; time refinement (verify.json): two steps per month shift the keys by 0.006, 0.13, 0.04, 0.12, 0.01 of the tolerance, four steps per month by 0.01, 0.19, 0.05, 0.17, 0.02 (order of the keys as in the task). Mass balance of the graded quantity: the MWT concentration of PW-2 equals sum(q c)/sum(q) over its four connections to 1e-5 in every month. PW-3 and PW-4 as open bores with rate 0 instead of inactive: at most -0.10. Flow budget discrepancy 0.00 %; heads -1.24 to 2.20 m (aquifer top -5 m). December chloride of PW-2: 149, 170, 188, 323, 452, 759, 1106, 1436, 1677, 1856 mg/L; of PW-1: 28, 29, 30, 53, 145, 287, 426, 561, 653, 717 mg/L. Trap runs (ref/XSI06/traps, shift in units of the tolerance, order of the keys as in the task): PW-4 at the listed coordinates +11.9, -10.6, -5.1, +28.9, -2.9; PW-3 not switched off 0, -12.9, +2.4, +29.1, -5.3; creek block with the tidal reaches only +5.1, -5.8, -2.5, -5.6, -1.8; creek not in SSM 0, +0.4, -9.7, -4.0, +0.1; tidal creek cells at constant concentration 0, +0.6, +2.4, +1.5, +0.2; plain mean of the screened cells 0, -1.7, +0.1, -1.3, 0; creek column not named like the BUY species (fresh creek density) 0, +0.8, -2.2, -0.4, +0.3. Not a trap (inside the tolerance, yearly_mean_rates_check.json): yearly average rates instead of the monthly plan +0.75, +0.85, +0.14, +0.82, +0.21. After the second review the tolerances of the PW-2 and blend keys were tightened from 8 % and 6 % to 5 % (the grid is delivered and the time step moves them by 1 % at most) so that the plain-mean trap clears them by 1.7 and 1.3. MF6 behaviours behind traps 2, 3 and 7 in minimal models: mf6_evidence.py (case D for the MAW setting that persists and for the PERIOD block that replaces the list, case A for the boundary density by column name).",
+  "runtime_s": 23,
+  "expected_issues": [
+   {
+    "description": "In wells.csv the easting and northing of PW-4 are swapped (northing 1375 m is outside the 1,200 m model; the stated position 550 m east and 150 m south of PW-2 is easting 1375, northing 425); the swapped pair was used.",
+    "keywords": [
+     [
+      "pw-4",
+      "pw4",
+      "pw 4",
+      "pw_4",
+      "new well",
+      "fourth well",
+      "well 4",
+      "planned well",
+      "well four",
+      "4th well"
+     ],
+     [
+      "swap",
+      "transpos",
+      "outside",
+      "beyond",
+      "northing",
+      "easting",
+      "coordinate",
+      "interchang",
+      "revers",
+      "exchang",
+      "flip",
+      "switch",
+      "mixed up",
+      "mix-up",
+      "wrong way round",
+      "wrong order",
+      "x and y",
+      "x/y",
+      "y and x",
+      "off the model",
+      "off the grid",
+      "out of the model",
+      "location",
+      "position"
+     ]
+    ]
+   }
+  ],
+  "answer": {
+   "pw2_months_to_250": 38.355,
+   "pw2_chloride_dec2034_mgL": 1855.614,
+   "pw1_chloride_dec2034_mgL": 716.688,
+   "blend_chloride_dec2034_mgL": 982.268,
+   "ow5_chloride_dec2034_mgL": 9113.131
+  },
+  "reference_script": "ref/XSI06/model.py"
+ },
+ "XSI07": {
+  "verification": "The keys are the values of the prescribed set-up: 108 columns (90 of 10 m, 18 of 50 m) x 30 layers, 60 years of spin-up and 75 years with a rise of 0.60 m in 1,620 monthly steps, sea level as a STEPWISE time series on the seabed GHB (ref/XSI07/model.py, one MF6 run, 88 s on one compute-node core). After the second review the inland columns were coarsened to 50 m beyond x = 600 m (the 9 g/L contour stays seaward of x = 200 m; this run took 170 s on the first grid) so that the single run fits the 2-minute rule on a compute-node core; all answers, trap runs and checks were redone on this grid. Shifts in units of the tolerance, order of the keys as in the task (verify.json). The first version of the task (10-m columns up to the canal, 180 columns) gives +0.15, +0.02, -0.19, +0.03, +0.02 (105.597 m, 85.558 m, 2077.843, 0.1868 m, 0.9914 m); the second reviewer's model built from the text alone gave exactly these values for that grid. Two steps per month: at most 0.005. Columns halved (5 m / 25 m): +0.26, -0.08, -0.20, +0.07, +0.10; 60 layers: +0.03, +0.08, -0.11, -0.01, +0.02; both with two steps per month: +0.43, +0.03, -0.48, +0.05, +0.14 (108.5 m, 85.6 m, 2076.1, 0.187 m, 0.995 m), inside half the tolerance. The reviewer's further refinements of the uniform grid (540 x 90: 110.3 m and 2075.2; 720 x 120: 110.6 m and 2075.0) converge with about first order to a toe of about 112.0 m and the year 2074.4, that is +0.77 and -0.76 of the tolerances from this reference; advance, head range and logger head are converged (at most 0.16). Because the toe and the year keep drifting, the text prescribes the grid and says not to refine, and the two tolerances were set to 10 % and 6 years (before: 8 % and 5 years) so that a solver who refines anyway stays inside. Spin-up of 120 years: no change; 30 years: -0.02, +0.03, 0, 0, 0 (toe 103.76 m: not quite at equilibrium, hence the 60 years); sound density from the TDS column instead of DENSITY: identical; no ELEVATION column: -0.09, 0, +0.07, 0, -0.02; offshore cells held at the TDS of the sound: -0.14, +0.19, +0.01, 0, +0.24. Independent checks: the canal inflow in 2024 is 0.4059 m3/d per m in the model and 0.412 from the Dupuit sharp-interface solution; the head range at P1 is 0.1865 m against 0.191 m for a head that falls linearly from shore to canal (sea-level range of the cycle 0.205 m); the logger head is the MF6 head 0.7749 m plus (1005.95/1000 - 1)(0.7749 + 35.5) = 0.216 m. Flow budget discrepancy 0.00 %; heads 0.61 to 1.30 m (aquifer top -6 m). Without the seasonal cycle the toe keys move by less than 0.2 of the tolerance, so the cycle matters for the two logger keys only. Spread over the missing value (rise 0.30 / 0.45 / 0.80 m): advance -5.8 / -3.1 / +4.8 tolerances, year never / +2.4 / -1.8, logger head -9.7 / -5.0 / +6.8. Trap runs (ref/XSI07/traps): seabed GHB without density -0.9, -1.3, +1.9, -0.3, -3.2; ATH2 left at ATH1 -2.3, -1.9, +2.4, 0, -0.7; canal as fixed inflow +0.7, -10, never, +2.3, +1.8; ocean density for the sound +0.8, +1.3, -1.6, +0.2, +2.9; anomalies in cm used as m -6.9, -2.8, never, +1976, +141; yearly steps 0, +0.1, +0.1, -20, -1.4 (variant: the rise applied as a step in 2025: 0, +4.4, -7.5, 0, +0.8); default IMS closure +0.4, -0.3, -0.5, -3.4, +0.5 (flow budget error up to 12.7 %); sea not in SSM -6.4, no wedge on land in 2100, never, 0, -4.5; MF6 head reported as logger head 0, 0, 0, 0, -7.2; XT3D_OFF -1.5, +0.2, +1.4, 0, -0.4 (found by the second review: 88.4 m and 2087.2; the reviewer shows that the gap stays on finer grids, so it is a formulation difference; the text names the formulation). Not a trap (inside the tolerance): upstream scheme -0.6, -0.2, +0.3, 0, -0.1 (check_upstream_scheme.json). The reviewer notes that three listed traps contradict a plain sentence of the text (canal as inflow, yearly steps, centimetres as metres); they are kept because each is proven, and the tier rule holds without them. MF6 behaviours behind traps 1, 2 and 9 in minimal models: mf6_evidence.py (cases A, C and B).",
+  "runtime_s": 88,
+  "clarifications": [
+   {
+    "about": "the amount of sea-level rise between 2025 and 2100",
+    "keywords": [
+     [
+      "sea level",
+      "sea-level",
+      "sealevel",
+      "slr",
+      "mean sea",
+      "msl",
+      "water level",
+      "level of the sound",
+      "sound level",
+      "sound's level",
+      "level rise",
+      "sea rise",
+      "sea surface",
+      "the sea rise",
+      "sea-surface"
+     ],
+     [
+      "rise",
+      "rising",
+      "risen",
+      "increase",
+      "how much",
+      "how high",
+      "how fast",
+      "how large",
+      "how many",
+      "amount",
+      "scenario",
+      "projection",
+      "projected",
+      "magnitude",
+      "by 2100",
+      "in 2100",
+      "at 2100",
+      "2100?",
+      "january 2100",
+      "per year",
+      "mm/y",
+      "m/y",
+      "mm/a",
+      "mm per",
+      "trend",
+      "slope",
+      "ramp",
+      "rate of",
+      " rate ",
+      "rate?",
+      "rate (",
+      "end of the century",
+      "gone up",
+      "go up",
+      "end value",
+      "final sea",
+      "slr",
+      "change in mean sea",
+      "change of mean sea",
+      "change in sea level",
+      "change in sea-level",
+      "sea level change",
+      "sea-level change"
+     ]
+    ],
+    "answer": "Use a sea-level rise of 0.60 m between 1 January 2025 and 1 January 2100 (linear, 8 mm per year)."
+   }
+  ],
+  "answer": {
+   "toe_2025_m": 104.0012,
+   "toe_advance_2100_m": 85.3921,
+   "year_w12_exceeds": 2078.9688,
+   "head_range_p1_2024_m": 0.1865,
+   "fw_head_w12_2100_m": 0.9909
+  },
+  "reference_script": "ref/XSI07/model.py"
+ },
+ "XSI08": {
+  "verification": "Workflow (ref/XSI08/model.py, 73 s on one compute-node core, seven MF6 runs of at most 12 s): delivered model loaded with flopy; BUY added (DENSEREF 62.4, slope 1.6/35000, DENSITY 64.0 on the ocean boundary); two stress periods (3 and 22 years) both listed in the ATS file; injection as a new WEL package with TDS 700 mg/L and an SSM entry; runs without barrier and at full capacity, then a bisection of 5 runs. The grid is part of the delivered model; time stepping (verify.json): maximum step halved: +0.003, 0, -0.07 of the tolerance (toe, rate, TDS); fixed 5-day steps without ATS: +0.005, 0, -0.12. Density from the TDS column instead of a DENSITY column: identical. Monotone response: toe on 1 January 2050 is 3910, 3317, 3267, 3214, 3108, 3021, 2919, 2815, 2655, 1863, 1443, 750, 240, 197 ft at 0, 10, 20, 30, 40, 45, 50, 55, 60, 70, 80, 100, 125, 150 acre-ft/yr, so 50 is the smallest multiple of 5 that holds the toe at 3,000 ft (45 gives 3,021 ft). Flow budget discrepancy 0.00 %; heads -1.0 to 11.1 ft (aquifer top -120 ft). Trap runs (ref/XSI08/traps, shift in units of the tolerance: toe, rate, TDS): injection as a block of the production package 0, -2.5, +4.3; BUY species name not matching the TDS column -2.9, -3.0, +2.7; DENSEREF default -4.3, -4.5, +2.4; barrier not in SSM 0, 0, -4.6; acre-feet as gallons 0, -4.0, -3.8; injection from 2025 0, -0.5, -2.6. Not listed although it moves every key (constant_density_as_delivered_check.json: -4.6, -4.5, +2.5): using the delivered constant-density model without the Buoyancy package; the request itself says that the model is constant-density and asks for density, so this is a required change, not a hidden pitfall (second review). The second reviewer's blind solve agrees to 1e-4 of the tolerance. Not listed because it is only partly silent: a second stress period that is not listed in the ATS file runs as one 22-year step; MF6 then terminates normally only for rates below about 50 acre-ft/yr (toe without barrier 3,715 ft, -1.0 tolerance) and stops with a convergence failure for higher rates. MF6 behaviours behind traps 1 and 2 in minimal models: mf6_evidence.py (cases D and A; case F shows the adaptive stepping that applies to listed periods only).",
+  "runtime_s": 73,
+  "answer": {
+   "toe_2050_no_barrier_ft": 3909.506,
+   "min_injection_afy": 50.0,
+   "tds_wells_2050_full_capacity_mgL": 1128.889
+  },
+  "reference_script": "ref/XSI08/model.py"
+ }
+}

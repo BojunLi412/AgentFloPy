@@ -1,0 +1,482 @@
+[
+ {
+  "path": "big_sioux_tr_capture/model/external_files/evt/et_surf.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/evt/et_surf.dat",
+  "sha1": "fb54c5b82f1c9473ab024e042f0952ba9bb91d0b"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/evt/evt_lay.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/evt/evt_lay.dat",
+  "sha1": "618c8efefb696678168f997816d2c7cade5753bd"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/evt/evt_ss.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/evt/evt_ss.dat",
+  "sha1": "b254f71c3242973cc7206b4051712fc22248d8eb"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/evt/extdepth_ft.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/evt/extdepth_ft.dat",
+  "sha1": "da3ed57c5ad8193c3d21aa949869f8c2d431a126"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/ic/sfbsa_strt_capture_pump.hds",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/ic/sfbsa_strt_capture_pump.hds",
+  "sha1": "825d2f4287b63047d53f56be5c7f7857079124de"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/id/id1.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/id/id1.dat",
+  "sha1": "9b0b459044fc36034800d6d17b46b375703e0d1d"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/id/id2.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/id/id2.dat",
+  "sha1": "d4833c9fc52f0974b833122462ca55d68d74b547"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/id/id3.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/id/id3.dat",
+  "sha1": "54cdd65d0e80c3f496697686f01f106f483ef571"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/obs/capture/sfbsa.wel.obs",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/obs/capture/sfbsa.wel.obs",
+  "sha1": "5c27e8e81198b0a3d5769af16891122c9a6c428f"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/props/sfss21._kx",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/props/sfss21._kx",
+  "sha1": "62d15a5d0fc5ae74f77f9d0f9ed0180ca9a6c08e"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/props/sfss21._kz",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/props/sfss21._kz",
+  "sha1": "dafe161850b1f7c93467bd0ea553458068fe3d63"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/props/sfss22._kx",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/props/sfss22._kx",
+  "sha1": "19ee21a654efae33a8a86f86909fbac869da9483"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/props/sfss22._kz",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/props/sfss22._kz",
+  "sha1": "1959836c979eb617a1e8947c013833518bea150a"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/props/sfss23._kx",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/props/sfss23._kx",
+  "sha1": "03c0a3e3a020ba47c6e4b587e34f99eeac17835b"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/props/sfss23._kz",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/props/sfss23._kz",
+  "sha1": "24c2f2ecb3abef53831a05839a999da8abd7d917"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/rch/rch_lay.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/rch/rch_lay.dat",
+  "sha1": "618c8efefb696678168f997816d2c7cade5753bd"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/rch/ss_rch.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/rch/ss_rch.dat",
+  "sha1": "fce4be7ab7c47236710494de280e09b0673ca552"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/sfbsa.dis",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/sfbsa.dis",
+  "sha1": "9b536b9d13b9a7173b90b835f5a566c0696638e0"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/sfbsa.mvr",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/sfbsa.mvr",
+  "sha1": "1a58aa1ab4c930549a5aff2010a87b7c8eabd789"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/surfs/l1_bot.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/surfs/l1_bot.dat",
+  "sha1": "579a0cd03bab2b3722e20518a186748ae4c763d8"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/surfs/l1_top.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/surfs/l1_top.dat",
+  "sha1": "865c03600ef2896a657df457e8440185d5813148"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/surfs/l2_bot.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/surfs/l2_bot.dat",
+  "sha1": "0d1dc765430a5ac6c85f9e9002d5d3a8580af0fa"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/ts/riv/ss/sfbsa_river_stages.ts",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/ts/riv/ss/sfbsa_river_stages.ts",
+  "sha1": "f73aa62e0a71111f54c03c0cbbd653870ddde00b"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/ts/sfr/ss/sfbsa_ss_diversion.sfr6.ts",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/ts/sfr/ss/sfbsa_ss_diversion.sfr6.ts",
+  "sha1": "caa85cf35b12ad51464c7d482ca828cf9c064da3"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/external_files/ts/sfr/ss/sfbsa_ss_inflow.sfr6.ts",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/ts/sfr/ss/sfbsa_ss_inflow.sfr6.ts",
+  "sha1": "72a753801eacebd8073679c170755b65ebb6df2e"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/mfsim.nam",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/mfsim.nam",
+  "sha1": "1e9670b79fa695acaea02c63f81eb8c457724208"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/sfbsa_tr6.bak.wel",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/sfbsa_tr6.bak.wel",
+  "sha1": "a8655fc8968d8e07198cbca43c2f7780247e6a13"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/sfbsa_tr6.drn",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/sfbsa_tr6.drn",
+  "sha1": "b687be188ebb7b1c59afb456ae160d467ad011ab"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/sfbsa_tr6.evt",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/sfbsa_tr6.evt",
+  "sha1": "d9ccf969fec1c27219a0d5fc238c452113230c12"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/sfbsa_tr6.ic",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/sfbsa_tr6.ic",
+  "sha1": "7e0ba83218e1b6a2f5e673740bb127413c82f68a"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/sfbsa_tr6.ims",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/sfbsa_tr6.ims",
+  "sha1": "3f3268f6c32b1909d33eb6e1baab593fd1b06c70"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/sfbsa_tr6.nam",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/sfbsa_tr6.nam",
+  "sha1": "a3006a0b20b3689e0f00576533093a57d1d20b12"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/sfbsa_tr6.npf",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/sfbsa_tr6.npf",
+  "sha1": "5b69ed2b4cbbbd8d21047668e99a32fca1583290"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/sfbsa_tr6.oc",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/sfbsa_tr6.oc",
+  "sha1": "513082548429dfad0717e63bbc354021f8376db0"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/sfbsa_tr6.rch",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/sfbsa_tr6.rch",
+  "sha1": "79a76f58f7cf26788fc926367a2b54492dceecf9"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/sfbsa_tr6.riv",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/sfbsa_tr6.riv",
+  "sha1": "c183cd3347ee534e10453b862263de713faeeaf0"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/sfbsa_tr6.sfr",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/sfbsa_tr6.sfr",
+  "sha1": "34859f8fafe7770f2caf82731cbde07d36c5b937"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/sfbsa_tr6.sto",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/sfbsa_tr6.sto",
+  "sha1": "17d7830273b0c831181742075d4f6dd0a5ea7a2a"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/sfbsa_tr6.tdis",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/sfbsa_tr6.tdis",
+  "sha1": "22ac05f051225ced2304e697142eb8c5db56118c"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/sfbsa_tr6.wel",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/sfbsa_tr6.wel",
+  "sha1": "ecc6a286538bd5ff67e7790ad5949231ab1a411e"
+ },
+ {
+  "path": "big_sioux_tr_capture/model/tr_mf6_capture/usgs.model.reference",
+  "zip": "big_sioux/model.zip",
+  "member": "tr_mf6_capture/usgs.model.reference",
+  "sha1": "327a0c63d0eb2886fd7ed17a29ac350aad186834"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/evt/et_surf.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/evt/et_surf.dat",
+  "sha1": "fb54c5b82f1c9473ab024e042f0952ba9bb91d0b"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/evt/evt_lay.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/evt/evt_lay.dat",
+  "sha1": "618c8efefb696678168f997816d2c7cade5753bd"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/evt/evt_ss.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/evt/evt_ss.dat",
+  "sha1": "b254f71c3242973cc7206b4051712fc22248d8eb"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/evt/extdepth_ft.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/evt/extdepth_ft.dat",
+  "sha1": "da3ed57c5ad8193c3d21aa949869f8c2d431a126"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/ic/sfbsa_strt_capture.hds",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/ic/sfbsa_strt_capture.hds",
+  "sha1": "0b0e7f6b8380e016ba67aacd89c2c70589e31d0f"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/id/id1.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/id/id1.dat",
+  "sha1": "9b0b459044fc36034800d6d17b46b375703e0d1d"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/id/id2.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/id/id2.dat",
+  "sha1": "d4833c9fc52f0974b833122462ca55d68d74b547"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/id/id3.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/id/id3.dat",
+  "sha1": "54cdd65d0e80c3f496697686f01f106f483ef571"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/props/sfss21._kx",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/props/sfss21._kx",
+  "sha1": "62d15a5d0fc5ae74f77f9d0f9ed0180ca9a6c08e"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/props/sfss21._kz",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/props/sfss21._kz",
+  "sha1": "dafe161850b1f7c93467bd0ea553458068fe3d63"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/props/sfss22._kx",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/props/sfss22._kx",
+  "sha1": "19ee21a654efae33a8a86f86909fbac869da9483"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/props/sfss22._kz",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/props/sfss22._kz",
+  "sha1": "1959836c979eb617a1e8947c013833518bea150a"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/props/sfss23._kx",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/props/sfss23._kx",
+  "sha1": "03c0a3e3a020ba47c6e4b587e34f99eeac17835b"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/props/sfss23._kz",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/props/sfss23._kz",
+  "sha1": "24c2f2ecb3abef53831a05839a999da8abd7d917"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/rch/rch_lay.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/rch/rch_lay.dat",
+  "sha1": "618c8efefb696678168f997816d2c7cade5753bd"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/rch/ss_rch.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/rch/ss_rch.dat",
+  "sha1": "fce4be7ab7c47236710494de280e09b0673ca552"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/sfbsa.dis",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/sfbsa.dis",
+  "sha1": "9b536b9d13b9a7173b90b835f5a566c0696638e0"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/sfbsa.mvr",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/sfbsa.mvr",
+  "sha1": "1a58aa1ab4c930549a5aff2010a87b7c8eabd789"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/surfs/l1_bot.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/surfs/l1_bot.dat",
+  "sha1": "579a0cd03bab2b3722e20518a186748ae4c763d8"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/surfs/l1_top.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/surfs/l1_top.dat",
+  "sha1": "865c03600ef2896a657df457e8440185d5813148"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/surfs/l2_bot.dat",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/surfs/l2_bot.dat",
+  "sha1": "0d1dc765430a5ac6c85f9e9002d5d3a8580af0fa"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/ts/riv/tr/sfbsa_river_stages.ts",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/ts/riv/tr/sfbsa_river_stages.ts",
+  "sha1": "d055d9369411e749a5f91c32166b14705f953e5d"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/ts/sfr/ss/sfbsa_ss_diversion.sfr6.ts",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/ts/sfr/ss/sfbsa_ss_diversion.sfr6.ts",
+  "sha1": "caa85cf35b12ad51464c7d482ca828cf9c064da3"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/external_files/ts/sfr/ss/sfbsa_ss_inflow.sfr6.ts",
+  "zip": "big_sioux/model.zip",
+  "member": "external_files/ts/sfr/ss/sfbsa_ss_inflow.sfr6.ts",
+  "sha1": "72a753801eacebd8073679c170755b65ebb6df2e"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/mfsim.nam",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/mfsim.nam",
+  "sha1": "fbb69329eae5a909448787860f52b69ccc850212"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/sfbsa_ss6.drn",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/sfbsa_ss6.drn",
+  "sha1": "de04fcedaec358972b7431a624d2c5bd4db304ea"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/sfbsa_ss6.evt",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/sfbsa_ss6.evt",
+  "sha1": "bff5b28d7d8ab1bb0135f25bfc8a90157dc3c964"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/sfbsa_ss6.ic",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/sfbsa_ss6.ic",
+  "sha1": "2f066373a90005914269681cb0016da22922c04c"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/sfbsa_ss6.ims",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/sfbsa_ss6.ims",
+  "sha1": "bec989ec4ded9254721abf49ece3c0ab30790b67"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/sfbsa_ss6.nam",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/sfbsa_ss6.nam",
+  "sha1": "883281a153789604d1dcab5fdde9cd4d87f58551"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/sfbsa_ss6.npf",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/sfbsa_ss6.npf",
+  "sha1": "a235cfdbf88ad7c6d41996abede03a95b0e01119"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/sfbsa_ss6.oc",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/sfbsa_ss6.oc",
+  "sha1": "a945e76d4aef26b695a69463a8eb18ed48bffae7"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/sfbsa_ss6.rch",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/sfbsa_ss6.rch",
+  "sha1": "0a62595eada3d1e411ec85a36fd57684dda4b7c7"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/sfbsa_ss6.riv",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/sfbsa_ss6.riv",
+  "sha1": "aa6802ebd0b5076b686d1992b4dd069050722361"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/sfbsa_ss6.sfr",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/sfbsa_ss6.sfr",
+  "sha1": "dd5ab9e9606372ffb463f726cdc788fdfc8e6366"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/sfbsa_ss6.sto",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/sfbsa_ss6.sto",
+  "sha1": "d2271bf9ce927098b171ca3ee682b3c7e6707439"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/sfbsa_ss6.tdis",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/sfbsa_ss6.tdis",
+  "sha1": "781fe7aa72eace9a3b3fb2398140ccfde953bdd5"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/sfbsa_ss6.wel",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/sfbsa_ss6.wel",
+  "sha1": "e4ebffd62be528ed41d45460a173b2ebddf34c93"
+ },
+ {
+  "path": "big_sioux_ss_capture/model/ss_mf6_capture/usgs.model.reference",
+  "zip": "big_sioux/model.zip",
+  "member": "ss_mf6_capture/usgs.model.reference",
+  "sha1": "87ecd57a4f00c6a66f8265213cc14fa6ba225674"
+ }
+]

@@ -1,0 +1,9 @@
+We are checking how long it takes for irrigation water to reach the water table beneath a sandy-loam orchard block in the San Joaquin Valley before a nitrate monitoring campaign starts. Please set up a one-dimensional MODFLOW 6 model of a single 1 m x 1 m soil column using the UZF package for the unsaturated zone (kinematic-wave). Land surface is at 152.0 m elevation and the column bottom is at 130.0 m. The water table is held at 146.0 m by a general-head boundary in the same cell (stage 146.0 m, conductance 1.0e4 m2/d); the aquifer is unconfined with specific yield 0.32 and specific storage 1e-5 1/m, horizontal K 1.0 m/d. Soil properties: saturated vertical hydraulic conductivity 1.2 cm/h, saturated water content 0.38, residual water content 0.06, initial (uniform) water content 0.12. The unsaturated hydraulic conductivity follows Brooks and Corey (1964) with a pore-size distribution index lambda = 0.5, using the Burdine relative-permeability relation. Surface depression depth is 0.02 m. Use 7 trailing waves and 40 wave sets. No evapotranspiration. Starting at t = 0, irrigation infiltrates at a constant 25 mm/day. Run one transient stress period of 90 days with 900 equal time steps (0.1 d). Report the time at which the recharge rate delivered to the water table (UZF-GWRCH, averaged over each time step) first reaches half of the applied infiltration rate; assign each step-averaged rate to the step midpoint and interpolate linearly between midpoints. Write answer.json with the key time_recharge_half_infiltration_d (days since the start of infiltration).
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `time_recharge_half_infiltration_d`
+
+Compute every value from MODFLOW 6 output written by your own model run.

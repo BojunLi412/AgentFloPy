@@ -1,0 +1,17 @@
+{
+ "override": {
+  "inlet": "cnc"
+ },
+ "answer": {
+  "conc_port_30min_mg_per_L": 92.7853499538213,
+  "time_port_75mg_per_L_min": 25.094727599856718
+ },
+ "rel_shift": {
+  "conc_port_30min_mg_per_L": 0.32952058528638806,
+  "time_port_75mg_per_L_min": -0.20385409714373204
+ },
+ "shift_over_tol": {
+  "conc_port_30min_mg_per_L": 10.984019509546268,
+  "time_port_75mg_per_L_min": 6.795136571457735
+ }
+}

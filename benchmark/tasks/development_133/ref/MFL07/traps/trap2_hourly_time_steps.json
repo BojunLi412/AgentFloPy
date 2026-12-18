@@ -1,0 +1,18 @@
+{
+  "trap": "trap2_hourly_time_steps",
+  "kwargs": {
+    "dt_min": 60.0
+  },
+  "answer": {
+    "range_w400_m": 0.9795106376819294,
+    "lag_w400_min": 113.46999680256525
+  },
+  "reference": {
+    "range_w400_m": 1.0833708174539605,
+    "lag_w400_min": 96.89411874604617
+  },
+  "shift": {
+    "range_w400_m_rel": -0.09586761808492672,
+    "lag_w400_min_abs": 16.575878056519073
+  }
+}

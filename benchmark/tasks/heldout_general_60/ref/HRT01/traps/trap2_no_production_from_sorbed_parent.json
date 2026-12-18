@@ -1,0 +1,20 @@
+{
+ "override": {
+  "prod_sorbed": false
+ },
+ "answer": {
+  "dce_well_25yr_ug_per_L": 167.37435221098238,
+  "time_tce_well_exceeds_5_ug_per_L_yr": 9.719386864835679,
+  "pce_well_25yr_ug_per_L": 3.3657959132563744
+ },
+ "rel_shift": {
+  "dce_well_25yr_ug_per_L": -0.7531327454600879,
+  "time_tce_well_exceeds_5_ug_per_L_yr": 0.10058569213693058,
+  "pce_well_25yr_ug_per_L": 0.0
+ },
+ "shift_over_tol": {
+  "dce_well_25yr_ug_per_L": 12.5522124243348,
+  "time_tce_well_exceeds_5_ug_per_L_yr": 2.5146423034232646,
+  "pce_well_25yr_ug_per_L": 0.0
+ }
+}

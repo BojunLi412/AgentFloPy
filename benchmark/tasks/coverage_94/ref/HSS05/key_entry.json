@@ -1,0 +1,11 @@
+{
+ "answer": {
+  "peak_head_rw4_ft": 21.6340181102,
+  "peak_relief_flow_gpm": 2010.4298046747833,
+  "peak_channel_stage_ft": 8.289421707168573,
+  "relief_volume_acre_ft": 12.337438995142582
+ },
+ "reference_script": "ref/HSS05/model.py",
+ "verification": "Reference (MF6 6.8.1, 8 x 30 x 80 cells, ATS, 295 steps, no failed step, budget discrepancy 0.00 %): peak head at RW-4 21.634 ft at hour 19.85 (crest of the river at hour 18), peak relief flow 2010.4 gpm, peak stage 8.2894 ft (depth 1.267 ft, walls 4 ft), volume 12.337 acre-ft. States: heads of all cells at all 295 steps between 8.00 and 30.97 ft (sand top at 0 ft: confined throughout), well levels at most 13.3 ft, channel stage 2.7 ft below the well outlets (free discharge holds). Time-step refinement (maximum steps halved, quartered): at most 0.17 tol. Grid refinement of the prescribed grid: 16 layers 0.41 tol (flow +1.6 %), cells of 16.7 ft 0.33 tol (flow -1.3 %). Independent checks: a separate finite-difference solver (numpy/scipy, backward Euler, wells as extra unknowns with Thiem conductance and outlet loss) gives 21.6340 ft, 2010.43 gpm and 12.3390 acre-ft (0.0031 tol at most); Manning's formula by hand for the rectangular section at the simulated peak flow gives a stage -0.00005 ft from MF6; the cumulative MAW budget of the listing gives the same volume (relative difference -5.3e-11); channel outflow equals the well discharge. Open choices (LINEAR instead of LINEAREND time series, equal steps without ATS, other ATS start values, one period per hydrograph record, flowing-well smoothing length 0.01 to 0.25 ft, no well-bore storage, OUTER_MAXIMUM 25, well conductances entered by hand (CONDEQN SPECIFIED) with MF6's effective radius sqrt(A/8pi) = 9.97 ft: identical, with Peaceman's 0.14 x diagonal = 9.90 ft: 0.02 tol): at most 0.21 tol. Traps (shift over tol): sfr_plain_reach 6.9, manning_units 10.9, stage_as_steps 3.3, ats_without_cap 6.4, screens_all_layers 19.0, volume_unweighted 44.1, wells_as_cell_drains 16.7. Evidence for the mf6_behavior trap: ref/HSS05/evidence/sfr_rectangular_reach.py; for the behaviour behind trap 4 (ATS grows the step by solver effort, not accuracy): ats_step_growth.py.",
+ "runtime_s": 19.9
+}

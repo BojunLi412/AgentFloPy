@@ -1,0 +1,40 @@
+{
+ "variant": "coarse_steps",
+ "trap": "one implicit time step per observation interval (steps ending at 0.02, 0.1, 0.3, 1.0 d)",
+ "trap_type": "time_discretization",
+ "keys": {
+  "transmissivity_m2_per_d": {
+   "reference": 359.97228620701804,
+   "trap_value": 367.3288544694416,
+   "abs_shift": 7.3565682624235365,
+   "rel_shift": 0.020436485097057765,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "shift_over_tol": 0.5109121274264441
+  },
+  "storativity": {
+   "reference": 0.00011964439869374742,
+   "trap_value": 7.268022492791043e-05,
+   "abs_shift": -4.6964173765836985e-05,
+   "rel_shift": -0.3925313201335126,
+   "tol": [
+    "rel",
+    0.08
+   ],
+   "shift_over_tol": 4.906641501668908
+  }
+ },
+ "keys_outside_tol": [
+  "storativity"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "Kh": 12.244295148981386,
+  "Ss": 2.422674164263681e-06,
+  "cost": 4519.994405972265,
+  "nfev": 15,
+  "max_abs_resid_mm": 69.0655567555627
+ }
+}

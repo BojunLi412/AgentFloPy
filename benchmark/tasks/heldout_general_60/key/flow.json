@@ -1,0 +1,139 @@
+{
+ "EFW01": {
+  "answer": {
+   "h_max_m": 22.116133618445748,
+   "q_west_m2_per_d": 0.28304390357006726,
+   "q_east_m2_per_d": 1.1902437648824125
+  },
+  "reference_script": "ref/EFW01/model.py",
+  "verification": "Closed-form Dupuit solution (recharge on the strip between the canal half-cells, exact piecewise quadratic in h^2): h_max 22.11613 m, q_west 0.28304, q_east 1.19024 m2/d vs MF6 22.11613, 0.28304, 1.19024 (agreement < 1e-5 relative); the 2.5 m and 1.25 m grids match their own closed forms equally well. Trap runs (ref/EFW01/traps/): confined: q_west_m2_per_d 0.283 -> 0.08864 (22.9 x tol)."
+ },
+ "EFW02": {
+  "answer": {
+   "drawdown_obs_6h_m": 1.7668835723976812,
+   "drawdown_obs_36h_m": 2.7547205170341513
+  },
+  "reference_script": "ref/EFW02/model.py",
+  "verification": "Theis closed form: 6 h 1.7748 m, 36 h 2.7544 m vs MF6 1.7669 (-0.45 %) and 2.7547 (+0.01 %); refinement (half spacing, double steps): 1.7703 / 2.7535 m. Trap runs (ref/EFW02/traps/): ss_equals_S: drawdown_obs_6h_m 1.767 -> 0.3693 (26.4 x tol)."
+ },
+ "EFW03": {
+  "answer": {
+   "Q_ditch_m3_per_d": 286.0295740454717,
+   "dh_fault_m": 3.4723019201060126
+  },
+  "reference_script": "ref/EFW03/model.py",
+  "verification": "Exact series-resistance solution for the prescribed grid: Q 286.030 m3/d, dh 3.47230 m; MF6 286.030, 3.47230 (identical to 1e-12). Trap runs (ref/EFW03/traps/): hydchr_is_K: dh_fault_m 3.472 -> 5.359 (27.2 x tol)."
+ },
+ "EFW04": {
+  "answer": {
+   "wellbore_drawdown_m": 9.169326871142353
+  },
+  "reference_script": "ref/EFW04/model.py",
+  "verification": "de Glee closed form (B = 962.3 m): well-bore drawdown 9.1606 m, piezometer 2.7570 m vs MF6 9.1693 (+0.10 %) and 2.7609 (+0.14 %); grid refinement (core 1.25 m) 9.1667 / 2.7582; coarser core (5 m) 9.1696 / 2.7615. Trap runs (ref/EFW04/traps/): cell_head: wellbore_drawdown_m 9.169 -> 7.93 (6.8 x tol)."
+ },
+ "EFW05": {
+  "answer": {
+   "t_recharge_arrival_d": 818.1309781888476,
+   "cum_recharge_3yr_mm": 694.0922142009307
+  },
+  "reference_script": "ref/EFW05/model.py",
+  "verification": "Kinematic-wave closed form (theta_in 0.2224, front speed 0.02438 m/d): arrival 820.2 d, cumulative 689.0 mm vs MF6 818.1 d (-0.25 %) and 694.1 mm (+0.74 %); 4x finer steps 818.2 d / 694.1 mm. Trap runs (ref/EFW05/traps/): no_sto: cum_recharge_3yr_mm 694.1 -> 2738 (98.1 x tol)."
+ },
+ "MFW01": {
+  "answer": {
+   "wellbore_drawdown_20d_m": 5.607520737940831,
+   "pct_from_lower_aquifer_20d": 77.00964724207083
+  },
+  "reference_script": "ref/MFW01/model.py",
+  "verification": "Time steps 40 vs 80: drawdown 5.6075 vs 5.6092 m, gravel share 77.01 vs 77.03 %; grid 12.5 m (not required, grid prescribed): 5.6078 m, 77.01 %. Independent Thiem + skin reconstruction of the well head from each connection's cell head and flow: 49.399 (sand) and 49.395 m (gravel) vs MAW head 49.392 m; MAW budget closure -1.0e-03 m3/d. Trap runs (ref/MFW01/traps/): cell_head: wellbore_drawdown_20d_m 5.608 -> 1.898 (22.0 x tol); iconvert0: wellbore_drawdown_20d_m 5.608 -> 6.331 (4.3 x tol); skin_only: wellbore_drawdown_20d_m 5.608 -> 4.084 (9.1 x tol).",
+  "alternative_answers": [
+   {
+    "answer": {
+     "wellbore_drawdown_20d_m": 5.607520737940831,
+     "pct_from_lower_aquifer_20d": 75.79693552302467
+    },
+    "applies_to_text_sha1": [
+     "511deed3aef4189b6aa7d5a3e9b8357eac4c0cba"
+    ],
+    "note": "second defensible reading of the original text (second review 2026-10-07, medium confidence, review/refcheck_2026-10-07/bench4/report.md); accepted only for runs that were given the original text"
+   }
+  ]
+ },
+ "MFW02": {
+  "answer": {
+   "q_gauge_with_pumping_m3_per_s": 0.8060562143898845,
+   "stream_gain_with_pumping_L_per_s": 6.056214389884489,
+   "streamflow_depletion_L_per_s": 6.10089158291329
+  },
+  "reference_script": "ref/MFW02/model.py",
+  "verification": "Alternative formulation: SFR replaced by RIV cells with the same streambed conductances and the SFR stages gives gain 6.0562 L/s and depletion 6.1009 L/s (reference 6.0562, 6.1009); standard (non-Newton) formulation: gauge 0.80615 m3/s, gain 6.151 (+1.56 %), depletion 6.105 L/s (+0.06 %); depletion from gauge flows equals the change in groundwater gain (6.1009). Trap runs (ref/MFW02/traps/): cell_rlen: stream_gain_with_pumping_L_per_s 6.056 -> 6.874 (3.4 x tol); ghb_leakance: stream_gain_with_pumping_L_per_s 6.056 -> 47.3 (170.2 x tol); no_timeconv: stream_gain_with_pumping_L_per_s 6.056 -> -793.7 (3301.6 x tol)."
+ },
+ "MFW03": {
+  "answer": {
+   "lake_stage_m": 35.22622005580682,
+   "outlet_discharge_L_per_s": 30.58611523784563,
+   "net_groundwater_inflow_to_lake_m3_per_d": 1352.9964969617158
+  },
+  "reference_script": "ref/MFW03/model.py",
+  "verification": "Alternative formulation: every lake connection as a GHB with a hand-computed conductance and the stage found by bisection on the lake balance with the hand weir equation: stage 35.2261 m, outflow 30.43 L/s, groundwater 1339 m3/d vs LAK 35.2262, 30.59, 1353; LAK budget closure -2.4e-05 m3/d; weir equation at the LAK stage reproduces the LAK outflow exactly. Trap runs (ref/MFW03/traps/): bedleak_is_K: net_groundwater_inflow_to_lake_m3_per_d 1353 -> 1183 (2.5 x tol); no_timeconv: lake_stage_m 35.23 -> 36.46 (412.1 x tol); vertical_only: net_groundwater_inflow_to_lake_m3_per_d 1353 -> 564.9 (11.6 x tol)."
+ },
+ "MFW04": {
+  "answer": {
+   "rise_centre_40d_m": 4.120207750384253,
+   "rise_obs160_120d_m": 0.3231495306680543
+  },
+  "reference_script": "ref/MFW04/model.py",
+  "verification": "4x finer time steps: 4.1273 m (+0.17 %) and 0.3223 m (-0.26 %); water balance: 240000 m3 applied = 240000 m3 UZF infiltration, 239100 m3 reached the water table by day 120, none rejected (finf 0.6 m/d < vks 1.0 m/d). Trap runs (ref/MFW04/traps/): iconvert0: rise_centre_40d_m 4.12 -> 1.151 (24.0 x tol); uzf_persist: rise_obs160_120d_m 0.3231 -> 2.583 (139.9 x tol); volumetric_finf: rise_centre_40d_m 4.12 -> 6.719 (21.0 x tol)."
+ },
+ "MFW05": {
+  "answer": {
+   "drawdown_PW_upper_m": 0.6266339500173714,
+   "drawdown_PE_upper_m": 2.5956982672314766,
+   "drawdown_PW_lower_m": 0.4984988817855651
+  },
+  "reference_script": "ref/MFW05/model.py",
+  "verification": "Alternative formulation: north-aligned 20 m DIS grid with a staircase HFB whose hydraulic characteristic is scaled by 1/(cos30+sin30): PW upper 0.6296, PE upper 2.6000, PW lower 0.4992 m vs fault-aligned DISV 0.6266, 2.5957, 0.4985 m; DISV refinement (disv6p67): 0.6275, 2.5954, 0.4993 m. Trap runs (ref/MFW05/traps/): all_layers: drawdown_PW_lower_m 0.4985 -> 0.3943 (7.0 x tol); dis_staircase: drawdown_PW_upper_m 0.6266 -> 0.6992 (3.9 x tol); hydchr_is_K: drawdown_PW_upper_m 0.6266 -> 0.7168 (4.8 x tol)."
+ },
+ "HFW01": {
+  "answer": {
+   "peak_lake_stage_m": 31.74995414188778,
+   "lake_stage_30d_m": 31.005736915041908,
+   "weir_outflow_30d_m3": 1244504.6453525042
+  },
+  "reference_script": "ref/HFW01/model.py",
+  "verification": "2x finer time steps: peak 31.7519 m (ref 31.7500), day-30 stage 31.0060 (ref 31.0057), spill 1245924 m3 (+0.11 %); solver presets SIMPLE/COMPLEX(no backtracking) agree within 1e-6 relative; event balance: the storm's rejected infiltration (~0.1 m/d x 2 d x 5.53 km2) plus reservoir rain (0.3 m x 0.42 km2) is about 1.23e6 m3, matching the 30-day spill; no drain seepage occurs in the reference (seepage drains inactive), steady water table >= 1.30 m below land surface. Trap runs (ref/HFW01/traps/): iconvert0: lake_stage_30d_m 31.01 -> 30.91 (9.5 x tol); lak_no_timeconv: lake_stage_30d_m 31.01 -> 34.36 (335.4 x tol); sfr_no_timeconv: weir_outflow_30d_m3 1.245e+06 -> 6.141e+05 (16.9 x tol); storm_persists: weir_outflow_30d_m3 1.245e+06 -> 1.937e+07 (485.6 x tol)."
+ },
+ "HFW02": {
+  "answer": {
+   "K_sand_m_per_d": 14.073654719505726,
+   "recharge_mm_per_yr": 280.5916118429081
+  },
+  "reference_script": "ref/HFW02/model.py",
+  "verification": "Synthetic truth K 14 m/d, R 280 mm/yr: fit to unrounded data recovers 14.0000 / 280.000; fit to the rounded task data 14.074 / 280.59 (reference answer); unweighted raw-unit fit 14.087 / 280.71; Jacobian singular values 17.32, 2.76 (well posed). Trap runs (ref/HFW02/traps/): confined_l1: K_sand_m_per_d 14.07 -> 4.209 (17.5 x tol); obs_layer1: K_sand_m_per_d 14.07 -> 16.43 (4.2 x tol); riv_cond_per_length: K_sand_m_per_d 14.07 -> 20.76 (11.9 x tol); total_gain: K_sand_m_per_d 14.07 -> 6.967 (12.6 x tol)."
+ },
+ "HFW03": {
+  "answer": {
+   "Q_min_per_well_L_per_s": 13.050644206433109,
+   "min_wellbore_level_12Lps_m": 11.062676471397161
+  },
+  "reference_script": "ref/HFW03/model.py",
+  "verification": "Alternative formulation and refinement on DIS grids with the 40 m boundary columns (two-point flux, no XT3D): 5 m cells Q_min 13.130 L/s (+0.61 %), level at 12 L/s 11.134 m; 5/3 m cells 13.123 L/s, 11.076 m; reference quadtree DISU + XT3D 13.051 L/s, 11.063 m; standard instead of Newton formulation (DISU): 12.999 L/s, 10.909 m (hence the text prescribes Newton); bisection tolerance 0.01 %. Trap runs (ref/HFW03/traps/): cell_head: min_wellbore_level_12Lps_m 11.06 -> 12.33 (4.2 x tol); confined: Q_min_per_well_L_per_s 13.05 -> 17.94 (12.5 x tol); hydchr_is_K: min_wellbore_level_12Lps_m 11.06 -> 9.923 (3.8 x tol); riv_cell_area: Q_min_per_well_L_per_s 13.05 -> 13.82 (2.0 x tol)."
+ },
+ "HFW04": {
+  "answer": {
+   "t_depletion_40pct_d": 61.650006817999284,
+   "depletion_150d_L_per_s": 13.007150899390867,
+   "q_gauge_150d_m3_per_s": 0.5025326040401419
+  },
+  "reference_script": "ref/HFW04/model.py",
+  "verification": "Time steps 75 / 300 (reference) / 600: t40 62.28 / 61.65 / 61.55 d; depletion 12.985 / 13.007 / 13.011 L/s; gauge flow 0.50253 vs 0.50251 m3/s; the whole-stream (outlet) depletion at 150 d is 16.00 L/s < 25 L/s pumping, as required by mass balance. Trap runs (ref/HFW04/traps/): iconvert0: t_depletion_40pct_d 61.65 -> 0.1481 (20.0 x tol); naive_depletion: depletion_150d_L_per_s 13.01 -> 45.11 (82.3 x tol); outlet_gauge: depletion_150d_L_per_s 13.01 -> 16 (7.7 x tol); recharge_persists: q_gauge_150d_m3_per_s 0.5025 -> 0.5346 (3.2 x tol)."
+ },
+ "HFW05": {
+  "answer": {
+   "transmissivity_m2_per_d": 359.97228620701804,
+   "storativity": 0.00011964439869374742
+  },
+  "reference_script": "ref/HFW05/model.py",
+  "verification": "At the true parameters the same DISV grid with a uniform-flux WEL matches the Hantush (1961) partial-penetration solution within 0.57 % at all 12 data points; MAW (uniform head) differs from uniform flux by at most 9.5 mm; the 240-step model differs from the 480-step synthetic data by at most 1.1 mm. Fit to the rounded data: T 359.97 m2/d, S 1.1964e-04 (truth 360 m2/d, 1.2e-4), max residual 0.5 mm. Robustness fits: wel_uniform_flux T 361.27, S 1.1851e-04; maw_120_steps T 359.97, S 1.1866e-04. Trap runs (ref/HFW05/traps/): coarse_steps: storativity 0.0001196 -> 7.268e-05 (4.9 x tol); k33_default: storativity 0.0001196 -> 0.0003828 (27.5 x tol); maw_single_connection: storativity 0.0001196 -> 6.347e-05 (5.9 x tol); report_Ss_as_S: storativity 0.0001196 -> 3.988e-06 (12.1 x tol)."
+ }
+}

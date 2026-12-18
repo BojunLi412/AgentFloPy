@@ -1,0 +1,36 @@
+{
+ "what": "WEL block of stress period 3 lists only the six new well cells: the town well stops in 2028",
+ "keys": {
+  "toe_base_m": {
+   "reference": 602.1629,
+   "trap": 602.1629,
+   "shift_in_tol": 0.0
+  },
+  "toe_advance_m": {
+   "reference": 148.6395,
+   "trap": 102.1725,
+   "shift_in_tol": -3.91
+  },
+  "drawdown_ow1_3months_m": {
+   "reference": 0.2572,
+   "trap": 0.2109,
+   "shift_in_tol": -1.799
+  },
+  "fw_head_mw3_m": {
+   "reference": 0.7878,
+   "trap": 0.8018,
+   "shift_in_tol": 0.47
+  },
+  "creek_salinity_change_kgm3": {
+   "reference": 0.2538,
+   "trap": 0.081,
+   "shift_in_tol": -8.51
+  },
+  "sea_discharge_change_m3d": {
+   "reference": -601.2237,
+   "trap": -278.2803,
+   "shift_in_tol": 10.74
+  }
+ },
+ "max_abs_shift_in_tol": 10.74
+}

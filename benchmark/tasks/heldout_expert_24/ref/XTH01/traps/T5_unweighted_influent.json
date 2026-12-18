@@ -1,0 +1,63 @@
+{
+ "trap": "T5_unweighted_influent",
+ "trap_type": "output_extraction",
+ "description": "plant influent as the arithmetic mean of EW-1 and EW-2 cell concentrations instead of flow-weighted",
+ "variant": {
+  "arith_mean": true
+ },
+ "keys": {
+  "influent_tce_end2026_ug_per_L": {
+   "value": 362.73251401575163,
+   "shift": -119.7573623195463,
+   "shift_over_tol": 4.964139899852448
+  },
+  "influent_tce_end2030_ug_per_L": {
+   "value": 124.6299392051437,
+   "shift": -13.128717424350924,
+   "shift_over_tol": 1.9060460874935705
+  },
+  "tce_removed_2026_2030_kg": {
+   "value": 175.22347875242997,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "days_to_influent_below_100_ug_per_L": {
+   "value": 2134.935239845406,
+   "shift": -120.51604699043673,
+   "shift_over_tol": 1.3358307458671372
+  },
+  "tce_remaining_end2030_kg": {
+   "value": 82.10430773924028,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  }
+ },
+ "keys_beyond_tol": [
+  "influent_tce_end2026_ug_per_L",
+  "influent_tce_end2030_ug_per_L",
+  "days_to_influent_below_100_ug_per_L"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "influent_tce_end2026_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "influent_tce_end2030_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "tce_removed_2026_2030_kg": [
+   "rel",
+   0.05
+  ],
+  "days_to_influent_below_100_ug_per_L": [
+   "rel",
+   0.04
+  ],
+  "tce_remaining_end2030_kg": [
+   "rel",
+   0.06
+  ]
+ }
+}

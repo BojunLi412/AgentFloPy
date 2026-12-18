@@ -1,0 +1,25 @@
+{
+ "what": "Recharge under the landfill without its concentration (no auxiliary / SSM entry).",
+ "options": {
+  "leachate": false
+ },
+ "answer": {
+  "mass_removed_kg": 3.785040559607989,
+  "c_ew1_15yr_ug_L": 2.012642923338178,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": null
+ },
+ "reference": {
+  "mass_removed_kg": 6.4943,
+  "c_ew1_15yr_ug_L": 15.5581,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": 11.0
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 5.21,
+  "c_ew1_15yr_ug_L": 10.88,
+  "fraction_to_fw2": 0.0,
+  "q_min_m3_per_h": "not computed in this run"
+ },
+ "fails": true
+}

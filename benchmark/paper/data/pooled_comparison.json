@@ -1,0 +1,98 @@
+{
+ "held-out": {
+  "tasks": 164,
+  "runs_per_arm": 492,
+  "agent_right": 446,
+  "bare_right": 373,
+  "agent_pct": 90.7,
+  "bare_pct": 75.8,
+  "failures_bare_to_agent": [
+   119,
+   46
+  ],
+  "tasks_agent_better": 65,
+  "tasks_bare_better": 12,
+  "tasks_equal": 87,
+  "sign_test_p": 5.917714592428801e-10,
+  "solved_by_all_three": {
+   "agent": 127,
+   "bare": 85
+  },
+  "solved_by_none": {
+   "agent": 1,
+   "bare": 6
+  }
+ },
+ "development": {
+  "tasks": 146,
+  "runs_per_arm": 438,
+  "agent_right": 413,
+  "bare_right": 363,
+  "agent_pct": 94.3,
+  "bare_pct": 82.9,
+  "failures_bare_to_agent": [
+   75,
+   25
+  ],
+  "tasks_agent_better": 44,
+  "tasks_bare_better": 9,
+  "tasks_equal": 93,
+  "sign_test_p": 1.220851017613711e-06,
+  "solved_by_all_three": {
+   "agent": 127,
+   "bare": 96
+  },
+  "solved_by_none": {
+   "agent": 1,
+   "bare": 2
+  }
+ },
+ "published": {
+  "tasks": 17,
+  "runs_per_arm": 51,
+  "agent_right": 44,
+  "bare_right": 45,
+  "agent_pct": 86.3,
+  "bare_pct": 88.2,
+  "failures_bare_to_agent": [
+   6,
+   7
+  ],
+  "tasks_agent_better": 2,
+  "tasks_bare_better": 3,
+  "tasks_equal": 12,
+  "sign_test_p": 1.0,
+  "solved_by_all_three": {
+   "agent": 12,
+   "bare": 13
+  },
+  "solved_by_none": {
+   "agent": 1,
+   "bare": 0
+  }
+ },
+ "all": {
+  "tasks": 327,
+  "runs_per_arm": 981,
+  "agent_right": 903,
+  "bare_right": 781,
+  "agent_pct": 92.0,
+  "bare_pct": 79.6,
+  "failures_bare_to_agent": [
+   200,
+   78
+  ],
+  "tasks_agent_better": 111,
+  "tasks_bare_better": 24,
+  "tasks_equal": 192,
+  "sign_test_p": 1.432322294872245e-14,
+  "solved_by_all_three": {
+   "agent": 266,
+   "bare": 194
+  },
+  "solved_by_none": {
+   "agent": 3,
+   "bare": 8
+  }
+ }
+}

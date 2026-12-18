@@ -1,0 +1,3 @@
+mass in the model at the end of period 1 and period 2 (source 100 per day for the 2 days of period 1):
+  SRC listed for period 1 only      : [ 200. 1000.] -> the source ran for all 10 days
+  SRC period 1 + empty period 2 block: [200. 200.] -> the source stopped after 2 days

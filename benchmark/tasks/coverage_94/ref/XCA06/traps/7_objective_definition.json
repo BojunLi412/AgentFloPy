@@ -1,0 +1,43 @@
+{
+ "trap": "7_objective_definition",
+ "type": "objective_definition",
+ "what": "Unweighted sum of squares (drawdowns in m, depletion in L/s) instead of dividing by 0.01 m, 0.05 m and 2 L/s.",
+ "runs": {
+  "unweighted": {
+   "keys": {
+    "phi_min": {
+     "trap": 0.048371320962734,
+     "reference": 101.08992743576825,
+     "shift_over_tol": 24.99
+    },
+    "k_gravel_m_per_d": {
+     "trap": 60.16763213877615,
+     "reference": 59.88448600855478,
+     "shift_over_tol": 0.24
+    },
+    "streambed_k_m_per_d": {
+     "trap": 0.7804483791267799,
+     "reference": 0.6030534549671361,
+     "shift_over_tol": 4.9
+    },
+    "drawdown_n1_90d_m": {
+     "trap": 0.6714850884000043,
+     "reference": 0.6885246566999967,
+     "shift_over_tol": 1.24
+    },
+    "depletion_90d_L_per_s": {
+     "trap": 22.31560738682118,
+     "reference": 21.542064432970466,
+     "shift_over_tol": 1.8
+    },
+    "sens_depletion_to_streambed_k_L_per_s": {
+     "trap": 2.864750996829102,
+     "reference": 3.430196774828431,
+     "shift_over_tol": 2.75
+    }
+   },
+   "max_shift_over_tol": 24.99
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

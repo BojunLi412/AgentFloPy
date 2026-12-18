@@ -1,0 +1,25 @@
+{
+ "what": "planned operation replaced by its annual mean flow and flow-weighted mean temperature (no monthly schedule)",
+ "keys": {
+  "temp_bw_present_C": {
+   "reference": 13.3275,
+   "trap": 13.3275,
+   "shift_in_tol": 0.0
+  },
+  "temp_rise_bw_C": {
+   "reference": 0.7039,
+   "trap": 0.8504,
+   "shift_in_tol": 2.6
+  },
+  "heat_stored_east_change_MWh": {
+   "reference": 2523.8436,
+   "trap": 2727.3987,
+   "shift_in_tol": 1.61
+  }
+ },
+ "max_abs_shift_in_tol": 2.6,
+ "temperature_range_C": [
+  11.0,
+  21.39
+ ]
+}

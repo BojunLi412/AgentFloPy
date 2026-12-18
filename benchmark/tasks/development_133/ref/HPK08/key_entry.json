@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "pumped_no3n_20yr_mg_per_L": 2.838,
+  "time_exceed_3mgL_yr": 21.574
+ },
+ "reference_script": "ref/HPK08/model.py",
+ "verification": "Convergence (the 20 m grid is stated in the text because 10 m cells move the threshold time by -0.50 yr > tol/2): dt_half: c20 +0.25 %, t3 -0.066 yr; grid_10m: c20 +1.65 %, t3 -0.505 yr; uzf_waves_x2: c20 +0.00 %, t3 +0.000 yr (tol/2 = 3 % and 0.375 yr). Trap shifts (tol 6 % rel, 0.75 yr abs): uzf_ssm: c20 +25.5 % (4.3 tol), t3 -7.96 yr (10.6 tol); no3_not_n: c20 +342.7 % (57.1 tol), t3 -11.35 yr (15.1 tol); steady_flow: c20 +6.9 % (1.2 tol), t3 -1.90 yr (2.5 tol); cell_conc: c20 -20.6 % (3.4 tol), t3 never exceeds 3 mg/L in 40 yr (fail). All trap runs Normal termination. (A lambda-for-epsilon mistake is not used as a trap: MF6 rejects epsilon < 3.5.)"
+}

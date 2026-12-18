@@ -1,0 +1,10 @@
+{
+ "phi_min": 13.0647,
+ "k_sand_m_per_d": 7.86511,
+ "k_gravel_m_per_d": 46.9407,
+ "recharge_mm_per_yr": 219.607,
+ "head_b08_pred_m": 26.2947,
+ "river_gain_pred_L_per_s": 23.3857,
+ "verified": true,
+ "issues": []
+}

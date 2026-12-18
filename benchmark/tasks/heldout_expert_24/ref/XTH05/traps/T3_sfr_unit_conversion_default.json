@@ -1,0 +1,55 @@
+{
+ "trap": "T3_sfr_unit_conversion_default",
+ "trap_type": "mf6_behavior",
+ "description": "SFR LENGTH_CONVERSION/TIME_CONVERSION not set in a feet/day model: MF6 does not derive them from LENGTH_UNITS or TIME_UNITS and evaluates Manning's equation in m and s (absurd stream stages, wrong exchange)",
+ "variant": {
+  "sfr_conversion_default": true
+ },
+ "keys": {
+  "gage_temp_aug2030_F": {
+   "value": 60.59048707614174,
+   "shift": -3.970980469624905,
+   "shift_over_tol": 13.23660156541635
+  },
+  "basin_warming_at_gage_aug2030_F": {
+   "value": 6.11884591987392,
+   "shift": 5.6824989538051796,
+   "shift_over_tol": 56.824989538051796
+  },
+  "gw_discharge_to_creek_aug2030_cfs": {
+   "value": -10.066402350818574,
+   "shift": -11.019796551380448,
+   "shift_over_tol": 231.1697835981388
+  },
+  "bw2_temp_end_aug2030_F": {
+   "value": 54.05993843171525,
+   "shift": -26.348261203637108,
+   "shift_over_tol": 26.348261203637108
+  }
+ },
+ "keys_beyond_tol": [
+  "gage_temp_aug2030_F",
+  "basin_warming_at_gage_aug2030_F",
+  "gw_discharge_to_creek_aug2030_cfs",
+  "bw2_temp_end_aug2030_F"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "gage_temp_aug2030_F": [
+   "abs",
+   0.3
+  ],
+  "basin_warming_at_gage_aug2030_F": [
+   "abs",
+   0.1
+  ],
+  "gw_discharge_to_creek_aug2030_cfs": [
+   "rel",
+   0.05
+  ],
+  "bw2_temp_end_aug2030_F": [
+   "abs",
+   1.0
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "task": "HSS04",
+ "trap": 6,
+ "name": "bedrock_layers_confined",
+ "trap_type": "storage_setting",
+ "description": "Layers 2 to 6 are set non-convertible (ICELLTYPE / ICONVERT 0) because they are confined before mining: they cannot desaturate, the specific yield (also the one set by TVS) is never used, and the transmissivity of drained rock stays full.",
+ "keys": {
+  "pumped_volume_ML": {
+   "ref": 5715.455853149781,
+   "value": 2236.2381962705663,
+   "shift": -3479.217656879215,
+   "tol_abs": 171.46367559449342,
+   "ratio": 20.291281198867235
+  },
+  "inflow_after_lw1_caving_L_per_s": {
+   "ref": 244.83501902187402,
+   "value": 25.291930394420387,
+   "shift": -219.54308862745364,
+   "tol_abs": 12.241750951093701,
+   "ratio": 17.933961367498597
+  },
+  "drawdown_vw2_day7300_m": {
+   "ref": 116.72255992353595,
+   "value": 3.4753467697482847,
+   "shift": -113.24721315378767,
+   "tol_abs": 3.5016767977060783,
+   "ratio": 32.34085259609769
+  }
+ },
+ "max_shift_over_tol": 32.34085259609769,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'iconvert_bedrock': 0}; IMS set 0; TVS 'Setting' lines in the listing: 3600; farm-bore drawdown max 0.567 m"
+}

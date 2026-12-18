@@ -1,0 +1,4 @@
+decline of the head after pumping 0.002 m3 from a 100 m2 cell (with SY 0.2: 0.0001 m; with SS 1e-5 x 10 m: 0.2 m):
+  ICONVERT 1, ICELLTYPE 0: decline  0.00010 m   warning in listing: False
+  ICONVERT 0, ICELLTYPE 0: decline  0.20000 m   warning in listing: False
+  ICONVERT 0, ICELLTYPE 1: decline  0.20000 m   warning in listing: False

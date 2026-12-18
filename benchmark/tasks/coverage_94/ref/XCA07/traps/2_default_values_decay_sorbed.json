@@ -1,0 +1,38 @@
+{
+ "trap": "2_default_values_decay_sorbed",
+ "type": "default_values",
+ "what": "The sorbed phase has its own rate DECAY_SORBED (MF6 stops if it is missing when sorption and decay are active, so this is not silent MF6 behaviour); filled with 0, or left at a start value while DECAY is fitted, only the dissolved benzene degrades.",
+ "runs": {
+  "decay_sorbed_zero": {
+   "keys": {
+    "phi_min": {
+     "trap": 0.16378076904006855,
+     "reference": 0.1637807688973302,
+     "shift_over_tol": 0.0
+    },
+    "kd_L_per_kg": {
+     "trap": 0.247691570732928,
+     "reference": 0.24769180904426505,
+     "shift_over_tol": 0.0
+    },
+    "half_life_yr": {
+     "trap": 1.269187436039572,
+     "reference": 3.1778399651812124,
+     "shift_over_tol": 20.02
+    },
+    "mass_discharge_line_2024_g_per_d": {
+     "trap": 4.079585986891301,
+     "reference": 4.079595846159869,
+     "shift_over_tol": 0.0
+    },
+    "conc_mw2_2030_ug_per_L": {
+     "trap": 423.27231,
+     "reference": 423.2737638,
+     "shift_over_tol": 0.0
+    }
+   },
+   "max_shift_over_tol": 20.02
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

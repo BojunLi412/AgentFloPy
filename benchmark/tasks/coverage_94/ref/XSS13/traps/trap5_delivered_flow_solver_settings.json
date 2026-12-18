@@ -1,0 +1,41 @@
+{
+ "task": "XSS13",
+ "trap": 5,
+ "name": "delivered_flow_solver_settings",
+ "trap_type": "existing_model_setting",
+ "description": "The delivered flow.ims (closure 0.05 ft, 1000 ft3/d) kept and the long period run in one time step: the flow models end with water-budget errors of -2.7 and -3.8 per cent, which act as spurious sources of age-free water (with ten or more time steps the flow solution creeps to convergence and the shift falls below the tolerance).",
+ "keys": {
+  "age_wellfield_yr": {
+   "ref": 100.2739201827219,
+   "value": 95.83017121357233,
+   "shift": -4.443748969149567,
+   "tol_abs": 4.010956807308876,
+   "ratio": 1.1079024738067598
+  },
+  "age_pw3_yr": {
+   "ref": 106.44138198916819,
+   "value": 111.34363375831687,
+   "shift": 4.902251769148677,
+   "tol_abs": 4.257655279566728,
+   "ratio": 1.1513970594743748
+  },
+  "age_mw_r7_yr": {
+   "ref": 145.18282599187538,
+   "value": 139.3935476044406,
+   "shift": -5.789278387434763,
+   "tol_abs": 7.259141299593769,
+   "ratio": 0.7975155942699088
+  },
+  "age_mw_w2_yr": {
+   "ref": 78.42756590469853,
+   "value": 67.9491385395544,
+   "shift": -10.478427365144128,
+   "tol_abs": 3.9213782952349265,
+   "ratio": 2.672128669115402
+  }
+ },
+ "max_shift_over_tol": 2.672128669115402,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

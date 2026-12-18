@@ -1,0 +1,182 @@
+{
+ "reference_design_run": {
+  "subsidence_design_mm": 84.62342466779822,
+  "years_to_limit_design": 8.958419346941191,
+  "drawdown_town_design_m": 5.2976047762407745
+ },
+ "answer": {
+  "subsidence_design_mm": 84.623,
+  "years_to_limit_design": 8.9584,
+  "max_rate_ML_per_d": 6.387,
+  "drawdown_town_design_m": 5.2976
+ },
+ "dt_24_per_year_pct": {
+  "subsidence_design_mm": 0.027,
+  "years_to_limit_design": -0.298,
+  "drawdown_town_design_m": 0.015
+ },
+ "dt_6_per_year_pct": {
+  "subsidence_design_mm": -0.055,
+  "years_to_limit_design": 0.591,
+  "drawdown_town_design_m": -0.03
+ },
+ "closure_1e-6_pct": {
+  "subsidence_design_mm": -0.0,
+  "years_to_limit_design": 0.0,
+  "drawdown_town_design_m": -0.0
+ },
+ "ndelaycells_39_pct": {
+  "subsidence_design_mm": 0.024,
+  "years_to_limit_design": -0.14,
+  "drawdown_town_design_m": 0.003
+ },
+ "open_newton_pct": {
+  "subsidence_design_mm": -0.047,
+  "years_to_limit_design": 0.046,
+  "drawdown_town_design_m": -0.053
+ },
+ "open_no_water_compressibility_pct": {
+  "subsidence_design_mm": 0.052,
+  "years_to_limit_design": -0.352,
+  "drawdown_town_design_m": 0.032
+ },
+ "response_max_subsidence_mm_vs_rate": {
+  "0": 4.243767967851854e-06,
+  "3": 28.147610029262683,
+  "6": 56.35461639144964,
+  "9": 84.62342466779822,
+  "12": 112.95662141312151
+ },
+ "bracket_of_the_largest_rate": {
+  "6.287": 59.05629106278765,
+  "6.387": 59.99777165586425,
+  "6.487": 60.93931780718845,
+  "limit_mm": 60.0,
+  "largest_check_structure_at_max_rate": "CS-2"
+ },
+ "independent_calculation_at_check_structures": {
+  "CS-1": {
+   "cell_row_col": [
+    9,
+    25
+   ],
+   "n_beds": 3.0,
+   "total_clay_m": 11.4,
+   "layer2_mm": [
+    17.691901885572953,
+    17.691899876983797
+   ],
+   "layer3_mm": [
+    61.328369790779156,
+    61.32350380196315
+   ],
+   "subsidence_30yr_mm": [
+    79.02027167635211,
+    79.01540367894695
+   ]
+  },
+  "CS-2": {
+   "cell_row_col": [
+    17,
+    26
+   ],
+   "n_beds": 2.0,
+   "total_clay_m": 11.8,
+   "layer2_mm": [
+    18.92942354831489,
+    18.92942133191788
+   ],
+   "layer3_mm": [
+    65.71849446683012,
+    65.69400333588034
+   ],
+   "subsidence_30yr_mm": [
+    84.64791801514501,
+    84.62342466779822
+   ]
+  },
+  "CS-3": {
+   "cell_row_col": [
+    24,
+    25
+   ],
+   "n_beds": 2.0,
+   "total_clay_m": 13.1,
+   "layer2_mm": [
+    16.909388571290343,
+    16.90938644614279
+   ],
+   "layer3_mm": [
+    62.25588292198037,
+    62.21953692998079
+   ],
+   "subsidence_30yr_mm": [
+    79.16527149327071,
+    79.12892337612358
+   ]
+  },
+  "largest_of_three_30yr_mm": [
+   84.64791801514501,
+   84.62342466779822
+  ],
+  "years_to_limit_first_structure": [
+   8.942886378626861,
+   8.958419346941191
+  ],
+  "first_structure_at_limit": "CS-1",
+  "format": "[independent, MF6 CSUB]"
+ },
+ "volume_balance_m3": {
+  "zdisplacement_x_area": 6017740.4146301,
+  "csub_skeletal_budget": 6017740.2578125,
+  "diff_pct": -0.0
+ },
+ "states_design_run": {
+  "max_abs_pct_discrepancy": 0.0,
+  "min_sat_thickness_l1": 22.50675602275053,
+  "min_head3_minus_top3": 22.21882241749925,
+  "max_head1_minus_top": -5.044342506665458,
+  "outer_iterations_max_mean": [
+   10,
+   6.747922437673131
+  ],
+  "cells": {
+   "NW-1": [
+    12,
+    17
+   ],
+   "NW-2": [
+    16,
+    20
+   ],
+   "NW-3": [
+    20,
+    17
+   ],
+   "CS-1": [
+    9,
+    25
+   ],
+   "CS-2": [
+    17,
+    26
+   ],
+   "CS-3": [
+    24,
+    25
+   ],
+   "TW": [
+    21,
+    31
+   ]
+  }
+ },
+ "states_rate_12": {
+  "min_sat_thickness_l1": 21.81254516615317,
+  "min_head3_minus_top3": 17.495219273626194
+ },
+ "no_new_wells": {
+  "max_subsidence_mm": 4.243767967851854e-06,
+  "drawdown_town_m": -1.026956439886817e-06
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "capture_base": 0.25,
+ "capture_worst": 0.3611111111111111,
+ "capture_best": 0.0,
+ "capture_mean_corners": 0.2326388888888889,
+ "river_discharge_base_cfs": 13.395208634989675,
+ "river_discharge_min_cfs": 8.318579629024553
+}

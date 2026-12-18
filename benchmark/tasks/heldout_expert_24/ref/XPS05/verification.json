@@ -1,0 +1,53 @@
+{
+ "reference": {
+  "tce_supply_well_2025_ugL": 12.91,
+  "crossfault_flow_m3d": 844.7,
+  "frac_crossfault_into_lower_sand": 0.1578,
+  "tce_mass_crossed_fault_kg": 285.99
+ },
+ "checks": {
+  "grid_refinement_12p5m": {
+   "answer": {
+    "tce_supply_well_2025_ugL": 17.41,
+    "crossfault_flow_m3d": 895.3,
+    "frac_crossfault_into_lower_sand": 0.182,
+    "tce_mass_crossed_fault_kg": 337.155
+   },
+   "shift_over_tol": {
+    "tce_supply_well_2025_ugL": 0.697,
+    "crossfault_flow_m3d": 0.461,
+    "frac_crossfault_into_lower_sand": 0.484,
+    "tce_mass_crossed_fault_kg": 0.447
+   },
+   "all_below_half_tol": false
+  },
+  "time_steps_24_per_year": {
+   "answer": {
+    "tce_supply_well_2025_ugL": 12.86,
+    "crossfault_flow_m3d": 844.7,
+    "frac_crossfault_into_lower_sand": 0.1578,
+    "tce_mass_crossed_fault_kg": 285.9
+   },
+   "shift_over_tol": {
+    "tce_supply_well_2025_ugL": 0.008,
+    "crossfault_flow_m3d": 0.0,
+    "frac_crossfault_into_lower_sand": 0.0,
+    "tce_mass_crossed_fault_kg": 0.001
+   },
+   "all_below_half_tol": true
+  },
+  "single_disu_model": {
+   "crossfault_flow_m3d": 844.6896971080705,
+   "frac_crossfault_into_lower_sand": 0.15783120519921676,
+   "exchange_solution": [
+    844.7,
+    0.1578
+   ]
+  },
+  "mass_balance_east": {
+   "obs_integrated_crossed_kg": 285.99,
+   "budget_net_exchange_kg": 285.99021925029996,
+   "storage_gain_plus_well_plus_chd_kg": 285.9902192507222
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "trap": "liner thickness 30 cm entered as 30",
+ "kwargs": {
+  "rbthcnd": 30.0
+ },
+ "keys": {
+  "pit_temp_180d_C": {
+   "value": 68.30406224343132,
+   "ref": 43.94448110229439,
+   "shift": 24.35958114113693,
+   "tol": [
+    "abs",
+    1.0
+   ],
+   "tol_abs": 1.0,
+   "shift_over_tol": 24.35958114113693
+  },
+  "ground_temp_3m_below_floor_180d_C": {
+   "value": 11.618015715902251,
+   "ref": 30.908815448557093,
+   "shift": -19.29079973265484,
+   "tol": [
+    "abs",
+    1.0
+   ],
+   "tol_abs": 1.0,
+   "shift_over_tol": 19.29079973265484
+  }
+ },
+ "any_key_outside_tol": true
+}

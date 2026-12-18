@@ -1,0 +1,55 @@
+{
+ "trap": "T4_no_molar_yield",
+ "trap_type": "unit_conversion",
+ "description": "daughter production with a mass yield of 1 instead of the daughter/parent molar-mass ratio",
+ "variant": {
+  "no_yield": true
+ },
+ "keys": {
+  "vc_pw4_2030_ug_per_L": {
+   "value": 17.87968704431532,
+   "shift": 11.14097607869618,
+   "shift_over_tol": 27.5546666999504
+  },
+  "cdce_pw4_2030_ug_per_L": {
+   "value": 42.41245053459095,
+   "shift": 17.619210755586412,
+   "shift_over_tol": 14.212915224178765
+  },
+  "vc_pw4_peak_ug_per_L": {
+   "value": 66.3886918355711,
+   "shift": 41.36732510991142,
+   "shift_over_tol": 33.06559994381825
+  },
+  "year_vc_pw4_first_exceeds_10_ug_per_L": {
+   "value": 1996.6526291367961,
+   "shift": -1.4600539687339733,
+   "shift_over_tol": 4.866846562446578
+  }
+ },
+ "keys_beyond_tol": [
+  "vc_pw4_2030_ug_per_L",
+  "cdce_pw4_2030_ug_per_L",
+  "vc_pw4_peak_ug_per_L",
+  "year_vc_pw4_first_exceeds_10_ug_per_L"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "vc_pw4_2030_ug_per_L": [
+   "rel",
+   0.06
+  ],
+  "cdce_pw4_2030_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "vc_pw4_peak_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "year_vc_pw4_first_exceeds_10_ug_per_L": [
+   "abs",
+   0.3
+  ]
+ }
+}

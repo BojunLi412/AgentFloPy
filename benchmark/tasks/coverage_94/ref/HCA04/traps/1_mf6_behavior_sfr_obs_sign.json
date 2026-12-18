@@ -1,0 +1,43 @@
+{
+ "trap": "1_mf6_behavior_sfr_obs_sign",
+ "type": "mf6_behavior",
+ "what": "SFR DOWNSTREAM-FLOW observations used with the sign MF6 writes (negative = leaving the reach) against positive gauged flows.",
+ "runs": {
+  "sfr_sign": {
+   "keys": {
+    "phi_min": {
+     "trap": 4508.9220677857365,
+     "reference": 10.890135704473927,
+     "shift_over_tol": 10325.93
+    },
+    "k_zone1_m_per_d": {
+     "trap": 51.95844937607541,
+     "reference": 42.37325845438848,
+     "shift_over_tol": 7.54
+    },
+    "streambed_k_m_per_d": {
+     "trap": 1.2317117969697409,
+     "reference": 0.23484903548467148,
+     "shift_over_tol": 84.89
+    },
+    "flow_s5_pred_L_per_s": {
+     "trap": -105.33113964940209,
+     "reference": 118.89182516796423,
+     "shift_over_tol": 188.59
+    },
+    "depletion_s5_L_per_s": {
+     "trap": -23.448881553610065,
+     "reference": 22.420325964706237,
+     "shift_over_tol": 68.2
+    },
+    "sens_flow_s5_to_streambed_k_L_per_s": {
+     "trap": -4.156991860392623,
+     "reference": 5.03559190818379,
+     "shift_over_tol": 12.17
+    }
+   },
+   "max_shift_over_tol": 10325.93
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

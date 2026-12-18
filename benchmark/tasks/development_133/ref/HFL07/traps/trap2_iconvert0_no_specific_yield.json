@@ -1,0 +1,18 @@
+{
+  "trap": "trap2_iconvert0_no_specific_yield",
+  "kwargs": {
+    "iconvert0": true
+  },
+  "answer": {
+    "t50_days": 4.532138047759508,
+    "q_spring_365d_m3_per_d": 534.7483030303611
+  },
+  "reference": {
+    "t50_days": 316.01103217375606,
+    "q_spring_365d_m3_per_d": 997.4266136234219
+  },
+  "rel_shift": {
+    "t50_days": -0.9856582916849955,
+    "q_spring_365d_m3_per_d": -0.46387203256213183
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "trap": "standard deviation computed with sensitivities per natural-log unit (p dy/dp) and the covariance of the log10 parameters",
+ "trap_type": "objective_definition",
+ "answer": {
+  "t250_d": 5345.750885345209,
+  "c30_mgL": 354.174146305,
+  "s_t250_ksand_d": -10995.095770449883,
+  "s_t250_porosity_d": 12444.680992616519,
+  "s_c30_atv_mgL": -107.99056875963382,
+  "s_c30_leach_mgL": 715.4981142641664,
+  "sd_t250_d": 694.3740267903877,
+  "sd_c30_mgL": 43.555709239063525
+ },
+ "reference": {
+  "t250_d": 5345.750885345209,
+  "c30_mgL": 354.174146305,
+  "s_t250_ksand_d": -10995.095770449883,
+  "s_t250_porosity_d": 12444.680992616519,
+  "s_c30_atv_mgL": -107.99056875963382,
+  "s_c30_leach_mgL": 715.4981142641664,
+  "sd_t250_d": 1598.8552830497947,
+  "sd_c30_mgL": 100.29072680865072
+ },
+ "shift_over_tol": {
+  "t250_d": 0.0,
+  "c30_mgL": 0.0,
+  "s_t250_ksand_d": 0.0,
+  "s_t250_porosity_d": 0.0,
+  "s_c30_atv_mgL": 0.0,
+  "s_c30_leach_mgL": 0.0,
+  "sd_t250_d": 7.071318976209351,
+  "sd_c30_mgL": 7.071318976209353
+ },
+ "moves_a_key_beyond_tol": true
+}

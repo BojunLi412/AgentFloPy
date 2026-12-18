@@ -1,0 +1,21 @@
+{
+ "what": "Correct model, but the mass removed is taken as the mass rate of the last time step times 3650 d (also shown: all sinks of the model instead of the well alone).",
+ "options": {},
+ "answer": {
+  "mass_removed_kg": 66.31323490996223,
+  "conc_mw4_start_ug_L": 261.1337203657335,
+  "t_below_limit_yr": 5.121546177554255
+ },
+ "reference": {
+  "mass_removed_kg": 185.9186,
+  "conc_mw4_start_ug_L": 261.1337,
+  "t_below_limit_yr": 5.1215
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 12.87,
+  "conc_mw4_start_ug_L": 0.0,
+  "t_below_limit_yr": 0.0
+ },
+ "fails": true,
+ "also_all_sinks_kg": 242.3772446874
+}

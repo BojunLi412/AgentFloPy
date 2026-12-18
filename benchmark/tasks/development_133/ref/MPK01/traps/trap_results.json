@@ -1,0 +1,58 @@
+{
+ "condeqn_thiem": {
+  "answer": {
+   "well_water_level_m": 56.74311398781695,
+   "lower_sand_fraction": 0.7917783824156736
+  },
+  "shift": {
+   "well_water_level_m": 4.598888067847888,
+   "lower_sand_fraction": 0.14438294581233757
+  },
+  "shift_over_tol": {
+   "well_water_level_m": 18.39555227139155,
+   "lower_sand_fraction": 4.812764860411253
+  }
+ },
+ "condeqn_skin_only": {
+  "answer": {
+   "well_water_level_m": 52.93971044848734,
+   "lower_sand_fraction": 0.6362073431595964
+  },
+  "shift": {
+   "well_water_level_m": 0.7954845285182799,
+   "lower_sand_fraction": -0.01118809344373961
+  },
+  "shift_over_tol": {
+   "well_water_level_m": 3.1819381140731196,
+   "lower_sand_fraction": 0.3729364481246537
+  }
+ },
+ "diameter_as_radius": {
+  "answer": {
+   "well_water_level_m": 54.55917300752868,
+   "lower_sand_fraction": 0.6953800826357087
+  },
+  "shift": {
+   "well_water_level_m": 2.414947087559618,
+   "lower_sand_fraction": 0.047984646032372735
+  },
+  "shift_over_tol": {
+   "well_water_level_m": 9.659788350238472,
+   "lower_sand_fraction": 1.5994882010790912
+  }
+ },
+ "partial_screen_one_layer": {
+  "answer": {
+   "well_water_level_m": 56.028996886489224,
+   "lower_sand_fraction": 0.8035110579142299
+  },
+  "shift": {
+   "well_water_level_m": 3.884770966520165,
+   "lower_sand_fraction": 0.15611562131089396
+  },
+  "shift_over_tol": {
+   "well_water_level_m": 15.53908386608066,
+   "lower_sand_fraction": 5.203854043696466
+  }
+ }
+}

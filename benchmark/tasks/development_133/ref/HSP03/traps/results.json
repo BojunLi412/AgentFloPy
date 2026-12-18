@@ -1,0 +1,26 @@
+{
+ "rule_applied_one_day_late": {
+  "volume_pumped_m3": 1602591.9328742402,
+  "n_shutdowns": 70
+ },
+ "rate_written_to_BOUND_not_Q": {
+  "volume_pumped_m3": 2387534.9230500003,
+  "n_shutdowns": 3
+ },
+ "aquifer_left_confined_no_sy": {
+  "volume_pumped_m3": 1066214.2247285761,
+  "n_shutdowns": 122
+ },
+ "rows_counted_from_south": {
+  "volume_pumped_m3": 1310418.7097379842,
+  "n_shutdowns": 44
+ },
+ "no_steady_initial_state": {
+  "volume_pumped_m3": 1748678.5444423682,
+  "n_shutdowns": 55
+ },
+ "reference": {
+  "volume_pumped_m3": 1774843.3106933762,
+  "n_shutdowns": 54
+ }
+}

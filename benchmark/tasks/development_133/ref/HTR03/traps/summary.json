@@ -1,0 +1,94 @@
+{
+  "t1_porosity_aquifer_basis": {
+    "time_influent_below_5ug_yr": {
+      "value": 13.42419837650967,
+      "shift": -4.2774474137702665,
+      "rel_shift": -0.24164122728741044,
+      "shift_over_tol": 4.832824545748209,
+      "outside_tol": true
+    },
+    "influent_pce_2yr_ug_per_L": {
+      "value": 101.33208516040656,
+      "shift": -19.868134534325748,
+      "rel_shift": -0.1639282056119018,
+      "shift_over_tol": 2.7321367601983635,
+      "outside_tol": true
+    },
+    "pce_mass_removed_5yr_kg": {
+      "value": 83.76784945429074,
+      "shift": -7.771354190015558,
+      "rel_shift": -0.08489645835474703,
+      "shift_over_tol": 2.1224114588686755,
+      "outside_tol": true
+    }
+  },
+  "t2_bulk_density_not_per_domain": {
+    "time_influent_below_5ug_yr": {
+      "value": 19.3539310553711,
+      "shift": 1.6522852650911624,
+      "rel_shift": 0.093340770946758,
+      "shift_over_tol": 1.8668154189351598,
+      "outside_tol": true
+    },
+    "influent_pce_2yr_ug_per_L": {
+      "value": 106.76490634339598,
+      "shift": -14.435313351336333,
+      "rel_shift": -0.11910302957944004,
+      "shift_over_tol": 1.9850504929906674,
+      "outside_tol": true
+    },
+    "pce_mass_removed_5yr_kg": {
+      "value": 87.12919239929253,
+      "shift": -4.410011245013763,
+      "rel_shift": -0.048176202866585284,
+      "shift_over_tol": 1.2044050716646322,
+      "outside_tol": true
+    }
+  },
+  "t3_cim_default_zero": {
+    "time_influent_below_5ug_yr": {
+      "value": 5.714758464856945,
+      "shift": -11.986887325422991,
+      "rel_shift": -0.6771623083772839,
+      "shift_over_tol": 13.543246167545677,
+      "outside_tol": true
+    },
+    "influent_pce_2yr_ug_per_L": {
+      "value": 76.52856082557086,
+      "shift": -44.67165886916145,
+      "rel_shift": -0.36857737536842927,
+      "shift_over_tol": 6.142956256140488,
+      "outside_tol": true
+    },
+    "pce_mass_removed_5yr_kg": {
+      "value": 68.72552831799256,
+      "shift": -22.813675326313742,
+      "rel_shift": -0.24922300411265097,
+      "shift_over_tol": 6.230575102816274,
+      "outside_tol": true
+    }
+  },
+  "t4_influent_unweighted_mean": {
+    "time_influent_below_5ug_yr": {
+      "value": 18.653096937271822,
+      "shift": 0.9514511469918858,
+      "rel_shift": 0.05374930434515487,
+      "shift_over_tol": 1.0749860869030974,
+      "outside_tol": true
+    },
+    "influent_pce_2yr_ug_per_L": {
+      "value": 138.3401884789058,
+      "shift": 17.139968784173476,
+      "rel_shift": 0.14141862801357963,
+      "shift_over_tol": 2.3569771335596608,
+      "outside_tol": true
+    },
+    "pce_mass_removed_5yr_kg": {
+      "value": 91.5392036443063,
+      "shift": 0.0,
+      "rel_shift": 0.0,
+      "shift_over_tol": 0.0,
+      "outside_tol": false
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+ "trap": "3_storage_iconvert_default",
+ "description": "STO ICONVERT left at its default 0 (flopy/MF6) while NPF ICELLTYPE=1 and SY=0.15 are given: MF6 then ignores SY and layer 1 uses only Ss*b storage.",
+ "answer": {
+  "inlet_m3": 1835.3395608912676,
+  "net_drainage_m3": 1246.841598887979,
+  "h_mw_max_m": -0.002374945750046008,
+  "h_mw_min_m": -0.9052885744113693,
+  "weir_level_day122_m": -0.6009572572466949
+ },
+ "shifts": {
+  "inlet_m3": {
+   "value": 1835.3395608912676,
+   "reference": 1839.893567441761,
+   "shift": 0.0024751467318978445,
+   "shift_over_tol": 0.012375733659489222
+  },
+  "net_drainage_m3": {
+   "value": 1246.841598887979,
+   "reference": 829.5870461429392,
+   "shift": 0.5029665719649461,
+   "shift_over_tol": 6.706220959532615
+  },
+  "h_mw_max_m": {
+   "value": -0.002374945750046008,
+   "reference": -0.34246525507580755,
+   "shift": 0.34009030932576156,
+   "shift_over_tol": 11.336343644192052
+  },
+  "h_mw_min_m": {
+   "value": -0.9052885744113693,
+   "reference": -0.7792051964031973,
+   "shift": 0.12608337800817204,
+   "shift_over_tol": 4.202779266939069
+  },
+  "weir_level_day122_m": {
+   "value": -0.6009572572466949,
+   "reference": -0.4747381320785329,
+   "shift": 0.12621912516816203,
+   "shift_over_tol": 12.621912516816202
+  }
+ },
+ "moved_beyond_tol": [
+  "net_drainage_m3",
+  "h_mw_max_m",
+  "h_mw_min_m",
+  "weir_level_day122_m"
+ ]
+}

@@ -1,0 +1,3 @@
+layer,unit,LAYTYP,LAYAVG,CHANI,LAYVKA,HK_ft_per_d,VKA,Ss_per_ft,Sy
+1,soft organic silt (water-table unit),1,0,1.0,1,2.0,200.0,0.001,0.04
+2,outwash sand and gravel,0,0,1.0,1,70.0,10.0,3e-06,0.2

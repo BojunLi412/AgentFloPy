@@ -1,0 +1,21 @@
+{
+ "trap": "unit_conversion",
+ "description": "pumping rate 5 L/s entered as 5 m3/d (not multiplied by 86.4)",
+ "keys": {
+  "drawdown_100m_m": {
+   "reference": 1.084612843657041,
+   "trap": 0.012553389351587896,
+   "shift": -1.0720594543054531,
+   "tolerance": 0.03253838530971123,
+   "shift_over_tol": 32.94753086550647
+  },
+  "drawdown_200m_m": {
+   "reference": 0.6325341484952318,
+   "trap": 0.007320997088193337,
+   "shift": -0.6252131514070385,
+   "tolerance": 0.018976024454856955,
+   "shift_over_tol": 32.947530864243475
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

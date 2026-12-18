@@ -1,0 +1,155 @@
+{
+ "reference": {
+  "lake_temp_present_C": 18.233049030244654,
+  "lake_temp_rise_C": 2.845670673599294,
+  "lake_stage_rise_m": 0.010848982444329636,
+  "outlet_flow_change_Ls": 19.57470534594114,
+  "well_temp_rise_C": 0.9237913135769809,
+  "lake_heat_to_aquifer_change_GJ": 7503.527915544677
+ },
+ "runtime_reference_s": 4.7,
+ "variants": {
+  "24_steps_per_year": {
+   "lake_temp_present_C": {
+    "value": 18.3589,
+    "change_in_tol": 0.252
+   },
+   "lake_temp_rise_C": {
+    "value": 2.8496,
+    "change_in_tol": 0.039
+   },
+   "lake_stage_rise_m": {
+    "value": 0.0109,
+    "change_in_tol": 0.011
+   },
+   "outlet_flow_change_Ls": {
+    "value": 19.5884,
+    "change_in_tol": 0.014
+   },
+   "well_temp_rise_C": {
+    "value": 0.9261,
+    "change_in_tol": 0.047
+   },
+   "lake_heat_to_aquifer_change_GJ": {
+    "value": 7477.3502,
+    "change_in_tol": -0.07
+   }
+  },
+  "48_steps_per_year": {
+   "lake_temp_present_C": {
+    "value": 18.4063,
+    "change_in_tol": 0.346
+   },
+   "lake_temp_rise_C": {
+    "value": 2.8507,
+    "change_in_tol": 0.051
+   },
+   "lake_stage_rise_m": {
+    "value": 0.0109,
+    "change_in_tol": 0.014
+   },
+   "outlet_flow_change_Ls": {
+    "value": 19.5924,
+    "change_in_tol": 0.018
+   },
+   "well_temp_rise_C": {
+    "value": 0.9272,
+    "change_in_tol": 0.068
+   },
+   "lake_heat_to_aquifer_change_GJ": {
+    "value": 7463.1582,
+    "change_in_tol": -0.108
+   }
+  },
+  "second_outfall_through_the_last_brook_reach": {
+   "lake_temp_present_C": {
+    "value": 18.233,
+    "change_in_tol": 0.0
+   },
+   "lake_temp_rise_C": {
+    "value": 2.8449,
+    "change_in_tol": -0.008
+   },
+   "lake_stage_rise_m": {
+    "value": 0.0108,
+    "change_in_tol": -0.002
+   },
+   "outlet_flow_change_Ls": {
+    "value": 19.5698,
+    "change_in_tol": -0.005
+   },
+   "well_temp_rise_C": {
+    "value": 0.9236,
+    "change_in_tol": -0.003
+   },
+   "lake_heat_to_aquifer_change_GJ": {
+    "value": 7487.762,
+    "change_in_tol": -0.042
+   }
+  }
+ },
+ "lake_heat_balance_2029": {
+  "present": {
+   "lke_budget_terms_2029_GJ": {
+    "GWF": -24916.79445576387,
+    "RAINFALL": 0.0,
+    "EVAPORATION": 0.0,
+    "RUNOFF": 0.0,
+    "EXT-INFLOW": 0.0,
+    "WITHDRAWAL": -88131.50983881232,
+    "EXT-OUTFLOW": -2.67968404286916e-05,
+    "LAKEBED-COND": -1587.7257031270287,
+    "STORAGE": -0.9594789628203125,
+    "TO-MVR": -386625.7239906272,
+    "FROM-MVR": 501262.71349409013,
+    "CONSTANT": 0.0
+   },
+   "sum_of_all_terms_except_storage_GJ": 0.9594789628616681,
+   "storage_change_by_hand_GJ": 0.9594789628097341,
+   "lake_volume_end_m3": 384298.87756771327
+  },
+  "planned": {
+   "lke_budget_terms_2029_GJ": {
+    "GWF": -29984.340426514922,
+    "RAINFALL": 0.0,
+    "EVAPORATION": 0.0,
+    "RUNOFF": 0.0,
+    "EXT-INFLOW": 79167.9744,
+    "WITHDRAWAL": -167169.1120213591,
+    "EXT-OUTFLOW": -3.228770458806477e-05,
+    "LAKEBED-COND": -4023.707647920651,
+    "STORAGE": -27.131118586631835,
+    "TO-MVR": -508116.00027349766,
+    "FROM-MVR": 630152.3171201667,
+    "CONSTANT": 0.0
+   },
+   "sum_of_all_terms_except_storage_GJ": 27.13111858670697,
+   "storage_change_by_hand_GJ": 27.131118586635957,
+   "lake_volume_end_m3": 385230.3772918224
+  }
+ },
+ "water_balance_august_2029_Ls": {
+  "second_outfall": 20.0,
+  "change_of_outlet_flow": 19.57470534594114,
+  "note": "the plant loop adds and removes the same flow; the rest of the 20 L/s leaves as extra lake seepage"
+ },
+ "states": {
+  "present": {
+   "lake_T_min_C": 6.525780966506526,
+   "lake_T_max_C": 18.233049030244654,
+   "aquifer_T_min_C": 9.97771193173129,
+   "aquifer_T_max_C": 13.053493711276746,
+   "flow_budget_discrepancy_pct": 0.0,
+   "energy_budget_discrepancy_pct": 0.0
+  },
+  "planned": {
+   "lake_T_min_C": 7.695695568825311,
+   "lake_T_max_C": 21.078719703843948,
+   "aquifer_T_min_C": 9.977682123841314,
+   "aquifer_T_max_C": 15.3868135834851,
+   "flow_budget_discrepancy_pct": 0.0,
+   "energy_budget_discrepancy_pct": 0.0
+  }
+ },
+ "highest_lake_bed_cell_m": 47.84
+}

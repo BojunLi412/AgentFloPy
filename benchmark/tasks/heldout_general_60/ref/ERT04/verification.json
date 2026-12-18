@@ -1,0 +1,39 @@
+{
+ "v_m_per_d": 0.20000000000000048,
+ "analytic": {
+  "conc_centerline_150m_ug_per_L": 40.170731287261525,
+  "conc_offaxis_150m_15m_ug_per_L": 26.328628075429346
+ },
+ "reference": {
+  "conc_centerline_150m_ug_per_L": 40.2717386521295,
+  "conc_offaxis_150m_15m_ug_per_L": 26.27915967675643
+ },
+ "xt3d_off": {
+  "conc_centerline_150m_ug_per_L": 40.27173653680104,
+  "conc_offaxis_150m_15m_ug_per_L": 26.279154832399932
+ },
+ "xt3d_off_30yr": {
+  "conc_centerline_150m_ug_per_L": 40.2717365019049,
+  "conc_offaxis_150m_15m_ug_per_L": 26.279154814755042
+ },
+ "fine_dx1.25_dt5_xt3doff": {
+  "conc_centerline_150m_ug_per_L": 40.19699262739774,
+  "conc_offaxis_150m_15m_ug_per_L": 26.317089679898462
+ },
+ "rel_diff_xt3d_off": {
+  "conc_centerline_150m_ug_per_L": -5.2526375249328794e-08,
+  "conc_offaxis_150m_15m_ug_per_L": -1.843421386649169e-07
+ },
+ "rel_diff_xt3d_off_30yr": {
+  "conc_centerline_150m_ug_per_L": -5.339289221861776e-08,
+  "conc_offaxis_150m_15m_ug_per_L": -1.8501357901268278e-07
+ },
+ "rel_diff_fine_dx1.25_dt5_xt3doff": {
+  "conc_centerline_150m_ug_per_L": -0.001856041661807084,
+  "conc_offaxis_150m_15m_ug_per_L": 0.001443349163694263
+ },
+ "rel_diff_analytic": {
+  "conc_centerline_150m_ug_per_L": -0.002508145122327221,
+  "conc_offaxis_150m_15m_ug_per_L": 0.0018824193498345743
+ }
+}

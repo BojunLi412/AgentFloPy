@@ -1,0 +1,22 @@
+{
+  "dt_2h_reference": {
+    "max_daily_mean_flow_m3s": 0.17768725576692887,
+    "seepage_volume_m3": 18516.57579225534
+  },
+  "dt_1h": {
+    "max_daily_mean_flow_m3s": 0.17767203739791818,
+    "seepage_volume_m3": 18546.804347370155
+  },
+  "dt_0.5h": {
+    "max_daily_mean_flow_m3s": 0.17766501385786787,
+    "seepage_volume_m3": 18563.483959812336
+  },
+  "dt_4h": {
+    "max_daily_mean_flow_m3s": 0.17771949652228536,
+    "seepage_volume_m3": 18470.305152560988
+  },
+  "nwavesets_800": {
+    "max_daily_mean_flow_m3s": 0.17768725576692887,
+    "seepage_volume_m3": 18516.57579225534
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "gauge_mean_Ls": 105.28139885922454,
+ "gauge_p5_Ls": 64.10889938939815,
+ "prob_below_min": 0.6333333333333333,
+ "drawdown_hollins_p95_m": 1.1883783513080544,
+ "lake_outflow_mean_Ls": 294.84332041036345,
+ "max_wellfield_rate_Ls": null
+}

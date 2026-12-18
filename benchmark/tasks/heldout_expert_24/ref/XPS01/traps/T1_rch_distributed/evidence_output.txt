@@ -1,0 +1,19 @@
+--- no_aux: aux=None value=None
+ ireason  istatus  ilay  icell            t     x        z
+       0        1     1      2     0.000000 150.0 17.88615
+       1        1     1      2   851.103533 200.0 17.88615
+       1        1     1      3 36411.026774 300.0 10.00000
+       3        5     2      6 36411.026774 300.0 10.00000
+--- IFACE_6: aux=IFACE value=6
+ ireason  istatus  ilay  icell            t     x        z
+       0        1     1      2     0.000000 150.0 17.88615
+       1        1     1      2   851.103533 200.0 17.88615
+       1        1     1      3 36411.026774 300.0 10.00000
+       3        5     2      6 36411.026774 300.0 10.00000
+--- IFLOWFACE_m1: aux=IFLOWFACE value=-1
+ ireason  istatus  ilay  icell           t          x         z
+       0        1     1      2    0.000000 150.000000 17.886150
+       1        1     1      2  851.103533 200.000000 14.720493
+       1        1     1      3 1476.848646 233.201994 10.000000
+       3        5     2      6 1476.848646 233.201994 10.000000
+Result: no_aux and IFACE_6 give identical pathlines (particle stays at the water table, z unchanged while crossing cell 2 and descends only by round-off growth); IFLOWFACE=-1 moves the particle down from the release point immediately.

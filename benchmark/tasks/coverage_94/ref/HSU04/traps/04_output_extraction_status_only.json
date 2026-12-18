@@ -1,0 +1,29 @@
+{
+ "trap": "captured particles identified by termination status alone (istatus 5, cell with no exit face) instead of by the cell of termination: the particles that end in the river cells have the same status",
+ "trap_type": "output_extraction",
+ "answer": {
+  "capture_mean": 1.0,
+  "capture_p10": 1.0,
+  "capture_p90": 1.0,
+  "prob_capture_over_70pct": 1.0,
+  "drawdown_n2_mean_m": 0.3884801991006679,
+  "drawdown_n2_p95_m": 0.6312867287937751
+ },
+ "reference": {
+  "capture_mean": 0.6256723716381418,
+  "capture_p10": 0.4078239608801956,
+  "capture_p90": 0.882640586797066,
+  "prob_capture_over_70pct": 0.3,
+  "drawdown_n2_mean_m": 0.3884801991006679,
+  "drawdown_n2_p95_m": 0.6312867287937751
+ },
+ "shift_over_tol": {
+  "capture_mean": 12.47758761206194,
+  "capture_p10": 19.73920130399348,
+  "capture_p90": 3.9119804400977993,
+  "prob_capture_over_70pct": 17.5,
+  "drawdown_n2_mean_m": 0.0,
+  "drawdown_n2_p95_m": 0.0
+ },
+ "moves_a_key_beyond_tol": true
+}

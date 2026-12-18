@@ -1,0 +1,26 @@
+{
+ "trap": "ath2 not set (only atv): ATH2 defaults to ATH1",
+ "source": "the pre-2026-10-01 reference run (identical model)",
+ "keys": {
+  "max_rate_L_per_s": {
+   "value": 14.23468017578125,
+   "ref": 13.42120361328125,
+   "shift": 0.060611297312783946,
+   "tol": [
+    "rel",
+    0.05
+   ],
+   "shift_over_tol": 1.2122259462556788
+  },
+  "extraction_temp_5yr_C": {
+   "value": 15.524499680280332,
+   "ref": 15.395102819729676,
+   "shift": 0.12939686055065636,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "shift_over_tol": 0.4313228685021879
+  }
+ }
+}

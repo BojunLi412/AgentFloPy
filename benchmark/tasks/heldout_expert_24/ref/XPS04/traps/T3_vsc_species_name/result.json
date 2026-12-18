@@ -1,0 +1,94 @@
+{
+ "trap": "T3_vsc_species_name",
+ "trap_type": "mf6_behavior",
+ "description": "VSC THERMAL_FORMULATION NONLINEAR with the temperature species given another AUXSPECIESNAME ('TEMP') and no TEMPERATURE_SPECIES_NAME: the nonlinear law is only applied to the species named like TEMPERATURE_SPECIES_NAME (default TEMPERATURE); the species silently gets the linear law with DVISCDC=0, i.e. no viscosity change (the listing still reports the nonlinear formulation).",
+ "options": {
+  "vsc": "species_name_TEMP"
+ },
+ "answer": {
+  "maw_head_rise_m": 20.142,
+  "ow1_head_rise_m": 3.0925,
+  "temp_top_8m_C": 58.85,
+  "r_37p5C_mid_m": 20.31,
+  "temp_caprock_4m_C": 16.65
+ },
+ "shifts": {
+  "maw_head_rise_m": {
+   "ref": 13.162,
+   "value": 20.142,
+   "shift": 0.530315,
+   "shift_over_tol": 10.606,
+   "beyond_tol": true
+  },
+  "ow1_head_rise_m": {
+   "ref": 3.102,
+   "value": 3.0925,
+   "shift": 0.003063,
+   "shift_over_tol": 0.051,
+   "beyond_tol": false
+  },
+  "temp_top_8m_C": {
+   "ref": 58.89,
+   "value": 58.85,
+   "shift": 0.04,
+   "shift_over_tol": 0.04,
+   "beyond_tol": false
+  },
+  "r_37p5C_mid_m": {
+   "ref": 20.45,
+   "value": 20.31,
+   "shift": 0.006846,
+   "shift_over_tol": 0.171,
+   "beyond_tol": false
+  },
+  "temp_caprock_4m_C": {
+   "ref": 16.66,
+   "value": 16.65,
+   "shift": 0.01,
+   "shift_over_tol": 0.033,
+   "beyond_tol": false
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "r375_top": 20.45,
+  "r375_bottom": 19.84,
+  "temp_bottom_8m_C": 58.76,
+  "T_top_profile": [
+   60.0,
+   59.9,
+   59.9,
+   59.8,
+   59.7,
+   59.6,
+   59.4,
+   59.2,
+   58.7,
+   57.9,
+   56.3,
+   53.2,
+   47.6,
+   38.2,
+   26.5,
+   17.9
+  ],
+  "T_bot_profile": [
+   60.0,
+   59.9,
+   59.9,
+   59.8,
+   59.7,
+   59.6,
+   59.4,
+   59.1,
+   58.6,
+   57.7,
+   55.9,
+   52.5,
+   46.3,
+   36.4,
+   24.8,
+   17.3
+  ]
+ }
+}

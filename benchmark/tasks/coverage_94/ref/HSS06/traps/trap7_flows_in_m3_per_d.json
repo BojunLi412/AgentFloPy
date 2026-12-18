@@ -1,0 +1,55 @@
+{
+ "task": "HSS06",
+ "trap": 7,
+ "name": "flows_in_m3_per_d",
+ "trap_type": "unit_conversion",
+ "description": "Flows reported in the model unit m3/d instead of L/min (factor 1.44).",
+ "keys": {
+  "reservoir_seepage_L_per_min": {
+   "ref": 4882.908690592356,
+   "value": 7031.388514452993,
+   "shift": 2148.479823860637,
+   "tol_abs": 146.48726071777068,
+   "ratio": 14.666666666666671
+  },
+  "trench_inflow_north_L_per_min": {
+   "ref": 2493.952945424587,
+   "value": 3591.2922414114055,
+   "shift": 1097.3392959868183,
+   "tol_abs": 74.81858836273761,
+   "ratio": 14.666666666666666
+  },
+  "trench_inflow_south_L_per_min": {
+   "ref": 2388.9557451582,
+   "value": 3440.096273027808,
+   "shift": 1051.140527869608,
+   "tol_abs": 71.668672354746,
+   "ratio": 14.666666666666666
+  },
+  "head_pz_a_m": {
+   "ref": 101.1690319398568,
+   "value": 101.1690319398568,
+   "shift": 0.0,
+   "tol_abs": 0.25,
+   "ratio": 0.0
+  },
+  "head_pz_b_m": {
+   "ref": 111.22819078748991,
+   "value": 111.22819078748991,
+   "shift": 0.0,
+   "tol_abs": 0.25,
+   "ratio": 0.0
+  },
+  "head_pz_c_m": {
+   "ref": 108.98382337119507,
+   "value": 108.98382337119507,
+   "shift": 0.0,
+   "tol_abs": 0.25,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 14.666666666666671,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

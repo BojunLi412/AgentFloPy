@@ -1,0 +1,76 @@
+{
+ "reference": {
+  "maw_head_rise_m": 13.162,
+  "ow1_head_rise_m": 3.102,
+  "temp_top_8m_C": 58.89,
+  "r_37p5C_mid_m": 20.45,
+  "temp_caprock_4m_C": 16.66
+ },
+ "checks": {
+  "finer_grid": {
+   "answer": {
+    "maw_head_rise_m": 13.371,
+    "ow1_head_rise_m": 3.0308,
+    "temp_top_8m_C": 58.82,
+    "r_37p5C_mid_m": 20.19,
+    "temp_caprock_4m_C": 16.65
+   },
+   "shift_over_tol": {
+    "maw_head_rise_m": 0.318,
+    "ow1_head_rise_m": 0.383,
+    "temp_top_8m_C": 0.07,
+    "r_37p5C_mid_m": 0.318,
+    "temp_caprock_4m_C": 0.033
+   },
+   "all_below_half_tol": true
+  },
+  "nstep40": {
+   "answer": {
+    "maw_head_rise_m": 13.159,
+    "ow1_head_rise_m": 3.1016,
+    "temp_top_8m_C": 58.92,
+    "r_37p5C_mid_m": 20.49,
+    "temp_caprock_4m_C": 16.66
+   },
+   "shift_over_tol": {
+    "maw_head_rise_m": 0.005,
+    "ow1_head_rise_m": 0.002,
+    "temp_top_8m_C": 0.03,
+    "r_37p5C_mid_m": 0.049,
+    "temp_caprock_4m_C": 0.0
+   },
+   "all_below_half_tol": true
+  },
+  "ssm_aux_instead_of_mwe": {
+   "answer": {
+    "maw_head_rise_m": 13.162,
+    "ow1_head_rise_m": 3.1023,
+    "temp_top_8m_C": 58.89,
+    "r_37p5C_mid_m": 20.45,
+    "temp_caprock_4m_C": 16.66
+   },
+   "shift_over_tol": {
+    "maw_head_rise_m": 0.0,
+    "ow1_head_rise_m": 0.002,
+    "temp_top_8m_C": 0.0,
+    "r_37p5C_mid_m": 0.0,
+    "temp_caprock_4m_C": 0.0
+   },
+   "all_below_half_tol": true
+  },
+  "balances": {
+   "gwf_percent_discrepancy": 0.0,
+   "gwe_percent_discrepancy": -0.0,
+   "gwe_cumulative_in_J": {
+    "STORAGE-CELLBLK": 439633.6261,
+    "CHD": 0.0,
+    "MWE": 8643700000000.0
+   },
+   "gwe_cumulative_out_J": {
+    "STORAGE-CELLBLK": 6487000000000.0,
+    "CHD": 2156700000000.0,
+    "MWE": 0.0
+   }
+  }
+ }
+}

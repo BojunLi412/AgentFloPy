@@ -1,0 +1,55 @@
+{
+ "task": "XSS16",
+ "trap": 7,
+ "name": "delivered_solver_closure",
+ "trap_type": "solver_convergence",
+ "description": "The solver settings of the delivered model (OUTER_DVCLOSE and INNER_DVCLOSE 0.01 m, RCLOSE 1 m3/d) are kept (with daily time steps): every step is accepted after two outer iterations with budget errors of up to several percent per step.",
+ "keys": {
+  "pond_stage_2022_08_31_m": {
+   "ref": 99.9575869736956,
+   "value": 99.97491689820464,
+   "shift": 0.017329924509041916,
+   "tol_abs": 0.01,
+   "ratio": 1.7329924509041916
+  },
+  "pond_chloride_2022_09_30_mg_per_L": {
+   "ref": 72.40524152731925,
+   "value": 71.48435474987504,
+   "shift": -0.9208867774442098,
+   "tol_abs": 2.1721572458195775,
+   "ratio": 0.42395032828148205
+  },
+  "pond_chloride_2023_09_30_mg_per_L": {
+   "ref": 58.85367939512874,
+   "value": 58.40856173734778,
+   "shift": -0.4451176577809548,
+   "tol_abs": 1.765610381853862,
+   "ratio": 0.2521041235119996
+  },
+  "gw_chloride_p1_2023_09_30_mg_per_L": {
+   "ref": 80.0838048167635,
+   "value": 79.32927401593702,
+   "shift": -0.7545308008264868,
+   "tol_abs": 2.4025141445029052,
+   "ratio": 0.31405883813541663
+  },
+  "gw_chloride_p2_2023_09_30_mg_per_L": {
+   "ref": 31.70838009240716,
+   "value": 31.77769974341847,
+   "shift": 0.06931965101130899,
+   "tol_abs": 0.9512514027722148,
+   "ratio": 0.07287206180121468
+  },
+  "seepage_chloride_wy2023_kg": {
+   "ref": 1069.7507240999998,
+   "value": 1051.7419786,
+   "shift": -18.008745499999804,
+   "tol_abs": 32.092521723,
+   "ratio": 0.5611508392964126
+  }
+ },
+ "max_shift_over_tol": 1.7329924509041916,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant of model.solve: {\"ims\": \"delivered\"}"
+}

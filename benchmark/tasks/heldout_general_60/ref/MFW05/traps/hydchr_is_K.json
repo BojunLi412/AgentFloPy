@@ -1,0 +1,50 @@
+{
+ "variant": "hydchr_is_K",
+ "trap": "fault-zone K entered as the HFB hydraulic characteristic (not divided by the 1.5 m width)",
+ "trap_type": "unit_conversion",
+ "keys": {
+  "drawdown_PW_upper_m": {
+   "reference": 0.6266339500173714,
+   "trap_value": 0.7167809694192265,
+   "abs_shift": 0.0901470194018551,
+   "rel_shift": 0.1438591372193544,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 4.79530457397848
+  },
+  "drawdown_PE_upper_m": {
+   "reference": 2.5956982672314766,
+   "trap_value": 2.4903359635478486,
+   "abs_shift": -0.10536230368362798,
+   "rel_shift": -0.04059112147730693,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 1.3530373825768978
+  },
+  "drawdown_PW_lower_m": {
+   "reference": 0.4984988817855651,
+   "trap_value": 0.5033141412585098,
+   "abs_shift": 0.0048152594729447,
+   "rel_shift": 0.009659519106034901,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 0.32198397020116337
+  }
+ },
+ "keys_outside_tol": [
+  "drawdown_PW_upper_m",
+  "drawdown_PE_upper_m"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "ncpl": 90208,
+  "nhfb": 694,
+  "well_cell_v": 290.00000000000017
+ }
+}

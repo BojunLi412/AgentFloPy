@@ -1,0 +1,27 @@
+{
+ "trap": "4_mf6_behavior_wel_period_block",
+ "description": "new wells written as a PERIOD 2 block of the existing WEL file: a new PERIOD block replaces the whole list, the six existing wells stop",
+ "changed": {
+  "wel_mode": "same_package"
+ },
+ "keys": {
+  "subsidence_design_mm": {
+   "reference": 84.62342466779822,
+   "trap": 36.375695840034076,
+   "shift_over_tol": 19.0
+  },
+  "years_to_limit_design": {
+   "reference": 8.958419346941191,
+   "trap": null,
+   "shift_over_tol": null
+  },
+  "drawdown_town_design_m": {
+   "reference": 5.2976047762407745,
+   "trap": 1.3873172813334307,
+   "shift_over_tol": 24.6
+  }
+ },
+ "note": "shift_over_tol null = the limit is never reached within 30 years in the trap run",
+ "max_abs_budget_discrepancy_pct": 0.0,
+ "moves_a_key_beyond_tol": true
+}

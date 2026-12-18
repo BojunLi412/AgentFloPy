@@ -1,0 +1,22 @@
+{
+ "analytic": {
+  "conc_port_30min_mg_per_L": 70.09929356561538,
+  "time_port_75mg_per_L_min": 31.41328562706611
+ },
+ "reference": {
+  "conc_port_30min_mg_per_L": 69.78857716131915,
+  "time_port_75mg_per_L_min": 31.520262190418116
+ },
+ "refined_dx0.125_dt0.0625": {
+  "conc_port_30min_mg_per_L": 70.0088689486154,
+  "time_port_75mg_per_L_min": 31.443228201667377
+ },
+ "rel_diff_vs_analytic": {
+  "conc_port_30min_mg_per_L": -0.004432518339223868,
+  "time_port_75mg_per_L_min": 0.0034054560424534586
+ },
+ "rel_diff_refined": {
+  "conc_port_30min_mg_per_L": 0.003156559371987777,
+  "time_port_75mg_per_L_min": -0.00244395139499054
+ }
+}

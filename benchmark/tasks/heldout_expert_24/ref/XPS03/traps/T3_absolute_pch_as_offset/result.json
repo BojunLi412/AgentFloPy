@@ -1,0 +1,68 @@
+{
+ "trap": "T3_absolute_pch_as_offset",
+ "trap_type": "mf6_behavior",
+ "description": "Preconsolidation head 70 ft amsl typed into PCS0 without SPECIFIED_INITIAL_INTERBED_STATE / SPECIFIED_INITIAL_PRECONSOLIDATION_STRESS: PCS0 is read as an offset from the initial state, so the interbeds become normally consolidated from 1950.",
+ "options": {
+  "pcs_mode": "abs_as_offset"
+ },
+ "answer": {
+  "ext_compaction_1950_2020_ft": 10.9243,
+  "subsidence_1950_2020_ft": 13.8132,
+  "ext_compaction_2012_2016_ft": 1.3805,
+  "ext_compaction_2016_2020_ft": -0.0947,
+  "clay_compaction_1950_2020_ft": 0.8789
+ },
+ "shifts": {
+  "ext_compaction_1950_2020_ft": {
+   "ref": 9.6941,
+   "value": 10.9243,
+   "shift": 0.126902,
+   "shift_over_tol": 2.538,
+   "beyond_tol": true
+  },
+  "subsidence_1950_2020_ft": {
+   "ref": 12.3008,
+   "value": 13.8132,
+   "shift": 0.122951,
+   "shift_over_tol": 2.459,
+   "beyond_tol": true
+  },
+  "ext_compaction_2012_2016_ft": {
+   "ref": 1.3766,
+   "value": 1.3805,
+   "shift": 0.002833,
+   "shift_over_tol": 0.047,
+   "beyond_tol": false
+  },
+  "ext_compaction_2016_2020_ft": {
+   "ref": -0.0967,
+   "value": -0.0947,
+   "shift": 0.002,
+   "shift_over_tol": 0.08,
+   "beyond_tol": false
+  },
+  "clay_compaction_1950_2020_ft": {
+   "ref": 0.6394,
+   "value": 0.8789,
+   "shift": 0.37457,
+   "shift_over_tol": 3.746,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "head_L8_2020": -112.4147538062136,
+  "cmp_by_layer_2020": [
+   0.0,
+   0.0324,
+   0.0984,
+   0.1631,
+   0.18,
+   0.195,
+   0.21,
+   10.0454,
+   2.8889
+  ],
+  "inelastic_fraction_2020": 0.9983
+ }
+}

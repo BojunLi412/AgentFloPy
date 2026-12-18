@@ -1,0 +1,10 @@
+{
+ "phi_at_reference_parameters": 11.337120890379525,
+ "phi_min_reference": 11.3371,
+ "head_s07_pred_m": 120.87013090441712,
+ "reference_head": 120.87,
+ "spring_flow_drought_L_per_s": 10.580541235395028,
+ "reference_spring_drought": 10.5806,
+ "spring_flow_at_reference_max_rate_L_per_s": 20.001958088927644,
+ "licence_minimum": 20.0
+}

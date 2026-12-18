@@ -1,0 +1,9 @@
+{
+  "answer": {
+    "gauge_flow_m3_per_s": 0.6785312914401919,
+    "gauge_nitrate_mgN_per_L": 4.883146702398373,
+    "ditch_load_kgN_per_d": 14.393196969632328
+  },
+  "reference_script": "ref/HPK09/model.py",
+  "verification": "Reference: 200 yr transient GWT with 0.5-yr steps (steady GWF). 300 yr with 0.25-yr steps changes the answers by <3e-7 rel (converged steady state). TVD instead of upstream advection: conc +0.014%, ditch load +0.025%. Stream solute balance above the gauge: inflow loads 248832 g/d + groundwater exchange 51836 g/d - ditch 14393 g/d = 286275.0 g/d vs gauge Q*C 286275.0 g/d. Grid fixed by text. GHB inflow and CHD outflow checked (no CHD inflow). Traps (all Normal termination) -> no_time_conversion: gauge_flow_m3_per_s 0.03309 (-95.1%, 31.7x tol), gauge_nitrate_mgN_per_L 7.28 (+49.1%, 9.8x tol), ditch_load_kgN_per_d 1.857 (-87.1%, 17.4x tol); no3_not_converted: gauge_flow_m3_per_s 0.6785 (+0.0%, 0.0x tol), gauge_nitrate_mgN_per_L 7.639 (+56.4%, 11.3x tol), ditch_load_kgN_per_d 28.97 (+101.3%, 20.3x tol); rch_missing_ssm: gauge_flow_m3_per_s 0.6785 (+0.0%, 0.0x tol), gauge_nitrate_mgN_per_L 4.079 (-16.5%, 3.3x tol), ditch_load_kgN_per_d 10.14 (-29.6%, 5.9x tol); sft_upstream_conc_missing: gauge_flow_m3_per_s 0.6785 (+0.0%, 0.0x tol), gauge_nitrate_mgN_per_L 3.994 (-18.2%, 3.6x tol), ditch_load_kgN_per_d 4.284 (-70.2%, 14.0x tol) Standard (non-Newton) GWF formulation: Q +0.009%, conc +0.018%, ditch load +0.018%."
+}

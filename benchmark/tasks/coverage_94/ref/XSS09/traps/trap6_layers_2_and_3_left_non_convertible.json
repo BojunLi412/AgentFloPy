@@ -1,0 +1,48 @@
+{
+ "task": "XSS09",
+ "trap": 6,
+ "name": "layers_2_and_3_left_non_convertible",
+ "trap_type": "existing_model_setting",
+ "description": "ICELLTYPE (NPF) and ICONVERT (STO) of layers 2 and 3 are left at 0 as delivered: the deep part of the pit cannot hold a free water level, its specific yield of 1 is never used and the lake gauge jumps up at once.",
+ "keys": {
+  "sump_volume_ML": {
+   "ref": 3721.9391745474773,
+   "value": 3650.7700670747436,
+   "shift": -71.16910747273369,
+   "tol_abs": 111.65817523642431,
+   "ratio": 0.6373837591563777
+  },
+  "creek_flow_gauge_end_of_pumping_ML_per_d": {
+   "ref": 4.697765675998678,
+   "value": 4.698354151712702,
+   "shift": 0.0005884757140242058,
+   "tol_abs": 0.09395531351997356,
+   "ratio": 0.006263357461939651
+  },
+  "creek_flow_gauge_2046_ML_per_d": {
+   "ref": 3.16010002721252,
+   "value": 3.305707968107304,
+   "shift": 0.1456079408947839,
+   "tol_abs": 0.0632020005442504,
+   "ratio": 2.3038501889325103
+  },
+  "drawdown_mb3_end_of_pumping_m": {
+   "ref": 22.59612364502246,
+   "value": 22.761065032595184,
+   "shift": 0.1649413875727248,
+   "tol_abs": 0.6778837093506738,
+   "ratio": 0.2433181168060782
+  },
+  "pit_lake_days_to_165m": {
+   "ref": 1202.0801712711232,
+   "value": 1.955619245744174,
+   "shift": -1200.124552025379,
+   "tol_abs": 60.104008563556164,
+   "ratio": 19.967462748450856
+  }
+ },
+ "max_shift_over_tol": 19.967462748450856,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'keep_confined': True}; non-converged steps 0; TVS 'Setting' lines 730; largest step discrepancy 0.00 %"
+}

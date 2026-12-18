@@ -1,0 +1,68 @@
+{
+ "trap": "T1_chd_in_interbed_cells",
+ "trap_type": "mf6_behavior",
+ "description": "Hydrograph imposed with CHD in the lower-aquifer cells. CSUB skips constant-head cells ('skip inactive and constant head cells' in gwf-csub.f90), so no interbed or coarse-grained compaction is computed there; only the confining clay compacts.",
+ "options": {
+  "bc": "chd"
+ },
+ "answer": {
+  "ext_compaction_1950_2020_ft": 0.6394,
+  "subsidence_1950_2020_ft": 0.6394,
+  "ext_compaction_2012_2016_ft": 0.0354,
+  "ext_compaction_2016_2020_ft": 0.0008,
+  "clay_compaction_1950_2020_ft": 0.6394
+ },
+ "shifts": {
+  "ext_compaction_1950_2020_ft": {
+   "ref": 9.6941,
+   "value": 0.6394,
+   "shift": 0.934042,
+   "shift_over_tol": 18.681,
+   "beyond_tol": true
+  },
+  "subsidence_1950_2020_ft": {
+   "ref": 12.3008,
+   "value": 0.6394,
+   "shift": 0.94802,
+   "shift_over_tol": 18.96,
+   "beyond_tol": true
+  },
+  "ext_compaction_2012_2016_ft": {
+   "ref": 1.3766,
+   "value": 0.0354,
+   "shift": 0.974284,
+   "shift_over_tol": 16.238,
+   "beyond_tol": true
+  },
+  "ext_compaction_2016_2020_ft": {
+   "ref": -0.0967,
+   "value": 0.0008,
+   "shift": 0.0975,
+   "shift_over_tol": 3.9,
+   "beyond_tol": true
+  },
+  "clay_compaction_1950_2020_ft": {
+   "ref": 0.6394,
+   "value": 0.6394,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "head_L8_2020": -112.41469816,
+  "cmp_by_layer_2020": [
+   0.0,
+   0.0019,
+   0.0574,
+   0.1211,
+   0.138,
+   0.153,
+   0.168,
+   0.0,
+   0.0
+  ],
+  "inelastic_fraction_2020": 0.9784
+ }
+}

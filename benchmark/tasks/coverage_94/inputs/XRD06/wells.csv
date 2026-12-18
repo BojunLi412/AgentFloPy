@@ -1,0 +1,4 @@
+name,x_m,y_m,screen_top_m,screen_bottom_m,radius_m,purpose
+EW-1,502.5,292.5,28.0,14.0,0.15,extraction well
+IW-1,2025.0,292.5,28.0,14.0,0.15,injection well (re-injection of treated water)
+FW-2,862.5,292.5,28.0,14.0,0.15,farm well (neighbour)

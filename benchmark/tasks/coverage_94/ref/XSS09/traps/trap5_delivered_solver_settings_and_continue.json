@@ -1,0 +1,48 @@
+{
+ "task": "XSS09",
+ "trap": 5,
+ "name": "delivered_solver_settings_and_continue",
+ "trap_type": "solver_convergence",
+ "description": "The delivered IMS file (6 outer iterations, closure 0.05 m) and the CONTINUE option of mfsim.nam are kept: the run ends with 'Normal termination' although 34 time steps did not converge; the drain flows of those steps are wrong.",
+ "keys": {
+  "sump_volume_ML": {
+   "ref": 3721.9391745474773,
+   "value": 4275.3351206199495,
+   "shift": 553.3959460724723,
+   "tol_abs": 111.65817523642431,
+   "ratio": 4.9561614713899385
+  },
+  "creek_flow_gauge_end_of_pumping_ML_per_d": {
+   "ref": 4.697765675998678,
+   "value": 4.696727883510752,
+   "shift": -0.0010377924879261258,
+   "tol_abs": 0.09395531351997356,
+   "ratio": 0.011045596561236591
+  },
+  "creek_flow_gauge_2046_ML_per_d": {
+   "ref": 3.16010002721252,
+   "value": 3.161242124900904,
+   "shift": 0.001142097688383803,
+   "tol_abs": 0.0632020005442504,
+   "ratio": 0.018070593945585186
+  },
+  "drawdown_mb3_end_of_pumping_m": {
+   "ref": 22.59612364502246,
+   "value": 22.559624968966233,
+   "shift": -0.03649867605622603,
+   "tol_abs": 0.6778837093506738,
+   "ratio": 0.05384209054261993
+  },
+  "pit_lake_days_to_165m": {
+   "ref": 1202.0801712711232,
+   "value": 1186.479707844016,
+   "shift": -15.600463427107115,
+   "tol_abs": 60.104008563556164,
+   "ratio": 0.25955778657609196
+  }
+ },
+ "max_shift_over_tol": 4.9561614713899385,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'loose_solver': True}; non-converged steps 34; TVS 'Setting' lines 730; largest step discrepancy 0.43 %"
+}

@@ -1,0 +1,24 @@
+{
+ "ref": {
+  "pit_temp_180d_C": 43.94448110229439,
+  "ground_temp_3m_below_floor_180d_C": 30.908815448557093
+ },
+ "dt0.5": {
+  "pit_temp_180d_C": 43.93419479083909,
+  "ground_temp_3m_below_floor_180d_C": 30.923130977157708
+ },
+ "dx1.5": {
+  "pit_temp_180d_C": 44.47666226460033,
+  "ground_temp_3m_below_floor_180d_C": 31.227039358068772
+ },
+ "dz0.5": {
+  "pit_temp_180d_C": 44.222059525975894,
+  "ground_temp_3m_below_floor_180d_C": 30.041856004057934
+ },
+ "domain_L130": {
+  "pit_temp_180d_C": 43.94448110229439,
+  "ground_temp_3m_below_floor_180d_C": 30.908815448557093
+ },
+ "energy_lost_conduction_J": 1177400000000.0,
+ "energy_lost_from_pit_dT_J": 1177375943534.403
+}

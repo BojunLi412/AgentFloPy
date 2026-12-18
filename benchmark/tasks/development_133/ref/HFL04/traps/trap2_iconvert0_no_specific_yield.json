@@ -1,0 +1,15 @@
+{
+  "trap": "trap2_iconvert0_no_specific_yield",
+  "kwargs": {
+    "iconvert0": true
+  },
+  "answer": {
+    "Q_max_L_per_s": 4.765510559082031
+  },
+  "reference": {
+    "Q_max_L_per_s": 50.67291259765625
+  },
+  "shift": {
+    "Q_rel": -0.9059554638802734
+  }
+}

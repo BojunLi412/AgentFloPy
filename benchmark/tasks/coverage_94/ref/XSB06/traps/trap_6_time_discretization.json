@@ -1,0 +1,40 @@
+{
+ "trap": "6_time_discretization",
+ "description": "one time step per year",
+ "changed": {
+  "nstp": 1
+ },
+ "keys": {
+  "compaction_l2_2025_mm": {
+   "reference": 23.01452187820897,
+   "trap": 21.619488108242777,
+   "shift_over_tol": 2.42
+  },
+  "compaction_l3_2025_mm": {
+   "reference": 95.25126776322226,
+   "trap": 93.59044611481391,
+   "shift_over_tol": 0.58
+  },
+  "days_to_100mm": {
+   "reference": 4088.5083417422297,
+   "trap": 4229.393643321803,
+   "shift_over_tol": 1.15
+  },
+  "residual_subsidence_2080_mm": {
+   "reference": 88.77638766922362,
+   "trap": 84.32665311426837,
+   "shift_over_tol": 2.0
+  },
+  "days_after_shutdown_back_to_50mm": {
+   "reference": null,
+   "trap": null,
+   "wrong": false
+  }
+ },
+ "minimum_subsidence_after_shutdown_mm": {
+  "reference": 88.77638766922362,
+  "trap": 84.32665311426837
+ },
+ "note": "shift_over_tol null = 100 mm is never reached in the trap run; 'wrong' = the trap run returns a number for the key whose correct answer is null",
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,18 @@
+{
+ "override": {
+  "rhob": 1750.0,
+  "kd": 0.6
+ },
+ "answer": {
+  "conc_well_20yr_ug_per_L": 1.5551787964574586e-203,
+  "time_well_10ug_per_L_yr": NaN
+ },
+ "rel_shift": {
+  "conc_well_20yr_ug_per_L": -1.0,
+  "time_well_10ug_per_L_yr": null
+ },
+ "shift_over_tol": {
+  "conc_well_20yr_ug_per_L": 33.333333333333336,
+  "time_well_10ug_per_L_yr": "threshold never reached"
+ }
+}

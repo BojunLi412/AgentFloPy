@@ -1,0 +1,47 @@
+{
+ "trap": "7_output_depletion_without_baseline",
+ "description": "Depletion taken as the drop in creek gain from the pre-pumping steady state to day 120 in the pumped run only (no no-pumping baseline run).",
+ "answer": {
+  "depletion_day120_cfs": 0.8375595690586606,
+  "depletion_volume_acft": 264.2584060968375,
+  "depth_gauge_ft": 0.7769774389271333,
+  "depth_outlet_ft": 0.7924991441450402,
+  "creek_gain_day120_cfs": 0.8289046740972781
+ },
+ "shifts": {
+  "depletion_day120_cfs": {
+   "value": 0.8375595690586606,
+   "reference": 1.9621899219354013,
+   "shift": 0.5731506111128449,
+   "shift_over_tol": 9.552510185214082
+  },
+  "depletion_volume_acft": {
+   "value": 264.2584060968375,
+   "reference": 316.16986921750913,
+   "shift": 0.16418852071245002,
+   "shift_over_tol": 2.0523565089056253
+  },
+  "depth_gauge_ft": {
+   "value": 0.7769774389271333,
+   "reference": 0.7769774389271333,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "depth_outlet_ft": {
+   "value": 0.7924991441450402,
+   "reference": 0.7924991441450402,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "creek_gain_day120_cfs": {
+   "value": 0.8289046740972781,
+   "reference": 0.8289046740972781,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  }
+ },
+ "moved_beyond_tol": [
+  "depletion_day120_cfs",
+  "depletion_volume_acft"
+ ]
+}

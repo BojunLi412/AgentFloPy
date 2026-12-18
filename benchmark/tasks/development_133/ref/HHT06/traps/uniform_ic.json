@@ -1,0 +1,31 @@
+{
+ "trap": "initial temperature uniform 9.5 degC instead of the undisturbed geotherm",
+ "kwargs": {
+  "ic": "uniform"
+ },
+ "keys": {
+  "bhe_mean_temp_25yr_C": {
+   "value": 4.66640187690731,
+   "ref": 5.663960317635697,
+   "shift": -0.9975584407283868,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 3.3251948024279563
+  },
+  "temp_mw_layer4_25yr_C": {
+   "value": 6.946653826665953,
+   "ref": 7.3590623415994045,
+   "shift": -0.41240851493345154,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 1.3746950497781718
+  }
+ },
+ "any_key_outside_tol": true
+}

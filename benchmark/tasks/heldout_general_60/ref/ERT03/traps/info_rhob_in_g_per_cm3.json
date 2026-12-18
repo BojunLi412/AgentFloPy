@@ -1,0 +1,17 @@
+{
+ "override": {
+  "rhob": 1.7
+ },
+ "answer": {
+  "time_breakthrough_25mg_per_L_h": 2.985928050543689,
+  "time_after_switch_5mg_per_L_h": 3.8317305288686643
+ },
+ "rel_shift": {
+  "time_breakthrough_25mg_per_L_h": -0.9490132735007111,
+  "time_after_switch_5mg_per_L_h": -0.9735220207160324
+ },
+ "shift_over_tol": {
+  "time_breakthrough_25mg_per_L_h": 31.633775783357038,
+  "time_after_switch_5mg_per_L_h": 32.45073402386775
+ }
+}

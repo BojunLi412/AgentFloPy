@@ -1,0 +1,35 @@
+{
+ "trap": "7_solver_convergence",
+ "description": "IMS switched to COMPLEXITY COMPLEX after the default (SIMPLE, 25 outer iterations) stops with a convergence failure: the preset loosens OUTER_DVCLOSE to 0.1 ft; normal termination, but the budget error reaches several percent",
+ "changed": {
+  "ims": {
+   "complexity": "COMPLEX"
+  }
+ },
+ "keys": {
+  "time_to_limit_days": {
+   "reference": 1910.244983737766,
+   "trap": 1996.0285592569373,
+   "shift_over_tol": 1.8
+  },
+  "subsidence_3yr_ft": {
+   "reference": 0.1125602963886258,
+   "trap": 0.1060297529942475,
+   "shift_over_tol": 2.32
+  },
+  "subsidence_25yr_ft": {
+   "reference": 0.4865633655300456,
+   "trap": 0.4838740132494363,
+   "shift_over_tol": 0.18
+  },
+  "drawdown_25yr_ft": {
+   "reference": 41.96094009658327,
+   "trap": 41.75661907330158,
+   "shift_over_tol": 0.16
+  }
+ },
+ "note": "",
+ "max_abs_budget_discrepancy_pct": 2.630000114440918,
+ "moves_a_key_beyond_tol": true,
+ "ims_defaults_without_continue": "     1.0769400     \n Real             6.2918320     \n -------------------------------\n Total            7.3756120     \n Virtual          0.0000000     \n -------------------------------\n\n\n \n Run end date and time (yyyy/mm/dd hh:mm:ss): 2026/10/07 22:51:59\n Elapsed run time:  0.395 Seconds\n\nERROR REPORT:\n\n  1.  Simulation convergence failure occurred 1 time(s).\n Premature termination of simulation.\n"
+}

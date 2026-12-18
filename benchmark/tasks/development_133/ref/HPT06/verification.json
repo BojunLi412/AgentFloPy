@@ -1,0 +1,69 @@
+{
+ "reference": {
+  "median_travel_time_yr": 9.487628612670207,
+  "first_arrival_yr": 7.026795972147346
+ },
+ "dx5": {
+  "answer": {
+   "median_travel_time_yr": 9.566378609634882,
+   "first_arrival_yr": 7.111535748947447
+  },
+  "info": {
+   "frac_captured": 1.0,
+   "R": [
+    1.65625,
+    1.3303571428571428
+   ],
+   "n": 192,
+   "status": {
+    "5": 192
+   }
+  },
+  "rel_diff": {
+   "median_travel_time_yr": 0.008300282418254468,
+   "first_arrival_yr": 0.012059518610756749
+  }
+ },
+ "lattice_16x16": {
+  "answer": {
+   "median_travel_time_yr": 9.408975432956481,
+   "first_arrival_yr": 6.872892492621385
+  },
+  "info": {
+   "frac_captured": 1.0,
+   "R": [
+    1.65625,
+    1.3303571428571428
+   ],
+   "n": 768,
+   "status": {
+    "5": 768
+   }
+  },
+  "rel_diff": {
+   "median_travel_time_yr": 0.008290077839755317,
+   "first_arrival_yr": 0.02190236917878361
+  }
+ },
+ "no_retardation": {
+  "answer": {
+   "median_travel_time_yr": 5.732188475866735,
+   "first_arrival_yr": 4.2440198838897745
+  },
+  "info": {
+   "frac_captured": 1.0,
+   "R": [
+    1.0,
+    1.0
+   ],
+   "n": 192,
+   "status": {
+    "5": 192
+   }
+  },
+  "rel_diff": {
+   "median_travel_time_yr": 0.3958249516415817,
+   "first_arrival_yr": 0.39602346493165247
+  }
+ }
+}

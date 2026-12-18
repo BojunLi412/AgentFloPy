@@ -1,0 +1,19 @@
+{
+ "toe_2025_m": {
+  "value": 222.5379,
+  "change_in_tol": -0.0
+ },
+ "toe_shift_2100_m": {
+  "value": 59.6974,
+  "change_in_tol": 0.008
+ },
+ "canal_flow_change_m3d": {
+  "value": 0.3091,
+  "change_in_tol": 0.009
+ },
+ "salt_mass_increase_t": {
+  "value": 7.8398,
+  "change_in_tol": 0.005
+ },
+ "runtime_s": 355.4
+}

@@ -1,0 +1,27 @@
+{
+ "ref": {
+  "temp_mw_layer2_3yr_C": 16.48745494808873,
+  "max_temp_3yr_C": 38.707515454383675
+ },
+ "dt2.5": {
+  "temp_mw_layer2_3yr_C": 16.490298788015814,
+  "max_temp_3yr_C": 38.73583129385877
+ },
+ "dx1.667": {
+  "temp_mw_layer2_3yr_C": 16.387984791779637,
+  "max_temp_3yr_C": 38.95592172428783
+ },
+ "upstream": {
+  "temp_mw_layer2_3yr_C": 16.604328578241983,
+  "max_temp_3yr_C": 38.11332581454478
+ },
+ "cumulative_energy_budget_J": {
+  "IN_STORAGE-CELLBLK": 6472.8169,
+  "IN_CHD": 10485000000000.0,
+  "IN_ESL": 2724700000000.0,
+  "OUT_STORAGE-CELLBLK": 2724700000000.0,
+  "OUT_CHD": 10485000000000.0,
+  "OUT_ESL": 0.0
+ },
+ "esl_expected_J": 2724710400000.0
+}

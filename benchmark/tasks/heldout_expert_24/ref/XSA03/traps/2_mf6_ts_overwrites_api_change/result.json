@@ -1,0 +1,50 @@
+{
+ "trap": "2_mf6_ts_overwrites_api_change",
+ "description": "Planned rates supplied as a STEPWISE WEL time series and the curtailment applied by scaling Q through the API on evaluation Mondays only. MF6 re-evaluates time-series-linked values at every time step (prepare_time_step), so the curtailment is lost from Tuesday on.",
+ "answer": {
+  "total_pumped_acft": 2781.4594441722984,
+  "min_spring_cfs": 1.166651726150411,
+  "spring_jul31_cfs": 1.7339176233972777,
+  "factor_week_aug04": 0.7891277720226711,
+  "spring_dec31_cfs": 2.2597636276508544
+ },
+ "shifts": {
+  "total_pumped_acft": {
+   "value": 2781.4594441722984,
+   "reference": 2593.9824904233046,
+   "shift": 0.07227379307344513,
+   "shift_over_tol": 7.2273793073445125
+  },
+  "min_spring_cfs": {
+   "value": 1.166651726150411,
+   "reference": 1.514751498757137,
+   "shift": 0.22980652132864307,
+   "shift_over_tol": 11.490326066432154
+  },
+  "spring_jul31_cfs": {
+   "value": 1.7339176233972777,
+   "reference": 1.7938234260922332,
+   "shift": 0.033395596145969444,
+   "shift_over_tol": 1.3358238458387777
+  },
+  "factor_week_aug04": {
+   "value": 0.7891277720226711,
+   "reference": 0.8429254337704171,
+   "shift": 0.05379766174774592,
+   "shift_over_tol": 1.7932553915915306
+  },
+  "spring_dec31_cfs": {
+   "value": 2.2597636276508544,
+   "reference": 2.376553245081838,
+   "shift": 0.0491424367085711,
+   "shift_over_tol": 1.6380812236190367
+  }
+ },
+ "moved_beyond_tol": [
+  "total_pumped_acft",
+  "min_spring_cfs",
+  "spring_jul31_cfs",
+  "factor_week_aug04",
+  "spring_dec31_cfs"
+ ]
+}

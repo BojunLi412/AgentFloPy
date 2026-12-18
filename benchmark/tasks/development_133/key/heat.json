@@ -1,0 +1,133 @@
+{
+ "EHT01": {
+  "answer": {
+   "temp_1p5m_60d_C": 15.057851751502843
+  },
+  "reference_script": "ref/EHT01/model.py",
+  "verification": "erfc solution for a step at the surface 14.995 degC, with the step applied at the top-cell centre 15.070; reference 15.058; dz 0.025 m / dt 0.25 d 15.026; dz 0.1 / dt 1 15.122; 20 m deep column 15.058. Trap (W/m/K used as J/d/m/K): 8.000 degC (shift -7.06 vs tol 0.25)."
+ },
+ "EHT02": {
+  "answer": {
+   "temp_x45m_100d_C": 13.170279851255955
+  },
+  "reference_script": "ref/EHT02/model.py",
+  "verification": "Analytical (R=2.241, v=1.000 m/d, D=0.1377 m2/d): third-type inlet 13.105, Ogata-Banks Dirichlet 13.246; reference 13.170; dx 0.25/dt 0.25 13.136; dx 1/dt 1 13.225; upstream scheme 13.214; (a CTP-held inlet cell, which contradicts the stated flux inlet, gives 13.619). Trap (0.84 entered as J/kg/K): 18.000 (shift 4.83 vs tol 0.3)."
+ },
+ "EHT03": {
+  "answer": {
+   "mat_layer_temp_steady_C": 23.636363598554276
+  },
+  "reference_script": "ref/EHT03/model.py",
+  "verification": "Exact steady FV/analytical value T0 + (q/2)*5 m/k = 23.6364; reference 23.6364; 30-yr run 23.6364. Trap (kts=2.2, ktw=0.6 -> bulk 1.72): 27.442 (shift 3.81 vs tol 0.71); kts=2.2, ktw=0: 29.481."
+ },
+ "EHT04": {
+  "answer": {
+   "temp_drop_r3m_180d_K": 2.8176149624328026
+  },
+  "reference_script": "ref/EHT04/model.py",
+  "verification": "Kelvin line source 2.8152 K; reference 2.8176; dx 0.25/dt 0.5 2.8147; dx 1 2.8450; 200 m domain 2.8176. Trap (60 W/m applied per cell without the 25 m length): 0.1127 K (shift -2.70 vs tol 0.113). A positive (heating) ESL sign would give -2.818."
+ },
+ "EHT05": {
+  "answer": {
+   "time_to_15C_at_30m_d": 82.40071675305198
+  },
+  "reference_script": "ref/EHT05/model.py",
+  "verification": "Plug-flow energy-balance front time pi*b*r^2*(rho c)_b/(Q rho_w c_w) = 84.35 d; reference 82.40; dx 1/dt 0.25 84.10 (+2.1 %, < tol/2 = 2.5 %); dx 3/dt 1 80.51; 1.5x domain 82.41; upstream 83.58. Traps: 2.2 MJ/m3/K entered directly as heat_capacity_solid (2.2e6) -> front never arrives within 400 d; entered as 2200 J/kg/K -> 165.3 d (shift +101 % vs tol 5 %)."
+ },
+ "MHT01": {
+  "answer": {
+   "temp_mw1_2yr_C": 22.18604202555201,
+   "temp_mw2_2yr_C": 11.905975894038365
+  },
+  "reference_script": "ref/MHT01/model.py",
+  "verification": "Grid specified (5 m) - refinement to 5/3 m (same cell centres): temp_mw1_2yr_C=22.640, temp_mw2_2yr_C=11.615; dt 2.5 d: temp_mw1_2yr_C=22.186, temp_mw2_2yr_C=11.909; upstream scheme: temp_mw1_2yr_C=21.959, temp_mw2_2yr_C=12.004; reference temp_mw1_2yr_C=22.186, temp_mw2_2yr_C=11.906. The 5/3-m change of MW-1 (0.45) exceeds tol/2, so the 5 m grid is prescribed in the text; scheme/time-step variation stays within tol/2. Trap runs (ref/MHT01/traps): [chd_not_in_ssm] west/east CHD inflow not listed in SSM (inflow enters at 0 degC): temp_mw1_2yr_C: 19.502 (shift -2.684, 5.4x tol); temp_mw2_2yr_C: 8.929 (shift -2.977, 9.9x tol) | [cond_not_per_day] W/m/K conductivities entered without x86400: temp_mw1_2yr_C: 23.374 (shift 1.188, 2.4x tol); temp_mw2_2yr_C: 11.294 (shift -0.612, 2.0x tol) | [extra_unlisted_cs_kJ_as_J] solid heat capacity 0.85 kJ/kg/K entered as 0.85: temp_mw1_2yr_C: 22.189 (shift 0.003, 0.0x tol); temp_mw2_2yr_C: 12.206 (shift 0.300, 1.0x tol)"
+ },
+ "MHT02": {
+  "answer": {
+   "stream_temp_1km_20d_C": 17.235206543749065,
+   "stream_temp_outlet_20d_C": 14.045049648227902
+  },
+  "reference_script": "ref/MHT02/model.py",
+  "verification": "Reference stream_temp_1km_20d_C=17.235, stream_temp_outlet_20d_C=14.045; dt 0.125 stream_temp_1km_20d_C=17.235, stream_temp_outlet_20d_C=14.045; dx 10 m + dt 0.125 stream_temp_1km_20d_C=17.387, stream_temp_outlet_20d_C=14.228; upstream stream_temp_1km_20d_C=17.235, stream_temp_outlet_20d_C=14.045. SFE energy balance at the last step (J/d): ext-inflow 2.7835e+11 + GWF 1.0528e+11 + streambed conduction -4.7164e+10 + storage -2.532e+07 = ext-outflow 3.3645e+11 (closes); outlet temperature from EXT-OUTFLOW/(rho c Q_out) reproduces the SFE value. Trap runs (ref/MHT02/traps): [ktf_not_per_day] streambed conductivity 1.4 W/m/K entered without x86400: stream_temp_1km_20d_C: 18.885 (shift 1.650, 3.3x tol); stream_temp_outlet_20d_C: 15.866 (shift 1.821, 3.6x tol) | [no_sfe_inflow_temp] SFE INFLOW temperature not set for the upstream inflow (defaults to 0 degC): stream_temp_1km_20d_C: 3.298 (shift -13.937, 27.9x tol); stream_temp_outlet_20d_C: 5.506 (shift -8.539, 17.1x tol) | [rbthcnd_cm] streambed conduction thickness 25 cm entered as 25 m: stream_temp_1km_20d_C: 18.866 (shift 1.631, 3.3x tol); stream_temp_outlet_20d_C: 15.844 (shift 1.799, 3.6x tol)"
+ },
+ "MHT03": {
+  "answer": {
+   "pit_temp_180d_C": 43.94448110229439,
+   "ground_temp_3m_below_floor_180d_C": 30.908815448557093
+  },
+  "reference_script": "ref/MHT03/model.py",
+  "verification": "Reference pit_temp_180d_C=43.944, ground_temp_3m_below_floor_180d_C=30.909; dt 0.5 pit_temp_180d_C=43.934, ground_temp_3m_below_floor_180d_C=30.923; dx 1.5 m pit_temp_180d_C=44.477, ground_temp_3m_below_floor_180d_C=31.227; dz 0.5 m pit_temp_180d_C=44.222, ground_temp_3m_below_floor_180d_C=30.042; 130 m domain pit_temp_180d_C=43.944, ground_temp_3m_below_floor_180d_C=30.909. Grid sensitivity (up to 0.9 degC for dz) exceeds tol/2, so the 2 m x 1 m grid is prescribed in the text. Energy balance: heat lost by the pit rho_w c_w V dT = 1.17738e+12 J vs cumulative LKE LAKEBED-COND 1.17740e+12 J. Trap runs (ref/MHT03/traps): [floor_only] pit connected to the aquifer through its floor only (no wall connections): pit_temp_180d_C: 57.520 (shift 13.576, 13.6x tol); ground_temp_3m_below_floor_180d_C: 37.198 (shift 6.289, 6.3x tol) | [ktf_not_per_day] liner conductivity 1.1 W/m/K entered without x86400: pit_temp_180d_C: 69.998 (shift 26.053, 26.1x tol); ground_temp_3m_below_floor_180d_C: 10.002 (shift -20.907, 20.9x tol) | [rbthcnd_cm] liner thickness 30 cm entered as 30: pit_temp_180d_C: 68.304 (shift 24.360, 24.4x tol); ground_temp_3m_below_floor_180d_C: 11.618 (shift -19.291, 19.3x tol)"
+ },
+ "MHT04": {
+  "answer": {
+   "temp_mw1_150d_C": 16.940257357160913,
+   "temp_mw2_150d_C": 18.568661771188744
+  },
+  "reference_script": "ref/MHT04/model.py",
+  "verification": "Reference temp_mw1_150d_C=16.940, temp_mw2_150d_C=18.569; dt 0.5 temp_mw1_150d_C=16.958, temp_mw2_150d_C=18.633; dx 5/3 m (same centres) temp_mw1_150d_C=16.633, temp_mw2_150d_C=18.745; upstream scheme temp_mw1_150d_C=16.961, temp_mw2_150d_C=18.022. Grid change <= 0.31 degC (< tol/2 = 0.5); grid is also prescribed. Trap runs (ref/MHT04/traps): [finf_per_cell_volume] 18.5 L/s split per UZF cell as a volume rate (m3/d per cell) instead of a flux per unit area: temp_mw1_150d_C: 23.912 (shift 6.972, 7.0x tol); temp_mw2_150d_C: 23.925 (shift 5.357, 5.4x tol) | [no_uze_infiltration_temp] UZE INFILTRATION temperature not set (infiltrating water defaults to 0 degC): temp_mw1_150d_C: 5.993 (shift -10.947, 10.9x tol); temp_mw2_150d_C: 4.616 (shift -13.952, 14.0x tol) | [vks_m_per_s] vertical Ksat 1.75e-5 m/s entered without x86400 (infiltration rejected): temp_mw1_150d_C: 11.000 (shift -5.940, 5.9x tol); temp_mw2_150d_C: 11.000 (shift -7.569, 7.6x tol)"
+ },
+ "MHT05": {
+  "answer": {
+   "produced_temp_1yr_C": 16.236353793435445,
+   "produced_temp_3yr_C": 17.666141048587694
+  },
+  "reference_script": "ref/MHT05/model.py",
+  "verification": "Reference produced_temp_1yr_C=16.236, produced_temp_3yr_C=17.666; dt 2.5 produced_temp_1yr_C=16.242, produced_temp_3yr_C=17.668; dx 5/3 m produced_temp_1yr_C=16.242, produced_temp_3yr_C=17.674; upstream produced_temp_1yr_C=16.241, produced_temp_3yr_C=17.660. Flow-weighted temperature of the two production cells at 3 yr 17.6661 = MWE 17.6661. Trap runs (ref/MHT05/traps): [cell_layer1] produced temperature read from the upper-layer aquifer cell at the production well instead of the MWE well temperature: produced_temp_1yr_C: 13.677 (shift -2.560, 8.5x tol); produced_temp_3yr_C: 16.846 (shift -0.821, 2.7x tol) | [cell_layer2] produced temperature read from the lower-layer aquifer cell at the production well: produced_temp_1yr_C: 16.654 (shift 0.417, 1.4x tol); produced_temp_3yr_C: 17.800 (shift 0.134, 0.4x tol) | [no_mwe_rate_temp] MWE RATE (injection temperature) not set for the injection well: produced_temp_1yr_C: 5.645 (shift -10.591, 35.3x tol); produced_temp_3yr_C: 3.501 (shift -14.165, 47.2x tol) | [rate_m3_per_h_as_per_d] 45 m3/h entered as 45 m3/d: produced_temp_1yr_C: 12.000 (shift -4.236, 14.1x tol); produced_temp_3yr_C: 12.846 (shift -4.820, 16.1x tol)"
+ },
+ "MHT06": {
+  "answer": {
+   "temp_mw_layer2_3yr_C": 16.48745494808873,
+   "max_temp_3yr_C": 38.707515454383675
+  },
+  "reference_script": "ref/MHT06/model.py",
+  "verification": "CORRECTED 2026-10-01 (review/CHANGES.md): ath2 = 0.05 m added to CND (vertical transverse; old reference left ATH2 = ATH1). Reference temp_mw_layer2_3yr_C=16.487, max_temp_3yr_C=38.708; dt 2.5: 16.490 / 38.736; dx 1.667: 16.388 / 38.956; upstream: 16.604 / 38.113 (TVD prescribed). ESL energy budget: OUT_STORAGE 2.725e+12 J vs expected 2.725e+12 J. Traps: bulk conductivity 2.0 W/m/K entered as k: temp_mw_layer2_3yr_C 1.76x, max_temp_3yr_C 1.96x; ESL energy rate per cell computed with t: temp_mw_layer2_3yr_C 4.98x, max_temp_3yr_C 4.02x; monitoring well read from zero-based ind: temp_mw_layer2_3yr_C 4.18x, max_temp_3yr_C 0.00x; ath2_defaults_to_ath1: temp_mw_layer2_3yr_C 0.82x, max_temp_3yr_C 1.15x."
+ },
+ "HHT01": {
+  "answer": {
+   "produced_temp_end_C": 13.528930797421753,
+   "recovered_energy_MWh": 508.29470522530585
+  },
+  "reference_script": "ref/HHT01/model.py",
+  "verification": "Reference (2 m core, growth 1.15, +-300 m, dt 2 d) produced_temp_end_C=13.529, recovered_energy_MWh=508.295; dt 1 d produced_temp_end_C=13.507, recovered_energy_MWh=512.348; 1 m core/growth 1.12/+-400 m/dt 1 d produced_temp_end_C=13.521, recovered_energy_MWh=510.904; +-400 m produced_temp_end_C=13.529, recovered_energy_MWh=508.294; upstream scheme produced_temp_end_C=13.362, recovered_energy_MWh=474.163 (excluded by the TVD requirement in the text). Injected energy relative to 11 degC 702.9 MWh -> recovery efficiency 0.723. Trap runs (ref/HHT01/traps): [cell_top_aquifer_layer] produced temperature read from the uppermost screened aquifer cell instead of the MWE well temperature: produced_temp_end_C: 13.368 (shift -0.161, 0.5x tol); recovered_energy_MWh: 475.332 (shift -32.963, 1.6x tol) | [cond_not_per_day] W/m/K conductivities entered without x86400: produced_temp_end_C: 14.099 (shift 0.570, 1.9x tol); recovered_energy_MWh: 589.869 (shift 81.574, 4.0x tol) | [energy_rel_0C] recovered energy computed relative to 0 degC instead of the 11 degC ambient: produced_temp_end_C: 13.529 (shift 0.000, 0.0x tol); recovered_energy_MWh: 1612.871 (shift 1104.576, 54.3x tol) | [no_mwe_rate_temp] MWE RATE (injection temperature 18 degC) not set for the injection period: produced_temp_end_C: 7.026 (shift -6.503, 21.7x tol); recovered_energy_MWh: -798.749 (shift -1307.043, 64.3x tol) | [rate_m3h_as_m3d] 30 m3/h entered as 30 m3/d: produced_temp_end_C: 12.810 (shift -0.719, 2.4x tol); recovered_energy_MWh: 13.648 (shift -494.647, 24.3x tol) | [recovery_sign] recovery-period MAW rate entered as positive (injection) instead of negative: produced_temp_end_C: 18.000 (shift 4.471, 14.9x tol); recovered_energy_MWh: 702.912 (shift 194.617, 9.6x tol)"
+ },
+ "HHT02": {
+  "answer": {
+   "produced_temp_10yr_C": 9.842391761859606,
+   "time_below_11p5C_d": 169.20931998671315
+  },
+  "reference_script": "ref/HHT02/model.py",
+  "verification": "Reference produced_temp_10yr_C=9.842, time_below_11p5C_d=169.209; control updated every 0.5 d (dt 0.5) produced_temp_10yr_C=9.842, time_below_11p5C_d=168.893. Energy check from the GWE budget: cumulative reinjected energy 1.7931e+14 J (expected from the T_prod series 1.7931e+14); produced 2.4237e+14 J (from T_prod 2.4237e+14); net removed 6.3061e+13 J vs P*t 6.3072e+13 J (one-day lag). Trap runs (ref/HHT02/traps): [api_sets_gwf_aux] reinjection temperature written to the GWF WEL AUXVAR during the run (GWE never sees it): produced_temp_10yr_C: 12.000 (shift 2.158, 7.2x tol); time_below_11p5C_d: nan (shift nan, nanx tol) | [arithmetic_mean_tprod] produced temperature taken as the arithmetic mean of the two layer cells instead of flow-weighted: produced_temp_10yr_C: 9.862 (shift 0.020, 0.1x tol); time_below_11p5C_d: 243.268 (shift 74.059, 4.4x tol) | [chd_not_in_ssm] regional CHD inflow not listed in SSM (enters at 0 degC): produced_temp_10yr_C: -10.763 (shift -20.605, 68.7x tol); time_below_11p5C_d: 169.209 (shift 0.000, 0.0x tol) | [dT_missing_86400] temperature drop computed with P in W but Q in m3/d (no s->d conversion): produced_temp_10yr_C: 12.000 (shift 2.158, 7.2x tol); time_below_11p5C_d: nan (shift nan, nanx tol)"
+ },
+ "HHT03": {
+  "answer": {
+   "max_rate_L_per_s": 13.42120361328125,
+   "extraction_temp_5yr_C": 15.395102819729676
+  },
+  "reference_script": "ref/HHT03/model.py",
+  "verification": "CORRECTED 2026-10-01 (review/CHANGES.md): ath2 = 0.03 m added to CND (vertical transverse; old reference left ATH2 = ATH1). Reference max_rate_L_per_s=13.421, extraction_temp_5yr_C=15.395; dt 10: 13.392 / 15.395; upstream: 13.014 / 15.315 (TVD prescribed); dx 3.33 root 13.235 L/s. Traps: brewery pumping 3 L/s entered as 3 m3/d: max_rate_L_per_s 12.12x, extraction_temp_5yr_C 3.28x; W/m/K conductivities entered without x86: max_rate_L_per_s 4.00x, extraction_temp_5yr_C 1.43x; solid heat capacity 0.88 kJ/kg/K entered: max_rate_L_per_s 16.88x, extraction_temp_5yr_C 11.31x; neighbour's water temperature taken from: max_rate_L_per_s 22.84x, extraction_temp_5yr_C 4.22x; ath2_defaults_to_ath1: max_rate_L_per_s 1.21x, extraction_temp_5yr_C 0.43x."
+ },
+ "HHT04": {
+  "answer": {
+   "pumped_temp_60d_C": 13.245334572470622,
+   "pumped_temp_120d_C": 14.265652042786032
+  },
+  "reference_script": "ref/HHT04/model.py",
+  "verification": "Reference pumped_temp_60d_C=13.245, pumped_temp_120d_C=14.266; dt 0.5 pumped_temp_60d_C=13.251, pumped_temp_120d_C=14.269; upstream pumped_temp_60d_C=13.274, pumped_temp_120d_C=14.290; dx 5/3 m pumped_temp_60d_C=13.222, pumped_temp_120d_C=14.237. MWE temperature equals the flow-weighted temperature of the two screened cells (14.2657 at 120 d); river leakage 2300 m3/d of the 4320 m3/d pumped. Trap runs (ref/HHT04/traps): [cell_upper_layer] pumped temperature read from the upper-layer aquifer cell at the well instead of the MWE well temperature: pumped_temp_60d_C: 11.803 (shift -1.443, 5.8x tol); pumped_temp_120d_C: 14.872 (shift 0.607, 2.4x tol) | [no_sfe_inflow_temp] SFE INFLOW temperature for the upstream river inflow not set (defaults to 0 degC): pumped_temp_60d_C: 9.100 (shift -4.146, 16.6x tol); pumped_temp_120d_C: 8.237 (shift -6.029, 24.1x tol) | [streambed_k_m_per_s] streambed K 2.0e-5 m/s entered without x86400: pumped_temp_60d_C: 11.025 (shift -2.221, 8.9x tol); pumped_temp_120d_C: 11.041 (shift -3.225, 12.9x tol) | [well_rate_units] 50 L/s entered as 50 m3/d: pumped_temp_60d_C: 11.000 (shift -2.245, 9.0x tol); pumped_temp_120d_C: 11.000 (shift -3.265, 13.1x tol)"
+ },
+ "HHT05": {
+  "answer": {
+   "lake_temp_45d_C": 18.74255473990125,
+   "temp_mw_east_layer1_45d_C": 10.000225045214243
+  },
+  "reference_script": "ref/HHT05/model.py",
+  "verification": "CORRECTED 2026-10-01 (review/CHANGES.md): the reference LAK package lacked TIME_CONVERSION 86400, so the weir worked in seconds (outflow 25 instead of 2046 m3/d, stage 20.61 m above land surface). Corrected reference lake_temp_45d_C=18.743, temp_mw_east_layer1_45d_C=10.000; dt 0.25: 18.750 / 10.000; dx 10/3 m: 18.870 (+0.127 < tol/2) / 10.000; upstream: 18.743 / 10.004 (TVD prescribed). Weir outflow 2046 m3/d vs hand weir equation 2047. Cumulative LKE energy budget closes. Traps (shift/tol on lake_temp): no_sfe_inflow_temp 55.1x; lakebed_ktf_not_per_day 4.6x; lakebed_thickness_cm 4.6x; creek_rate_units 25.4x; lake_floor_only removed (0.69x, not caught). NOTE: temp_mw_east_layer1_45d_C no longer discriminates (10.000 in every variant); fix in the next benchmark version."
+ },
+ "HHT06": {
+  "answer": {
+   "bhe_mean_temp_25yr_C": 5.663960317635697,
+   "temp_mw_layer4_25yr_C": 7.3590623415994045
+  },
+  "reference_script": "ref/HHT06/model.py",
+  "verification": "Reference (1e5-d spin-up as initial state) bhe_mean_temp_25yr_C=5.664, temp_mw_layer4_25yr_C=7.359; 600 time steps bhe_mean_temp_25yr_C=5.663, temp_mw_layer4_25yr_C=7.359; analytical 1-D layered geotherm as initial state bhe_mean_temp_25yr_C=5.676, temp_mw_layer4_25yr_C=7.364; geotherm layer 1/6/16 = 9.50, 10.84, 13.90 degC. The 10-m grid is prescribed (BHE-cell temperatures depend on cell size by construction). Trap runs (ref/HHT06/traps): [bhe_no_length] 25 W/m applied per cell without multiplying by the 10 m of borehole in the cell: bhe_mean_temp_25yr_C: 10.349 (shift 4.685, 15.6x tol); temp_mw_layer4_25yr_C: 10.039 (shift 2.680, 8.9x tol) | [bhe_sign_positive] BHE energy rate entered as positive (heat injection) instead of extraction: bhe_mean_temp_25yr_C: 16.076 (shift 10.412, 34.7x tol); temp_mw_layer4_25yr_C: 13.316 (shift 5.956, 19.9x tol) | [chd_uniform_temp] west/east CHD inflow temperature set to 9.5 degC in all aquifer layers instead of the geotherm of each layer: bhe_mean_temp_25yr_C: 4.977 (shift -0.687, 2.3x tol); temp_mw_layer4_25yr_C: 6.751 (shift -0.608, 2.0x tol) | [uniform_ic] initial temperature uniform 9.5 degC instead of the undisturbed geotherm: bhe_mean_temp_25yr_C: 4.666 (shift -0.998, 3.3x tol); temp_mw_layer4_25yr_C: 6.947 (shift -0.412, 1.4x tol)"
+ }
+}

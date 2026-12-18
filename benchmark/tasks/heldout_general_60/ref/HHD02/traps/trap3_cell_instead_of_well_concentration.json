@@ -1,0 +1,13 @@
+{
+  "trap3_cell_instead_of_well_concentration": {
+    "time_to_250mgL_Cl_yr": 12.230669455890656,
+    "pumped_Cl_20yr_mg_per_L": 1464.019065245372,
+    "all_cells": {
+      "cell_layer1_time_yr": 25.81778409642966,
+      "cell_layer2_time_yr": 15.411535563048098,
+      "cell_layer3_time_yr": 12.992609993608253,
+      "cell_layer4_time_yr": 12.230669455890656
+    },
+    "note": "concentration of the deepest screened cell instead of the MWT (flow-weighted) well concentration"
+  }
+}

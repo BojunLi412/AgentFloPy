@@ -1,0 +1,78 @@
+{
+ "trap": "2_unit_conversion",
+ "type": "unit_conversion",
+ "what": "L/s not converted to m3/d: (a) the measured creek inflow 62 L/s entered as 62 m3/d; (b) the new well entered as 25 m3/d.",
+ "runs": {
+  "inflow_no_conversion": {
+   "keys": {
+    "phi_min": {
+     "trap": 486.71896354642604,
+     "reference": 10.890135704473927,
+     "shift_over_tol": 1092.34
+    },
+    "k_zone1_m_per_d": {
+     "trap": 42.186702697625876,
+     "reference": 42.37325845438848,
+     "shift_over_tol": 0.15
+    },
+    "streambed_k_m_per_d": {
+     "trap": 0.6815306289086924,
+     "reference": 0.23484903548467148,
+     "shift_over_tol": 38.04
+    },
+    "flow_s5_pred_L_per_s": {
+     "trap": 76.82586441334838,
+     "reference": 118.89182516796423,
+     "shift_over_tol": 35.38
+    },
+    "depletion_s5_L_per_s": {
+     "trap": 23.172526017300598,
+     "reference": 22.420325964706237,
+     "shift_over_tol": 1.12
+    },
+    "sens_flow_s5_to_streambed_k_L_per_s": {
+     "trap": 5.722569285808277,
+     "reference": 5.03559190818379,
+     "shift_over_tol": 0.91
+    }
+   },
+   "max_shift_over_tol": 1092.34
+  },
+  "well_no_conversion": {
+   "keys": {
+    "phi_min": {
+     "trap": 10.890135704473927,
+     "reference": 10.890135704473927,
+     "shift_over_tol": 0.0
+    },
+    "k_zone1_m_per_d": {
+     "trap": 42.37325845438848,
+     "reference": 42.37325845438848,
+     "shift_over_tol": 0.0
+    },
+    "streambed_k_m_per_d": {
+     "trap": 0.23484903548467148,
+     "reference": 0.23484903548467148,
+     "shift_over_tol": 0.0
+    },
+    "flow_s5_pred_L_per_s": {
+     "trap": 141.05260786336757,
+     "reference": 118.89182516796423,
+     "shift_over_tol": 18.64
+    },
+    "depletion_s5_L_per_s": {
+     "trap": 0.2595432693028954,
+     "reference": 22.420325964706237,
+     "shift_over_tol": 32.95
+    },
+    "sens_flow_s5_to_streambed_k_L_per_s": {
+     "trap": 7.0270561263896525,
+     "reference": 5.03559190818379,
+     "shift_over_tol": 2.64
+    }
+   },
+   "max_shift_over_tol": 32.95
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,108 @@
+{
+ "reference": {
+  "toe_base_m": 602.1629,
+  "toe_advance_m": 148.6395,
+  "drawdown_ow1_3months_m": 0.2572,
+  "fw_head_mw3_m": 0.7878,
+  "creek_salinity_change_kgm3": 0.2538,
+  "sea_discharge_change_m3d": -601.2237
+ },
+ "variants": {
+  "steps_24": {
+   "toe_base_m": {
+    "value": 602.1623,
+    "change_in_tol": -0.0
+   },
+   "toe_advance_m": {
+    "value": 148.7942,
+    "change_in_tol": 0.013
+   },
+   "drawdown_ow1_3months_m": {
+    "value": 0.2635,
+    "change_in_tol": 0.244
+   },
+   "fw_head_mw3_m": {
+    "value": 0.7877,
+    "change_in_tol": -0.005
+   },
+   "creek_salinity_change_kgm3": {
+    "value": 0.2535,
+    "change_in_tol": -0.014
+   },
+   "sea_discharge_change_m3d": {
+    "value": -601.1753,
+    "change_in_tol": 0.002
+   },
+   "runtime_s": 219.8
+  },
+  "steps_36": {
+   "toe_base_m": {
+    "value": 602.1618,
+    "change_in_tol": -0.0
+   },
+   "toe_advance_m": {
+    "value": 148.8457,
+    "change_in_tol": 0.017
+   },
+   "drawdown_ow1_3months_m": {
+    "value": 0.2657,
+    "change_in_tol": 0.33
+   },
+   "fw_head_mw3_m": {
+    "value": 0.7876,
+    "change_in_tol": -0.006
+   },
+   "creek_salinity_change_kgm3": {
+    "value": 0.2534,
+    "change_in_tol": -0.019
+   },
+   "sea_discharge_change_m3d": {
+    "value": -601.1596,
+    "change_in_tol": 0.002
+   },
+   "runtime_s": 299.5
+  },
+  "balance": {
+   "runtime_reference_s": 129.1,
+   "difference_wellfield_minus_base_end_2045_m3d": {
+    "new_wells": -2400.0,
+    "less_discharge_to_sea": -601.2237204440221,
+    "less_creek_outflow": -1535.3124856149007,
+    "less_drain_flow": -298.09260719606254,
+    "more_inland_inflow": 263.0373501448662,
+    "note": "new pumping 2400 m3/d = less sea discharge + less creek and drain flow + more inland inflow + storage"
+   },
+   "states": {
+    "base": {
+     "hmin": -0.009189825126647337,
+     "hmax": 2.5690092162170908,
+     "cmin": -0.0015027799748819244,
+     "cmax": 32.37608510112343,
+     "flow_budget_discrepancy_pct": 0.0,
+     "mass_budget_discrepancy_pct": 0.0,
+     "concentration_in_new_well_cells_kgm3": [
+      1.5118672069788836e-15,
+      2.030144100097917e-15
+     ]
+    },
+    "wellfield": {
+     "hmin": -0.050697082031494575,
+     "hmax": 2.5690092162170908,
+     "cmin": -0.013691297072023089,
+     "cmax": 33.32776661855937,
+     "flow_budget_discrepancy_pct": 0.0,
+     "mass_budget_discrepancy_pct": 0.0,
+     "concentration_in_new_well_cells_kgm3": [
+      1.181476907153525e-14,
+      2.4777458838481505e-14
+     ]
+    }
+   },
+   "mw3": {
+    "native_head_m": 0.023883963955434174,
+    "concentration_kgm3": 28.49969787092154,
+    "freshwater_head_m": 0.7877549324670383
+   }
+  }
+ }
+}

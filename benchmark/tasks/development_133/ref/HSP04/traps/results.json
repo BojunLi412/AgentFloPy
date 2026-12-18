@@ -1,0 +1,22 @@
+{
+ "mound_rule_applied_one_day_late": {
+  "mar_volume_m3": 1033388.9022107485,
+  "peak_head_P1_m": 31.86665404879984
+ },
+ "basin_flux_written_to_BOUND_not_RECHARGE": {
+  "mar_volume_m3": 0.0,
+  "peak_head_P1_m": 21.200736671093804
+ },
+ "aquifer_left_confined_no_sy": {
+  "mar_volume_m3": 1118706.2411603506,
+  "peak_head_P1_m": 53.875017258783316
+ },
+ "diversion_volume_spread_per_cell_not_per_basin": {
+  "mar_volume_m3": 2650312.9530169563,
+  "peak_head_P1_m": 308.5191989312147
+ },
+ "reference": {
+  "mar_volume_m3": 993466.0420659571,
+  "peak_head_P1_m": 29.463536103688746
+ }
+}

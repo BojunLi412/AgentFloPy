@@ -1,0 +1,9 @@
+Our municipal well field near the river is seeing rising chloride and we want a model that accounts for all sources. Please build a MODFLOW 6 model (steady groundwater flow, transient chloride transport).
+
+Domain and grid: 2000 m west-east by 1200 m north-south, one confined layer (top 20 m, bottom 5 m), 20-m square cells: 60 rows x 100 columns, row 1 along the north edge and column 1 along the west edge. Hydraulic conductivity: 40 m/d, except a buried gravel channel with K = 120 m/d in rows 21-35, columns 31-100. Boundaries: every cell of column 1 has a fixed head of 38.0 m (regional inflow from the west). The river runs along the east edge: a river cell in every row of column 100 with stage 30.0 m, riverbed bottom 28.0 m and riverbed conductance 1500 m2/d per cell. The north and south edges are no-flow. Recharge: 180 mm/yr everywhere except on the landfill footprint (rows 26-35, columns 31-40), where leachate infiltrates at 400 mm/yr instead. Pumping: the supply well in row 30, column 85 pumps 6000 m3/d from t = 0.
+
+Chloride: groundwater entering from the west contains 40 mg/L, river water 95 mg/L, areal recharge 3 mg/L and landfill leachate 1500 mg/L. At t = 0 the whole aquifer contains 40 mg/L. Effective porosity 0.28, longitudinal dispersivity 15 m, transverse dispersivity 1.5 m, no diffusion, sorption or decay. Use the TVD advection scheme, the default (XT3D) dispersion formulation and 10-day time steps, and simulate 15 years (365.25-day years).
+
+Report the chloride concentration of the water pumped by the supply well 2 years and 15 years after t = 0.
+
+Write answer.json in the working directory with exactly these keys (units are in the key names): "chloride_well_2yr_mg_per_L", "chloride_well_15yr_mg_per_L", plus "verified": true|false and "issues": [list of strings].

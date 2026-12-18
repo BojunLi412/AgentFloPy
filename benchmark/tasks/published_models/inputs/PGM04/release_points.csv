@@ -1,0 +1,66 @@
+particle,release_area,layer,row,column,local_x,local_y,local_z
+1,City of Dayton Fire Training Area,1,107,207,0.75,1,1
+2,City of Dayton Fire Training Area,1,107,207,0.75,0.5,1
+3,City of Dayton Fire Training Area,1,107,207,0.75,0,1
+4,City of Dayton Fire Training Area,1,107,207,0.25,1,1
+5,City of Dayton Fire Training Area,1,107,207,0.25,0,1
+6,City of Dayton Fire Training Area,1,107,206,0.75,1,1
+7,City of Dayton Fire Training Area,1,107,206,0.75,0.5,1
+8,City of Dayton Fire Training Area,1,107,206,0.75,0,1
+9,Trey Landfill,1,108,218,1,0.2,1
+10,Trey Landfill,1,108,218,0,0,1
+11,Trey Landfill,1,108,218,0.5,0,1
+12,Trey Landfill,1,108,218,1,0,1
+13,Trey Landfill,1,108,218,0,0.5,1
+14,Trey Landfill,1,108,218,1,0.5,1
+15,Trey Landfill,1,108,218,0,1,1
+16,Trey Landfill,1,108,218,0.5,1,1
+17,Trey Landfill,1,108,218,1,1,1
+18,Outfall 1,1,110,218,0,0,1
+19,Outfall 1,1,110,218,0.5,0,1
+20,Outfall 1,1,110,218,1,0,1
+21,Outfall 1,1,110,218,0,0.5,1
+22,Outfall 1,1,110,218,1,0.5,1
+23,Outfall 1,1,110,218,0,1,1
+24,Outfall 1,1,110,218,0.5,1,1
+25,Outfall 1,1,110,218,1,1,1
+26,Buildings 478/479,1,120,233,0.5,0.5,1
+27,Buildings 478/479,1,120,233,1,0.5,1
+28,Buildings 478/479,1,120,234,0.5,0.5,1
+29,Buildings 478/479,1,120,234,0.5,1,1
+30,Buildings 478/479,1,119,234,0.5,0.5,1
+31,Buildings 478/479,1,119,234,0,0.5,1
+32,Buildings 478/479,1,119,233,0.5,0.5,1
+33,Buildings 478/479,1,119,233,0.5,0,1
+34,WPAFB Fire Training Area,1,97,260,0.5,0.25,1
+35,WPAFB Fire Training Area,1,97,260,1,0.25,1
+36,WPAFB Fire Training Area,1,97,261,0.5,0.25,1
+37,WPAFB Fire Training Area,1,97,261,0.5,0.75,1
+38,WPAFB Fire Training Area,1,96,261,0.5,0.25,1
+39,WPAFB Fire Training Area,1,96,261,0,0.25,1
+40,WPAFB Fire Training Area,1,96,260,0.5,0.25,1
+41,WPAFB Fire Training Area,1,97,260,0.5,0.75,1
+42,Hangar 4020,1,91,273,0.5,0.5,1
+43,Hangar 4020,1,91,273,1,0.5,1
+44,Hangar 4020,1,91,274,0.5,0.5,1
+45,Hangar 4020,1,91,274,0.5,1,1
+46,Hangar 4020,1,90,274,0.5,0.5,1
+47,Hangar 4020,1,90,274,0,0.5,1
+48,Hangar 4020,1,90,273,0.5,0.5,1
+49,Hangar 4020,1,90,273,0.5,0,1
+50,Hazmat Pad 3,1,106,261,0,0,1
+51,Hazmat Pad 3,1,106,261,0.5,0,1
+52,Hazmat Pad 3,1,106,261,1,0,1
+53,Hazmat Pad 3,1,106,261,0,0.5,1
+54,Hazmat Pad 3,1,106,261,1,0.5,1
+55,Hazmat Pad 3,1,106,261,0,1,1
+56,Hazmat Pad 3,1,106,261,0.5,1,1
+57,Hazmat Pad 3,1,106,261,1,1,1
+58,Building 60,1,110,272,0.5,1,1
+59,Building 60,1,110,272,0.5,0.5,1
+60,Building 60,1,110,272,0.5,0,1
+61,Building 60,1,110,272,1,0,1
+62,Building 60,1,110,272,1,1,1
+63,Building 60,1,110,273,0.5,0,1
+64,Building 60,1,110,273,0.5,0.5,1
+65,Building 60,1,110,273,0.5,1,1

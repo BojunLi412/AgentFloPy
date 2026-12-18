@@ -1,0 +1,20 @@
+{
+  "q_max_W_per_m": Infinity,
+  "t_monitor_end_winter25_C": NaN,
+  "history": [
+    [
+      30.0,
+      11.22648053188065
+    ]
+  ],
+  "note": "no cooling: extraction never lowers the BHE temperature",
+  "tmin_bhe_at_40Wpm_C": 11.39340045195086,
+  "forward_40Wpm": {
+    "tmin_bhe": 11.39340045195086,
+    "tmin_time_d": 1461.0,
+    "tmin_bhe_index": 3,
+    "t_mon_end_winter25": 13.57373211619905,
+    "nrow": 76,
+    "ncol": 92
+  }
+}

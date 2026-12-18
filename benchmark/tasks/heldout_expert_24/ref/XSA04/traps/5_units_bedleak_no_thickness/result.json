@@ -1,0 +1,47 @@
+{
+ "trap": "5_units_bedleak_no_thickness",
+ "description": "BEDLEAK entered as the bed K (1.5 1/d) without dividing by the 2-ft bed thickness.",
+ "answer": {
+  "depletion_day120_cfs": 2.247747528266025,
+  "depletion_volume_acft": 379.9486773405083,
+  "depth_gauge_ft": 0.7729513359099656,
+  "depth_outlet_ft": 0.7903988999059948,
+  "creek_gain_day120_cfs": 0.7568363949237017
+ },
+ "shifts": {
+  "depletion_day120_cfs": {
+   "value": 2.247747528266025,
+   "reference": 1.9621899219354013,
+   "shift": 0.14553005452650816,
+   "shift_over_tol": 2.425500908775136
+  },
+  "depletion_volume_acft": {
+   "value": 379.9486773405083,
+   "reference": 316.16986921750913,
+   "shift": 0.20172323276992132,
+   "shift_over_tol": 2.5215404096240164
+  },
+  "depth_gauge_ft": {
+   "value": 0.7729513359099656,
+   "reference": 0.7769774389271333,
+   "shift": 0.005181750222666822,
+   "shift_over_tol": 0.1727250074222274
+  },
+  "depth_outlet_ft": {
+   "value": 0.7903988999059948,
+   "reference": 0.7924991441450402,
+   "shift": 0.0026501533213782813,
+   "shift_over_tol": 0.08833844404594271
+  },
+  "creek_gain_day120_cfs": {
+   "value": 0.7568363949237017,
+   "reference": 0.8289046740972781,
+   "shift": 0.08694398937014396,
+   "shift_over_tol": 0.6687999182318766
+  }
+ },
+ "moved_beyond_tol": [
+  "depletion_day120_cfs",
+  "depletion_volume_acft"
+ ]
+}

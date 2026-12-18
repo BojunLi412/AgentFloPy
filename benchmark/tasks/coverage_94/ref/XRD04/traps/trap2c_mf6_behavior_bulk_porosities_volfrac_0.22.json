@@ -1,0 +1,31 @@
+{
+ "what": "Same with VOLFRAC 0.22 (the matrix porosity mistaken for the volume fraction).",
+ "options": {
+  "mst_poro": 0.008,
+  "ist_poro": 0.22,
+  "ist_rhob": 2100.0,
+  "f_im": 0.22
+ },
+ "answer": {
+  "mass_removed_kg": 118.90941745332816,
+  "mass_left_at_shutdown_kg": 1338.4214649109542,
+  "c_ew1_shutdown_ug_L": 237.50017472739637,
+  "c_ew1_rebound_peak_ug_L": 1123.2531421858423,
+  "t_compliance_yr": 25.703153212593865
+ },
+ "reference": {
+  "mass_removed_kg": 144.5722,
+  "mass_left_at_shutdown_kg": 1742.6899,
+  "c_ew1_shutdown_ug_L": 361.8695,
+  "c_ew1_rebound_peak_ug_L": 1769.1383,
+  "t_compliance_yr": null
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 3.55,
+  "mass_left_at_shutdown_kg": 7.73,
+  "c_ew1_shutdown_ug_L": 4.3,
+  "c_ew1_rebound_peak_ug_L": 4.56,
+  "t_compliance_yr": "gives 25.70 where no value exists: fails"
+ },
+ "fails": true
+}

@@ -1,0 +1,459 @@
+{
+ "base": {
+  "frac": 0.25,
+  "n_points": 144,
+  "n_released": 144,
+  "n_terminated": 144,
+  "n_captured": 36,
+  "n_captured_status5": 0,
+  "n_status3": 36,
+  "frac_status3": 0.25,
+  "status": {
+   "3": 36,
+   "10": 108
+  },
+  "n_points_over_till": 0,
+  "river_cfs": 13.395208634989675,
+  "river_all_cfs": 14.084165896300826,
+  "river_first_cfs": 0.6889572613111522,
+  "sat_l1_min": 33.97686371491321,
+  "dtw_min": 6.115426170103717,
+  "t_capt_max_yr": 19.59181682587241
+ },
+ "corners": [
+  {
+   "par": {
+    "k_mult": 0.6,
+    "recharge": 9.0,
+    "porosity": 0.22,
+    "ghb_head": 292.0
+   },
+   "frac": 0.3611111111111111,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 52,
+   "n_captured_status5": 0,
+   "n_status3": 52,
+   "frac_status3": 0.3611111111111111,
+   "status": {
+    "3": 52,
+    "10": 92
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 8.318579629024553,
+   "river_all_cfs": 8.782807737345506,
+   "river_first_cfs": 0.46422810832095246,
+   "sat_l1_min": 33.102233833536985,
+   "dtw_min": 6.343673214453219,
+   "t_capt_max_yr": 23.95981930205093
+  },
+  {
+   "par": {
+    "k_mult": 0.6,
+    "recharge": 9.0,
+    "porosity": 0.22,
+    "ghb_head": 300.0
+   },
+   "frac": 0.2916666666666667,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 42,
+   "n_captured_status5": 0,
+   "n_status3": 42,
+   "frac_status3": 0.2916666666666667,
+   "status": {
+    "3": 42,
+    "10": 102
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 9.2003718130386,
+   "river_all_cfs": 10.064821873139085,
+   "river_first_cfs": 0.8644500601004835,
+   "sat_l1_min": 33.27884404931601,
+   "dtw_min": 1.7484912175414138,
+   "t_capt_max_yr": 23.38450370191001
+  },
+  {
+   "par": {
+    "k_mult": 0.6,
+    "recharge": 9.0,
+    "porosity": 0.3,
+    "ghb_head": 292.0
+   },
+   "frac": 0.0,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 0,
+   "n_captured_status5": 0,
+   "n_status3": 0,
+   "frac_status3": 0.0,
+   "status": {
+    "10": 144
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 8.318579629024553,
+   "river_all_cfs": 8.782807737345506,
+   "river_first_cfs": 0.46422810832095246,
+   "sat_l1_min": 33.102233833536985,
+   "dtw_min": 6.343673214453219,
+   "t_capt_max_yr": 0.0
+  },
+  {
+   "par": {
+    "k_mult": 0.6,
+    "recharge": 9.0,
+    "porosity": 0.3,
+    "ghb_head": 300.0
+   },
+   "frac": 0.0,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 0,
+   "n_captured_status5": 0,
+   "n_status3": 0,
+   "frac_status3": 0.0,
+   "status": {
+    "10": 144
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 9.2003718130386,
+   "river_all_cfs": 10.064821873139085,
+   "river_first_cfs": 0.8644500601004835,
+   "sat_l1_min": 33.27884404931601,
+   "dtw_min": 1.7484912175414138,
+   "t_capt_max_yr": 0.0
+  },
+  {
+   "par": {
+    "k_mult": 0.6,
+    "recharge": 15.0,
+    "porosity": 0.22,
+    "ghb_head": 292.0
+   },
+   "frac": 0.3472222222222222,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 50,
+   "n_captured_status5": 0,
+   "n_status3": 50,
+   "frac_status3": 0.3472222222222222,
+   "status": {
+    "3": 50,
+    "10": 94
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 9.941216430801724,
+   "river_all_cfs": 11.01625551513092,
+   "river_first_cfs": 1.075039084329196,
+   "sat_l1_min": 33.36171629995263,
+   "dtw_min": 4.010956174481237,
+   "t_capt_max_yr": 18.22643946011752
+  },
+  {
+   "par": {
+    "k_mult": 0.6,
+    "recharge": 15.0,
+    "porosity": 0.22,
+    "ghb_head": 300.0
+   },
+   "frac": 0.3263888888888889,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 47,
+   "n_captured_status5": 0,
+   "n_status3": 47,
+   "frac_status3": 0.3263888888888889,
+   "status": {
+    "3": 47,
+    "10": 97
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 10.8246988704463,
+   "river_all_cfs": 12.300920400945063,
+   "river_first_cfs": 1.4762215304987627,
+   "sat_l1_min": 33.53925515714468,
+   "dtw_min": -0.5978291670010094,
+   "t_capt_max_yr": 17.58101775217742
+  },
+  {
+   "par": {
+    "k_mult": 0.6,
+    "recharge": 15.0,
+    "porosity": 0.3,
+    "ghb_head": 292.0
+   },
+   "frac": 0.3472222222222222,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 50,
+   "n_captured_status5": 0,
+   "n_status3": 50,
+   "frac_status3": 0.3472222222222222,
+   "status": {
+    "3": 50,
+    "10": 94
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 9.941216430801724,
+   "river_all_cfs": 11.01625551513092,
+   "river_first_cfs": 1.075039084329196,
+   "sat_l1_min": 33.36171629995263,
+   "dtw_min": 4.010956174481237,
+   "t_capt_max_yr": 24.854235627432946
+  },
+  {
+   "par": {
+    "k_mult": 0.6,
+    "recharge": 15.0,
+    "porosity": 0.3,
+    "ghb_head": 300.0
+   },
+   "frac": 0.3263888888888889,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 47,
+   "n_captured_status5": 0,
+   "n_status3": 47,
+   "frac_status3": 0.3263888888888889,
+   "status": {
+    "3": 47,
+    "10": 97
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 10.8246988704463,
+   "river_all_cfs": 12.300920400945063,
+   "river_first_cfs": 1.4762215304987627,
+   "sat_l1_min": 33.53925515714468,
+   "dtw_min": -0.5978291670010094,
+   "t_capt_max_yr": 23.97411511660563
+  },
+  {
+   "par": {
+    "k_mult": 1.6,
+    "recharge": 9.0,
+    "porosity": 0.22,
+    "ghb_head": 292.0
+   },
+   "frac": 0.25,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 36,
+   "n_captured_status5": 0,
+   "n_status3": 72,
+   "frac_status3": 0.5,
+   "status": {
+    "3": 72,
+    "5": 6,
+    "10": 66
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 16.075455613162656,
+   "river_all_cfs": 15.89246404561282,
+   "river_first_cfs": -0.18299156754983684,
+   "sat_l1_min": 34.382051515805244,
+   "dtw_min": 6.40525877977268,
+   "t_capt_max_yr": 19.301331199671235
+  },
+  {
+   "par": {
+    "k_mult": 1.6,
+    "recharge": 9.0,
+    "porosity": 0.22,
+    "ghb_head": 300.0
+   },
+   "frac": 0.24305555555555555,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 35,
+   "n_captured_status5": 0,
+   "n_status3": 85,
+   "frac_status3": 0.5902777777777778,
+   "status": {
+    "3": 85,
+    "5": 12,
+    "10": 47
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 18.119827118105153,
+   "river_all_cfs": 18.503499525712762,
+   "river_first_cfs": 0.3836724076076118,
+   "sat_l1_min": 34.46707947986536,
+   "dtw_min": 6.131500642749671,
+   "t_capt_max_yr": 20.083102332572217
+  },
+  {
+   "par": {
+    "k_mult": 1.6,
+    "recharge": 9.0,
+    "porosity": 0.3,
+    "ghb_head": 292.0
+   },
+   "frac": 0.1597222222222222,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 23,
+   "n_captured_status5": 0,
+   "n_status3": 23,
+   "frac_status3": 0.1597222222222222,
+   "status": {
+    "3": 23,
+    "10": 121
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 16.075455613162656,
+   "river_all_cfs": 15.89246404561282,
+   "river_first_cfs": -0.18299156754983684,
+   "sat_l1_min": 34.382051515805244,
+   "dtw_min": 6.40525877977268,
+   "t_capt_max_yr": 24.835899712541586
+  },
+  {
+   "par": {
+    "k_mult": 1.6,
+    "recharge": 9.0,
+    "porosity": 0.3,
+    "ghb_head": 300.0
+   },
+   "frac": 0.1111111111111111,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 16,
+   "n_captured_status5": 0,
+   "n_status3": 16,
+   "frac_status3": 0.1111111111111111,
+   "status": {
+    "3": 16,
+    "10": 128
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 18.119827118105153,
+   "river_all_cfs": 18.503499525712762,
+   "river_first_cfs": 0.3836724076076118,
+   "sat_l1_min": 34.46707947986536,
+   "dtw_min": 6.131500642749671,
+   "t_capt_max_yr": 24.56458509761625
+  },
+  {
+   "par": {
+    "k_mult": 1.6,
+    "recharge": 15.0,
+    "porosity": 0.22,
+    "ghb_head": 292.0
+   },
+   "frac": 0.25,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 36,
+   "n_captured_status5": 0,
+   "n_status3": 132,
+   "frac_status3": 0.9166666666666666,
+   "status": {
+    "3": 132,
+    "5": 12
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 18.043747517377348,
+   "river_all_cfs": 18.336545936276785,
+   "river_first_cfs": 0.2927984188994392,
+   "sat_l1_min": 34.48373714904369,
+   "dtw_min": 6.092689725684721,
+   "t_capt_max_yr": 12.450183524502064
+  },
+  {
+   "par": {
+    "k_mult": 1.6,
+    "recharge": 15.0,
+    "porosity": 0.22,
+    "ghb_head": 300.0
+   },
+   "frac": 0.22916666666666666,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 33,
+   "n_captured_status5": 0,
+   "n_status3": 127,
+   "frac_status3": 0.8819444444444444,
+   "status": {
+    "3": 127,
+    "5": 17
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 20.090572417115997,
+   "river_all_cfs": 20.95046472631865,
+   "river_first_cfs": 0.8598923092026558,
+   "sat_l1_min": 34.56876619548359,
+   "dtw_min": 5.819175784841121,
+   "t_capt_max_yr": 12.921674889007864
+  },
+  {
+   "par": {
+    "k_mult": 1.6,
+    "recharge": 15.0,
+    "porosity": 0.3,
+    "ghb_head": 292.0
+   },
+   "frac": 0.25,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 36,
+   "n_captured_status5": 0,
+   "n_status3": 65,
+   "frac_status3": 0.4513888888888889,
+   "status": {
+    "3": 65,
+    "5": 2,
+    "10": 77
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 18.043747517377348,
+   "river_all_cfs": 18.336545936276785,
+   "river_first_cfs": 0.2927984188994392,
+   "sat_l1_min": 34.48373714904369,
+   "dtw_min": 6.092689725684721,
+   "t_capt_max_yr": 16.977522987957528
+  },
+  {
+   "par": {
+    "k_mult": 1.6,
+    "recharge": 15.0,
+    "porosity": 0.3,
+    "ghb_head": 300.0
+   },
+   "frac": 0.22916666666666666,
+   "n_points": 144,
+   "n_released": 144,
+   "n_terminated": 144,
+   "n_captured": 33,
+   "n_captured_status5": 0,
+   "n_status3": 78,
+   "frac_status3": 0.5416666666666666,
+   "status": {
+    "3": 78,
+    "5": 8,
+    "10": 58
+   },
+   "n_points_over_till": 0,
+   "river_cfs": 20.090572417115997,
+   "river_all_cfs": 20.95046472631865,
+   "river_first_cfs": 0.8598923092026558,
+   "sat_l1_min": 34.56876619548359,
+   "dtw_min": 5.819175784841121,
+   "t_capt_max_yr": 17.62046575773793
+  }
+ ]
+}

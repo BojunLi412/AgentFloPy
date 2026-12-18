@@ -1,0 +1,41 @@
+{
+ "what": "time series of the basin rate left with METHODS linear as provided",
+ "keys": {
+  "temp_mw1_permit_C": {
+   "reference": 15.1587,
+   "trap": 15.1587,
+   "shift_in_tol": 0.0
+  },
+  "temp_change_mw1_C": {
+   "reference": -2.0143,
+   "trap": -1.5565,
+   "shift_in_tol": 4.58
+  },
+  "infiltrated_winter_1000m3": {
+   "reference": 547.5,
+   "trap": 574.51,
+   "shift_in_tol": 1.64
+  },
+  "heat_delivered_change_MWh": {
+   "reference": -2692.0437,
+   "trap": -2048.0912,
+   "shift_in_tol": 7.97
+  },
+  "head_change_basin_march_m": {
+   "reference": 1.4998,
+   "trap": 0.5722,
+   "shift_in_tol": -15.46
+  },
+  "river_volume_change_1000m3": {
+   "reference": -28.2713,
+   "trap": -18.5427,
+   "shift_in_tol": 5.74
+  },
+  "heat_stored_site_change_MWh": {
+   "reference": -5564.4333,
+   "trap": -4324.0012,
+   "shift_in_tol": 4.46
+  }
+ },
+ "max_abs_shift_in_tol": 15.46
+}

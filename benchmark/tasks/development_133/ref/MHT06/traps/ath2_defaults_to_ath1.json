@@ -1,0 +1,26 @@
+{
+ "trap": "ath2 not set (only atv): ATH2 defaults to ATH1",
+ "source": "the pre-2026-10-01 reference run (identical model)",
+ "keys": {
+  "temp_mw_layer2_3yr_C": {
+   "value": 16.242204238330093,
+   "ref": 16.48745494808873,
+   "shift": -0.24525070975863628,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "shift_over_tol": 0.817502365862121
+  },
+  "max_temp_3yr_C": {
+   "value": 37.55875386423655,
+   "ref": 38.707515454383675,
+   "shift": -1.1487615901471244,
+   "tol": [
+    "abs",
+    1.0
+   ],
+   "shift_over_tol": 1.1487615901471244
+  }
+ }
+}

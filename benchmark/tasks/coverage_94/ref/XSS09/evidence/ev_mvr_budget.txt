@@ -1,0 +1,15 @@
+Where MF6 6.8.1 books the flow of a drain when a mover takes part of it.
+
+no mover        : budget file records {'DRN': -115.38461538461537};  stream outflow -5.000 m3/d (its inflow of 5)
+mover, 65 %     : budget file records {'DRN': -40.38461538461537, 'DRN-TO-MVR': -75.0};  stream outflow -80.000
+mover, 100 %    : budget file records {'DRN': 0.0, 'DRN-TO-MVR': -115.38461538461537};  stream outflow -120.385
+
+listing file, mover 65 % (rates):
+   DRN =           0.0000                   DRN =           0.0000     PIT
+   DRN-TO-MVR =           0.0000            DRN-TO-MVR =           0.0000     PIT
+   DRN =          40.3846                   DRN =          40.3846     PIT
+   DRN-TO-MVR =          75.0000            DRN-TO-MVR =          75.0000     PIT
+
+The drain removes 115.385 m3/d in all three runs. With the mover the record 'DRN' holds only the part that
+is NOT moved (35 %; zero when everything is moved) and the moved part is in the separate record
+'DRN-TO-MVR' (the same in the listing budget). The water removed by the drains is the sum of both.

@@ -1,0 +1,630 @@
+{
+ "reference": {
+  "mean_age_pumped_water_yr": 141.55766541783223,
+  "median_travel_time_yr": 118.39925653391822,
+  "area_100yr_zone_ha": 128.5
+ },
+ "tol": {
+  "mean_age_pumped_water_yr": [
+   "rel",
+   0.04
+  ],
+  "median_travel_time_yr": [
+   "rel",
+   0.04
+  ],
+  "area_100yr_zone_ha": [
+   "rel",
+   0.06
+  ]
+ },
+ "refinement": {
+  "vertical_x2": {
+   "answers": {
+    "mean_age_pumped_water_yr": 142.4001870242751,
+    "median_travel_time_yr": 118.65585634015511,
+    "area_100yr_zone_ha": 128.0
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.14879476924757776,
+    "median_travel_time_yr": 0.05418104254805497,
+    "area_100yr_zone_ha": 0.0648508430609598
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 12,
+    "_n_well": 1455,
+    "_status_counts": {
+     "5": 4689,
+     "6": 1455
+    },
+    "_mean_travel_time_well_yr": 143.86574785178988,
+    "_capture_area_check": 1.0104166666666667,
+    "_age_change_last10pct": 2.822186928597148e-13,
+    "_t_gwf": 1.108778476715088,
+    "_t_gwt": 38.28587031364441,
+    "_t_prt": 1.607224464416504,
+    "_h_max_l1": 34.067543227946615,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "vertical_x3": {
+   "answers": {
+    "mean_age_pumped_water_yr": 142.6306199829746,
+    "median_travel_time_yr": 118.68298748510092,
+    "area_100yr_zone_ha": 128.0
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.18949072132112282,
+    "median_travel_time_yr": 0.059909783111987504,
+    "area_100yr_zone_ha": 0.0648508430609598
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 18,
+    "_n_well": 1455,
+    "_status_counts": {
+     "5": 4689,
+     "6": 1455
+    },
+    "_mean_travel_time_well_yr": 143.80890105383094,
+    "_capture_area_check": 1.0104166666666667,
+    "_age_change_last10pct": 2.5912605394751154e-13,
+    "_t_gwf": 1.7086236476898193,
+    "_t_gwt": 60.716702938079834,
+    "_t_prt": 1.9274566173553467,
+    "_h_max_l1": 34.065989291749304,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "horizontal_x3": {
+   "answers": {
+    "mean_age_pumped_water_yr": 140.26205594854872,
+    "median_travel_time_yr": 117.40998249351416,
+    "area_100yr_zone_ha": 128.25
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.22881301861317205,
+    "median_travel_time_yr": 0.20888518842190842,
+    "area_100yr_zone_ha": 0.0324254215304799
+   },
+   "diag": {
+    "_ncpl": 19440,
+    "_nlay": 6,
+    "_n_well": 1452,
+    "_status_counts": {
+     "5": 4692,
+     "6": 1452
+    },
+    "_mean_travel_time_well_yr": 142.95117049338424,
+    "_capture_area_check": 1.0083333333333333,
+    "_age_change_last10pct": 2.042810365310288e-12,
+    "_t_gwf": 8.102691173553467,
+    "_t_gwt": 200.5577380657196,
+    "_t_prt": 4.276712417602539,
+    "_h_max_l1": 33.905702122977516,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "horizontal_x3_vertical_x2": {
+   "answers": {
+    "mean_age_pumped_water_yr": 141.0315400100792,
+    "median_travel_time_yr": 117.69036725753101,
+    "area_100yr_zone_ha": 125.75
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.0929171525611271,
+    "median_travel_time_yr": 0.14968195264472228,
+    "area_100yr_zone_ha": 0.35667963683527887
+   },
+   "diag": {
+    "_ncpl": 19440,
+    "_nlay": 12,
+    "_n_well": 1453,
+    "_status_counts": {
+     "5": 4691,
+     "6": 1453
+    },
+    "_mean_travel_time_well_yr": 143.23549287552143,
+    "_capture_area_check": 1.0090277777777779,
+    "_age_change_last10pct": 1.5987211554602254e-12,
+    "_t_gwf": 16.966490745544434,
+    "_t_gwt": 411.485032081604,
+    "_t_prt": 6.123275995254517,
+    "_h_max_l1": 33.98435645269976,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "transport_steps_halved": {
+   "answers": {
+    "mean_age_pumped_water_yr": 141.55766541783737
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 9.085218719379725e-13
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_age_change_last10pct": 3.6637359812630166e-14,
+    "_t_gwf": 0.4718441963195801,
+    "_t_gwt": 35.63743567466736,
+    "_h_max_l1": 34.006546656571025,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "transport_horizon_8000yr": {
+   "answers": {
+    "mean_age_pumped_water_yr": 141.55766541783777
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 9.78794281922125e-13
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_age_change_last10pct": 2.220446049250313e-16,
+    "_t_gwf": 0.47054600715637207,
+    "_t_gwt": 20.735358715057373,
+    "_h_max_l1": 34.006546656571025,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "lattice_25m": {
+   "answers": {
+    "median_travel_time_yr": 117.83287289952511,
+    "area_100yr_zone_ha": 129.375
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.11959188996910032,
+    "area_100yr_zone_ha": 0.11348897535667964
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_n_well": 5786,
+    "_status_counts": {
+     "5": 18790,
+     "6": 5786
+    },
+    "_mean_travel_time_well_yr": 142.39470971246817,
+    "_capture_area_check": 1.004513888888889,
+    "_t_gwf": 0.47034621238708496,
+    "_t_prt": 4.5293169021606445,
+    "_h_max_l1": 34.006546656571025,
+    "_budget_error_pct": -0.0
+   }
+  }
+ },
+ "open_choices": {
+  "flow_xt3d": {
+   "answers": {
+    "mean_age_pumped_water_yr": 141.5858913001234,
+    "median_travel_time_yr": 118.60219545790055,
+    "area_100yr_zone_ha": 128.5
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.0049848735156541235,
+    "median_travel_time_yr": 0.04285054862743029,
+    "area_100yr_zone_ha": 0.0
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_n_well": 1453,
+    "_status_counts": {
+     "5": 139,
+     "6": 1453,
+     "9": 4552
+    },
+    "_mean_travel_time_well_yr": 143.79193404624522,
+    "_capture_area_check": 1.0090277777777779,
+    "_age_change_last10pct": 3.7769787297747826e-13,
+    "_t_gwf": 1.0593178272247314,
+    "_t_gwt": 18.424738883972168,
+    "_t_prt": 1.244570255279541,
+    "_h_max_l1": 34.009051122521555,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "flow_newton": {
+   "answers": {
+    "mean_age_pumped_water_yr": 141.53852541040905,
+    "median_travel_time_yr": 118.36938060552342,
+    "area_100yr_zone_ha": 128.5
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.003380249202097258,
+    "median_travel_time_yr": 0.006308301519241998,
+    "area_100yr_zone_ha": 0.0
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_n_well": 1455,
+    "_status_counts": {
+     "5": 4689,
+     "6": 1455
+    },
+    "_mean_travel_time_well_yr": 143.60043119455003,
+    "_capture_area_check": 1.0104166666666667,
+    "_age_change_last10pct": 3.674838211509268e-13,
+    "_t_gwf": 0.3688526153564453,
+    "_t_gwt": 18.517242908477783,
+    "_t_prt": 1.251596212387085,
+    "_h_max_l1": 33.995699280757385,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "flow_variablecv": {
+   "answers": {
+    "mean_age_pumped_water_yr": 141.4773548954458,
+    "median_travel_time_yr": 118.37275153319843,
+    "area_100yr_zone_ha": 128.75
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.014183358094625547,
+    "median_travel_time_yr": 0.005596530226564651,
+    "area_100yr_zone_ha": 0.0324254215304799
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_n_well": 1455,
+    "_status_counts": {
+     "5": 4689,
+     "6": 1455
+    },
+    "_mean_travel_time_well_yr": 143.4869686524342,
+    "_capture_area_check": 1.0104166666666667,
+    "_age_change_last10pct": 3.943512183468556e-13,
+    "_t_gwf": 0.4546229839324951,
+    "_t_gwt": 18.4152615070343,
+    "_t_prt": 1.2484307289123535,
+    "_h_max_l1": 33.98842221982504,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "all_layers_convertible": {
+   "answers": {
+    "mean_age_pumped_water_yr": 141.55766541783223,
+    "median_travel_time_yr": 118.39925653391822,
+    "area_100yr_zone_ha": 128.5
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.0,
+    "median_travel_time_yr": 0.0,
+    "area_100yr_zone_ha": 0.0
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_n_well": 1455,
+    "_status_counts": {
+     "5": 4689,
+     "6": 1455
+    },
+    "_mean_travel_time_well_yr": 143.61047621679336,
+    "_capture_area_check": 1.0104166666666667,
+    "_age_change_last10pct": 3.6637359812630166e-13,
+    "_t_gwf": 0.4737272262573242,
+    "_t_gwt": 18.21420192718506,
+    "_t_prt": 1.246692180633545,
+    "_h_max_l1": 34.006546656571025,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "flow_dvclose_1e-5": {
+   "answers": {
+    "mean_age_pumped_water_yr": 141.55821334615212,
+    "median_travel_time_yr": 118.39899925260966,
+    "area_100yr_zone_ha": 128.5
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 9.676768797227842e-05,
+    "median_travel_time_yr": 5.432494174695302e-05,
+    "area_100yr_zone_ha": 0.0
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_n_well": 1455,
+    "_status_counts": {
+     "5": 4689,
+     "6": 1455
+    },
+    "_mean_travel_time_well_yr": 143.6094589223176,
+    "_capture_area_check": 1.0104166666666667,
+    "_age_change_last10pct": 3.6637359812630166e-13,
+    "_t_gwf": 0.33391571044921875,
+    "_t_gwt": 18.4408118724823,
+    "_t_prt": 1.2466964721679688,
+    "_h_max_l1": 34.00652763862889,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "advection_tvd": {
+   "answers": {
+    "mean_age_pumped_water_yr": 141.059735905936
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.08793757484387915
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_age_change_last10pct": -4.361723870971446e-09,
+    "_t_gwf": 0.4675157070159912,
+    "_t_gwt": 139.222993850708,
+    "_h_max_l1": 34.006546656571025,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "dispersion_xt3d_off": {
+   "answers": {
+    "mean_age_pumped_water_yr": 141.53598745835095
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.0038284679634434317
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_age_change_last10pct": 9.059419880941277e-14,
+    "_t_gwf": 0.47458863258361816,
+    "_t_gwt": 3.496375322341919,
+    "_h_max_l1": 34.006546656571025,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "transport_horizon_1000yr_100steps": {
+   "answers": {
+    "mean_age_pumped_water_yr": 141.54366839270807
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.002471965238131108
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_age_change_last10pct": 0.00014242149589005493,
+    "_t_gwf": 0.46811556816101074,
+    "_t_gwt": 9.660542249679565,
+    "_h_max_l1": 34.006546656571025,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "release_as_head_elevation": {
+   "answers": {
+    "median_travel_time_yr": 118.39925653166608,
+    "area_100yr_zone_ha": 128.5
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 4.755385129086593e-10,
+    "area_100yr_zone_ha": 0.0
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_n_well": 1455,
+    "_status_counts": {
+     "5": 4689,
+     "6": 1455
+    },
+    "_mean_travel_time_well_yr": 143.61047621238535,
+    "_capture_area_check": 1.0104166666666667,
+    "_t_gwf": 0.46790051460266113,
+    "_t_prt": 1.3620164394378662,
+    "_h_max_l1": 34.006546656571025,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "release_at_land_surface_dropped": {
+   "answers": {
+    "median_travel_time_yr": 118.39925653391822,
+    "area_100yr_zone_ha": 128.5
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.0,
+    "area_100yr_zone_ha": 0.0
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_n_well": 1455,
+    "_status_counts": {
+     "5": 4689,
+     "6": 1455
+    },
+    "_mean_travel_time_well_yr": 143.61047621679336,
+    "_capture_area_check": 1.0104166666666667,
+    "_t_gwf": 0.47208523750305176,
+    "_t_prt": 1.2477481365203857,
+    "_h_max_l1": 34.006546656571025,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "stop_at_weak_sink_instead_of_zone": {
+   "answers": {
+    "median_travel_time_yr": 118.39925653391822,
+    "area_100yr_zone_ha": 128.5
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.0,
+    "area_100yr_zone_ha": 0.0
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_n_well": 1455,
+    "_status_counts": {
+     "3": 960,
+     "5": 5184
+    },
+    "_mean_travel_time_well_yr": 143.61047621679336,
+    "_capture_area_check": 1.0104166666666667,
+    "_t_gwf": 0.48101091384887695,
+    "_t_prt": 1.2745685577392578,
+    "_h_max_l1": 34.006546656571025,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "grid_from_gridgen": {
+   "answers": {
+    "mean_age_pumped_water_yr": 141.55766541783223,
+    "median_travel_time_yr": 118.39925653391822,
+    "area_100yr_zone_ha": 128.5
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.0,
+    "median_travel_time_yr": 0.0,
+    "area_100yr_zone_ha": 0.0
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_n_well": 1455,
+    "_status_counts": {
+     "5": 4689,
+     "6": 1455
+    },
+    "_mean_travel_time_well_yr": 143.61047621679336,
+    "_capture_area_check": 1.0104166666666667,
+    "_age_change_last10pct": 3.6637359812630166e-13,
+    "_t_gwf": 0.49384236335754395,
+    "_t_gwt": 18.282997131347656,
+    "_t_prt": 1.2416965961456299,
+    "_h_max_l1": 34.006546656571025,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "cells_numbered_at_random": {
+   "answers": {
+    "mean_age_pumped_water_yr": 141.557665054534,
+    "median_travel_time_yr": 118.39925657966113,
+    "area_100yr_zone_ha": 128.5
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 6.416081848783081e-08,
+    "median_travel_time_yr": 9.658613885567953e-09,
+    "area_100yr_zone_ha": 0.0
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_n_well": 1455,
+    "_status_counts": {
+     "5": 4689,
+     "6": 1455
+    },
+    "_mean_travel_time_well_yr": 143.61047652230428,
+    "_capture_area_check": 1.0104166666666667,
+    "_age_change_last10pct": 2.6489921367556235e-13,
+    "_t_gwf": 0.865797758102417,
+    "_t_gwt": 27.85105299949646,
+    "_t_prt": 1.2986862659454346,
+    "_h_max_l1": 34.00654667027557,
+    "_budget_error_pct": -0.0
+   }
+  }
+ },
+ "other": {
+  "uniform_dis_25m": {
+   "answers": {
+    "mean_age_pumped_water_yr": 140.1536794600343,
+    "median_travel_time_yr": 117.26416667914745,
+    "area_100yr_zone_ha": 127.0
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.24795300799391612,
+    "median_travel_time_yr": 0.23967419390965425,
+    "area_100yr_zone_ha": 0.19455252918287938
+   },
+   "diag": {
+    "_ncpl": 24576,
+    "_nlay": 6,
+    "_n_well": 1453,
+    "_status_counts": {
+     "5": 4691,
+     "6": 1453
+    },
+    "_mean_travel_time_well_yr": 142.86105991037743,
+    "_capture_area_check": 1.0090277777777779,
+    "_age_change_last10pct": 3.1119551380243138e-12,
+    "_t_gwf": 9.079543352127075,
+    "_t_gwt": 247.48581528663635,
+    "_t_prt": 3.0778751373291016,
+    "_h_max_l1": 33.89387884237058,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "dispersion_ath2_defaulted": {
+   "answers": {
+    "mean_age_pumped_water_yr": 140.2797756460444
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.22568360533777823
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_age_change_last10pct": 1.3651302310790925e-12,
+    "_t_gwf": 0.4801666736602783,
+    "_t_gwt": 18.503350734710693,
+    "_h_max_l1": 34.006546656571025,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "no_dispersion": {
+   "answers": {
+    "mean_age_pumped_water_yr": 141.7158091070897
+   },
+   "shift_over_tol": {
+    "mean_age_pumped_water_yr": 0.02792919916959228
+   },
+   "diag": {
+    "_ncpl": 2160,
+    "_nlay": 6,
+    "_age_change_last10pct": 1.2634338020234281e-13,
+    "_t_gwf": 0.47698497772216797,
+    "_t_gwt": 2.9976303577423096,
+    "_h_max_l1": 34.006546656571025,
+    "_budget_error_pct": -0.0
+   }
+  }
+ },
+ "worst_shift_over_tol": {
+  "refinement": 0.35667963683527887,
+  "open_choices": 0.08793757484387915
+ },
+ "independent_checks": {
+  "age_balance": {
+   "sum_outflow_x_age_m3": 223768962.9647845,
+   "water_volume_m3": 223768962.96299058,
+   "relative_difference": 8.016920460818255e-12
+  },
+  "mean_age_vs_particles": {
+   "gwt_mean_age_yr": 141.55766541783223,
+   "prt_mean_travel_time_captured_yr": 143.61047621679336,
+   "relative_difference": 0.01450158698860915
+  },
+  "captured_recharge_over_pumping": 1.0104166666666667,
+  "particle_volume_balance": {
+   "mean_travel_time_all_particles_yr": 136.98326876607663,
+   "water_volume_over_recharge_yr": 135.78147632311203
+  },
+  "first_entry_from_pathlines": {
+   "n_captured": 1455,
+   "median_travel_time_yr": 118.39925653391822,
+   "area_100yr_zone_ha": 128.5,
+   "median_without_stop_option_yr": 131.32601965511648,
+   "reference_median_yr": 118.39925653391822,
+   "reference_area_ha": 128.5
+  },
+  "uniform_dis_25m_shift_over_tol": {
+   "mean_age_pumped_water_yr": 0.24795300799391612,
+   "median_travel_time_yr": 0.23967419390965425,
+   "area_100yr_zone_ha": 0.19455252918287938
+  }
+ },
+ "wall_s": 875.4607899188995
+}

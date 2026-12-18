@@ -1,0 +1,234 @@
+{
+ "trap1_mf6_behavior_cim_default_zero": {
+  "what": "CIM not given in the IST package: the matrix starts clean (MF6 default 0).",
+  "options": {
+   "set_cim": false
+  },
+  "answer": {
+   "mass_removed_kg": 19.623024060420303,
+   "mass_left_at_shutdown_kg": 13.01964015707701,
+   "c_ew1_shutdown_ug_L": 0.7388480444441411,
+   "c_ew1_rebound_peak_ug_L": 3.7225361055728072,
+   "t_compliance_yr": 0.28454061400263636
+  },
+  "reference": {
+   "mass_removed_kg": 144.5722,
+   "mass_left_at_shutdown_kg": 1742.6899,
+   "c_ew1_shutdown_ug_L": 361.8695,
+   "c_ew1_rebound_peak_ug_L": 1769.1383,
+   "t_compliance_yr": null
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 17.29,
+   "mass_left_at_shutdown_kg": 33.08,
+   "c_ew1_shutdown_ug_L": 12.47,
+   "c_ew1_rebound_peak_ug_L": 12.47,
+   "t_compliance_yr": "gives 0.28 where no value exists: fails"
+  },
+  "fails": true
+ },
+ "trap2_mf6_behavior_bulk_porosities_entered_as_domain_values": {
+  "what": "MST porosity 0.008, IST porosity 0.22 and bulk density 2100 entered directly with VOLFRAC 0.992 (the most favourable naive choice): the fracture storage becomes 0.008 x 0.008.",
+  "options": {
+   "mst_poro": 0.008,
+   "ist_poro": 0.22,
+   "ist_rhob": 2100.0,
+   "f_im": 0.992
+  },
+  "answer": {
+   "mass_removed_kg": 127.74495921035364,
+   "mass_left_at_shutdown_kg": 1737.3250452134275,
+   "c_ew1_shutdown_ug_L": 360.11092816775334,
+   "c_ew1_rebound_peak_ug_L": 1787.8557615981763,
+   "t_compliance_yr": null
+  },
+  "reference": {
+   "mass_removed_kg": 144.5722,
+   "mass_left_at_shutdown_kg": 1742.6899,
+   "c_ew1_shutdown_ug_L": 361.8695,
+   "c_ew1_rebound_peak_ug_L": 1769.1383,
+   "t_compliance_yr": null
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 2.33,
+   "mass_left_at_shutdown_kg": 0.1,
+   "c_ew1_shutdown_ug_L": 0.06,
+   "c_ew1_rebound_peak_ug_L": 0.13,
+   "t_compliance_yr": "correct (null)"
+  },
+  "fails": true
+ },
+ "trap2b_mf6_behavior_bulk_porosities_volfrac_0.5": {
+  "what": "Same with VOLFRAC 0.5.",
+  "options": {
+   "mst_poro": 0.008,
+   "ist_poro": 0.22,
+   "ist_rhob": 2100.0,
+   "f_im": 0.5
+  },
+  "answer": {
+   "mass_removed_kg": 129.1806502175479,
+   "mass_left_at_shutdown_kg": 1610.0632053494646,
+   "c_ew1_shutdown_ug_L": 320.35507961720185,
+   "c_ew1_rebound_peak_ug_L": 1564.3624904121539,
+   "t_compliance_yr": null
+  },
+  "reference": {
+   "mass_removed_kg": 144.5722,
+   "mass_left_at_shutdown_kg": 1742.6899,
+   "c_ew1_shutdown_ug_L": 361.8695,
+   "c_ew1_rebound_peak_ug_L": 1769.1383,
+   "t_compliance_yr": null
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 2.13,
+   "mass_left_at_shutdown_kg": 2.54,
+   "c_ew1_shutdown_ug_L": 1.43,
+   "c_ew1_rebound_peak_ug_L": 1.45,
+   "t_compliance_yr": "correct (null)"
+  },
+  "fails": true
+ },
+ "trap2c_mf6_behavior_bulk_porosities_volfrac_0.22": {
+  "what": "Same with VOLFRAC 0.22 (the matrix porosity mistaken for the volume fraction).",
+  "options": {
+   "mst_poro": 0.008,
+   "ist_poro": 0.22,
+   "ist_rhob": 2100.0,
+   "f_im": 0.22
+  },
+  "answer": {
+   "mass_removed_kg": 118.90941745332816,
+   "mass_left_at_shutdown_kg": 1338.4214649109542,
+   "c_ew1_shutdown_ug_L": 237.50017472739637,
+   "c_ew1_rebound_peak_ug_L": 1123.2531421858423,
+   "t_compliance_yr": 25.703153212593865
+  },
+  "reference": {
+   "mass_removed_kg": 144.5722,
+   "mass_left_at_shutdown_kg": 1742.6899,
+   "c_ew1_shutdown_ug_L": 361.8695,
+   "c_ew1_rebound_peak_ug_L": 1769.1383,
+   "t_compliance_yr": null
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 3.55,
+   "mass_left_at_shutdown_kg": 7.73,
+   "c_ew1_shutdown_ug_L": 4.3,
+   "c_ew1_rebound_peak_ug_L": 4.56,
+   "t_compliance_yr": "gives 25.70 where no value exists: fails"
+  },
+  "fails": true
+ },
+ "trap3_mf6_behavior_well_not_switched_off": {
+  "what": "No (empty) WEL PERIOD block for the time after shutdown: the last pumping rate stays in force.",
+  "options": {
+   "shutoff": false
+  },
+  "answer": {
+   "mass_removed_kg": 144.57223825196215,
+   "mass_left_at_shutdown_kg": 1742.6899273896584,
+   "c_ew1_shutdown_ug_L": 361.8694782845617,
+   "c_ew1_rebound_peak_ug_L": 361.8694782845617,
+   "t_compliance_yr": 0.3736164321504003
+  },
+  "reference": {
+   "mass_removed_kg": 144.5722,
+   "mass_left_at_shutdown_kg": 1742.6899,
+   "c_ew1_shutdown_ug_L": 361.8695,
+   "c_ew1_rebound_peak_ug_L": 1769.1383,
+   "t_compliance_yr": null
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 0.0,
+   "mass_left_at_shutdown_kg": 0.0,
+   "c_ew1_shutdown_ug_L": 0.0,
+   "c_ew1_rebound_peak_ug_L": 9.94,
+   "t_compliance_yr": "gives 0.37 where no value exists: fails"
+  },
+  "fails": true
+ },
+ "trap4_unit_conversion_transfer_rate_per_year_used_per_day": {
+  "what": "Mass-transfer coefficient 0.005 (per year) entered in a model that runs in days.",
+  "options": {
+   "zeta": 0.005
+  },
+  "answer": {
+   "mass_removed_kg": 674.6901132942671,
+   "mass_left_at_shutdown_kg": 1216.2747243901206,
+   "c_ew1_shutdown_ug_L": 1236.4985487643232,
+   "c_ew1_rebound_peak_ug_L": 2523.049318978913,
+   "t_compliance_yr": null
+  },
+  "reference": {
+   "mass_removed_kg": 144.5722,
+   "mass_left_at_shutdown_kg": 1742.6899,
+   "c_ew1_shutdown_ug_L": 361.8695,
+   "c_ew1_rebound_peak_ug_L": 1769.1383,
+   "t_compliance_yr": null
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 73.34,
+   "mass_left_at_shutdown_kg": 10.07,
+   "c_ew1_shutdown_ug_L": 30.21,
+   "c_ew1_rebound_peak_ug_L": 5.33,
+   "t_compliance_yr": "correct (null)"
+  },
+  "fails": true
+ },
+ "trap5_grid_numbering_plume_table_read_in_file_order": {
+  "what": "tce_2025.csv (south row first) reshaped straight into the MF6 array (north row first): plume mirrored.",
+  "options": {
+   "flip": false
+  },
+  "answer": {
+   "mass_removed_kg": 53.27974966222709,
+   "mass_left_at_shutdown_kg": 1814.6981858632648,
+   "c_ew1_shutdown_ug_L": 99.629329039007,
+   "c_ew1_rebound_peak_ug_L": 99.629329039007,
+   "t_compliance_yr": 0.0
+  },
+  "reference": {
+   "mass_removed_kg": 144.5722,
+   "mass_left_at_shutdown_kg": 1742.6899,
+   "c_ew1_shutdown_ug_L": 361.8695,
+   "c_ew1_rebound_peak_ug_L": 1769.1383,
+   "t_compliance_yr": null
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 12.63,
+   "mass_left_at_shutdown_kg": 1.38,
+   "c_ew1_shutdown_ug_L": 9.06,
+   "c_ew1_rebound_peak_ug_L": 11.8,
+   "t_compliance_yr": "gives 0.00 where no value exists: fails"
+  },
+  "fails": true
+ },
+ "trap6_output_extraction_mass_left_from_fracture_water_only": {
+  "what": "Correct model, but the mass left is computed from the saved (fracture-water) concentration and the fracture porosity only; also shown: fracture + matrix pore water without the sorbed mass.",
+  "options": {},
+  "answer": {
+   "mass_removed_kg": 144.57223825196215,
+   "mass_left_at_shutdown_kg": 14.064979446897134,
+   "c_ew1_shutdown_ug_L": 361.8694782845617,
+   "c_ew1_rebound_peak_ug_L": 1769.1382929607912,
+   "t_compliance_yr": null
+  },
+  "reference": {
+   "mass_removed_kg": 144.5722,
+   "mass_left_at_shutdown_kg": 1742.6899,
+   "c_ew1_shutdown_ug_L": 361.8695,
+   "c_ew1_rebound_peak_ug_L": 1769.1383,
+   "t_compliance_yr": null
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 0.0,
+   "mass_left_at_shutdown_kg": 33.06,
+   "c_ew1_shutdown_ug_L": 0.0,
+   "c_ew1_rebound_peak_ug_L": 0.0,
+   "t_compliance_yr": "correct (null)"
+  },
+  "fails": true,
+  "also_without_sorbed_kg": 898.4777435106354
+ }
+}

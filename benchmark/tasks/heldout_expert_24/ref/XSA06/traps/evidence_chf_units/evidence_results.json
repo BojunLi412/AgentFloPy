@@ -1,0 +1,29 @@
+{
+ "analytic_normal_depth_ft": 7.4387,
+ "analytic_critical_depth_ft": 2.8234,
+ "a_LENGTH_CONVERSION_3.28081__ZDG_rough_n": {
+  "depth_reach1_ft": 7.4588,
+  "depth_reach5_ft": 7.6156,
+  "depth_outlet_ft": 9.434
+ },
+ "b_LENGTH_CONVERSION_3.28081__ZDG_rough_n_over_1.48614": {
+  "depth_reach1_ft": 7.4387,
+  "depth_reach5_ft": 7.4387,
+  "depth_outlet_ft": 7.4387
+ },
+ "c_LENGTH_CONVERSION_1.486__ZDG_compensated": {
+  "depth_reach1_ft": 8.7022,
+  "depth_reach5_ft": 8.6213,
+  "depth_outlet_ft": 7.4387
+ },
+ "d_no_conversion_options": {
+  "depth_reach1_ft": 9.434,
+  "depth_reach5_ft": 9.434,
+  "depth_outlet_ft": 9.434
+ },
+ "e_CDB_LENGTH_CONVERSION_3.28081": {
+  "depth_reach1_ft": 7.4245,
+  "depth_reach5_ft": 7.3073,
+  "depth_outlet_ft": 4.1953
+ }
+}

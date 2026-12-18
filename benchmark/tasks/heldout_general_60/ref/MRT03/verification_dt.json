@@ -1,0 +1,14 @@
+{
+ "reference": {
+  "tce_shallow_1to2m_12yr_ug_per_L": 44.59739354578152,
+  "tce_deep_7to8m_12yr_ug_per_L": 19.927571488467684
+ },
+ "dt7.5": {
+  "tce_shallow_1to2m_12yr_ug_per_L": 44.91831265198775,
+  "tce_deep_7to8m_12yr_ug_per_L": 20.017357713691244
+ },
+ "rel_diff_dt7.5": {
+  "tce_shallow_1to2m_12yr_ug_per_L": 0.0071959161890657874,
+  "tce_deep_7to8m_12yr_ug_per_L": 0.004505628057865474
+ }
+}

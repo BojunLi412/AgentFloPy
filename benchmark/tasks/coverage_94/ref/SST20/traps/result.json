@@ -1,0 +1,21 @@
+{
+ "trap": "unit_conversion",
+ "description": "riverbed thickness 25 cm used as 25 m in C = Kbed L W / thickness (conductance 1.2 instead of 120 m2/d per cell)",
+ "keys": {
+  "head_north_m": {
+   "reference": 31.6369215332115,
+   "trap": 112.80796392725247,
+   "shift": 81.17104239404097,
+   "tolerance": 0.03,
+   "shift_over_tol": 2705.701413134699
+  },
+  "head_south_m": {
+   "reference": 32.09045600947588,
+   "trap": 113.26149840321912,
+   "shift": 81.17104239374325,
+   "tolerance": 0.03,
+   "shift_over_tol": 2705.701413124775
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

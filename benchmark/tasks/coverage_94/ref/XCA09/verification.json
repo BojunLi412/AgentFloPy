@@ -1,0 +1,186 @@
+{
+ "reference": {
+  "phi_min": 387.3283785281098,
+  "riverbed_leakance_per_d": 0.12032463899163563,
+  "specific_storage_per_m": 7.881949168579885e-05,
+  "peak_head_pz3_design_m": 30.02026356308102,
+  "max_river_inflow_volume_design_m3": 15988.822327793627,
+  "peak_ditch_flow_design_L_per_s": 22.02453607238324
+ },
+ "identifiability": {
+  "sd_transformed": [
+   0.0022049905924359874,
+   0.006483683928475322
+  ],
+  "corr": [
+   [
+    1.0000000000000002,
+    0.20414012031363182
+   ],
+   [
+    0.20414012031363182,
+    0.9999999999999999
+   ]
+  ],
+  "cond_JTJ": 9.120296141635508
+ },
+ "extra": {
+  "nfev": 31,
+  "nobs": 360,
+  "pz3_peak_time_design_d": 5.916666666667,
+  "min_head_design": 28.81787482929327
+ },
+ "multistart": [
+  {
+   "start": [
+    0.006,
+    1.5e-06
+   ],
+   "phi_min": 387.3283781599723,
+   "riverbed_leakance_per_d": 0.12032459721756276,
+   "specific_storage_per_m": 7.881899806381252e-05,
+   "peak_head_pz3_design_m": 30.02026400607021,
+   "max_river_inflow_volume_design_m3": 15988.819066375823,
+   "peak_ditch_flow_design_L_per_s": 22.02453779856051
+  },
+  {
+   "start": [
+    1.8,
+    0.0008
+   ],
+   "phi_min": 387.32837852821444,
+   "riverbed_leakance_per_d": 0.12032463373671698,
+   "specific_storage_per_m": 7.881922165723428e-05,
+   "peak_head_pz3_design_m": 30.02026355453414,
+   "max_river_inflow_volume_design_m3": 15988.822171282249,
+   "peak_ditch_flow_design_L_per_s": 22.02453584126973
+  },
+  {
+   "start": [
+    0.008,
+    0.0006
+   ],
+   "phi_min": 387.3283785281098,
+   "riverbed_leakance_per_d": 0.12032463881438761,
+   "specific_storage_per_m": 7.881922955686563e-05,
+   "peak_head_pz3_design_m": 30.02026356308102,
+   "max_river_inflow_volume_design_m3": 15988.822327793627,
+   "peak_ditch_flow_design_L_per_s": 22.02453607238324
+  },
+  {
+   "start": [
+    1.5,
+    2e-06
+   ],
+   "phi_min": 387.3283781575253,
+   "riverbed_leakance_per_d": 0.12032457595530101,
+   "specific_storage_per_m": 7.881898990334457e-05,
+   "peak_head_pz3_design_m": 30.02026397017335,
+   "max_river_inflow_volume_design_m3": 15988.81840902741,
+   "peak_ditch_flow_design_L_per_s": 22.024536827883193
+  },
+  {
+   "start": [
+    0.3,
+    5e-05
+   ],
+   "phi_min": 387.3283785281098,
+   "riverbed_leakance_per_d": 0.12032463888203719,
+   "specific_storage_per_m": 7.881943788559213e-05,
+   "peak_head_pz3_design_m": 30.02026356308102,
+   "max_river_inflow_volume_design_m3": 15988.822327793627,
+   "peak_ditch_flow_design_L_per_s": 22.02453607238324
+  },
+  {
+   "start": [
+    0.02,
+    0.0002
+   ],
+   "phi_min": 387.32837852821444,
+   "riverbed_leakance_per_d": 0.12032463391637986,
+   "specific_storage_per_m": 7.881952927740953e-05,
+   "peak_head_pz3_design_m": 30.02026355453414,
+   "max_river_inflow_volume_design_m3": 15988.822171282249,
+   "peak_ditch_flow_design_L_per_s": 22.02453584126973
+  },
+  {
+   "start": "stated, Nelder-Mead",
+   "phi_min": 387.3283781575416,
+   "riverbed_leakance_per_d": 0.12032456246755008,
+   "specific_storage_per_m": 7.881858291365176e-05,
+   "peak_head_pz3_design_m": 30.02026394624206,
+   "max_river_inflow_volume_design_m3": 15988.81797079521,
+   "peak_ditch_flow_design_L_per_s": 22.024536180764976,
+   "nfev": 111
+  }
+ ],
+ "optimiser_spread": {
+  "phi_min": 3.70584473330382e-07,
+  "riverbed_leakance_per_d": 7.652408555436363e-08,
+  "specific_storage_per_m": 9.087721470935365e-10,
+  "peak_head_pz3_design_m": 4.42989190219123e-07,
+  "max_river_inflow_volume_design_m3": 0.004356998417279101,
+  "peak_ditch_flow_design_L_per_s": 1.7261772704557643e-06
+ },
+ "optimiser_spread_over_tol": {
+  "phi_min": 2.3919269402531487e-08,
+  "riverbed_leakance_per_d": 2.119933933057086e-05,
+  "specific_storage_per_m": 0.0002882447373284928,
+  "peak_head_pz3_design_m": 4.42989190219123e-05,
+  "max_river_inflow_volume_design_m3": 1.36251386373381e-05,
+  "peak_ditch_flow_design_L_per_s": 2.6125064409721868e-06
+ },
+ "time_steps_halved_recalibrated": {
+  "answer": {
+   "phi_min": 403.4552113033554,
+   "riverbed_leakance_per_d": 0.1204027540137556,
+   "specific_storage_per_m": 8.363417600746305e-05,
+   "peak_head_pz3_design_m": 30.018677358165,
+   "max_river_inflow_volume_design_m3": 16006.0317406292,
+   "peak_ditch_flow_design_L_per_s": 22.01276192932862
+  },
+  "shift_over_tol": {
+   "phi_min": 1.0409018335120006,
+   "riverbed_leakance_per_d": 0.021640073824334628,
+   "specific_storage_per_m": 1.5271236272549031,
+   "peak_head_pz3_design_m": 0.15862049160197955,
+   "max_river_inflow_volume_design_m3": 0.053817011918562474,
+   "peak_ditch_flow_design_L_per_s": 0.017819736763768294
+  }
+ },
+ "time_step_halved_fixed_parameters": {
+  "change": {
+   "peak_head_pz3_design_m": 0.0020810356238989414,
+   "max_river_inflow_volume_design_m3": 0.4813698004982143,
+   "peak_ditch_flow_design_L_per_s": 0.013505239488694087
+  },
+  "shift_over_tol": {
+   "peak_head_pz3_design_m": 0.20810356238989414,
+   "max_river_inflow_volume_design_m3": 0.0015053322584660956,
+   "peak_ditch_flow_design_L_per_s": 0.020439688179748505
+  }
+ },
+ "cumulative_budget_end_of_design_run_m3": {
+  "STO-SS_IN": 1823.6884765625,
+  "DRN_IN": 0.0,
+  "RIV_IN": 16007.7578125,
+  "GHB_IN": 199.91610717773438,
+  "TOTAL_IN": 18031.36328125,
+  "STO-SS_OUT": 1854.0166015625,
+  "DRN_OUT": 11390.8046875,
+  "RIV_OUT": 371.9598083496094,
+  "GHB_OUT": 4414.5810546875,
+  "TOTAL_OUT": 18031.36328125,
+  "IN-OUT": 1.0378000325772518e-07,
+  "PERCENT_DISCREPANCY": 0.0,
+  "tslen": 4.591634678053128e-41
+ },
+ "net_river_volume_whole_run_from_obs_m3": 15635.798093016127,
+ "net_river_volume_whole_run_from_listing_m3": 15635.7978515625,
+ "pre_flood_river_flow_m3_per_d": -52.72399355505604,
+ "state_check": {
+  "min_head_at_piezometers_m": 28.81787482929327,
+  "aquifer_top_m": 28.0,
+  "note": "heads stay above the top of the gravel (confined throughout) and above the river bottom (24 m)"
+ }
+}

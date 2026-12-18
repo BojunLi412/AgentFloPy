@@ -1,0 +1,43 @@
+{
+  "reference": {
+    "nh4_well_steady_mg_per_L": 5.514496449019263,
+    "no3_well_steady_mg_per_L": 60.40227779657437
+  },
+  "nh4_budget_g_per_d": {
+    "STORAGE-AQUEOUS": -0.005137793066785636,
+    "DECAY-AQUEOUS": -5398.747011172609,
+    "STORAGE-SORBED": -0.043671241067694294,
+    "DECAY-SORBED": 0.0,
+    "FLOW-JA-FACE": -1.189675913337851e-09,
+    "SOURCE-SINK MIX": 5398.795820205554
+  },
+  "no3_budget_g_per_d": {
+    "STORAGE-AQUEOUS": -1.459662214959301e-09,
+    "DECAY-AQUEOUS": -11933.716566697945,
+    "FLOW-JA-FACE": 6.591290002688766e-08,
+    "SOURCE-SINK MIX": -6623.994759739481,
+    "SRC": 18557.711326504803
+  },
+  "nh4_decayed_as_N_g_per_d": 4192.2746083542925,
+  "no3_src_as_N_g_per_d": 4192.275700766931,
+  "nstp200": {
+    "nh4_well_steady_mg_per_L": {
+      "value": 5.514496473236041,
+      "rel_change": 4.391475838308892e-09
+    },
+    "no3_well_steady_mg_per_L": {
+      "value": 60.402277890052936,
+      "rel_change": 1.5476000623743278e-09
+    }
+  },
+  "d5m_informational": {
+    "nh4_well_steady_mg_per_L": {
+      "value": 5.805071234153857,
+      "rel_change": 0.05269289550204933
+    },
+    "no3_well_steady_mg_per_L": {
+      "value": 61.82445466765952,
+      "rel_change": 0.02354508675773504
+    }
+  }
+}

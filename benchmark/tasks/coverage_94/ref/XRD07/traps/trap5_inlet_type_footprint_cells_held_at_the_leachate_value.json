@@ -1,0 +1,25 @@
+{
+ "what": "The six footprint cells are held at 2,000 and then 200 ug/L (CNC) instead of receiving recharge with that concentration.",
+ "options": {
+  "source": "cnc"
+ },
+ "answer": {
+  "c_mwa_30yr_ug_L": 80.96058537011871,
+  "c_mwc_2yr_ug_L": 10.085569815052073,
+  "t_mwb_below_10_yr": null,
+  "mass_degraded_kg": 134.50606383264247
+ },
+ "reference": {
+  "c_mwa_30yr_ug_L": 4.311,
+  "c_mwc_2yr_ug_L": 5.4822,
+  "t_mwb_below_10_yr": 10.7371,
+  "mass_degraded_kg": 55.7129
+ },
+ "shift_in_units_of_tol": {
+  "c_mwa_30yr_ug_L": 177.8,
+  "c_mwc_2yr_ug_L": 8.4,
+  "t_mwb_below_10_yr": "no value (never below the limit): fails",
+  "mass_degraded_kg": 47.14
+ },
+ "fails": true
+}

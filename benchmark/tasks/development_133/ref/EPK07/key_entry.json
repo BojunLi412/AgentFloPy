@@ -1,0 +1,7 @@
+{
+ "answer": {
+  "outlet_flow_cfs": 6.988304301711485
+ },
+ "reference_script": "ref/EPK07/model.py",
+ "verification": "Closed-form mass balance: Q_out = 3.5 cfs + sum over 35 clay-loam cells of (0.45-0.20 in/h)*1600 m2 (silt loam rejects nothing) = 6.98830 cfs; MF6 UZF->MVR->SFR gives 6.98830 cfs (identical to 1e-12). Steady state, no grid dependence. Trap (in/h treated as in/d for vks): 19.95 cfs (+185 %, 93x tol)."
+}

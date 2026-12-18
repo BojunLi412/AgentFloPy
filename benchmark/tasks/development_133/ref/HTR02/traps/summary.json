@@ -1,0 +1,66 @@
+{
+  "t1_kd_not_converted": {
+    "min_interception_rate_L_per_s": {
+      "value": 0.0,
+      "shift": -0.97216796875,
+      "rel_shift": -1.0,
+      "shift_over_tol": 16.666666666666668,
+      "outside_tol": true
+    },
+    "max_dca_mw_no_pumping_ug_per_L": {
+      "value": 1.262356708166457e-64,
+      "shift": -15.548929558416672,
+      "rel_shift": -1.0,
+      "shift_over_tol": 16.666666666666668,
+      "outside_tol": true
+    }
+  },
+  "t2_decay_dissolved_only": {
+    "min_interception_rate_L_per_s": {
+      "value": 1.5517578125,
+      "shift": 0.57958984375,
+      "rel_shift": 0.5961828227021597,
+      "shift_over_tol": 9.936380378369329,
+      "outside_tol": true
+    },
+    "max_dca_mw_no_pumping_ug_per_L": {
+      "value": 31.832346131718424,
+      "shift": 16.28341657330175,
+      "rel_shift": 1.04723714337541,
+      "shift_over_tol": 17.453952389590167,
+      "outside_tol": true
+    }
+  },
+  "t3_loading_not_converted_to_grams": {
+    "min_interception_rate_L_per_s": {
+      "value": 0.0,
+      "shift": -0.97216796875,
+      "rel_shift": -1.0,
+      "shift_over_tol": 16.666666666666668,
+      "outside_tol": true
+    },
+    "max_dca_mw_no_pumping_ug_per_L": {
+      "value": 0.015548823648171308,
+      "shift": -15.533380734768501,
+      "rel_shift": -0.9990000068114172,
+      "shift_over_tol": 16.65000011352362,
+      "outside_tol": true
+    }
+  },
+  "t4_compliance_at_final_time_only": {
+    "min_interception_rate_L_per_s": {
+      "value": 0.0,
+      "shift": -0.97216796875,
+      "rel_shift": -1.0,
+      "shift_over_tol": 16.666666666666668,
+      "outside_tol": true
+    },
+    "max_dca_mw_no_pumping_ug_per_L": {
+      "value": 1.797889992293559e-08,
+      "shift": -15.548929540437772,
+      "rel_shift": -0.999999998843721,
+      "shift_over_tol": 16.666666647395353,
+      "outside_tol": true
+    }
+  }
+}

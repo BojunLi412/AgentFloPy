@@ -1,0 +1,27 @@
+{
+ "what": "EW-1 connected to layer 3 only although its screen (-12 to -34 ft) spans layers 3 and 4.",
+ "options": {
+  "ew_layers": [
+   3
+  ]
+ },
+ "answer": {
+  "mass_removed_lb": 12.866346856591333,
+  "c_ew1_10yr_ug_L": 39.34657578036584,
+  "c_mw5_10yr_ug_L": 37.55570728236074,
+  "capture_fraction_ew1": 0.5625
+ },
+ "reference": {
+  "mass_removed_lb": 7.314,
+  "c_ew1_10yr_ug_L": 23.6891,
+  "c_mw5_10yr_ug_L": 37.5748,
+  "capture_fraction_ew1": 0.3438
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_lb": 7.59,
+  "c_ew1_10yr_ug_L": 8.26,
+  "c_mw5_10yr_ug_L": 0.01,
+  "capture_fraction_ew1": 4.37
+ },
+ "fails": true
+}

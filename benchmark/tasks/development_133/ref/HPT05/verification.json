@@ -1,0 +1,59 @@
+{
+ "reference": {
+  "river_fraction": 0.42456127402254495,
+  "min_travel_time_d": 87.01086597955059
+ },
+ "dis_uniform_10m": {
+  "answer": {
+   "river_fraction": 0.4335765038488757,
+   "min_travel_time_d": 86.41179092696673
+  },
+  "info": {
+   "ncpl": 9600,
+   "nriver": 720,
+   "n_captured": 473,
+   "median_capt_d": 393.2966171669889
+  },
+  "diff": {
+   "river_fraction": 0.00901522982633074,
+   "min_travel_time_d": 0.5990750525838564
+  },
+  "rel_diff_time": 0.006885060225979728
+ },
+ "disv_level3_5m": {
+  "answer": {
+   "river_fraction": 0.42864395242471814,
+   "min_travel_time_d": 84.54019923949578
+  },
+  "info": {
+   "ncpl": 9312,
+   "nriver": 2880,
+   "n_captured": 1852,
+   "median_capt_d": 369.7525355253466
+  },
+  "diff": {
+   "river_fraction": 0.00408267840217319,
+   "min_travel_time_d": 2.47066674005481
+  },
+  "rel_diff_time": 0.028394921855340108
+ },
+ "gwt_100yr_100steps": {
+  "answer": {
+   "river_fraction": 0.42570330084482083,
+   "min_travel_time_d": 87.01086597955059
+  },
+  "info": {
+   "ncpl": 2790,
+   "nriver": 720,
+   "n_captured": 465,
+   "median_capt_d": 383.4166885973969
+  },
+  "diff": {
+   "river_fraction": 0.0011420268222758767,
+   "min_travel_time_d": 0.0
+  },
+  "rel_diff_time": 0.0
+ },
+ "gwt_budget_wel_mass_out_rate": 1698.2451,
+ "fraction_from_budget": 0.424561275
+}

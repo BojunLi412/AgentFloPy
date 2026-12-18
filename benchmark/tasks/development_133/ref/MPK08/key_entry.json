@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "lake_cl_10yr_mg_per_L": 70.24158486330796,
+  "lake_cl_30yr_mg_per_L": 133.60208526993577
+ },
+ "reference_script": "ref/MPK08/model.py",
+ "verification": "Grid fixed (100 m). Steady lake stage 48.346 m; lake water budget gw in 800.1, gw out -352.7, rain 619.9, creek 611.6, evap -1679.0 m3/d. Time step 10 d -> 5 d: 70.242 -> 70.233 (-0.01%), 133.602 -> 133.603 mg/L (+0.001%). Advection scheme TVD -> upstream: 71.55 (+1.9%), 133.00 (-0.45%) (tol 4%). Traps (tol 4% rel): no CHD SSM -> 69.13 (-1.6%, 0.4x) / 61.91 mg/L (-53.7%, 13.4x); no LKT EXT-INFLOW conc -> 59.21 (-15.7%, 3.9x) / 110.83 (-17.0%, 4.3x); no bathymetry table (flat footprint) -> 68.54 (-2.4%, 0.6x) / 122.06 (-8.6%, 2.2x). All traps Normal termination."
+}

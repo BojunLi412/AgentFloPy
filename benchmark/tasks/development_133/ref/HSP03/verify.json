@@ -1,0 +1,14 @@
+{
+ "no_newton": {
+  "volume_pumped_m3": 1774843.3106933762,
+  "n_shutdowns": 54
+ },
+ "dvclose_1e-4": {
+  "volume_pumped_m3": 1774843.3106933762,
+  "n_shutdowns": 54
+ },
+ "reference": {
+  "volume_pumped_m3": 1774843.3106933762,
+  "n_shutdowns": 54
+ }
+}

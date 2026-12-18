@@ -1,0 +1,8 @@
+{
+ "vertical_sd_m_ath1_0.3_atv_0.03 (MT3D habit)": 5.721083855814236,
+ "vertical_sd_m_ath1_0.3_ath2_0.03": 3.0541553318603913,
+ "vertical_sd_m_ath1_0.3_ath2_0.3": 5.721083855815856,
+ "theory_sqrt(2*alpha*x)_alpha_0.03_m": 3.024896692450835,
+ "theory_sqrt(2*alpha*x)_alpha_0.3_m": 9.565563234854496,
+ "reading": "giving ATV does nothing for horizontal flow: the plume spreads vertically as with ATH2 = ATH1 = 0.3 m"
+}

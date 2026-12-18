@@ -1,0 +1,41 @@
+{
+ "task": "HSS05",
+ "trap": 4,
+ "name": "ats_without_cap",
+ "trap_type": "time_discretization",
+ "description": "Adaptive time stepping trusted to follow the flood by itself: DTMAX left at the period length. MF6 only shortens a step when the solver struggles; otherwise the step doubles every step whatever the heads do.",
+ "keys": {
+  "peak_head_rw4_ft": {
+   "ref": 21.6340181102,
+   "value": 20.0333648316,
+   "shift": -1.6006532785999994,
+   "tol_abs": 0.25,
+   "ratio": 6.402613114399998
+  },
+  "peak_relief_flow_gpm": {
+   "ref": 2010.4298046747833,
+   "value": 1707.8849500724657,
+   "shift": -302.5448546023176,
+   "tol_abs": 80.41719218699133,
+   "ratio": 3.7621912227278527
+  },
+  "peak_channel_stage_ft": {
+   "ref": 8.289421707168573,
+   "value": 8.147350096973614,
+   "shift": -0.14207161019495906,
+   "tol_abs": 0.04,
+   "ratio": 3.5517902548739766
+  },
+  "relief_volume_acre_ft": {
+   "ref": 12.337438995142582,
+   "value": 10.196698299133304,
+   "shift": -2.140740696009278,
+   "tol_abs": 0.4934975598057033,
+   "ratio": 4.337895200235876
+  }
+ },
+ "max_shift_over_tol": 6.402613114399998,
+ "proven": true,
+ "comfortable": true,
+ "note": "dtmax_2h_everywhere: peak_head_rw4_ft 21.5391 (0.4 tol), peak_relief_flow_gpm 1992.5909 (0.2 tol), peak_channel_stage_ft 8.2812 (0.2 tol), relief_volume_acre_ft 12.4376 (0.2 tol)"
+}

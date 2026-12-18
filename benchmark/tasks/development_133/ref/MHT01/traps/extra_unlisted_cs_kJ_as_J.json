@@ -1,0 +1,31 @@
+{
+ "trap": "solid heat capacity 0.85 kJ/kg/K entered as 0.85",
+ "kwargs": {
+  "cs": 0.85
+ },
+ "keys": {
+  "temp_mw1_2yr_C": {
+   "value": 22.18868617086486,
+   "ref": 22.18604202555201,
+   "shift": 0.0026441453128498438,
+   "tol": [
+    "abs",
+    0.5
+   ],
+   "tol_abs": 0.5,
+   "shift_over_tol": 0.0052882906256996876
+  },
+  "temp_mw2_2yr_C": {
+   "value": 12.206384844071739,
+   "ref": 11.905975894038365,
+   "shift": 0.30040895003337376,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 1.0013631667779126
+  }
+ },
+ "any_key_outside_tol": true
+}

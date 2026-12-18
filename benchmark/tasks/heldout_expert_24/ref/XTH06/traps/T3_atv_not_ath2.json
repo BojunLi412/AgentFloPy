@@ -1,0 +1,55 @@
+{
+ "trap": "T3_atv_not_ath2",
+ "trap_type": "mf6_behavior",
+ "description": "vertical transverse dispersivity entered as ATV only: for horizontal flow MF6 uses ATH2 (defaulting to ATH1)",
+ "variant": {
+  "atv_only": true
+ },
+ "keys": {
+  "seepage_nitrate_fw_mgN_per_L": {
+   "value": 5.523565266707445,
+   "shift": -4.896055165148834,
+   "shift_over_tol": 11.74720134281463
+  },
+  "creek_inflow_nitrate_fw_mgN_per_L": {
+   "value": 2.7385110904966816,
+   "shift": -2.9347627868480584,
+   "shift_over_tol": 10.345923184027964
+  },
+  "pw1_nitrate_mgN_per_L": {
+   "value": 10.9296499450445,
+   "shift": -2.72380851859616,
+   "shift_over_tol": 3.98991731779856
+  },
+  "denitrification_kgN_per_yr": {
+   "value": 5379.653143532384,
+   "shift": 2031.002143057417,
+   "shift_over_tol": 12.130270624017509
+  }
+ },
+ "keys_beyond_tol": [
+  "seepage_nitrate_fw_mgN_per_L",
+  "creek_inflow_nitrate_fw_mgN_per_L",
+  "pw1_nitrate_mgN_per_L",
+  "denitrification_kgN_per_yr"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "seepage_nitrate_fw_mgN_per_L": [
+   "rel",
+   0.04
+  ],
+  "creek_inflow_nitrate_fw_mgN_per_L": [
+   "rel",
+   0.05
+  ],
+  "pw1_nitrate_mgN_per_L": [
+   "rel",
+   0.05
+  ],
+  "denitrification_kgN_per_yr": [
+   "rel",
+   0.05
+  ]
+ }
+}

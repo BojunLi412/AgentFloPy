@@ -1,0 +1,78 @@
+{
+ "reference": {
+  "et_flow_m3_per_d": 117.82978871172826,
+  "head_grove_m": 8.289269570645144
+ },
+ "grove_head_range_m": [
+  8.289269570645144,
+  8.590482470047212
+ ],
+ "et_surface_and_extinction_elevation_m": [
+  10.0,
+  6.0
+ ],
+ "variants": {
+  "grid_x3": {
+   "et_flow_m3_per_d": 118.04373533206939,
+   "head_grove_m": 8.291518150883714
+  },
+  "grid_x5": {
+   "et_flow_m3_per_d": 118.06098513926835,
+   "head_grove_m": 8.291698789377255
+  },
+  "newton": {
+   "et_flow_m3_per_d": 117.91994928365206,
+   "head_grove_m": 8.291411782010444
+  },
+  "default_solver_start_1": {
+   "et_flow_m3_per_d": 117.83939035047375,
+   "head_grove_m": 8.289590188790857
+  },
+  "default_solver_start_6.5": {
+   "et_flow_m3_per_d": 117.79229504461664,
+   "head_grove_m": 8.288415389515963
+  },
+  "default_solver_start_9": {
+   "et_flow_m3_per_d": 117.83939148044732,
+   "head_grove_m": 8.289590160365163
+  },
+  "default_solver_start_10": {
+   "et_flow_m3_per_d": 117.8206412791276,
+   "head_grove_m": 8.289024628348203
+  }
+ },
+ "rel_diff_et": {
+  "grid_x3": 0.0018157260797992958,
+  "grid_x5": 0.0019621220581640397,
+  "newton": 0.0007651763862903671,
+  "default_solver_start_1": 8.148736283475344e-05,
+  "default_solver_start_6.5": 0.0003182019379102119,
+  "default_solver_start_9": 8.14969527149767e-05,
+  "default_solver_start_10": 7.763259784021592e-05
+ },
+ "abs_diff_head_m": {
+  "grid_x3": 0.002248580238569886,
+  "grid_x5": 0.0024292187321108827,
+  "newton": 0.0021422113652995733,
+  "default_solver_start_1": 0.0003206181457127144,
+  "default_solver_start_6.5": 0.0008541811291813417,
+  "default_solver_start_9": 0.0003205897200189156,
+  "default_solver_start_10": 0.0002449422969412751
+ },
+ "confined_instead_of_unconfined": {
+  "et_flow_m3_per_d": 120.81349150737282,
+  "head_grove_m": 8.36894836442509
+ },
+ "stated_start_and_closure_1e-6_difference_over_tolerance": {
+  "MF6_DEFAULT": 2.5632096622985046e-05,
+  "SIMPLE": 2.5632096622985046e-05,
+  "MODERATE": 1.143405925198557e-06,
+  "COMPLEX": 4.498231594614785e-06
+ },
+ "outer_closure_1e-6_only": {
+  "MF6_DEFAULT": "MF6 did not converge",
+  "SIMPLE": "MF6 did not converge",
+  "MODERATE": 1.0151394510179065e-05,
+  "COMPLEX": 8.461248176179955e-06
+ }
+}

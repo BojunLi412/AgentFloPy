@@ -1,0 +1,21 @@
+{
+ "trap": "unit_conversion",
+ "description": "simulation length of 36 hours entered as 36 (days) instead of 1.5 days",
+ "keys": {
+  "head_300m_m": {
+   "reference": 11.392932112656675,
+   "trap": 11.881220706811732,
+   "shift": 0.48828859415505654,
+   "tolerance": 0.03,
+   "shift_over_tol": 16.27628647183522
+  },
+  "head_600m_m": {
+   "reference": 10.8716493159498,
+   "trap": 11.763540821577042,
+   "shift": 0.8918915056272425,
+   "tolerance": 0.03,
+   "shift_over_tol": 29.729716854241417
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

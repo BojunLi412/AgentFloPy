@@ -1,0 +1,21 @@
+{
+ "trap": "unit_conversion",
+ "description": "pumping rate 500 L/min entered as 500 m3/d (correct: 500 x 1.44 = 720 m3/d)",
+ "keys": {
+  "drawdown_obs_m": {
+   "reference": 34.64454689581315,
+   "trap": 24.0587131205289,
+   "shift": -10.58583377528425,
+   "tolerance": 1.0393364068743944,
+   "shift_over_tol": 10.185185186689575
+  },
+  "drawdown_far_corner_m": {
+   "reference": 34.21438893453275,
+   "trap": 23.759992312597852,
+   "shift": -10.454396621934897,
+   "tolerance": 1.0264316680359824,
+   "shift_over_tol": 10.185185188156538
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

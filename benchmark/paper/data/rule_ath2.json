@@ -1,0 +1,41 @@
+{
+ "geometry": {
+  "nlay": 20,
+  "ncol": 100,
+  "dx": 5.0,
+  "dz": 1.0,
+  "source_layers": [
+   10,
+   11
+  ],
+  "source_col": 3,
+  "probe_layer": 5,
+  "probe_col": 51,
+  "probe_x_m": 252.5,
+  "dispersion": {
+   "atv_only": {
+    "alh": 10.0,
+    "ath1": 1.0,
+    "atv": 0.1
+   },
+   "ath2": {
+    "alh": 10.0,
+    "ath1": 1.0,
+    "ath2": 0.1,
+    "atv": 0.1
+   }
+  }
+ },
+ "values": {
+  "atv_only": {
+   "c_5m_above": 0.32373719742517676,
+   "c_centre": 0.3237373546813869,
+   "sigma_z_m": 5.766280511283433
+  },
+  "ath2": {
+   "c_5m_above": 0.1496569912301512,
+   "c_centre": 0.18882337305373503,
+   "sigma_z_m": 5.370456248905305
+  }
+ }
+}

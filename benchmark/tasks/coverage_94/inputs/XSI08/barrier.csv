@@ -1,0 +1,7 @@
+item,value,unit
+barrier_line_x,3350,ft from the ocean outcrop
+injection_start,2028-01-01,date
+injected_water_tds,700,mg/L
+screen_top,-120,ft msl
+screen_bottom,-220,ft msl
+maximum_plant_capacity,150,acre-ft per year per 1000 ft of coast

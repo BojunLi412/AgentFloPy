@@ -1,0 +1,25 @@
+{
+ "what": "constant-temperature package (11 C) of the Eastfield heat model left on the cells of the shared edge",
+ "keys": {
+  "temp_bw_present_C": {
+   "reference": 13.3275,
+   "trap": 11.0,
+   "shift_in_tol": -7.76
+  },
+  "temp_rise_bw_C": {
+   "reference": 0.7039,
+   "trap": -0.0,
+   "shift_in_tol": -12.5
+  },
+  "heat_stored_east_change_MWh": {
+   "reference": 2523.8436,
+   "trap": 0.0001,
+   "shift_in_tol": -20.0
+  }
+ },
+ "max_abs_shift_in_tol": 20.0,
+ "temperature_range_C": [
+  11.0,
+  22.54
+ ]
+}

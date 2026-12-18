@@ -1,0 +1,35 @@
+{
+ "trap": "SFE given the temperature of the reach INFLOW only: the two tile-drain outfalls are RUNOFF in the SFR package and enter at 0 C unless a RUNOFF temperature is set",
+ "trap_type": "mf6_behavior",
+ "answer": {
+  "t_gauge_C": 16.9088989008,
+  "q_gauge_Ls": 165.54531776388887,
+  "excess_heat_GJ": 4738.976132831055,
+  "css_t_streambedk_K": -0.11348043999994673,
+  "css_t_bedconductivity_K": -0.21061413000005302,
+  "css_t_irrigationtemp_K": 2.086788469999945,
+  "css_q_streambedk_Ls": 3.156996643517118,
+  "css_excess_inflowtemp_GJ": 71136.1419940893
+ },
+ "reference": {
+  "t_gauge_C": 17.6205298137,
+  "q_gauge_Ls": 165.54531776388887,
+  "excess_heat_GJ": 8558.610420259682,
+  "css_t_streambedk_K": -0.12641621999982533,
+  "css_t_bedconductivity_K": -0.2229231499999429,
+  "css_t_irrigationtemp_K": 2.08678840999994,
+  "css_q_streambedk_Ls": 3.156996643517118,
+  "css_excess_inflowtemp_GJ": 71136.14204490822
+ },
+ "shift_over_tol": {
+  "t_gauge_C": 4.744206085999991,
+  "q_gauge_Ls": 0.0,
+  "excess_heat_GJ": 5.578642588969386,
+  "css_t_streambedk_K": 1.0232690077188258,
+  "css_t_bedconductivity_K": 0.5521642772360351,
+  "css_t_irrigationtemp_K": 3.594039809983897e-07,
+  "css_q_streambedk_Ls": 0.0,
+  "css_excess_inflowtemp_GJ": 1.4287793657458163e-08
+ },
+ "moves_a_key_beyond_tol": true
+}

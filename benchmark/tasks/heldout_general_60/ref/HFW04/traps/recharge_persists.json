@@ -1,0 +1,49 @@
+{
+ "variant": "recharge_persists",
+ "trap": "no RCH PERIOD block for the dry season -> MF6 keeps applying the wet-season recharge",
+ "trap_type": "default_values",
+ "keys": {
+  "t_depletion_40pct_d": {
+   "reference": 61.650006817999284,
+   "trap_value": 61.07552672641372,
+   "abs_shift": -0.5744800915855635,
+   "rel_shift": -0.009318410836214843,
+   "tol": [
+    "rel",
+    0.05
+   ],
+   "shift_over_tol": 0.18636821672429685
+  },
+  "depletion_150d_L_per_s": {
+   "reference": 13.007150899390867,
+   "trap_value": 13.068585587218674,
+   "abs_shift": 0.061434687827807366,
+   "rel_shift": 0.004723147159819941,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 0.1574382386606647
+  },
+  "q_gauge_150d_m3_per_s": {
+   "reference": 0.5025326040401419,
+   "trap_value": 0.5345765875163153,
+   "abs_shift": 0.03204398347617343,
+   "rel_shift": 0.06376498403994856,
+   "tol": [
+    "rel",
+    0.02
+   ],
+   "shift_over_tol": 3.1882492019974276
+  }
+ },
+ "keys_outside_tol": [
+  "q_gauge_150d_m3_per_s"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "q_gauge_steady_m3_per_s": 0.5476451729541735,
+  "h1min_end": 21.312118204533,
+  "h1_well_end": 22.790255546216486
+ }
+}

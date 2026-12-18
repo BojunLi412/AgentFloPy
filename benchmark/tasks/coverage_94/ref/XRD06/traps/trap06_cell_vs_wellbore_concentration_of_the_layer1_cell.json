@@ -1,0 +1,27 @@
+{
+ "what": "Correct model, but the pumped-water concentration is read from the layer-1 cell of EW-1 instead of the well (MWT) concentration.",
+ "options": {},
+ "answer": {
+  "mass_removed_kg": 6.49426299221925,
+  "c_ew1_15yr_ug_L": 18.070122687536117,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": null
+ },
+ "reference": {
+  "mass_removed_kg": 6.4943,
+  "c_ew1_15yr_ug_L": 15.5581,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": 11.0
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 0.0,
+  "c_ew1_15yr_ug_L": 2.02,
+  "fraction_to_fw2": 0.0,
+  "q_min_m3_per_h": "not computed in this run"
+ },
+ "fails": true,
+ "cells_ew1": [
+  18.070122687536117,
+  7.547211791737228
+ ]
+}

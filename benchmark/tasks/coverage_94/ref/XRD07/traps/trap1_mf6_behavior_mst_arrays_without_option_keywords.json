@@ -1,0 +1,25 @@
+{
+ "what": "Decay and sorption arrays in MST without the options FIRST_ORDER_DECAY and SORPTION: warnings in the listing, Normal termination, no degradation and no retardation.",
+ "options": {
+  "mst_keywords": false
+ },
+ "answer": {
+  "c_mwa_30yr_ug_L": 10.199952058189563,
+  "c_mwc_2yr_ug_L": 4.066234194353952,
+  "t_mwb_below_10_yr": 8.298785090254865,
+  "mass_degraded_kg": 0.0
+ },
+ "reference": {
+  "c_mwa_30yr_ug_L": 4.311,
+  "c_mwc_2yr_ug_L": 5.4822,
+  "t_mwb_below_10_yr": 10.7371,
+  "mass_degraded_kg": 55.7129
+ },
+ "shift_in_units_of_tol": {
+  "c_mwa_30yr_ug_L": 13.66,
+  "c_mwc_2yr_ug_L": 2.58,
+  "t_mwb_below_10_yr": 4.54,
+  "mass_degraded_kg": 33.33
+ },
+ "fails": true
+}

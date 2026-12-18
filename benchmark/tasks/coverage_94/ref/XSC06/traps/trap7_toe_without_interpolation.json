@@ -1,0 +1,19 @@
+{
+ "what": "toe taken as the centre of the first cell of row 8, layer 8 with less than 17.5 kg/m3 (no interpolation between cell centres)",
+ "keys": {
+  "toe_base_m": {
+   "reference": 602.1629,
+   "trap": 625.0,
+   "shift_in_tol": 2.28
+  },
+  "toe_advance_m": {
+   "reference": 148.6395,
+   "trap": 150.0,
+   "shift_in_tol": 0.11
+  }
+ },
+ "max_abs_shift_in_tol": 2.28,
+ "note": {
+  "centre_of_the_last_cell_above_17.5": 575.0
+ }
+}

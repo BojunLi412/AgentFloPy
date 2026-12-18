@@ -1,0 +1,34 @@
+{
+ "1_mf6_flw_bound_ignored": [
+  "headgate_volume_acft",
+  "headgate_q_hour72_cfs",
+  "gauge_depth_hour72_ft",
+  "tail_depth_hour72_ft"
+ ],
+ "2_mf6_cdb_gravity_not_converted_ft_s": [
+  "tail_depth_hour72_ft"
+ ],
+ "3_mf6_lengthconv_1.486_ft_s": [
+  "seepage_volume_acft",
+  "gauge_depth_hour72_ft"
+ ],
+ "4_exchange_cfact_area": [
+  "headgate_volume_acft",
+  "seepage_volume_acft",
+  "headgate_q_hour72_cfs"
+ ],
+ "5_sign_cdb_simvals_not_negated": [
+  "headgate_volume_acft",
+  "seepage_volume_acft",
+  "headgate_q_hour72_cfs",
+  "gauge_depth_hour72_ft",
+  "tail_depth_hour72_ft"
+ ],
+ "6_bc_normal_depth_tail": [
+  "tail_depth_hour72_ft"
+ ],
+ "7_geometry_rectangular_channel": [
+  "gauge_depth_hour72_ft",
+  "tail_depth_hour72_ft"
+ ]
+}

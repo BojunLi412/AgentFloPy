@@ -1,0 +1,15 @@
+{
+  "trap": "trap4_regional_head_fixed_on_model_edge",
+  "kwargs": {
+    "ghb_as_chd": true
+  },
+  "answer": {
+    "Q_max_L_per_s": 76.6326904296875
+  },
+  "reference": {
+    "Q_max_L_per_s": 50.67291259765625
+  },
+  "shift": {
+    "Q_rel": 0.5123008822909452
+  }
+}

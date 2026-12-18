@@ -1,0 +1,14 @@
+{
+ "trap": "boundary_type",
+ "description": "estuary as fixed head 0 m (CHD) instead of GHB with 2.5 m2/d per cell: the bed resistance is lost, the flow is 1.6 times larger and the front arrives much earlier",
+ "keys": {
+  "conc_mw_mg_per_L": {
+   "reference": 140.66899193240783,
+   "trap": 237.7970115782874,
+   "shift": 97.12801964587956,
+   "tolerance": 7.033449596620392,
+   "shift_over_tol": 13.809442765119133
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

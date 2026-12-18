@@ -1,0 +1,34 @@
+{
+ "task": "HSS04",
+ "trap": 4,
+ "name": "ten_equal_steps_per_period",
+ "trap_type": "time_discretization",
+ "description": "Stress periods only at the stated dates, 10 equal time steps in each (about 32 days): the pulse of water after caving is smeared and the 30-day inflow is interpolated inside one step.",
+ "keys": {
+  "pumped_volume_ML": {
+   "ref": 5715.455853149781,
+   "value": 5712.133625817279,
+   "shift": -3.3222273325027345,
+   "tol_abs": 171.46367559449342,
+   "ratio": 0.0193756917958513
+  },
+  "inflow_after_lw1_caving_L_per_s": {
+   "ref": 244.83501902187402,
+   "value": 191.1738954838211,
+   "shift": -53.66112353805292,
+   "tol_abs": 12.241750951093701,
+   "ratio": 4.383451660831144
+  },
+  "drawdown_vw2_day7300_m": {
+   "ref": 116.72255992353595,
+   "value": 116.70973601003395,
+   "shift": -0.012823913502003847,
+   "tol_abs": 3.5016767977060783,
+   "ratio": 0.0036622207710330936
+  }
+ },
+ "max_shift_over_tol": 4.383451660831144,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'one_step': 10, 'no_window_break': True}; IMS set 0; TVS 'Setting' lines in the listing: 3600; farm-bore drawdown max 0.577 m"
+}

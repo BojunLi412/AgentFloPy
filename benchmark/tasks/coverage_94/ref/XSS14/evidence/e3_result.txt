@@ -1,0 +1,9 @@
+ages (yr) in cells 1, 5, 6 and 10
+A  no SSM entry                               6.0      30.0      36.0     121.1
+B  GHB AUX age 500                          506.0     530.0     536.0     621.1    B - A:     500.0     500.0     500.0     500.0
+C  EVT AUXMIXED 0, run of 1e4 yr              6.0      30.0      51.3   99215.9
+C  EVT AUXMIXED 0, run of 1e5 yr              6.0      30.0      51.3  999215.9    (no steady state: grows with the run time)
+D  porosity 0.30 (A has 0.10)                18.0      89.9     107.9     363.2    D / A:  3.000  3.000  3.000  3.000
+E  cells 30 m thick, convertible: head in cell 1 8.774 m, age 6.041 yr; porosity x area x saturated thickness / inflow = 6.041 yr (with the full 30 m: 20.655 yr)
+   the same cells with icelltype 0:  head in cell 1 8.162 m, age 11.211 yr; porosity x area x 30 m / inflow = 11.211 yr (a non-convertible cell counts its full thickness although the head is below its top)
+F  DECAY +1, inflow age 500             the run stops:  Premature termination of simulation.

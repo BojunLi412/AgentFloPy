@@ -1,0 +1,253 @@
+{
+ "reference": {
+  "gauge_baseline_cfs": 14.9447,
+  "gauge_depth_baseline_ft": 1.1945,
+  "max_rate_gpm": 814.1,
+  "depletion_pct_at_max": 57.586
+ },
+ "tol": {
+  "gauge_baseline_cfs": [
+   "rel",
+   0.01
+  ],
+  "gauge_depth_baseline_ft": [
+   "abs",
+   0.03
+  ],
+  "max_rate_gpm": [
+   "rel",
+   0.04
+  ],
+  "depletion_pct_at_max": [
+   "abs",
+   2.0
+  ]
+ },
+ "traps": {
+  "T1_sfr_no_length_conversion": {
+   "trap_type": "mf6_behavior",
+   "settings": {
+    "cfg": {
+     "length_conversion": 1.0
+    }
+   },
+   "description": "SFR TIME_CONVERSION 86400 given but LENGTH_CONVERSION omitted: MF6 SFR ignores the model LENGTH_UNITS (feet) and evaluates Manning's equation as if lengths were metres (depth +27%).",
+   "keys": {
+    "gauge_baseline_cfs": {
+     "value": 14.8685,
+     "shift": -0.0762,
+     "shift_over_tol": 0.51
+    },
+    "gauge_depth_baseline_ft": {
+     "value": 1.4213,
+     "shift": 0.2268,
+     "shift_over_tol": 7.56
+    },
+    "max_rate_gpm": {
+     "value": 736.5,
+     "shift": -77.6,
+     "shift_over_tol": 2.383
+    },
+    "depletion_pct_at_max": {
+     "value": 59.051,
+     "shift": 1.465,
+     "shift_over_tol": 0.733
+    }
+   },
+   "max_shift_over_tol": 7.56
+  },
+  "T2_xs_stations_in_feet_as_xfraction": {
+   "trap_type": "mf6_behavior",
+   "settings": {
+    "cfg": {
+     "xs_mode": "absolute"
+    }
+   },
+   "description": "Surveyed stations (ft) entered directly as XFRACTION with RWID = 36 ft: MF6 multiplies XFRACTION by RWID, so the channel becomes 36 times wider.",
+   "keys": {
+    "gauge_baseline_cfs": {
+     "value": 15.4501,
+     "shift": 0.5054,
+     "shift_over_tol": 3.382
+    },
+    "gauge_depth_baseline_ft": {
+     "value": 0.2949,
+     "shift": -0.8996,
+     "shift_over_tol": 29.987
+    },
+    "max_rate_gpm": {
+     "value": 944.5,
+     "shift": 130.4,
+     "shift_over_tol": 4.004
+    },
+    "depletion_pct_at_max": {
+     "value": 73.64,
+     "shift": 16.054,
+     "shift_over_tol": 8.027
+    }
+   },
+   "max_shift_over_tol": 29.987
+  },
+  "T3_sto_period1_default_transient": {
+   "trap_type": "mf6_behavior",
+   "settings": {
+    "cfg": {
+     "ss_first": false
+    },
+    "check_bracket": false
+   },
+   "description": "STO with only TRANSIENT for period 2: MF6 makes period 1 transient (1 day from STRT = land surface), so the season does not start from the pre-season steady state.",
+   "keys": {
+    "gauge_baseline_cfs": {
+     "value": 25.8021,
+     "shift": 10.8574,
+     "shift_over_tol": 72.651
+    },
+    "gauge_depth_baseline_ft": {
+     "value": 1.518,
+     "shift": 0.3235,
+     "shift_over_tol": 10.783
+    },
+    "max_rate_gpm": {
+     "value": 1499.6,
+     "shift": 685.5,
+     "shift_over_tol": 21.051
+    },
+    "depletion_pct_at_max": {
+     "value": 57.35,
+     "shift": -0.236,
+     "shift_over_tol": 0.118
+    }
+   },
+   "max_shift_over_tol": 72.651
+  },
+  "T4_wel_silently_dropped_in_dry_cell_search": {
+   "trap_type": "mf6_behavior",
+   "settings": {
+    "cfg": {},
+    "hi": 4000.0,
+    "check_bracket": false
+   },
+   "description": "Standard formulation, bisection on [0, 4000] gpm: every trial rate above ~1,650 gpm dewaters the well cell, MF6 silently drops the WEL (zero extraction), the gauge flow returns towards baseline and the search converges on the upper bracket.",
+   "keys": {
+    "gauge_baseline_cfs": {
+     "value": 14.9447,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "gauge_depth_baseline_ft": {
+     "value": 1.1945,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "max_rate_gpm": {
+     "value": 3999.5,
+     "shift": 3185.4,
+     "shift_over_tol": 97.82
+    },
+    "depletion_pct_at_max": {
+     "value": 0.137,
+     "shift": -57.449,
+     "shift_over_tol": 28.724
+    }
+   },
+   "max_shift_over_tol": 97.82
+  },
+  "T5_streambed_K_m_per_d_as_ft_per_d": {
+   "trap_type": "unit_conversion",
+   "settings": {
+    "cfg": {
+     "m_to_ft": 1.0
+    }
+   },
+   "description": "Streambed K 0.60 m/d entered as 0.60 ft/d.",
+   "keys": {
+    "gauge_baseline_cfs": {
+     "value": 14.7795,
+     "shift": -0.1652,
+     "shift_over_tol": 1.105
+    },
+    "gauge_depth_baseline_ft": {
+     "value": 1.1888,
+     "shift": -0.0057,
+     "shift_over_tol": 0.19
+    },
+    "max_rate_gpm": {
+     "value": 1096.8,
+     "shift": 282.7,
+     "shift_over_tol": 8.681
+    },
+    "depletion_pct_at_max": {
+     "value": 36.0,
+     "shift": -21.586,
+     "shift_over_tol": 10.793
+    }
+   },
+   "max_shift_over_tol": 10.793
+  },
+  "T6_single_time_step_season": {
+   "trap_type": "time_discretization",
+   "settings": {
+    "cfg": {
+     "nstp": 1
+    }
+   },
+   "description": "The 120-day season solved with one time step.",
+   "keys": {
+    "gauge_baseline_cfs": {
+     "value": 14.9447,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "gauge_depth_baseline_ft": {
+     "value": 1.1945,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "max_rate_gpm": {
+     "value": 1033.1,
+     "shift": 219.0,
+     "shift_over_tol": 6.725
+    },
+    "depletion_pct_at_max": {
+     "value": 45.386,
+     "shift": -12.2,
+     "shift_over_tol": 6.1
+    }
+   },
+   "max_shift_over_tol": 6.725
+  },
+  "T7_well_row_counted_from_south": {
+   "trap_type": "grid_numbering",
+   "settings": {
+    "cfg": {
+     "well_row_from_south": true
+    }
+   },
+   "description": "Well (x, y) converted to a row index counted from the southern edge (row 1 is the NORTH edge in MF6 DIS): the well lands 650 ft south of the creek instead of 1,600 ft north of it.",
+   "keys": {
+    "gauge_baseline_cfs": {
+     "value": 14.9447,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "gauge_depth_baseline_ft": {
+     "value": 1.1945,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "max_rate_gpm": {
+     "value": 724.7,
+     "shift": -89.4,
+     "shift_over_tol": 2.745
+    },
+    "depletion_pct_at_max": {
+     "value": 64.718,
+     "shift": 7.132,
+     "shift_over_tol": 3.566
+    }
+   },
+   "max_shift_over_tol": 3.566
+  }
+ }
+}

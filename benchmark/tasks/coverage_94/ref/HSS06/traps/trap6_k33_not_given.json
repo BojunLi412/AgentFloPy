@@ -1,0 +1,55 @@
+{
+ "task": "HSS06",
+ "trap": 6,
+ "name": "k33_not_given",
+ "trap_type": "default_values",
+ "description": "Vertical K not entered: MF6 then uses K33 = K (isotropic sand and gravel).",
+ "keys": {
+  "reservoir_seepage_L_per_min": {
+   "ref": 4882.908690592356,
+   "value": 5083.517771972978,
+   "shift": 200.60908138062223,
+   "tol_abs": 146.48726071777068,
+   "ratio": 1.369464350672276
+  },
+  "trench_inflow_north_L_per_min": {
+   "ref": 2493.952945424587,
+   "value": 2568.081345382362,
+   "shift": 74.12839995777495,
+   "tol_abs": 74.81858836273761,
+   "ratio": 0.9907751747250766
+  },
+  "trench_inflow_south_L_per_min": {
+   "ref": 2388.9557451582,
+   "value": 2515.4364266440975,
+   "shift": 126.48068148589755,
+   "tol_abs": 71.668672354746,
+   "ratio": 1.7647973281804743
+  },
+  "head_pz_a_m": {
+   "ref": 101.1690319398568,
+   "value": 101.54039294921792,
+   "shift": 0.3713610093611237,
+   "tol_abs": 0.25,
+   "ratio": 1.4854440374444948
+  },
+  "head_pz_b_m": {
+   "ref": 111.22819078748991,
+   "value": 110.59092423867013,
+   "shift": -0.6372665488197811,
+   "tol_abs": 0.25,
+   "ratio": 2.5490661952791243
+  },
+  "head_pz_c_m": {
+   "ref": 108.98382337119507,
+   "value": 108.99184244466996,
+   "shift": 0.008019073474883953,
+   "tol_abs": 0.25,
+   "ratio": 0.03207629389953581
+  }
+ },
+ "max_shift_over_tol": 2.5490661952791243,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

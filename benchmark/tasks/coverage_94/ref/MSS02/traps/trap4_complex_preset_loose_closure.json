@@ -1,0 +1,34 @@
+{
+ "task": "MSS02",
+ "trap": 4,
+ "name": "complex_preset_loose_closure",
+ "trap_type": "solver_convergence",
+ "description": "IMS left at the COMPLEX preset (head closure 0.1 ft): MF6 reports normal termination after a few iterations of this 147,200-cell XT3D system, with a water-balance error of 5 %.",
+ "keys": {
+  "seepage_gpm_per_100ft": {
+   "ref": 30.923997633178022,
+   "value": 64.73841787045201,
+   "shift": 33.81442023727399,
+   "tol_abs": 0.9277199289953406,
+   "ratio": 36.44895315970282
+  },
+  "uplift_head_p1_ft": {
+   "ref": 520.8298952321663,
+   "value": 521.3217562030135,
+   "shift": 0.4918609708471422,
+   "tol_abs": 0.3,
+   "ratio": 1.639536569490474
+  },
+  "uplift_force_kip_per_ft": {
+   "ref": 59.415741543878525,
+   "value": 61.66704147873527,
+   "shift": 2.251299934856746,
+   "tol_abs": 1.4853935385969632,
+   "ratio": 1.5156252375940884
+  }
+ },
+ "max_shift_over_tol": 36.44895315970282,
+ "proven": true,
+ "comfortable": true,
+ "note": "head range in the trap run 506.00 to 532.00 ft; MF6 budget discrepancy -5.07 %"
+}

@@ -1,0 +1,43 @@
+{
+ "trap": "4_existing_model_setting_inflow",
+ "type": "existing_model_setting",
+ "what": "Creek inflow left at the delivered mean-flow value (180 L/s) instead of the 62 L/s gauged at S1 on the seepage-run day.",
+ "runs": {
+  "inflow_mean": {
+   "keys": {
+    "phi_min": {
+     "trap": 1082.0758257824632,
+     "reference": 10.890135704473927,
+     "shift_over_tol": 2459.07
+    },
+    "k_zone1_m_per_d": {
+     "trap": 93.26122416636775,
+     "reference": 42.37325845438848,
+     "shift_over_tol": 40.03
+    },
+    "streambed_k_m_per_d": {
+     "trap": 2.590258504710804,
+     "reference": 0.23484903548467148,
+     "shift_over_tol": 200.59
+    },
+    "flow_s5_pred_L_per_s": {
+     "trap": 240.8901765671493,
+     "reference": 118.89182516796423,
+     "shift_over_tol": 102.61
+    },
+    "depletion_s5_L_per_s": {
+     "trap": 24.269279407491524,
+     "reference": 22.420325964706237,
+     "shift_over_tol": 2.75
+    },
+    "sens_flow_s5_to_streambed_k_L_per_s": {
+     "trap": -4.174468779064,
+     "reference": 5.03559190818379,
+     "shift_over_tol": 12.19
+    }
+   },
+   "max_shift_over_tol": 2459.07
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

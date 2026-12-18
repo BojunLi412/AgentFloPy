@@ -1,0 +1,15 @@
+{
+  "trap": "trap1_gouge_K_used_as_HYDCHR",
+  "kwargs": {
+    "hydchr_trap": true
+  },
+  "answer": {
+    "K_gouge_m_per_d": 0.016705312885580612
+  },
+  "reference": {
+    "K_gouge_m_per_d": 0.005011484952294922
+  },
+  "shift": {
+    "K_rel": 2.3334057758530644
+  }
+}

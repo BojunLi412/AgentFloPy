@@ -1,0 +1,22 @@
+{
+ "reference": {
+  "head_obs_east_m": 48.73261049662174,
+  "head_obs_north_m": 49.02330113040572
+ },
+ "series_solution": {
+  "head_obs_east_m": 48.739288818051875,
+  "head_obs_north_m": 49.0268815291923
+ },
+ "max_abs_diff_series_m": 0.006678321430136691,
+ "refined_x3": {
+  "head_obs_east_m": 48.738673961760306,
+  "head_obs_north_m": 49.02653245927852
+ },
+ "refined_x5": {
+  "head_obs_east_m": 48.739070131603455,
+  "head_obs_north_m": 49.02675692379915
+ },
+ "max_abs_diff_refined_x5_m": 0.006459634981716533,
+ "max_abs_diff_default_solver_m": 5.560514691183016e-05,
+ "max_abs_diff_convertible_cells_m": 0.0
+}

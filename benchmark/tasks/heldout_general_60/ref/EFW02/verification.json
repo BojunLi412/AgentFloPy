@@ -1,0 +1,3 @@
+{
+ "text": "Theis closed form: 6 h 1.7748 m, 36 h 2.7544 m vs MF6 1.7669 (-0.45 %) and 2.7547 (+0.01 %); refinement (half spacing, double steps): 1.7703 / 2.7535 m. Trap runs (ref/EFW02/traps/): ss_equals_S: drawdown_obs_6h_m 1.767 -> 0.3693 (26.4 x tol)."
+}

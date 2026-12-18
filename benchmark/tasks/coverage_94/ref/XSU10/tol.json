@@ -1,0 +1,1 @@
+{"t_gauge_C": ["abs", 0.15], "q_gauge_Ls": ["rel", 0.02], "excess_heat_GJ": ["rel", 0.08], "css_t_streambedk_K": ["rel", 0.10], "css_t_bedconductivity_K": ["rel", 0.10], "css_t_irrigationtemp_K": ["rel", 0.08], "css_q_streambedk_Ls": ["rel", 0.08], "css_excess_inflowtemp_GJ": ["rel", 0.05]}

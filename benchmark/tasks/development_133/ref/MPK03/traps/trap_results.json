@@ -1,0 +1,53 @@
+{
+  "upto_fixed": {
+    "canal_diversion_m3_per_s": {
+      "answer": 1.2,
+      "shift_rel": 0.11682490997162098,
+      "shift_over_tol": 3.8941636657206997
+    },
+    "canal_seepage_m3_per_d": {
+      "answer": 2420.1415093229216,
+      "shift_rel": 0.045331810690865115,
+      "shift_over_tol": 0.9066362138173023
+    },
+    "river_gauge_m3_per_s": {
+      "answer": 0.5056040699902392,
+      "shift_rel": -0.19291357411973475,
+      "shift_over_tol": 6.430452470657825
+    }
+  },
+  "no_time_conversion": {
+    "canal_diversion_m3_per_s": {
+      "answer": 0.0,
+      "shift_rel": -1.0,
+      "shift_over_tol": 33.333333333333336
+    },
+    "canal_seepage_m3_per_d": {
+      "answer": -0.0,
+      "shift_rel": -1.0,
+      "shift_over_tol": 20.0
+    },
+    "river_gauge_m3_per_s": {
+      "answer": -0.0,
+      "shift_rel": -1.0,
+      "shift_over_tol": 33.333333333333336
+    }
+  },
+  "canal_len_cell": {
+    "canal_diversion_m3_per_s": {
+      "answer": 1.074474601422073,
+      "shift_rel": 0.0,
+      "shift_over_tol": 0.0
+    },
+    "canal_seepage_m3_per_d": {
+      "answer": 1639.470974353211,
+      "shift_rel": -0.2918632420485101,
+      "shift_over_tol": 5.837264840970202
+    },
+    "river_gauge_m3_per_s": {
+      "answer": 0.6264559206763908,
+      "shift_rel": 0.0,
+      "shift_over_tol": 0.0
+    }
+  }
+}

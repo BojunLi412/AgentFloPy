@@ -1,0 +1,32 @@
+{
+ "trap": "candidate C used with the error as listed (0.04 ug/L) instead of the 40 ug/L of the request: the measurement looks almost exact",
+ "trap_type": "data_issue",
+ "answer": {
+  "peak_pw2_ugL": 135.37350481257,
+  "sd_prior_ugL": 74.58842652901401,
+  "s_peak_porosity_ugL": -293.4177895009088,
+  "s_peak_halflife_ugL": 337.04689367665526,
+  "sd_post_A_ugL": 74.3569738175668,
+  "sd_post_B_ugL": 55.040316171196,
+  "sd_post_C_ugL": 17.849243671327947
+ },
+ "reference": {
+  "peak_pw2_ugL": 135.37350481257,
+  "sd_prior_ugL": 74.58842652901401,
+  "s_peak_porosity_ugL": -293.4177895009088,
+  "s_peak_halflife_ugL": 337.04689367665526,
+  "sd_post_A_ugL": 74.3569738175668,
+  "sd_post_B_ugL": 55.040316171196,
+  "sd_post_C_ugL": 29.20576970070116
+ },
+ "shift_over_tol": {
+  "peak_pw2_ugL": 0.0,
+  "sd_prior_ugL": 0.0,
+  "s_peak_porosity_ugL": 0.0,
+  "s_peak_halflife_ugL": 0.0,
+  "sd_post_A_ugL": 0.0,
+  "sd_post_B_ugL": 0.0,
+  "sd_post_C_ugL": 3.8884529138434485
+ },
+ "moves_a_key_beyond_tol": true
+}

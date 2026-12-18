@@ -1,0 +1,23 @@
+{
+ "trap": "bulk density 106 lb/ft3 used directly with Kd in mL/g (rho_b*Kd not dimensionless)",
+ "trap_type": "unit_conversion",
+ "answer": {
+  "c_mean_mgL": 2.493098479956663e-15,
+  "c_p50_mgL": 5.845222490020309e-42,
+  "c_p90_mgL": 3.626323763576081e-30,
+  "prob_exceed": 0.0
+ },
+ "reference": {
+  "c_mean_mgL": 4.543628558339809,
+  "c_p50_mgL": 3.644612919548968,
+  "c_p90_mgL": 11.125008068046954,
+  "prob_exceed": 0.85
+ },
+ "shift_over_tol": {
+  "c_mean_mgL": 19.999999999999986,
+  "c_p50_mgL": 9.999999999999998,
+  "c_p90_mgL": 25.0,
+  "prob_exceed": 28.333333333333332
+ },
+ "moves_a_key_beyond_tol": true
+}

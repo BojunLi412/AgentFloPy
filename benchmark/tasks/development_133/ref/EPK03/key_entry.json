@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "reservoir_stage_m": 103.37366614401984,
+  "weir_outflow_L_per_s": 59.59267433600043
+ },
+ "reference_script": "ref/EPK03/model.py",
+ "verification": "Analytical steady balance (brentq-free closed form H=(Qnet/c)^(2/3), c=(2/3)(0.61)sqrt(2*9.80665)b): stage 103.37367 m, outflow 59.5927 L/s; MF6 reference identical to 1e-10 (stage 103.37367 m, 59.5927 L/s); 20 m cells instead of 50 m: identical. Trap (no TIME_CONVERSION): stage 442.61 m (shift 339 m = 67,800x tol 0.005 m); outflow unchanged by mass balance. Neglecting rain/evaporation (not a listed trap) would give 62.3 L/s (+4.5%, 4.5x tol)."
+}

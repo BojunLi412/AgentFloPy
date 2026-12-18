@@ -1,0 +1,41 @@
+{
+ "task": "XSS12",
+ "trap": 4,
+ "name": "river_internal_sink",
+ "trap_type": "mf6_behavior",
+ "description": "RIV written without IFLOWFACE: for PRT the river is then a sink spread inside the cell, gaining river cells are weak sinks and particles are passed through them (default), so nothing leaves at the river bed except in cells without any outflow. This run: stop zones at the wells and the lake as the request says, mesh with a largest triangle of 1000 m2 (on which the correct model differs from the reference by less than 0.2 x tol).",
+ "keys": {
+  "median_travel_time_yr": {
+   "ref": 26.03153201557977,
+   "value": 43.31608075189796,
+   "shift": 17.284548736318186,
+   "tol_abs": 1.5618919209347861,
+   "ratio": 11.066417915762988
+  },
+  "fraction_older_50yr": {
+   "ref": 0.26397919375812745,
+   "value": 0.45513654096228867,
+   "shift": 0.19115734720416122,
+   "tol_abs": 0.012,
+   "ratio": 15.929778933680101
+  },
+  "wellfield_capture_fraction": {
+   "ref": 0.3842652795838752,
+   "value": 0.3953185955786736,
+   "shift": 0.011053315994798418,
+   "tol_abs": 0.03,
+   "ratio": 0.36844386649328065
+  },
+  "river_net_gain_m3_per_d": {
+   "ref": 3498.5910760507545,
+   "value": 3508.5338698398523,
+   "shift": 9.942793789097777,
+   "tol_abs": 104.95773228152264,
+   "ratio": 0.0947314082818476
+  }
+ },
+ "max_shift_over_tol": 15.929778933680101,
+ "proven": true,
+ "comfortable": true,
+ "note": "the same on the reference mesh (500 m2): did not finish within 300 s; with STOP_AT_WEAK_SINK instead of stop zones (every particle stops in the first gaining river cell it enters): finished: {'river_net_gain_m3_per_d': 3498.5911, 'median_travel_time_yr': 25.244, 'fraction_older_50yr': 0.262, 'wellfield_capture_fraction': 0.3693, '_n_well_river_lake_other': [568, 678, 292, 0], '_status_counts': {3: 968, 5: 570}}; without any stop option: did not finish within 120 s. A PRT run that does not finish has particles circling inside weak-sink Voronoi cells."
+}

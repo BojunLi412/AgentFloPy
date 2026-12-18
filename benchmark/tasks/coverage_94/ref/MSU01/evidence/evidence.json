@@ -1,0 +1,7 @@
+{
+ "mean_drawdown_m_iconvert_not_given": 2.0000000000003517,
+ "mean_drawdown_m_iconvert_0": 2.0000000000003517,
+ "mean_drawdown_m_iconvert_1": 0.0019985013194236956,
+ "expected_with_sy_m": 0.002,
+ "reading": "with ICONVERT 0 (the flopy and MF6 default) only SS x thickness stores water: the same pumping gives a drawdown about a thousand times larger than Q t / (A Sy), although SY = 0.2 and ICELLTYPE = 1 are in the input"
+}

@@ -1,0 +1,78 @@
+{
+ "diameter_as_radius": {
+  "description": "8-inch casing diameter used as the MAW radius (pack outer radius 11 in instead of 7 in)",
+  "normal_termination": true,
+  "bore_downflow_m3_per_d": {
+   "answer": 206.4295908812653,
+   "shift": 0.6161579386391561,
+   "shift_over_tol": 12.323158772783122
+  },
+  "wellbore_head_m": {
+   "answer": 43.23230955637999,
+   "shift": 0.08160955637998768,
+   "shift_over_tol": 2.7203185459995893
+  },
+  "conc_mw_10yr_ug_per_L": {
+   "answer": 41.03879756981851,
+   "shift": 0.35831587627241623,
+   "shift_over_tol": 4.478948453405203
+  }
+ },
+ "thiem_no_pack": {
+  "description": "THIEM conductance (filter-pack / encrustation loss ignored) instead of Thiem + skin (CUMULATIVE)",
+  "normal_termination": true,
+  "bore_downflow_m3_per_d": {
+   "answer": 914.2048370366501,
+   "shift": 6.157401216615935,
+   "shift_over_tol": 123.1480243323187
+  },
+  "wellbore_head_m": {
+   "answer": 44.166308272827244,
+   "shift": 1.0156082728272438,
+   "shift_over_tol": 33.85360909424146
+  },
+  "conc_mw_10yr_ug_per_L": {
+   "answer": 58.87298331693794,
+   "shift": 0.9485977333246596,
+   "shift_over_tol": 11.857471666558244
+  }
+ },
+ "no_mwt": {
+  "description": "no MWT package: water leaving the bore into the gravel carries no perchlorate",
+  "normal_termination": true,
+  "bore_downflow_m3_per_d": {
+   "answer": 127.72861716949842,
+   "shift": 1.3442172246735735e-07,
+   "shift_over_tol": 2.6884344493471466e-06
+  },
+  "wellbore_head_m": {
+   "answer": 43.15074476464101,
+   "shift": 4.476464101088595e-05,
+   "shift_over_tol": 0.0014921547003628652
+  },
+  "conc_mw_10yr_ug_per_L": {
+   "answer": 0.030269496026864483,
+   "shift": -0.998998130075568,
+   "shift_over_tol": 12.4874766259446
+  }
+ },
+ "cell_head": {
+  "description": "head of the upper-sand cell reported instead of the well-bore head",
+  "normal_termination": true,
+  "bore_downflow_m3_per_d": {
+   "answer": 127.72861716949842,
+   "shift": 1.3442172246735735e-07,
+   "shift_over_tol": 2.6884344493471466e-06
+  },
+  "wellbore_head_m": {
+   "answer": 49.69481822823926,
+   "shift": 6.544118228239256,
+   "shift_over_tol": 218.13727427464187
+  },
+  "conc_mw_10yr_ug_per_L": {
+   "answer": 30.213036673409064,
+   "shift": 1.2138287844082294e-06,
+   "shift_over_tol": 1.5172859805102868e-05
+  }
+ }
+}

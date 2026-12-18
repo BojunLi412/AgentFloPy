@@ -1,0 +1,17 @@
+--- distributed_stop (IFLOWFACE=-1 on RIV: False, STOP_AT_WEAK_SINK: True); termination records:
+ irpt  istatus  icell     t     x   z
+    1        3      3 187.5 100.0 9.0
+    2        3      3 187.5 100.0 1.0
+--- distributed_pass (IFLOWFACE=-1 on RIV: False, STOP_AT_WEAK_SINK: False); termination records:
+ irpt  istatus  icell          t     x   z
+    1        5      5 705.728504 200.0 9.0
+    2        5      5 705.728504 200.0 1.0
+--- topface_stop (IFLOWFACE=-1 on RIV: True, STOP_AT_WEAK_SINK: True); termination records:
+ irpt  istatus  icell          t     x         z
+    1        2      3 385.050967 140.0 10.000000
+    2        5      5 705.728504 200.0  1.142857
+--- topface_pass (IFLOWFACE=-1 on RIV: True, STOP_AT_WEAK_SINK: False); termination records:
+ irpt  istatus  icell          t     x         z
+    1        2      3 385.050967 140.0 10.000000
+    2        5      5 705.728504 200.0  1.142857
+Result: distributed river -> both particles stop in the river cell (icell 3, status 3) or both pass to the east CHD (icell 5); top-face river -> shallow particle exits the river bed (status 2), deep particle passes beneath, independent of STOP_AT_WEAK_SINK.

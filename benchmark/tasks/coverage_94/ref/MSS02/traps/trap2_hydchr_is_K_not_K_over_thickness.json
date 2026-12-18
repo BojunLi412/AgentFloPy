@@ -1,0 +1,34 @@
+{
+ "task": "MSS02",
+ "trap": 2,
+ "name": "hydchr_is_K_not_K_over_thickness",
+ "trap_type": "package_geometry",
+ "description": "HFB hydraulic characteristic entered as the pile conductivity (0.00567 ft/d) instead of conductivity divided by thickness (0.136 per day).",
+ "keys": {
+  "seepage_gpm_per_100ft": {
+   "ref": 30.923997633178022,
+   "value": 27.520069590716407,
+   "shift": -3.403928042461615,
+   "tol_abs": 0.9277199289953406,
+   "ratio": 3.669133254631971
+  },
+  "uplift_head_p1_ft": {
+   "ref": 520.8298952321663,
+   "value": 515.928375912132,
+   "shift": -4.901519320034367,
+   "tol_abs": 0.3,
+   "ratio": 16.33839773344789
+  },
+  "uplift_force_kip_per_ft": {
+   "ref": 59.415741543878525,
+   "value": 49.88971968638333,
+   "shift": -9.526021857495195,
+   "tol_abs": 1.4853935385969632,
+   "ratio": 6.413129995498063
+  }
+ },
+ "max_shift_over_tol": 16.33839773344789,
+ "proven": true,
+ "comfortable": true,
+ "note": "head range in the trap run 506.00 to 532.00 ft; MF6 budget discrepancy 0.0 %"
+}

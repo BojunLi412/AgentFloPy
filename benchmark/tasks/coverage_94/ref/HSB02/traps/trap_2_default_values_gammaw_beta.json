@@ -1,0 +1,33 @@
+{
+ "trap": "2_default_values_gammaw_beta",
+ "description": "GAMMAW and BETA left at the SI defaults (9806.65 N/m3, 4.6512e-10 1/Pa) in a model in feet: water compressibility 3.3 times too large",
+ "changed": {
+  "gammaw": 9806.65,
+  "beta": 4.6512e-10
+ },
+ "keys": {
+  "time_to_limit_days": {
+   "reference": 1910.244983737766,
+   "trap": 2049.10209045829,
+   "shift_over_tol": 2.91
+  },
+  "subsidence_3yr_ft": {
+   "reference": 0.1125602963886258,
+   "trap": 0.1001417212515134,
+   "shift_over_tol": 4.41
+  },
+  "subsidence_25yr_ft": {
+   "reference": 0.4865633655300456,
+   "trap": 0.4818196544873165,
+   "shift_over_tol": 0.32
+  },
+  "drawdown_25yr_ft": {
+   "reference": 41.96094009658327,
+   "trap": 41.716227990628624,
+   "shift_over_tol": 0.19
+  }
+ },
+ "note": "",
+ "max_abs_budget_discrepancy_pct": 0.0,
+ "moves_a_key_beyond_tol": true
+}

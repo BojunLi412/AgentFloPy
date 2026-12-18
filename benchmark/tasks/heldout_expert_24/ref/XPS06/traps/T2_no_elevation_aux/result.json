@@ -1,0 +1,59 @@
+{
+ "trap": "T2_no_elevation_aux",
+ "trap_type": "mf6_behavior",
+ "description": "GHB ELEVATION auxiliary omitted: BUY then takes the boundary-fluid reference elevation as the cell centre (-77.5 m) instead of the top of the brine sandstone (-90 m) where the point-water head is defined.",
+ "options": {
+  "elev_aux": false
+ },
+ "answer": {
+  "tds_pumped_10yr_mgL": 317.4,
+  "brine_inflow_10yr_m3d": 8.26,
+  "years_to_500_mgL": NaN,
+  "z_1gL_below_well_10yr_m": -67.67
+ },
+ "shifts": {
+  "tds_pumped_10yr_mgL": {
+   "ref": 710.1,
+   "value": 317.4,
+   "shift": 0.553021,
+   "shift_over_tol": 6.913,
+   "beyond_tol": true
+  },
+  "brine_inflow_10yr_m3d": {
+   "ref": 35.89,
+   "value": 8.26,
+   "shift": 0.769852,
+   "shift_over_tol": 8.554,
+   "beyond_tol": true
+  },
+  "years_to_500_mgL": {
+   "ref": 5.52,
+   "value": NaN,
+   "shift_over_tol": null,
+   "beyond_tol": true
+  },
+  "z_1gL_below_well_10yr_m": {
+   "ref": -64.13,
+   "value": -67.67,
+   "shift": 3.54,
+   "shift_over_tol": 3.54,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "net_ghb_m3d": -591.4423870077017,
+  "cw_yearly": [
+   109.1,
+   167.6,
+   207.6,
+   237.5,
+   260.7,
+   278.7,
+   292.8,
+   303.5,
+   311.5,
+   317.4
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "phi_min": 11.3371,
+ "kmax_sandstone_m_per_d": 10.0174,
+ "recharge_factor": 1.10707,
+ "head_s07_pred_m": 120.87,
+ "spring_flow_drought_L_per_s": 10.5806,
+ "max_rate_average_L_per_s": 24.2676,
+ "max_rate_drought_L_per_s": null,
+ "verified": true,
+ "issues": [
+  "max_rate_drought_L_per_s: no rate meets the licence minimum; in the drought scenario the springs discharge only 10.6 L/s (< 20 L/s) even without the new well"
+ ]
+}

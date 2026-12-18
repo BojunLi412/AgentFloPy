@@ -1,0 +1,32 @@
+{
+ "analytic": {
+  "conc_well_20yr_ug_per_L": 15.766909649296716,
+  "time_well_10ug_per_L_yr": 5.561265440861106
+ },
+ "reference": {
+  "conc_well_20yr_ug_per_L": 15.767225552614832,
+  "time_well_10ug_per_L_yr": 5.576951315560364
+ },
+ "refined_dx0.25_dt1.25": {
+  "conc_well_20yr_ug_per_L": 15.766948269613808,
+  "time_well_10ug_per_L_yr": 5.565224535798471
+ },
+ "coarser_dx1_dt5": {
+  "conc_well_20yr_ug_per_L": 15.768821048337655,
+  "time_well_10ug_per_L_yr": 5.576292252293248
+ },
+ "R": 4.5,
+ "mu_per_d": 0.005891751034759534,
+ "rel_diff_vs_analytic": {
+  "conc_well_20yr_ug_per_L": 2.003584247911583e-05,
+  "time_well_10ug_per_L_yr": 0.002820558534035511
+ },
+ "rel_diff_refined": {
+  "conc_well_20yr_ug_per_L": -1.7586036306638242e-05,
+  "time_well_10ug_per_L_yr": -0.0021027222757303843
+ },
+ "rel_diff_coarse": {
+  "conc_well_20yr_ug_per_L": 0.00010119064495528463,
+  "time_well_10ug_per_L_yr": -0.00011817626330656861
+ }
+}

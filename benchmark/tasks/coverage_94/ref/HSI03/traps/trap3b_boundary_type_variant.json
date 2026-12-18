@@ -1,0 +1,27 @@
+{
+ "trap": "trap3b_boundary_type_variant",
+ "wrong_setup": "seabed cells as constant head 0 m and constant concentration 35 g/L",
+ "options": {
+  "sea": "chd_cnc"
+ },
+ "answer": {
+  "toe_stage1_m": 263.116,
+  "q_max_m3d_per_km": 100.0,
+  "toe_at_q_max_m": 359.85,
+  "tds_at_150_gL": 1.593
+ },
+ "reference": {
+  "toe_stage1_m": 215.314,
+  "q_max_m3d_per_km": 130.0,
+  "toe_at_q_max_m": 335.607,
+  "tds_at_150_gL": 0.766
+ },
+ "shift_in_units_of_tol": {
+  "toe_stage1_m": 3.17,
+  "q_max_m3d_per_km": -2.0,
+  "toe_at_q_max_m": 1.2,
+  "tds_at_150_gL": 4.32
+ },
+ "mf6_error": null,
+ "max_flow_pct_discrepancy": 0.0
+}

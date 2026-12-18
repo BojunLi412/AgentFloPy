@@ -1,0 +1,41 @@
+{
+ "task": "HSS05",
+ "trap": 7,
+ "name": "wells_as_cell_drains",
+ "trap_type": "cell_vs_wellbore",
+ "description": "Relief wells entered as drains on the screened cells (outlet level 11 ft, the outlet-loss conductance shared by the four cells) with no well-bore: the radial head loss between a 50-ft cell and a 0.5-ft well is lost.",
+ "keys": {
+  "peak_head_rw4_ft": {
+   "ref": 21.6340181102,
+   "value": 17.9616778013,
+   "shift": -3.672340308900001,
+   "tol_abs": 0.25,
+   "ratio": 14.689361235600003
+  },
+  "peak_relief_flow_gpm": {
+   "ref": 2010.4298046747833,
+   "value": 3354.070474079081,
+   "shift": 1343.6406694042978,
+   "tol_abs": 80.41719218699133,
+   "ratio": 16.708375819438913
+  },
+  "peak_channel_stage_ft": {
+   "ref": 8.289421707168573,
+   "value": 8.884392044004139,
+   "shift": 0.5949703368355657,
+   "tol_abs": 0.04,
+   "ratio": 14.874258420889142
+  },
+  "relief_volume_acre_ft": {
+   "ref": 12.337438995142582,
+   "value": 20.206961546374323,
+   "shift": 7.869522551231741,
+   "tol_abs": 0.4934975598057033,
+   "ratio": 15.946426471348873
+  }
+ },
+ "max_shift_over_tol": 16.708375819438913,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

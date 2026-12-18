@@ -1,0 +1,43 @@
+{
+ "trap": "6_objective_definition",
+ "type": "objective_definition",
+ "what": "Unweighted sum of squares instead of residuals divided by 0.01 m (PZ-1, PZ-2) and 0.03 m (PZ-3).",
+ "runs": {
+  "unweighted": {
+   "keys": {
+    "phi_min": {
+     "trap": 0.15333919555966535,
+     "reference": 387.3283785281098,
+     "shift_over_tol": 24.99
+    },
+    "riverbed_leakance_per_d": {
+     "trap": 0.11983953143849983,
+     "reference": 0.12032463899163563,
+     "shift_over_tol": 0.13
+    },
+    "specific_storage_per_m": {
+     "trap": 7.907889031803772e-05,
+     "reference": 7.881949168579885e-05,
+     "shift_over_tol": 0.08
+    },
+    "peak_head_pz3_design_m": {
+     "trap": 30.01923090674093,
+     "reference": 30.02026356308102,
+     "shift_over_tol": 0.1
+    },
+    "max_river_inflow_volume_design_m3": {
+     "trap": 15974.347145897822,
+     "reference": 15988.822327793627,
+     "shift_over_tol": 0.05
+    },
+    "peak_ditch_flow_design_L_per_s": {
+     "trap": 22.000614210918968,
+     "reference": 22.02453607238324,
+     "shift_over_tol": 0.04
+    }
+   },
+   "max_shift_over_tol": 24.99
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

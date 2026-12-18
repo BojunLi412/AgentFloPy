@@ -1,0 +1,68 @@
+{
+ "trap": "T5_delay_beds_lumped",
+ "trap_type": "package_geometry",
+ "description": "Delay interbeds entered with the total thickness as one bed (thick = n x 25 ft, rnb = 1) instead of thick = 25 ft per bed and rnb = n: drainage path n times longer, time constant n^2 times longer.",
+ "options": {
+  "delay_geom": "lumped"
+ },
+ "answer": {
+  "ext_compaction_1950_2020_ft": 7.4899,
+  "subsidence_1950_2020_ft": 10.0965,
+  "ext_compaction_2012_2016_ft": 0.9682,
+  "ext_compaction_2016_2020_ft": 0.0237,
+  "clay_compaction_1950_2020_ft": 0.6394
+ },
+ "shifts": {
+  "ext_compaction_1950_2020_ft": {
+   "ref": 9.6941,
+   "value": 7.4899,
+   "shift": 0.227375,
+   "shift_over_tol": 4.548,
+   "beyond_tol": true
+  },
+  "subsidence_1950_2020_ft": {
+   "ref": 12.3008,
+   "value": 10.0965,
+   "shift": 0.1792,
+   "shift_over_tol": 3.584,
+   "beyond_tol": true
+  },
+  "ext_compaction_2012_2016_ft": {
+   "ref": 1.3766,
+   "value": 0.9682,
+   "shift": 0.296673,
+   "shift_over_tol": 4.945,
+   "beyond_tol": true
+  },
+  "ext_compaction_2016_2020_ft": {
+   "ref": -0.0967,
+   "value": 0.0237,
+   "shift": 0.1204,
+   "shift_over_tol": 4.816,
+   "beyond_tol": true
+  },
+  "clay_compaction_1950_2020_ft": {
+   "ref": 0.6394,
+   "value": 0.6394,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "head_L8_2020": -112.4146648964192,
+  "cmp_by_layer_2020": [
+   0.0,
+   0.0019,
+   0.0574,
+   0.1211,
+   0.138,
+   0.153,
+   0.168,
+   6.8505,
+   2.6067
+  ],
+  "inelastic_fraction_2020": 0.9865
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "phi_min": 387.328,
+ "riverbed_leakance_per_d": 0.120325,
+ "specific_storage_per_m": 7.88195e-05,
+ "peak_head_pz3_design_m": 30.0203,
+ "max_river_inflow_volume_design_m3": 15988.8,
+ "peak_ditch_flow_design_L_per_s": 22.0245,
+ "verified": true,
+ "issues": []
+}

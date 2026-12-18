@@ -1,0 +1,26 @@
+{
+ "analytical_thiem": {
+  "well_water_level_m": 301.1420871313524,
+  "drawdown_obs_100m_m": 3.0561445701191703
+ },
+ "dx20": {
+  "well_water_level_m": 301.13030432117375,
+  "drawdown_obs_100m_m": 3.066529309978705
+ },
+ "dx10": {
+  "well_water_level_m": 301.1326856192768,
+  "drawdown_obs_100m_m": 3.0606285418171524
+ },
+ "dx5": {
+  "well_water_level_m": 301.134409816928,
+  "drawdown_obs_100m_m": 3.0581136955906913
+ },
+ "trap_cell_head_dx10": {
+  "well_water_level_m": 304.5198666449164,
+  "drawdown_obs_100m_m": 3.0606285418171524
+ },
+ "trap_cell_head_dx20": {
+  "well_water_level_m": 305.36997531583467,
+  "drawdown_obs_100m_m": 3.066529309978705
+ }
+}

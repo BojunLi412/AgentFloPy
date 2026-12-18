@@ -1,0 +1,30 @@
+{
+ "trap": "a new PERIOD block of the list-based WEL package replaces the whole list: a drought block that holds only the three new wells switches the seven existing wells off (SFR period blocks, in contrast, change only the listed reaches)",
+ "trap_type": "mf6_behavior",
+ "answer": {
+  "gauge_mean_Ls": 141.0610009818634,
+  "gauge_p5_Ls": 97.73322397487847,
+  "prob_below_min": 0.1,
+  "drawdown_hollins_p95_m": 0.7430260500898439,
+  "lake_outflow_mean_Ls": 297.2353868152301,
+  "max_wellfield_rate_Ls": null
+ },
+ "reference": {
+  "gauge_mean_Ls": 105.28139885922454,
+  "gauge_p5_Ls": 64.10889938939815,
+  "prob_below_min": 0.6333333333333333,
+  "drawdown_hollins_p95_m": 1.1883783513080544,
+  "lake_outflow_mean_Ls": 294.84332041036345,
+  "max_wellfield_rate_Ls": null
+ },
+ "shift_over_tol": {
+  "gauge_mean_Ls": 8.496183207653099,
+  "gauge_p5_Ls": 10.489752563445462,
+  "prob_below_min": 13.333333333333332,
+  "drawdown_hollins_p95_m": 7.495126459145083,
+  "lake_outflow_mean_Ls": 0.2704336212124848,
+  "max_wellfield_rate_Ls": 0.0
+ },
+ "moves_a_key_beyond_tol": true,
+ "prob_below_min_without_wellfield": 0.2
+}

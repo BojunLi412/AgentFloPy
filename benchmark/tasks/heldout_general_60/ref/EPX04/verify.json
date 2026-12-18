@@ -1,0 +1,19 @@
+{
+ "normal_depth_rect": 1.0925049666591535,
+ "normal_depth_wide": 0.9177222388685629,
+ "primary_30": {
+  "depth_reach15_m": 1.092504966670731,
+  "depth_min": 1.0925049666706315,
+  "depth_max": 1.092504966670802
+ },
+ "refined_120": {
+  "depth_reach15_m": 1.092504966673559,
+  "depth_min": 1.09250496667228,
+  "depth_max": 1.0925049666743547
+ },
+ "days_units_with_conversion": {
+  "depth_reach15_m": 1.0925049666591775,
+  "depth_min": 1.092504966658936,
+  "depth_max": 1.0925049666591917
+ }
+}

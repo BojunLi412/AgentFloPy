@@ -1,0 +1,47 @@
+{
+ "reference": {
+  "head_south_m": 8.132061962999824,
+  "et_flow_m3_per_d": 227.06078742325963
+ },
+ "closed_form": {
+  "head_south_m": 8.132055656306267,
+  "et_flow_m3_per_d": 227.23286767095124
+ },
+ "abs_diff_head_closed_form_m": 6.3066935567235305e-06,
+ "rel_diff_et_closed_form": 0.0007572859043472047,
+ "default_solver": {
+  "head_south_m": 8.132120030145728,
+  "et_flow_m3_per_d": 227.0609163742675
+ },
+ "convertible_cells": {
+  "head_south_m": 8.129208687893335,
+  "et_flow_m3_per_d": 225.92418964921785
+ },
+ "without_evapotranspiration": {
+  "head_south_m": 9.5,
+  "et_flow_m3_per_d": 0.0
+ },
+ "stated_start_and_closure_1e-6_difference_over_tolerance": {
+  "MF6_DEFAULT": 1.485562517444805e-06,
+  "SIMPLE": 1.485562517444805e-06,
+  "MODERATE": 1.8767689624610284e-07,
+  "COMPLEX": 2.6480595494149384e-08
+ },
+ "preset_without_stated_closure": {
+  "MODERATE_only_start_25_m": {
+   "head_south_m": 8.145930502481585,
+   "et_flow_m3_per_d": 231.647030872823,
+   "difference_over_tolerance": 1.0099153406471373
+  },
+  "MODERATE_only_start_10_m": {
+   "head_south_m": 8.143584353349086,
+   "et_flow_m3_per_d": 230.99951435042868,
+   "difference_over_tolerance": 0.8673287386753734
+  },
+  "COMPLEX_only_start_25_m": {
+   "head_south_m": 8.138731150595055,
+   "et_flow_m3_per_d": 230.3409420494405,
+   "difference_over_tolerance": 0.7223075951169005
+  }
+ }
+}

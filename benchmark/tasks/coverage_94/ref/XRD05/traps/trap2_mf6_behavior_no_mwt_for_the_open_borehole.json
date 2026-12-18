@@ -1,0 +1,25 @@
+{
+ "what": "GWT without an MWT package: the water that the open borehole OW-3 takes from the upper sand leaves at the cell concentration, the water it puts into the gravel enters with concentration zero.",
+ "options": {
+  "mwt": false
+ },
+ "answer": {
+  "mass_removed_lb": 4.568634226302905,
+  "c_ew1_10yr_ug_L": 23.51161571843834,
+  "c_mw5_10yr_ug_L": 36.954994748276775,
+  "capture_fraction_ew1": 0.34375
+ },
+ "reference": {
+  "mass_removed_lb": 7.314,
+  "c_ew1_10yr_ug_L": 23.6891,
+  "c_mw5_10yr_ug_L": 37.5748,
+  "capture_fraction_ew1": 0.3438
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_lb": 3.75,
+  "c_ew1_10yr_ug_L": 0.09,
+  "c_mw5_10yr_ug_L": 0.16,
+  "capture_fraction_ew1": 0.0
+ },
+ "fails": true
+}

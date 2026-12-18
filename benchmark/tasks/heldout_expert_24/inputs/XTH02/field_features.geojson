@@ -1,0 +1,90 @@
+{
+ "type": "FeatureCollection",
+ "name": "las_garzas_block_7",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "local engineering grid, metres; origin = SW corner of block"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tile_drained_area",
+    "id": "TD-7",
+    "drain_elev_m": 98.2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       100.0,
+       50.0
+      ],
+      [
+       1900.0,
+       50.0
+      ],
+      [
+       1900.0,
+       800.0
+      ],
+      [
+       1300.0,
+       800.0
+      ],
+      [
+       1300.0,
+       1050.0
+      ],
+      [
+       100.0,
+       1050.0
+      ],
+      [
+       100.0,
+       50.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "canal",
+    "id": "Main Canal"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      0.0,
+      1175.0
+     ],
+     [
+      2000.0,
+      1175.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "monitoring_well",
+    "id": "MW-3",
+    "screen_mid_elev_m": 67.5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1375.0,
+     575.0
+    ]
+   }
+  }
+ ]
+}

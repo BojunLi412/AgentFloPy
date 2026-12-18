@@ -1,0 +1,46 @@
+{
+ "trap": "6_time_interval_end_as_start",
+ "description": "Hyetograph time stamps (interval END) used as interval start times, delaying the storm by 5 min.",
+ "answer": {
+  "peak_outflow_cfs": 17.167420718966245,
+  "time_of_peak_min": 70.0,
+  "runoff_depth_in": 0.9516827961324874,
+  "infiltration_depth_in": 1.478390689847897,
+  "max_depth_outlet_in": 1.2476793243986322
+ },
+ "shifts": {
+  "peak_outflow_cfs": {
+   "value": 17.167420718966245,
+   "reference": 17.167404914059517,
+   "shift": 9.206345866767743e-07,
+   "shift_over_tol": 1.315192266681106e-05
+  },
+  "time_of_peak_min": {
+   "value": 70.0,
+   "reference": 65.0,
+   "shift": 5.0,
+   "shift_over_tol": 2.5
+  },
+  "runoff_depth_in": {
+   "value": 0.9516827961324874,
+   "reference": 0.9516495459808262,
+   "shift": 3.493949196072409e-05,
+   "shift_over_tol": 0.0011646497320241364
+  },
+  "infiltration_depth_in": {
+   "value": 1.478390689847897,
+   "reference": 1.4784225488507798,
+   "shift": 2.154932154390096e-05,
+   "shift_over_tol": 0.0010774660771950481
+  },
+  "max_depth_outlet_in": {
+   "value": 1.2476793243986322,
+   "reference": 1.2476768569690648,
+   "shift": 1.9776190874664308e-06,
+   "shift_over_tol": 1.648015906222026e-05
+  }
+ },
+ "moved_beyond_tol": [
+  "time_of_peak_min"
+ ]
+}

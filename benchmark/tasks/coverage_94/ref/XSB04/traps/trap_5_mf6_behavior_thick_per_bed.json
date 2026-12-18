@@ -1,0 +1,27 @@
+{
+ "trap": "5_mf6_behavior_thick_per_bed",
+ "description": "aggregate clay thickness of clay_beds.csv entered as THICK with RNB = n_beds (THICK is the thickness of one bed)",
+ "changed": {
+  "thick_mode": "total"
+ },
+ "keys": {
+  "subsidence_design_mm": {
+   "reference": 84.62342466779822,
+   "trap": 135.7227960595929,
+   "shift_over_tol": 20.13
+  },
+  "years_to_limit_design": {
+   "reference": 8.958419346941191,
+   "trap": 6.970226029475619,
+   "shift_over_tol": 7.4
+  },
+  "drawdown_town_design_m": {
+   "reference": 5.2976047762407745,
+   "trap": 5.14621851160738,
+   "shift_over_tol": 0.95
+  }
+ },
+ "note": "",
+ "max_abs_budget_discrepancy_pct": 0.0,
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,43 @@
+{
+ "trap": "5_cell_vs_wellbore",
+ "type": "cell_vs_wellbore",
+ "what": "Drawdown measured in the pumped well compared with the head of the cell that holds PW-1 instead of the MAW well head.",
+ "runs": {
+  "cell_head_for_well": {
+   "keys": {
+    "phi_min": {
+     "trap": 1866.4161326910164,
+     "reference": 101.08992743576825,
+     "shift_over_tol": 436.57
+    },
+    "k_gravel_m_per_d": {
+     "trap": 53.3283818899953,
+     "reference": 59.88448600855478,
+     "shift_over_tol": 5.47
+    },
+    "streambed_k_m_per_d": {
+     "trap": 4.99999998986316,
+     "reference": 0.6030534549671361,
+     "shift_over_tol": 121.52
+    },
+    "drawdown_n1_90d_m": {
+     "trap": 0.658923317299994,
+     "reference": 0.6885246566999967,
+     "shift_over_tol": 2.15
+    },
+    "depletion_90d_L_per_s": {
+     "trap": 26.255205120964472,
+     "reference": 21.542064432970466,
+     "shift_over_tol": 10.94
+    },
+    "sens_depletion_to_streambed_k_L_per_s": {
+     "trap": 0.5852722704361213,
+     "reference": 3.430196774828431,
+     "shift_over_tol": 13.82
+    }
+   },
+   "max_shift_over_tol": 436.57
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

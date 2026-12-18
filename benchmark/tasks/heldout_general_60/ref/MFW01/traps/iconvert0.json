@@ -1,0 +1,42 @@
+{
+ "variant": "iconvert0",
+ "trap": "STO ICONVERT left at 0 for the water-table sand (specific yield ignored)",
+ "trap_type": "storage_setting",
+ "keys": {
+  "wellbore_drawdown_20d_m": {
+   "reference": 5.607520737940831,
+   "trap_value": 6.330827540397493,
+   "abs_shift": 0.723306802456662,
+   "rel_shift": 0.12898869861732717,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 4.2996232872442395
+  },
+  "pct_from_lower_aquifer_20d": {
+   "reference": 77.00964724207083,
+   "trap_value": 79.51874008627045,
+   "abs_shift": 2.5090928441996283,
+   "rel_shift": 0.03258153924939544,
+   "tol": [
+    "abs",
+    1.0
+   ],
+   "shift_over_tol": 2.5090928441996283
+  }
+ },
+ "keys_outside_tol": [
+  "wellbore_drawdown_20d_m",
+  "pct_from_lower_aquifer_20d"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "maw_head": 48.66917245960251,
+  "cell_h1": 51.920730290935936,
+  "cell_h3": 52.49937233285782,
+  "q_conn1": 530.8742538892657,
+  "q_conn3": 2061.125731098942,
+  "h1_edge_mid": 54.99471041911128
+ }
+}

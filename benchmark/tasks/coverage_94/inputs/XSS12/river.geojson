@@ -1,0 +1,45 @@
+{
+ "type": "FeatureCollection",
+ "name": "river",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "river"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      300.0,
+      1850.0
+     ],
+     [
+      1100.0,
+      1500.0
+     ],
+     [
+      2047.0,
+      1610.0
+     ],
+     [
+      3967.0,
+      2170.0
+     ],
+     [
+      4900.0,
+      1900.0
+     ],
+     [
+      5800.0,
+      2100.0
+     ],
+     [
+      6940.0,
+      1700.0
+     ]
+    ]
+   }
+  }
+ ]
+}

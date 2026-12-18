@@ -1,0 +1,48 @@
+{
+ "task": "XSS11",
+ "trap": 3,
+ "name": "start_stage_flat_floor",
+ "trap_type": "package_geometry",
+ "description": "Starting stage from 60 acre-ft with a flat floor at the lowest bench (5202 ft + V / total area) instead of the stage-volume relation of the lake's own connections (three benches).",
+ "keys": {
+  "stage_15may_ft": {
+   "ref": 5223.742746220956,
+   "value": 5222.597171610324,
+   "shift": -1.1455746106321385,
+   "tol_abs": 0.1,
+   "ratio": 11.455746106321385
+  },
+  "stage_30sep_ft": {
+   "ref": 5218.575496134972,
+   "value": 5218.570112510047,
+   "shift": -0.005383624925343611,
+   "tol_abs": 0.1,
+   "ratio": 0.05383624925343611
+  },
+  "seepage_jul_sep_acft": {
+   "ref": 80.82547480100872,
+   "value": 79.38659336661232,
+   "shift": -1.4388814343964071,
+   "tol_abs": 4.041273740050436,
+   "ratio": 0.35604651576471763
+  },
+  "toe_drain_peak_gpm": {
+   "ref": 566.9995960027082,
+   "value": 519.38188847738,
+   "shift": -47.61770752532823,
+   "tol_abs": 22.67998384010833,
+   "ratio": 2.099547683147766
+  },
+  "head_pzn2_31aug_ft": {
+   "ref": 5208.277273540946,
+   "value": 5208.271868041014,
+   "shift": -0.005405499931839586,
+   "tol_abs": 0.05,
+   "ratio": 0.10810999863679172
+  }
+ },
+ "max_shift_over_tol": 11.455746106321385,
+ "proven": true,
+ "comfortable": true,
+ "note": "time steps reported as not converged in this trap run: 0 (the run ends with normal termination)"
+}

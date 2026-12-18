@@ -1,0 +1,36 @@
+{
+ "what": "second outfall added to the lake (LAK INFLOW) without its temperature in LKE (EXT-INFLOW): the water enters at 0 C",
+ "keys": {
+  "lake_temp_present_C": {
+   "reference": 18.233,
+   "trap": 18.233,
+   "shift_in_tol": 0.0
+  },
+  "lake_temp_rise_C": {
+   "reference": 2.8457,
+   "trap": 0.6411,
+   "shift_in_tol": -22.05
+  },
+  "lake_stage_rise_m": {
+   "reference": 0.0108,
+   "trap": 0.0108,
+   "shift_in_tol": 0.0
+  },
+  "outlet_flow_change_Ls": {
+   "reference": 19.5747,
+   "trap": 19.5747,
+   "shift_in_tol": 0.0
+  },
+  "well_temp_rise_C": {
+   "reference": 0.9238,
+   "trap": 0.5095,
+   "shift_in_tol": -8.29
+  },
+  "lake_heat_to_aquifer_change_GJ": {
+   "reference": 7503.5279,
+   "trap": 2059.0983,
+   "shift_in_tol": -14.51
+  }
+ },
+ "max_abs_shift_in_tol": 22.05
+}

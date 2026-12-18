@@ -1,0 +1,72 @@
+{
+  "reference": {
+    "lakebed_k_m_per_d": 0.029906758462819472,
+    "lake_seepage_loss_m3_per_d": 2228.4934955074827
+  },
+  "tol": {
+    "lakebed_k_m_per_d": [
+      "rel",
+      0.05
+    ],
+    "lake_seepage_loss_m3_per_d": [
+      "rel",
+      0.02
+    ]
+  },
+  "deep_basin_cells_active": {
+    "lakebed_k_m_per_d": {
+      "value": 10.000000000000002,
+      "shift": 333.37258044639475,
+      "shift_over_tol": 6667.451608927895
+    },
+    "lake_seepage_loss_m3_per_d": {
+      "value": 2228.4933664838322,
+      "shift": -5.789725246032628e-08,
+      "shift_over_tol": -2.894862623016314e-06
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  },
+  "isotropic": {
+    "lakebed_k_m_per_d": {
+      "value": 0.0046873408140194845,
+      "shift": -0.84326817565846,
+      "shift_over_tol": -16.8653635131692
+    },
+    "lake_seepage_loss_m3_per_d": {
+      "value": 2228.4934651150543,
+      "shift": -1.3638105084028295e-08,
+      "shift_over_tol": -6.819052542014148e-07
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  },
+  "report_leakance": {
+    "lakebed_k_m_per_d": {
+      "value": 0.049844597438032455,
+      "shift": 0.6666666666666667,
+      "shift_over_tol": 13.333333333333334
+    },
+    "lake_seepage_loss_m3_per_d": {
+      "value": 2228.4934955074827,
+      "shift": 0.0,
+      "shift_over_tol": 0.0
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  },
+  "pan_coefficient_ignored": {
+    "lakebed_k_m_per_d": {
+      "value": 0.011072644950532262,
+      "shift": -0.6297611135523785,
+      "shift_over_tol": -12.59522227104757
+    },
+    "lake_seepage_loss_m3_per_d": {
+      "value": 1696.9190493052943,
+      "shift": -0.23853533666300242,
+      "shift_over_tol": -11.92676683315012
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  }
+}

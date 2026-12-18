@@ -1,0 +1,28 @@
+{
+ "what": "DSP with ALH = 10, ATH1 = 1 and ATV = 0.1 only: ATH2 (transverse vertical dispersivity for horizontal flow) silently takes the value of ATH1 = 1 ft.",
+ "options": {
+  "dsp": {
+   "ath2": null,
+   "atv": 0.1
+  }
+ },
+ "answer": {
+  "mass_removed_lb": 7.403975819550798,
+  "c_ew1_10yr_ug_L": 21.166468467510228,
+  "c_mw5_10yr_ug_L": 70.24399618828137,
+  "capture_fraction_ew1": 0.34375
+ },
+ "reference": {
+  "mass_removed_lb": 7.314,
+  "c_ew1_10yr_ug_L": 23.6891,
+  "c_mw5_10yr_ug_L": 37.5748,
+  "capture_fraction_ew1": 0.3438
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_lb": 0.12,
+  "c_ew1_10yr_ug_L": 1.33,
+  "c_mw5_10yr_ug_L": 8.69,
+  "capture_fraction_ew1": 0.0
+ },
+ "fails": true
+}

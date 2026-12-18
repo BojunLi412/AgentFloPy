@@ -1,0 +1,98 @@
+{
+ "trap1_tvk_k_without_k33": {
+  "type": "mf6_behavior",
+  "max_shift_over_tol": 23.02454621595451,
+  "answers": {
+   "pumped_volume_ML": 1767.5825300669367,
+   "inflow_after_lw1_caving_L_per_s": 20.89926300478494,
+   "drawdown_vw2_day7300_m": 113.27120783332657,
+   "farm_bore_trigger_day": null
+  }
+ },
+ "trap2_tvs_skipped_without_sto_period_block": {
+  "type": "mf6_behavior",
+  "max_shift_over_tol": 16.009891737684704,
+  "answers": {
+   "pumped_volume_ML": 5722.40427712491,
+   "inflow_after_lw1_caving_L_per_s": 260.81178928358344,
+   "drawdown_vw2_day7300_m": 60.66109349189918,
+   "farm_bore_trigger_day": null
+  }
+ },
+ "trap3_tvs_heads_kept_instead_of_water": {
+  "type": "mf6_behavior",
+  "max_shift_over_tol": 75.26327528321222,
+  "answers": {
+   "pumped_volume_ML": 17099.180330186413,
+   "inflow_after_lw1_caving_L_per_s": 1166.1892908025643,
+   "drawdown_vw2_day7300_m": 116.70062334575907,
+   "farm_bore_trigger_day": null
+  }
+ },
+ "trap4_ten_equal_steps_per_period": {
+  "type": "time_discretization",
+  "max_shift_over_tol": 4.383451660831144,
+  "answers": {
+   "pumped_volume_ML": 5712.133625817279,
+   "inflow_after_lw1_caving_L_per_s": 191.1738954838211,
+   "drawdown_vw2_day7300_m": 116.70973601003395,
+   "farm_bore_trigger_day": null
+  }
+ },
+ "trap5_drain_conductance_not_converted": {
+  "type": "unit_conversion",
+  "max_shift_over_tol": 18.14496555312504,
+  "answers": {
+   "pumped_volume_ML": 4522.155766421787,
+   "inflow_after_lw1_caving_L_per_s": 22.708869704343133,
+   "drawdown_vw2_day7300_m": 115.1553503427965,
+   "farm_bore_trigger_day": null
+  }
+ },
+ "trap6_bedrock_layers_confined": {
+  "type": "storage_setting",
+  "max_shift_over_tol": 32.34085259609769,
+  "answers": {
+   "pumped_volume_ML": 2236.2381962705663,
+   "inflow_after_lw1_caving_L_per_s": 25.291930394420387,
+   "drawdown_vw2_day7300_m": 3.4753467697482847,
+   "farm_bore_trigger_day": null
+  }
+ },
+ "extra_one_step_per_period": {
+  "answers": {
+   "pumped_volume_ML": 5592.458183264876,
+   "inflow_after_lw1_caving_L_per_s": 44.22920632176654,
+   "drawdown_vw2_day7300_m": 114.84436349922183,
+   "farm_bore_trigger_day": null
+  },
+  "farm_dd_max": 0.5186799940391609
+ },
+ "extra_k_in_m_per_s_used_as_m_per_d": {
+  "answers": {
+   "pumped_volume_ML": 3849.7734407648586,
+   "inflow_after_lw1_caving_L_per_s": 278.8399289159362,
+   "drawdown_vw2_day7300_m": 0.07242644258076325,
+   "farm_bore_trigger_day": null
+  },
+  "farm_dd_max": 3.9937731344252825e-07
+ },
+ "extra_no_tvk_no_tvs": {
+  "answers": {
+   "pumped_volume_ML": 2559.841966296945,
+   "inflow_after_lw1_caving_L_per_s": 25.002413524302145,
+   "drawdown_vw2_day7300_m": 5.380178322844074,
+   "farm_bore_trigger_day": null
+  },
+  "farm_dd_max": 0.43092160009103964
+ },
+ "extra_storage_steady_everywhere": {
+  "answers": {
+   "pumped_volume_ML": 1457.3112632171726,
+   "inflow_after_lw1_caving_L_per_s": 8.549592719548619,
+   "drawdown_vw2_day7300_m": 0.029475803801830125,
+   "farm_bore_trigger_day": null
+  },
+  "farm_dd_max": 0.8732439840241284
+ }
+}

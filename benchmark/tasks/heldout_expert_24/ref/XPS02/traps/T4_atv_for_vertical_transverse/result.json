@@ -1,0 +1,99 @@
+{
+ "trap": "T4_atv_for_vertical_transverse",
+ "trap_type": "mf6_behavior",
+ "description": "Vertical transverse dispersivity (0.1 m) entered as ATV with ATH1 = 1.0 m: ATV applies to vertical flow; vertical spreading of the (horizontal) flow is ATH2, which then defaults to ATH1 = 1.0 m.",
+ "options": {
+  "disp": "atv"
+ },
+ "answer": {
+  "toe_2024_m": -186.3,
+  "year_pumped_exceeds_250": NaN,
+  "chloride_pumped_2039_mgL": 0.4,
+  "toe_2039_m": -89.7
+ },
+ "shifts": {
+  "toe_2024_m": {
+   "ref": 24.7,
+   "value": -186.3,
+   "shift": 211.0,
+   "shift_over_tol": 26.375,
+   "beyond_tol": true
+  },
+  "year_pumped_exceeds_250": {
+   "ref": 2035.91,
+   "value": NaN,
+   "shift_over_tol": null,
+   "beyond_tol": true
+  },
+  "chloride_pumped_2039_mgL": {
+   "ref": 594.9,
+   "value": 0.4,
+   "shift": 0.999328,
+   "shift_over_tol": 3.844,
+   "beyond_tol": true
+  },
+  "toe_2039_m": {
+   "ref": 164.6,
+   "value": -89.7,
+   "shift": 254.3,
+   "shift_over_tol": 25.43,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "cw_every_year": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.1,
+   0.4
+  ],
+  "toe_1990_from_ic": -296.3
+ }
+}

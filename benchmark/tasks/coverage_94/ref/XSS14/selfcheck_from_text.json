@@ -1,0 +1,38 @@
+{
+ "answer": {
+  "age_mw3_yr": 10114.426501832673,
+  "age_mw9_yr": 74879.02625641189,
+  "age_mw10_yr": 7432.798147614137,
+  "mean_age_warm_springs_yr": 7026.751907483607,
+  "playa_et_m3_per_yr": 3713794.90325737
+ },
+ "reference": {
+  "age_mw3_yr": 10114.426561443213,
+  "age_mw9_yr": 74879.02991395428,
+  "age_mw10_yr": 7432.798149119776,
+  "mean_age_warm_springs_yr": 7026.75191555876,
+  "playa_et_m3_per_yr": 3713794.903818965
+ },
+ "rel_diff": {
+  "age_mw3_yr": -5.893615373508965e-09,
+  "age_mw9_yr": -4.8846017230985694e-08,
+  "age_mw10_yr": -2.0256696320331002e-10,
+  "mean_age_warm_springs_yr": -1.1492012896852088e-09,
+  "playa_et_m3_per_yr": -1.5121859320288422e-10
+ },
+ "counts": {
+  "nodes": 2796,
+  "underflow_in": 18,
+  "warm_springs": 3,
+  "playa": 60,
+  "wells_removed": 12,
+  "pumping_removed_m3_per_yr": 3400000.0,
+  "sampled_wells": 10,
+  "nodes_of_key_wells_1based": {
+   "MW-3": 997,
+   "MW-9": 1581,
+   "MW-10": 2382
+  }
+ },
+ "flow_budget_discrepancy_percent": 0.0
+}

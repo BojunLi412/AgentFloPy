@@ -1,0 +1,6 @@
+head written to the observation file (stage 10 m, well 20 m3/d):
+  no AUXMULTNAME, default digits : 9.980000000000000  (conductance 1000 -> 9.98)
+  AUXMULTNAME leak, default digits: 9.600000000000000  (conductance 1000 x 0.05 = 50 -> 9.6)
+  AUXMULTNAME leak, DIGITS 4      : 9.600
+  no AUXMULTNAME, DIGITS 4        : 9.980  (9.98 exactly here; in general 4 significant digits)
+  no AUXMULTNAME, DIGITS 3        : 9.98

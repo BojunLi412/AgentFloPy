@@ -1,0 +1,93 @@
+{
+ "runs": {
+  "reference": {
+   "lake_stage_oct31_ft": 1047.622,
+   "outlet_cessation_day": 96.0,
+   "brook_gauge_jun15_cfs": 1.3982,
+   "lake_net_gw_inflow_acft_jun_sep": 90.67
+  },
+  "dt_6h": {
+   "lake_stage_oct31_ft": 1047.6221,
+   "outlet_cessation_day": 95.0,
+   "brook_gauge_jun15_cfs": 1.3944,
+   "lake_net_gw_inflow_acft_jun_sep": 90.76
+  },
+  "newton": {
+   "lake_stage_oct31_ft": 1047.622,
+   "outlet_cessation_day": 96.0,
+   "brook_gauge_jun15_cfs": 1.3979,
+   "lake_net_gw_inflow_acft_jun_sep": 90.66
+  },
+  "grid_83ft": {
+   "lake_stage_oct31_ft": 1047.622,
+   "outlet_cessation_day": 96.0,
+   "brook_gauge_jun15_cfs": 1.4165,
+   "lake_net_gw_inflow_acft_jun_sep": 92.19
+  }
+ },
+ "max_shift_over_tol": {
+  "reference": {
+   "lake_stage_oct31_ft": 0.0,
+   "outlet_cessation_day": 0.0,
+   "brook_gauge_jun15_cfs": 0.0,
+   "lake_net_gw_inflow_acft_jun_sep": 0.0
+  },
+  "dt_6h": {
+   "lake_stage_oct31_ft": 0.005,
+   "outlet_cessation_day": 0.333,
+   "brook_gauge_jun15_cfs": 0.054,
+   "lake_net_gw_inflow_acft_jun_sep": 0.02
+  },
+  "newton": {
+   "lake_stage_oct31_ft": 0.0,
+   "outlet_cessation_day": 0.0,
+   "brook_gauge_jun15_cfs": 0.004,
+   "lake_net_gw_inflow_acft_jun_sep": 0.002
+  },
+  "grid_83ft": {
+   "lake_stage_oct31_ft": 0.0,
+   "outlet_cessation_day": 0.0,
+   "brook_gauge_jun15_cfs": 0.262,
+   "lake_net_gw_inflow_acft_jun_sep": 0.335
+  }
+ },
+ "hand_checks": {
+  "lak_budget_terms_jun_sep_acft": {
+   "GWF": 90.6744950193527,
+   "RAINFALL": 23.43510866238136,
+   "EVAPORATION": -110.29148014233222,
+   "RUNOFF": 0.0,
+   "EXT-INFLOW": 129.12396694214877,
+   "WITHDRAWAL": -145.1900826446281,
+   "EXT-OUTFLOW": 2.0525276407590256e-12,
+   "STORAGE": 62.43575757246095,
+   "CONSTANT": 0.0,
+   "FROM-MVR": 0.0,
+   "TO-MVR": -50.187831107228185
+  },
+  "lak_budget_sum_acft (should be ~0; STORAGE included)": -6.569784265053613e-05,
+  "gw_term_jun_sep_acft": 90.6744950193527,
+  "model_key_net_gw_inflow_acft": 90.67,
+  "oct31_stage_ft": 1047.622007597365,
+  "oct31_outflow_model_cfs": 1.6693634497347363,
+  "oct31_outflow_weir_hand_cfs": 1.6693634497254033
+ },
+ "tol": {
+  "lake_stage_oct31_ft": [
+   "abs",
+   0.02
+  ],
+  "outlet_cessation_day": [
+   "abs",
+   3.0
+  ],
+  "brook_gauge_jun15_cfs": [
+   "rel",
+   0.05
+  ],
+  "lake_net_gw_inflow_acft_jun_sep": [
+   "rel",
+   0.05
+  ]
+ }
+}

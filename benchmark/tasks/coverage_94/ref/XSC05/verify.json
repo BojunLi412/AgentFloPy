@@ -1,0 +1,153 @@
+{
+ "reference": {
+  "stage_base_end_ft": 4196.223652759565,
+  "stage_drop_drought_ft": 2.6267029700547937,
+  "stage_gain_cut_ft": 1.2492537897542206,
+  "lake_tds_rise_mgL": 1536.3799430973768,
+  "creek_to_lake_change_acft": -10268.831329937999,
+  "diverted_change_acft": -1482.7040287934383,
+  "min_cut_pct": null
+ },
+ "runtime_reference_s": 8.3,
+ "variants": {
+  "6_steps_per_quarter": {
+   "stage_base_end_ft": {
+    "value": 4196.2362,
+    "change_in_tol": 0.126
+   },
+   "stage_drop_drought_ft": {
+    "value": 2.645,
+    "change_in_tol": 0.183
+   },
+   "stage_gain_cut_ft": {
+    "value": 1.2619,
+    "change_in_tol": 0.126
+   },
+   "lake_tds_rise_mgL": {
+    "value": 1539.2646,
+    "change_in_tol": 0.063
+   },
+   "creek_to_lake_change_acft": {
+    "value": -10268.8313,
+    "change_in_tol": 0.0
+   },
+   "diverted_change_acft": {
+    "value": -1482.704,
+    "change_in_tol": -0.0
+   }
+  },
+  "12_steps_per_quarter": {
+   "stage_base_end_ft": {
+    "value": 4196.2433,
+    "change_in_tol": 0.197
+   },
+   "stage_drop_drought_ft": {
+    "value": 2.6551,
+    "change_in_tol": 0.284
+   },
+   "stage_gain_cut_ft": {
+    "value": 1.2682,
+    "change_in_tol": 0.19
+   },
+   "lake_tds_rise_mgL": {
+    "value": 1540.7658,
+    "change_in_tol": 0.095
+   },
+   "creek_to_lake_change_acft": {
+    "value": -10268.8313,
+    "change_in_tol": 0.0
+   },
+   "diverted_change_acft": {
+    "value": -1482.704,
+    "change_in_tol": -0.0
+   }
+  },
+  "recharge_not_zeroed_on_lake_bed": {
+   "stage_base_end_ft": {
+    "value": 4196.2237,
+    "change_in_tol": 0.0
+   },
+   "stage_drop_drought_ft": {
+    "value": 2.6267,
+    "change_in_tol": 0.0
+   },
+   "stage_gain_cut_ft": {
+    "value": 1.2493,
+    "change_in_tol": 0.0
+   },
+   "lake_tds_rise_mgL": {
+    "value": 1536.3799,
+    "change_in_tol": 0.0
+   },
+   "creek_to_lake_change_acft": {
+    "value": -10268.8313,
+    "change_in_tol": 0.0
+   },
+   "diverted_change_acft": {
+    "value": -1482.704,
+    "change_in_tol": 0.0
+   }
+  }
+ },
+ "baseline_with_provided_fraction_diversion": {
+  "stage_end_ft": 4196.223666771556,
+  "reference_stage_end_ft": 4196.223652759565,
+  "creek_to_lake_acft": 15129.095168989117,
+  "reference_creek_to_lake_acft": 15123.606032549078
+ },
+ "infeasibility": {
+  "limit_ft": 4195.5,
+  "lowest_drought_stage_by_cut_ft": {
+   "0.0": 4193.189784608879,
+   "0.5": 4194.510238688105,
+   "1.0": 4195.094664847151
+  },
+  "shortfall_at_full_cut_ft": 0.40533515284914756,
+  "shortfall_in_stage_tolerances": 4.053351528491476,
+  "lowest_stage_average_climate_ft": 4195.258535774666
+ },
+ "lake_water_balance": {
+  "base": {
+   "volume_change_by_hand_acft": 0.27513006463959755,
+   "lak_budget_storage_acft": 0.2751300646404584,
+   "creek+rain-evap+seepage-spill_acft": 0.2750998851697659
+  },
+  "drought": {
+   "volume_change_by_hand_acft": -1106.8476093799413,
+   "lak_budget_storage_acft": -1106.8476093799416,
+   "creek+rain-evap+seepage-spill_acft": -1106.8475257147866
+  },
+  "cut50": {
+   "volume_change_by_hand_acft": -580.3026236157666,
+   "lak_budget_storage_acft": -580.3026236157643,
+   "creek+rain-evap+seepage-spill_acft": -580.3025649687777
+  }
+ },
+ "highest_lake_bed_cell_ft": 4192.26,
+ "states": {
+  "base": {
+   "stage_min_ft": 4195.258535774666,
+   "stage_end_ft": 4196.223652759565,
+   "lake_tds_end_mgL": 545.5038377089151,
+   "lowest_head_ft": 4188.867381850587,
+   "flow_budget_discrepancy_pct": 0.0,
+   "mass_budget_discrepancy_pct": 0.0
+  },
+  "drought": {
+   "stage_min_ft": 4193.189784608879,
+   "stage_end_ft": 4193.59694978951,
+   "lake_tds_end_mgL": 2081.8837808062917,
+   "lowest_head_ft": 4187.867919314876,
+   "flow_budget_discrepancy_pct": 0.0,
+   "mass_budget_discrepancy_pct": 0.0
+  },
+  "cut50": {
+   "stage_min_ft": 4194.510238688105,
+   "stage_end_ft": 4194.8462035792645,
+   "lake_tds_end_mgL": 1669.6886992033715,
+   "lowest_head_ft": 4188.131569778371,
+   "flow_budget_discrepancy_pct": 0.0,
+   "mass_budget_discrepancy_pct": 0.0
+  }
+ }
+}

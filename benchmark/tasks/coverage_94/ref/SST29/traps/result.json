@@ -1,0 +1,14 @@
+{
+ "trap": "sign_convention",
+ "description": "injection rate entered as -500 m3/d (extraction): flow is toward the well, the particle ends in the well cell (x = 920.0 m, istatus 5) after a few days",
+ "keys": {
+  "travel_time_d": {
+   "reference": 1616.111657442298,
+   "trap": 10.57956072470534,
+   "shift": -1605.5320967175928,
+   "tolerance": 80.80558287211491,
+   "shift_over_tol": 19.86907388884938
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

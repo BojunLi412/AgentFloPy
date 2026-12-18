@@ -1,0 +1,26 @@
+{
+ "trap": "ath2 not set (only atv): ATH2 defaults to ATH1",
+ "source": "the pre-2026-10-01 reference run (identical model)",
+ "keys": {
+  "pumped_no3n_20yr_mg_per_L": {
+   "value": 2.838,
+   "ref": 2.4371,
+   "shift": 0.16449878954495098,
+   "tol": [
+    "rel",
+    0.06
+   ],
+   "shift_over_tol": 2.7416464924158497
+  },
+  "time_exceed_3mgL_yr": {
+   "value": 21.574,
+   "ref": 27.7942,
+   "shift": -6.220199999999998,
+   "tol": [
+    "abs",
+    0.75
+   ],
+   "shift_over_tol": 8.293599999999998
+  }
+ }
+}

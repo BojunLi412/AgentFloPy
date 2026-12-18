@@ -1,0 +1,36 @@
+{
+  "reference": {
+    "time_to_mcl_5ug_yr": 6.533125184383356,
+    "tce_pumped_3yr_ug_per_L": 48.71153350445096
+  },
+  "dt5": {
+    "time_to_mcl_5ug_yr": {
+      "value": 6.504485304885341,
+      "rel_change": -0.004383794690858688
+    },
+    "tce_pumped_3yr_ug_per_L": {
+      "value": 48.30649641152716,
+      "rel_change": -0.00831501420267945
+    }
+  },
+  "d5m": {
+    "time_to_mcl_5ug_yr": {
+      "value": 6.475790482700588,
+      "rel_change": -0.008775999244560557
+    },
+    "tce_pumped_3yr_ug_per_L": {
+      "value": 47.96192475015235,
+      "rel_change": -0.015388732408313906
+    }
+  },
+  "dt20": {
+    "time_to_mcl_5ug_yr": {
+      "value": 6.590391845140716,
+      "rel_change": 0.008765584485392873
+    },
+    "tce_pumped_3yr_ug_per_L": {
+      "value": 49.52240913249786,
+      "rel_change": 0.01664648122754764
+    }
+  }
+}

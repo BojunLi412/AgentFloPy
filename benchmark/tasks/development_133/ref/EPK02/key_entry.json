@@ -1,0 +1,9 @@
+{
+  "answer": {
+    "depth_gauge_m": 0.9442691276790072,
+    "stage_gauge_m": 152.944269127679,
+    "velocity_gauge_m_per_s": 0.6149136755399495
+  },
+  "reference_script": "ref/EPK02/model.py",
+  "verification": "Closed-form Manning normal depth d=(Q n/(w S^0.5))^(3/5) with Q=14.158 m3/s, w=24.384 m, S=0.0005, n=0.035 gives d=0.94427 m, stage 152.94427 m, v=0.61491 m/s; MF6 SFR reference identical to 1e-12; halving reach length (dx=100 m, 60 reaches) gives the same values. Trap (no TIME_CONVERSION): depth 864.98 m, stage 1016.98 m, velocity 6.7e-4 m/s -> shifts of ~43,000x the depth tolerance; runs to Normal termination."
+}

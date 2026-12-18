@@ -1,0 +1,6 @@
+well,easting_m,northing_m,screen_top_m,screen_bottom_m,radius_m,status
+PW-1,975,875,-15,-35,0.15,existing
+PW-2,825,575,-15,-35,0.15,existing
+PW-3,475,575,-15,-35,0.15,existing
+PW-4,425,1375,-15,-35,0.15,planned
+OW-5,675,575,-30,-35,,observation well (deepest layer)

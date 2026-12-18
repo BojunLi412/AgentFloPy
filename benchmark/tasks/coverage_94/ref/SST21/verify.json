@@ -1,0 +1,46 @@
+{
+ "reference": {
+  "drawdown_end_pumping_m": 1.1375733493904931,
+  "drawdown_end_recovery_m": 0.2317883214907397
+ },
+ "theis_superposition": {
+  "drawdown_end_pumping_m": 1.1337125433028,
+  "drawdown_end_recovery_m": 0.21807288773623013
+ },
+ "rel_diff_theis": {
+  "drawdown_end_pumping_m": 0.0033938963933726196,
+  "drawdown_end_recovery_m": 0.05917223812787098
+ },
+ "theis_with_image_wells": {
+  "drawdown_end_pumping_m": 1.13394604547656,
+  "drawdown_end_recovery_m": 0.22913267485578692
+ },
+ "rel_diff_theis_with_images": {
+  "drawdown_end_pumping_m": 0.003188632993095908,
+  "drawdown_end_recovery_m": 0.011457206376374152
+ },
+ "rel_diff_400_steps_per_period": {
+  "drawdown_end_pumping_m": 0.002963451679513174,
+  "drawdown_end_recovery_m": 0.009663371682304134
+ },
+ "rel_diff_20_steps_multiplier_1.3": {
+  "drawdown_end_pumping_m": 0.013274305448235935,
+  "drawdown_end_recovery_m": 0.042307271843499805
+ },
+ "rel_diff_grid_x3": {
+  "drawdown_end_pumping_m": 0.00591041929848124,
+  "drawdown_end_recovery_m": 0.000653413495997679
+ },
+ "rel_diff_storagecoefficient_option": {
+  "drawdown_end_pumping_m": 2.8110846983508964e-13,
+  "drawdown_end_recovery_m": 2.483124816876625e-12
+ },
+ "rel_diff_default_solver": {
+  "drawdown_end_pumping_m": 0.0001383683165516736,
+  "drawdown_end_recovery_m": 0.0010887879981209547
+ },
+ "rel_diff_convertible_cells": {
+  "drawdown_end_pumping_m": 4.9960036108132044e-14,
+  "drawdown_end_recovery_m": 2.4513724383723456e-13
+ }
+}

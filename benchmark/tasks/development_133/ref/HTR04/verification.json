@@ -1,0 +1,26 @@
+{
+  "reference": {
+    "wellfield_chloride_20yr_mg_per_L": 32.778966739290254,
+    "road_salt_share_20yr_percent": 13.601622505997097
+  },
+  "dt5": {
+    "wellfield_chloride_20yr_mg_per_L": {
+      "value": 32.779078670538105,
+      "rel_change": 3.4147277655533746e-06
+    },
+    "road_salt_share_20yr_percent": {
+      "value": 13.602889703444646,
+      "rel_change": 9.316516812532621e-05
+    }
+  },
+  "dt30": {
+    "wellfield_chloride_20yr_mg_per_L": {
+      "value": 32.778497090272424,
+      "rel_change": -1.4327755403817507e-05
+    },
+    "road_salt_share_20yr_percent": {
+      "value": 13.596556568727065,
+      "rel_change": -0.00037245095339168
+    }
+  }
+}

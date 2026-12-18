@@ -1,0 +1,67 @@
+{
+ "trap": "trap2_mf6_behavior",
+ "wrong_setup": "BUY added with a species aux name (CONCENTRATION) that differs from the aux column of the delivered ocean boundary (TDS), and no DENSITY column: the ocean is silently treated as fresh water",
+ "options": {
+  "density": "aux_name_mismatch"
+ },
+ "answer": {
+  "toe_2050_no_barrier_ft": 3349.868,
+  "tds_wells_2050_full_capacity_mgL": 1436.96,
+  "min_injection_afy": 20.0
+ },
+ "reference": {
+  "toe_2050_no_barrier_ft": 3909.506,
+  "tds_wells_2050_full_capacity_mgL": 1128.889,
+  "min_injection_afy": 50.0
+ },
+ "shift_in_units_of_tol": {
+  "toe_2050_no_barrier_ft": -2.86,
+  "min_injection_afy": -3.0,
+  "tds_wells_2050_full_capacity_mgL": 2.73
+ },
+ "mf6_error": null,
+ "runs": [
+  {
+   "q_afy": 0.0,
+   "toe_2050_ft": 3349.868189112758,
+   "tds_wells_2050_mgL": 400.0003348738096,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 150.0,
+   "toe_2050_ft": 0.0,
+   "tds_wells_2050_mgL": 1436.960068339322,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 75.0,
+   "toe_2050_ft": 569.3104070549443,
+   "tds_wells_2050_mgL": 1002.8266837204606,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 35.0,
+   "toe_2050_ft": 2167.0295815016434,
+   "tds_wells_2050_mgL": 407.6160764843184,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 15.0,
+   "toe_2050_ft": 3050.8978241983027,
+   "tds_wells_2050_mgL": 400.0509682552874,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 25.0,
+   "toe_2050_ft": 2826.312205101449,
+   "tds_wells_2050_mgL": 400.7778967718959,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 20.0,
+   "toe_2050_ft": 2943.5760930236684,
+   "tds_wells_2050_mgL": 400.213304071531,
+   "flow_max_pct_discrepancy": 0.0
+  }
+ ]
+}

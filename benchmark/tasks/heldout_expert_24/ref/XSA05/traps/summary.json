@@ -1,0 +1,39 @@
+{
+ "1_mf6_cdb_gravity_not_converted_ft_s": [
+  "max_depth_outlet_in"
+ ],
+ "2_mf6_lengthconv_1.486_ft_s": [
+  "peak_outflow_cfs",
+  "runoff_depth_in",
+  "infiltration_depth_in",
+  "max_depth_outlet_in"
+ ],
+ "3_mf6_no_conversion_ft_s": [
+  "peak_outflow_cfs",
+  "time_of_peak_min",
+  "runoff_depth_in",
+  "infiltration_depth_in",
+  "max_depth_outlet_in"
+ ],
+ "4_exchange_cfact_length": [
+  "peak_outflow_cfs",
+  "runoff_depth_in",
+  "infiltration_depth_in",
+  "max_depth_outlet_in"
+ ],
+ "5_data_mm_value_not_corrected": [
+  "peak_outflow_cfs",
+  "runoff_depth_in",
+  "infiltration_depth_in",
+  "max_depth_outlet_in"
+ ],
+ "6_time_interval_end_as_start": [
+  "time_of_peak_min"
+ ],
+ "7_units_bedleak_no_crust_thickness": [
+  "peak_outflow_cfs",
+  "runoff_depth_in",
+  "infiltration_depth_in",
+  "max_depth_outlet_in"
+ ]
+}

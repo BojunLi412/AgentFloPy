@@ -1,0 +1,34 @@
+{
+ "task": "HSS04",
+ "trap": 3,
+ "name": "tvs_heads_kept_instead_of_water",
+ "trap_type": "mf6_behavior",
+ "description": "The storage change is made with DISABLE_STORAGE_CHANGE_INTEGRATION (or by stopping and restarting the run from its heads with new storage values): the head is kept, so the new pore space counts as full of water and that water is created; the TVS default keeps the stored water, as the text asks.",
+ "keys": {
+  "pumped_volume_ML": {
+   "ref": 5715.455853149781,
+   "value": 17099.180330186413,
+   "shift": 11383.72447703663,
+   "tol_abs": 171.46367559449342,
+   "ratio": 66.39146418369572
+  },
+  "inflow_after_lw1_caving_L_per_s": {
+   "ref": 244.83501902187402,
+   "value": 1166.1892908025643,
+   "shift": 921.3542717806903,
+   "tol_abs": 12.241750951093701,
+   "ratio": 75.26327528321222
+  },
+  "drawdown_vw2_day7300_m": {
+   "ref": 116.72255992353595,
+   "value": 116.70062334575907,
+   "shift": -0.021936577776884292,
+   "tol_abs": 3.5016767977060783,
+   "ratio": 0.006264592377930132
+  }
+ },
+ "max_shift_over_tol": 75.26327528321222,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'tvs': 'disable'}; IMS set 0; TVS 'Setting' lines in the listing: 3600; farm-bore drawdown max 0.577 m"
+}

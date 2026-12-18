@@ -1,0 +1,31 @@
+{
+ "reference": {
+  "lake_sulfate_30yr_mg_per_L": 794.642085821724,
+  "time_lake_exceeds_600_mg_per_L_yr": 21.371821746412362
+ },
+ "mass_balance": {
+  "budget_columns_in": [
+   "GWF_IN",
+   "RAINFALL_IN",
+   "EVAPORATION_IN",
+   "RUNOFF_IN",
+   "EXT-INFLOW_IN",
+   "WITHDRAWAL_IN",
+   "EXT-OUTFLOW_IN",
+   "CONSTANT_IN"
+  ],
+  "budget_columns_out": [
+   "GWF_OUT",
+   "RAINFALL_OUT",
+   "EVAPORATION_OUT",
+   "RUNOFF_OUT",
+   "EXT-INFLOW_OUT",
+   "WITHDRAWAL_OUT",
+   "EXT-OUTFLOW_OUT",
+   "CONSTANT_OUT"
+  ],
+  "lake_volume_m3": 4757506.222633653,
+  "lake_sulfate_30yr_from_budget_mg_per_L": 794.6420859097807,
+  "rel_diff": 1.1081313644467627e-10
+ }
+}

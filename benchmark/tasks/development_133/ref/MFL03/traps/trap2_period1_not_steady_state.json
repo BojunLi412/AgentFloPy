@@ -1,0 +1,18 @@
+{
+  "trap": "trap2_period1_not_steady_state",
+  "kwargs": {
+    "transient": false
+  },
+  "answer": {
+    "h_sand_3d_m": 19.9562066477519,
+    "dd_gravel_3d_m": 0.3524210159691566
+  },
+  "reference": {
+    "h_sand_3d_m": 21.135631615425964,
+    "dd_gravel_3d_m": 0.35906314560563235
+  },
+  "shift": {
+    "h_sand_3d_m": -1.1794249676740662,
+    "dd_gravel_3d_m": -0.006642129636475758
+  }
+}

@@ -1,0 +1,36 @@
+{
+ "trap": "neighbour's water temperature taken from its upper-layer cell instead of flow-weighted",
+ "kwargs": {
+  "weighting": "upper"
+ },
+ "keys": {
+  "max_rate_L_per_s": {
+   "value": 28.74652099609375,
+   "ref": 13.42120361328125,
+   "shift": 15.3253173828125,
+   "tol": [
+    "rel",
+    0.05
+   ],
+   "tol_abs": 0.6710601806640626,
+   "shift_over_tol": 22.83747095178109
+  },
+  "extraction_temp_5yr_C": {
+   "value": 16.662518985117753,
+   "ref": 15.395102819729676,
+   "shift": 1.2674161653880773,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 4.224720551293592
+  }
+ },
+ "full_result": {
+  "max_rate_L_per_s": 28.74652099609375,
+  "extraction_temp_5yr_C": 16.662518985117753,
+  "neighbour_temp_5yr_C": 13.499590633508207
+ },
+ "any_key_outside_tol": true
+}

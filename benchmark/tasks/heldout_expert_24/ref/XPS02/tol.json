@@ -1,0 +1,6 @@
+{
+ "toe_2024_m": ["abs", 8.0],
+ "year_pumped_exceeds_250": ["abs", 1.7],
+ "chloride_pumped_2039_mgL": ["rel", 0.26],
+ "toe_2039_m": ["abs", 10.0]
+}

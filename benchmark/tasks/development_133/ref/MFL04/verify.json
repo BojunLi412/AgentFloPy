@@ -1,0 +1,14 @@
+{
+  "DISV with hanging vertices + same GNC": {
+    "h_well_cell_m": 49.54690270687712,
+    "h_obs_layer1_m": 49.79839496436312
+  },
+  "DISV with hanging vertices, no GNC": {
+    "h_well_cell_m": 49.51709745449497,
+    "h_obs_layer1_m": 49.79856892095011
+  },
+  "DISU reference, no GNC": {
+    "h_well_cell_m": 49.51709745043788,
+    "h_obs_layer1_m": 49.79856892099906
+  }
+}

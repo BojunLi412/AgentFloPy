@@ -1,0 +1,24 @@
+{
+ "what": "Correct model, but the degraded mass is taken from the DECAY-AQUEOUS term alone (DECAY-SORBED left out); also shown: last rate times 30 years.",
+ "options": {},
+ "answer": {
+  "c_mwa_30yr_ug_L": 4.311046419887816,
+  "c_mwc_2yr_ug_L": 5.482185811687833,
+  "t_mwb_below_10_yr": 10.737123014329056,
+  "mass_degraded_kg": 23.607175461735864
+ },
+ "reference": {
+  "c_mwa_30yr_ug_L": 4.311,
+  "c_mwc_2yr_ug_L": 5.4822,
+  "t_mwb_below_10_yr": 10.7371,
+  "mass_degraded_kg": 55.7129
+ },
+ "shift_in_units_of_tol": {
+  "c_mwa_30yr_ug_L": 0.0,
+  "c_mwc_2yr_ug_L": 0.0,
+  "t_mwb_below_10_yr": 0.0,
+  "mass_degraded_kg": 19.21
+ },
+ "fails": true,
+ "also_last_rate_times_30yr_kg": 3.6970670849252802
+}

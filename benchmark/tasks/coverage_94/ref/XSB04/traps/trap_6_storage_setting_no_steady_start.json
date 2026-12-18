@@ -1,0 +1,27 @@
+{
+ "trap": "6_storage_setting_no_steady_start",
+ "description": "all periods transient from the starting heads of the handed-over model (60 m everywhere, the starting guess of the steady run)",
+ "changed": {
+  "steady_first": false
+ },
+ "keys": {
+  "subsidence_design_mm": {
+   "reference": 84.62342466779822,
+   "trap": 125.62276146965412,
+   "shift_over_tol": 16.15
+  },
+  "years_to_limit_design": {
+   "reference": 8.958419346941191,
+   "trap": 2.840464989224055,
+   "shift_over_tol": 22.76
+  },
+  "drawdown_town_design_m": {
+   "reference": 5.2976047762407745,
+   "trap": 9.069931596540599,
+   "shift_over_tol": 23.74
+  }
+ },
+ "note": "",
+ "max_abs_budget_discrepancy_pct": 0.0,
+ "moves_a_key_beyond_tol": true
+}

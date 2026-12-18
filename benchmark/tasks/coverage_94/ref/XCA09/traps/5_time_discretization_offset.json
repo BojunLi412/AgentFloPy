@@ -1,0 +1,43 @@
+{
+ "trap": "5_time_discretization_offset",
+ "type": "time_discretization",
+ "what": "Flood record and readings (hours since the start of the flood) used without the 1-day steady period that precedes the flood in model time.",
+ "runs": {
+  "no_time_offset": {
+   "keys": {
+    "phi_min": {
+     "trap": 475.9229497350626,
+     "reference": 387.3283785281098,
+     "shift_over_tol": 5.72
+    },
+    "riverbed_leakance_per_d": {
+     "trap": 0.12033409540037415,
+     "reference": 0.12032463899163563,
+     "shift_over_tol": 0.0
+    },
+    "specific_storage_per_m": {
+     "trap": 7.875232395168015e-05,
+     "reference": 7.881949168579885e-05,
+     "shift_over_tol": 0.02
+    },
+    "peak_head_pz3_design_m": {
+     "trap": 30.02033290475305,
+     "reference": 30.02026356308102,
+     "shift_over_tol": 0.01
+    },
+    "max_river_inflow_volume_design_m3": {
+     "trap": 15980.708436665887,
+     "reference": 15988.822327793627,
+     "shift_over_tol": 0.03
+    },
+    "peak_ditch_flow_design_L_per_s": {
+     "trap": 22.02535359522708,
+     "reference": 22.02453607238324,
+     "shift_over_tol": 0.0
+    }
+   },
+   "max_shift_over_tol": 5.72
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

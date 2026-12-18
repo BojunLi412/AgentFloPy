@@ -1,0 +1,31 @@
+{
+ "base": {
+  "phi_min": 38.874326056202776,
+  "conc_pb1_day200_mg_per_L": 2.35075201118,
+  "peak_conc_pb1_mg_per_L": 2.95371946112
+ },
+ "dsp_xt3d_off": {
+  "values": {
+   "phi_min": 183.15840271928926,
+   "conc_pb1_day200_mg_per_L": 2.46622453767,
+   "peak_conc_pb1_mg_per_L": 2.96981681651
+  },
+  "shift_over_tol": {
+   "phi_min": 123.71839488997354,
+   "conc_pb1_day200_mg_per_L": 0.9824305238563779,
+   "peak_conc_pb1_mg_per_L": 0.07785513244712268
+  }
+ },
+ "default_ims": {
+  "values": {
+   "phi_min": 38.875403021137814,
+   "conc_pb1_day200_mg_per_L": 2.35074324437,
+   "peak_conc_pb1_mg_per_L": 2.95371188442
+  },
+  "shift_over_tol": {
+   "phi_min": 0.0009234586116304812,
+   "conc_pb1_day200_mg_per_L": 7.458728065297523e-05,
+   "peak_conc_pb1_mg_per_L": 3.6644838093498217e-05
+  }
+ }
+}

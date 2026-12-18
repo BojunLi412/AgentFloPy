@@ -1,0 +1,40 @@
+{
+ "variant": "report_Ss_as_S",
+ "trap": "fitted specific storage reported as the storativity (not multiplied by b = 30 m)",
+ "trap_type": "output_extraction",
+ "keys": {
+  "transmissivity_m2_per_d": {
+   "reference": 359.97228620701804,
+   "trap_value": 359.97228620701804,
+   "abs_shift": 0.0,
+   "rel_shift": 0.0,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "shift_over_tol": 0.0
+  },
+  "storativity": {
+   "reference": 0.00011964439869374742,
+   "trap_value": 3.988146623124914e-06,
+   "abs_shift": -0.0001156562520706225,
+   "rel_shift": -0.9666666666666667,
+   "tol": [
+    "rel",
+    0.08
+   ],
+   "shift_over_tol": 12.083333333333334
+  }
+ },
+ "keys_outside_tol": [
+  "storativity"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "Kh": 11.999076206900602,
+  "Ss": 3.988146623124914e-06,
+  "cost": 0.6727508267909547,
+  "nfev": 8,
+  "max_abs_resid_mm": 0.5487257964069681
+ }
+}

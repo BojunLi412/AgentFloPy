@@ -1,0 +1,19 @@
+quantity,value,unit
+initial temperature of aquifer and soil,10.5,C
+initial temperature of the brook,15.0,C
+temperature of the hillslope groundwater (general-head inflow),10.5,C
+temperature of the brook inflow at reach 1,19.0,C
+temperature of the tile-drain outfalls,12.0,C
+temperature of rain,14.0,C
+temperature of irrigation water,22.0,C
+porosity,0.30,-
+density of solids,2650,kg/m3
+specific heat of solids,800,J/kg/K
+density of water,1000,kg/m3
+specific heat of water,4180,J/kg/K
+thermal conductivity of water,0.58,W/m/K
+thermal conductivity of solids,2.5,W/m/K
+longitudinal thermal dispersivity,5.0,m
+transverse thermal dispersivity,0.5,m
+thermal conductivity of the streambed,1.8,W/m/K
+thickness of the streambed for conduction,0.5,m

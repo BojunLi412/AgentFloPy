@@ -1,0 +1,41 @@
+{
+ "task": "XSS13",
+ "trap": 7,
+ "name": "mw_w2_parent_layer_number",
+ "trap_type": "grid_numbering",
+ "description": "MW-W2 read in the wellfield grid with the layer number that its screen elevation has in the regional grid (layer 4 of 7) instead of the layer of the refined grid (layer 6 of 13).",
+ "keys": {
+  "age_wellfield_yr": {
+   "ref": 100.2739201827219,
+   "value": 100.2739201827219,
+   "shift": 0.0,
+   "tol_abs": 4.010956807308876,
+   "ratio": 0.0
+  },
+  "age_pw3_yr": {
+   "ref": 106.44138198916819,
+   "value": 106.44138198916819,
+   "shift": 0.0,
+   "tol_abs": 4.257655279566728,
+   "ratio": 0.0
+  },
+  "age_mw_r7_yr": {
+   "ref": 145.18282599187538,
+   "value": 145.18282599187538,
+   "shift": 0.0,
+   "tol_abs": 7.259141299593769,
+   "ratio": 0.0
+  },
+  "age_mw_w2_yr": {
+   "ref": 78.42756590469853,
+   "value": 68.88780333845502,
+   "shift": -9.53976256624351,
+   "tol_abs": 3.9213782952349265,
+   "ratio": 2.4327575275855886
+  }
+ },
+ "max_shift_over_tol": 2.4327575275855886,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

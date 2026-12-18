@@ -1,0 +1,26 @@
+{
+  "reference_dt1": {
+    "depletion_60d_L_per_s": 6.362234635691695,
+    "depletion_365d_L_per_s": 12.57151054582664,
+    "_gauge_base_m3_s": 0.5241660820726767,
+    "_total_exch_dep_365_L_s": 19.798458585613826
+  },
+  "dt0.5": {
+    "depletion_60d_L_per_s": 6.377469171340416,
+    "depletion_365d_L_per_s": 12.574266224284436,
+    "_gauge_base_m3_s": 0.5241660820726767,
+    "_total_exch_dep_365_L_s": 19.80325672846414
+  },
+  "dt5": {
+    "depletion_60d_L_per_s": 6.240931927722057,
+    "depletion_365d_L_per_s": 12.549389078669972,
+    "_gauge_base_m3_s": 0.5241660820726767,
+    "_total_exch_dep_365_L_s": 19.759946204580377
+  },
+  "no_pumping_baseline": {
+    "depletion_60d_L_per_s": 5.158657316954944e-07,
+    "depletion_365d_L_per_s": 6.049907386585362e-07,
+    "_gauge_base_m3_s": 0.5241660820726767,
+    "_total_exch_dep_365_L_s": 1.0359133916103422e-06
+  }
+}

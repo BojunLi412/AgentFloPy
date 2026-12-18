@@ -1,0 +1,15 @@
+{
+  "trap": "trap3_aquitard_Kv_set_to_leakance",
+  "kwargs": {
+    "leak_trap": true
+  },
+  "answer": {
+    "Q_max_L_per_s": 8.437728881835938
+  },
+  "reference": {
+    "Q_max_L_per_s": 50.67291259765625
+  },
+  "shift": {
+    "Q_rel": -0.8334864042879943
+  }
+}

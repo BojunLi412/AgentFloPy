@@ -1,0 +1,166 @@
+{
+ "trap1_tvs_skipped_without_sto_period_blocks": {
+  "type": "mf6_behavior",
+  "max_shift_over_tol": 19.160754043136475,
+  "answers": {
+   "sump_volume_ML": 3734.726575528114,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.694742463621461,
+   "creek_flow_gauge_2046_ML_per_d": 3.608587225561036,
+   "drawdown_mb3_end_of_pumping_m": 22.59692371101761,
+   "pit_lake_days_to_165m": 50.44204617825517
+  }
+ },
+ "trap2_tvk_k_without_k33": {
+  "type": "mf6_behavior",
+  "max_shift_over_tol": 10.887303486738858,
+  "answers": {
+   "sump_volume_ML": 3716.551006476868,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.697748626582946,
+   "creek_flow_gauge_2046_ML_per_d": 3.158970977587324,
+   "drawdown_mb3_end_of_pumping_m": 22.575494481175724,
+   "pit_lake_days_to_165m": 1856.4507532721104
+  }
+ },
+ "trap3_tvs_heads_kept_instead_of_water": {
+  "type": "mf6_behavior",
+  "max_shift_over_tol": 93.78499893854607,
+  "answers": {
+   "sump_volume_ML": 14193.801020575522,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.700626743990101,
+   "creek_flow_gauge_2046_ML_per_d": 3.160286253481494,
+   "drawdown_mb3_end_of_pumping_m": 22.585168520426038,
+   "pit_lake_days_to_165m": 1201.2965484532738
+  }
+ },
+ "trap4_disu_layer_offset_forgotten": {
+  "type": "grid_numbering",
+  "max_shift_over_tol": 3.005634533557478,
+  "answers": {
+   "sump_volume_ML": 3721.9391745474773,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.697765675998678,
+   "creek_flow_gauge_2046_ML_per_d": 3.16010002721252,
+   "drawdown_mb3_end_of_pumping_m": 20.558652958462034,
+   "pit_lake_days_to_165m": 1202.0801712711232
+  }
+ },
+ "trap5_delivered_solver_settings_and_continue": {
+  "type": "solver_convergence",
+  "max_shift_over_tol": 4.9561614713899385,
+  "answers": {
+   "sump_volume_ML": 4275.3351206199495,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.696727883510752,
+   "creek_flow_gauge_2046_ML_per_d": 3.161242124900904,
+   "drawdown_mb3_end_of_pumping_m": 22.559624968966233,
+   "pit_lake_days_to_165m": 1186.479707844016
+  }
+ },
+ "trap6_layers_2_and_3_left_non_convertible": {
+  "type": "existing_model_setting",
+  "max_shift_over_tol": 19.967462748450856,
+  "answers": {
+   "sump_volume_ML": 3650.7700670747436,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.698354151712702,
+   "creek_flow_gauge_2046_ML_per_d": 3.305707968107304,
+   "drawdown_mb3_end_of_pumping_m": 22.761065032595184,
+   "pit_lake_days_to_165m": 1.955619245744174
+  }
+ },
+ "trap7_bore_rates_not_converted": {
+  "type": "unit_conversion",
+  "max_shift_over_tol": 10.894703961388851,
+  "answers": {
+   "sump_volume_ML": 4546.927208141209,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.646491258886794,
+   "creek_flow_gauge_2046_ML_per_d": 3.170258905850171,
+   "drawdown_mb3_end_of_pumping_m": 15.210781311398705,
+   "pit_lake_days_to_165m": 1136.459802658208
+  }
+ },
+ "trap8_sump_volume_from_drn_term_only": {
+  "type": "output_extraction",
+  "max_shift_over_tol": 21.666642055901033,
+  "answers": {
+   "sump_volume_ML": 1302.681459084799,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.697765675998678,
+   "creek_flow_gauge_2046_ML_per_d": 3.16010002721252,
+   "drawdown_mb3_end_of_pumping_m": 22.59612364502246,
+   "pit_lake_days_to_165m": 1202.0801712711232
+  }
+ },
+ "trap9_creek_flow_from_model_outflow": {
+  "type": "output_extraction",
+  "max_shift_over_tol": 3.7208285067530893,
+  "answers": {
+   "sump_volume_ML": 3721.9391745474773,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.941749811984631,
+   "creek_flow_gauge_2046_ML_per_d": 3.3952638325213913,
+   "drawdown_mb3_end_of_pumping_m": 22.59612364502246,
+   "pit_lake_days_to_165m": 1202.0801712711232
+  }
+ },
+ "trap10_transient_run_started_from_the_ic_file": {
+  "type": "storage_setting",
+  "max_shift_over_tol": 3.9539584555235527,
+  "answers": {
+   "sump_volume_ML": 3280.4473884430868,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.5141147074110215,
+   "creek_flow_gauge_2046_ML_per_d": 3.118457778241173,
+   "drawdown_mb3_end_of_pumping_m": 21.455488554413478,
+   "pit_lake_days_to_165m": 1325.507125429337
+  }
+ },
+ "extra_sump_volume_from_drn_to_mvr_only": {
+  "answers": {
+   "sump_volume_ML": 2419.2577154626774,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.697765675998678,
+   "creek_flow_gauge_2046_ML_per_d": 3.16010002721252,
+   "drawdown_mb3_end_of_pumping_m": 22.59612364502246,
+   "pit_lake_days_to_165m": 1202.0801712711232
+  }
+ },
+ "extra_mb3_node_off_by_one": {
+  "answers": {
+   "sump_volume_ML": 3721.9391745474773,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.697765675998678,
+   "creek_flow_gauge_2046_ML_per_d": 3.16010002721252,
+   "drawdown_mb3_end_of_pumping_m": 24.114733446442983,
+   "pit_lake_days_to_165m": 1202.0801712711232
+  }
+ },
+ "extra_no_tvk_no_tvs": {
+  "answers": {
+   "sump_volume_ML": 3596.2088282942614,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.693471015434996,
+   "creek_flow_gauge_2046_ML_per_d": 3.9735486281797963,
+   "drawdown_mb3_end_of_pumping_m": 22.247286044093613,
+   "pit_lake_days_to_165m": 213.35530508107013
+  }
+ },
+ "extra_all_mine_water_to_creek": {
+  "answers": {
+   "sump_volume_ML": 3722.1844918338393,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 5.58978344893693,
+   "creek_flow_gauge_2046_ML_per_d": 3.1601117322439842,
+   "drawdown_mb3_end_of_pumping_m": 22.595479921736,
+   "pit_lake_days_to_165m": 1202.0047749264104
+  }
+ },
+ "extra_no_ghost_nodes": {
+  "answers": {
+   "sump_volume_ML": 3717.5263355392153,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.693349605025489,
+   "creek_flow_gauge_2046_ML_per_d": 3.158679254857881,
+   "drawdown_mb3_end_of_pumping_m": 22.563342482117747,
+   "pit_lake_days_to_165m": 1201.5169379750619
+  }
+ },
+ "extra_ten_equal_steps_per_period": {
+  "answers": {
+   "sump_volume_ML": 3718.5740989417336,
+   "creek_flow_gauge_end_of_pumping_ML_per_d": 4.702151796742437,
+   "creek_flow_gauge_2046_ML_per_d": 3.160652670141693,
+   "drawdown_mb3_end_of_pumping_m": 22.581547725977117,
+   "pit_lake_days_to_165m": 1265.4375283542995
+  }
+ }
+}

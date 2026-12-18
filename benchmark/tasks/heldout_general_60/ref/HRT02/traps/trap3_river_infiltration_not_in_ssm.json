@@ -1,0 +1,17 @@
+{
+ "override": {
+  "riv_in_ssm": false
+ },
+ "answer": {
+  "no3N_pumped_15yr_mg_per_L": 4.408725217798967,
+  "time_pumped_exceeds_6_mgN_per_L_yr": 20.53653880064778
+ },
+ "rel_shift": {
+  "no3N_pumped_15yr_mg_per_L": -0.17266203472500752,
+  "time_pumped_exceeds_6_mgN_per_L_yr": 0.18652237998878785
+ },
+ "shift_over_tol": {
+  "no3N_pumped_15yr_mg_per_L": 3.4532406945001504,
+  "time_pumped_exceeds_6_mgN_per_L_yr": 4.663059499719696
+ }
+}

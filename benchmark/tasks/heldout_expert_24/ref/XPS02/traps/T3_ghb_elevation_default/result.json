@@ -1,0 +1,100 @@
+{
+ "trap": "T3_ghb_elevation_default",
+ "trap_type": "mf6_behavior",
+ "description": "Sea-floor GHB without an ELEVATION auxiliary: BUY references the boundary fluid at the top-layer cell centre (-21.25 m) instead of the sea floor (-12 m).",
+ "options": {
+  "elev_aux": false
+ },
+ "answer": {
+  "toe_2024_m": 13.1,
+  "year_pumped_exceeds_250": 2037.22,
+  "chloride_pumped_2039_mgL": 468.3,
+  "toe_2039_m": 149.3
+ },
+ "shifts": {
+  "toe_2024_m": {
+   "ref": 24.7,
+   "value": 13.1,
+   "shift": 11.6,
+   "shift_over_tol": 1.45,
+   "beyond_tol": true
+  },
+  "year_pumped_exceeds_250": {
+   "ref": 2035.91,
+   "value": 2037.22,
+   "shift": 1.31,
+   "shift_over_tol": 0.771,
+   "beyond_tol": false
+  },
+  "chloride_pumped_2039_mgL": {
+   "ref": 594.9,
+   "value": 468.3,
+   "shift": 0.212809,
+   "shift_over_tol": 0.818,
+   "beyond_tol": false
+  },
+  "toe_2039_m": {
+   "ref": 164.6,
+   "value": 149.3,
+   "shift": 15.3,
+   "shift_over_tol": 1.53,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "cw_every_year": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.1,
+   0.5,
+   1.9,
+   6.3,
+   16.1,
+   34.7,
+   64.3,
+   111.1,
+   169.2,
+   234.2,
+   309.3,
+   387.8,
+   468.3
+  ],
+  "toe_1990_from_ic": -291.5
+ }
+}

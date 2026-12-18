@@ -1,0 +1,7 @@
+hand, K22 on the whole path                   : Q = 1.0000e-04 m3/s
+hand, K11 on the exchange link, K22 elsewhere : Q = 1.3043e-04 m3/s
+MF6, exchange without ANGLDEGX                : run stops: ERROR REPORT: 1. GWF-GWF exchange GWF-GWF_1 requires that ANGLDEGX be specified as an auxiliary variable because K22 was specified in one or both groundwater models.
+MF6, ANGLDEGX = 0 (zeros)                     : Q = 1.3043e-04 m3/s
+MF6, ANGLDEGX = 270 (the true direction)      : Q = 1.0000e-04 m3/s
+-> with a column of zeros the exchange conductance is built from K11 although the connection runs north-south;
+   the run ends normally and no warning is written.

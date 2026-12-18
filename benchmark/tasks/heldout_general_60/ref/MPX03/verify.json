@@ -1,0 +1,22 @@
+{
+ "primary_dt0.5": {
+  "dewatering_day15_L_per_s": 86.28596764055297,
+  "dewatering_day40_L_per_s": 3.3811216892379945,
+  "head_monitor_L3_day40_m": 7.65861889128424
+ },
+ "dt0.25": {
+  "dewatering_day15_L_per_s": 86.2406283209482,
+  "dewatering_day40_L_per_s": 3.382148557017389,
+  "head_monitor_L3_day40_m": 7.659633282857474
+ },
+ "grid10m": {
+  "dewatering_day15_L_per_s": 141.82792084962418,
+  "dewatering_day40_L_per_s": 4.859278432244021,
+  "head_monitor_L3_day40_m": 7.440646093585293
+ },
+ "restart_without_tvk": {
+  "dewatering_day15_L_per_s": 86.28596764055297,
+  "dewatering_day40_L_per_s": 3.3811216892502394,
+  "head_monitor_L3_day40_m": 7.658618891296276
+ }
+}

@@ -1,0 +1,10 @@
+Chloride is rising in a two-well wellfield and the county wants to know how much of it comes from highway de-icing salt. Use MODFLOW 6 (GWF + GWT) through FloPy. Build a one-layer confined plan-view model 1500 m (x) by 1000 m (y), 20 m thick, 20 m cells, porosity 0.25. K = 30 m/d except 10 m/d where 700 < x < 1100 m and y > 650 m, and 60 m/d where 250 < y < 450 m and x > 800 m (cell centres). The west column is a constant head of 34.0 m; regional groundwater entering there has 25 mg/L chloride. A river runs along the east column (x = 1480-1500 m): stage 30.0 m, bed bottom 27.0 m, conductance 60 m2/d per metre of river, river water 45 mg/L chloride. North and south edges are no-flow. Recharge (all columns except the west constant-head column and the river column) is 250 mm/yr with 5 mg/L chloride, except over a closed landfill (cell centres 300 < x < 460 m, 600 < y < 760 m) where 120 mm/yr of leachate with 900 mg/L chloride infiltrates. A highway's drainage strip occupies the cells centred at 600 < x < 640 m, 180 < y < 1000 m: the highway receives 20 tonnes of NaCl per year, 60 % of which infiltrates through the strip (spread evenly over its cells, negligible water volume). Initial chloride is 25 mg/L everywhere. Well W-1 pumps 300 US gpm from the cell centred at (910, 510) m and W-2 pumps 500 US gpm from the cell centred at (1250, 310) m. Dispersivities 15 m (longitudinal) and 1.5 m (transverse), no diffusion, steady flow, TVD advection, 10-day steps, 20 years. Use years of 365.25 days. After 20 years, what is the chloride concentration of the combined wellfield water, and what percentage of that chloride comes from road salt? Report answer.json with keys wellfield_chloride_20yr_mg_per_L (mg/L) and road_salt_share_20yr_percent (%).
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `wellfield_chloride_20yr_mg_per_L`
+- `road_salt_share_20yr_percent`
+
+Compute every value from MODFLOW 6 output written by your own model run.

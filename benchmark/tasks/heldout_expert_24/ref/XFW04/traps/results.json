@@ -1,0 +1,209 @@
+{
+ "reference": {
+  "arrival_day_mwb": 50.0,
+  "peak_rise_mwb_m": 0.9565,
+  "peak_day_mwb": 100.0,
+  "riparian_gwet_yr2_m3": 346609.8
+ },
+ "tol": {
+  "arrival_day_mwb": [
+   "abs",
+   3.0
+  ],
+  "peak_rise_mwb_m": [
+   "rel",
+   0.05
+  ],
+  "peak_day_mwb": [
+   "abs",
+   4.0
+  ],
+  "riparian_gwet_yr2_m3": [
+   "rel",
+   0.2
+  ]
+ },
+ "traps": {
+  "T1_uzf_top_layer_only_standard": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "uzf_layers": "top_only",
+    "newton": false
+   },
+   "description": "UZF cells only in layer 1, standard formulation: the upland layer-1 cells are dry (water table in layer 2), MF6 makes them inactive and their UZF cells apply NO infiltration (no warning, budget still closes).",
+   "keys": {
+    "arrival_day_mwb": {
+     "value": NaN,
+     "shift": NaN,
+     "shift_over_tol": 999.0
+    },
+    "peak_rise_mwb_m": {
+     "value": 0.0021,
+     "shift": -0.9544,
+     "shift_over_tol": 19.956
+    },
+    "peak_day_mwb": {
+     "value": 64.0,
+     "shift": -36.0,
+     "shift_over_tol": 9.0
+    },
+    "riparian_gwet_yr2_m3": {
+     "value": 333338.9,
+     "shift": -13270.9,
+     "shift_over_tol": 0.191
+    }
+   },
+   "max_shift_over_tol": 999.0
+  },
+  "T2_uzf_top_layer_only_newton": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "uzf_layers": "top_only"
+   },
+   "description": "UZF only in layer 1 with Newton: water leaving the bottom of the layer-1 UZF cell is added to the dry GWF cell and drops instantly to the water table; the 9-m unsaturated part of layer 2 is skipped.",
+   "keys": {
+    "arrival_day_mwb": {
+     "value": 52.0,
+     "shift": 2.0,
+     "shift_over_tol": 0.667
+    },
+    "peak_rise_mwb_m": {
+     "value": 0.8918,
+     "shift": -0.0647,
+     "shift_over_tol": 1.353
+    },
+    "peak_day_mwb": {
+     "value": 101.0,
+     "shift": 1.0,
+     "shift_over_tol": 0.25
+    },
+    "riparian_gwet_yr2_m3": {
+     "value": 347510.2,
+     "shift": 900.4,
+     "shift_over_tol": 0.013
+    }
+   },
+   "max_shift_over_tol": 1.353
+  },
+  "T3_thti_dry_profile": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "thti_mode": "0.07"
+   },
+   "description": "THTI = 0.07 (dry profile) assuming the steady-state stress period initialises the unsaturated zone (as in MODFLOW-2005 UZF1): MF6 restarts every UZF cell at THTI in the first transient period.",
+   "keys": {
+    "arrival_day_mwb": {
+     "value": 60.0,
+     "shift": 10.0,
+     "shift_over_tol": 3.333
+    },
+    "peak_rise_mwb_m": {
+     "value": 0.816,
+     "shift": -0.1405,
+     "shift_over_tol": 2.938
+    },
+    "peak_day_mwb": {
+     "value": 100.0,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "riparian_gwet_yr2_m3": {
+     "value": 338225.5,
+     "shift": -8384.3,
+     "shift_over_tol": 0.121
+    }
+   },
+   "max_shift_over_tol": 3.333
+  },
+  "T4_simulate_et_without_linear_gwet": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "gwet": "none"
+   },
+   "description": "SIMULATE_ET without LINEAR_GWET: MF6 removes ET only from the unsaturated zone; the shallow riparian water table loses nothing to ET.",
+   "keys": {
+    "arrival_day_mwb": {
+     "value": 50.0,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "peak_rise_mwb_m": {
+     "value": 0.9529,
+     "shift": -0.0036,
+     "shift_over_tol": 0.075
+    },
+    "peak_day_mwb": {
+     "value": 100.0,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "riparian_gwet_yr2_m3": {
+     "value": 0.0,
+     "shift": -346609.8,
+     "shift_over_tol": 5.0
+    }
+   },
+   "max_shift_over_tol": 5.0
+  },
+  "T6_basin_rate_ft_as_m": {
+   "trap_type": "unit_conversion",
+   "cfg": {
+    "basin_rate": 0.82
+   },
+   "description": "Basin infiltration 0.82 ft/d entered as 0.82 m/d.",
+   "keys": {
+    "arrival_day_mwb": {
+     "value": 42.0,
+     "shift": -8.0,
+     "shift_over_tol": 2.667
+    },
+    "peak_rise_mwb_m": {
+     "value": 1.1648,
+     "shift": 0.2083,
+     "shift_over_tol": 4.355
+    },
+    "peak_day_mwb": {
+     "value": 99.0,
+     "shift": -1.0,
+     "shift_over_tol": 0.25
+    },
+    "riparian_gwet_yr2_m3": {
+     "value": 347565.5,
+     "shift": 955.7,
+     "shift_over_tol": 0.014
+    }
+   },
+   "max_shift_over_tol": 4.355
+  },
+  "T7_monthly_time_steps": {
+   "trap_type": "time_discretization",
+   "cfg": {
+    "nstp_per_period": 3
+   },
+   "description": "Three time steps per stress period (about monthly steps).",
+   "keys": {
+    "arrival_day_mwb": {
+     "value": 60.0,
+     "shift": 10.0,
+     "shift_over_tol": 3.333
+    },
+    "peak_rise_mwb_m": {
+     "value": 0.8202,
+     "shift": -0.1363,
+     "shift_over_tol": 2.85
+    },
+    "peak_day_mwb": {
+     "value": 90.0,
+     "shift": -10.0,
+     "shift_over_tol": 2.5
+    },
+    "riparian_gwet_yr2_m3": {
+     "value": 347598.7,
+     "shift": 988.9,
+     "shift_over_tol": 0.014
+    }
+   },
+   "max_shift_over_tol": 3.333
+  }
+ }
+}

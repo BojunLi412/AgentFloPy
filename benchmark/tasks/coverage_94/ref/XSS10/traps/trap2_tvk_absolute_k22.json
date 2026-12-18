@@ -1,0 +1,46 @@
+{
+ "task": "XSS10",
+ "trap": 2,
+ "name": "tvk_absolute_k22",
+ "trap_type": "mf6_behavior",
+ "description": "TVK entries K22 = K33 = grout conductivity in m/s although the NPF package has K22OVERK / K33OVERK: MF6 reads them as ratios and multiplies by K, the curtain becomes practically impervious (about 1e-14 m/s) and PZ-A falls below 280 m, so a day is reported where the answer is null.",
+ "keys": {
+  "pza_head_before_m": {
+   "ref": 285.799972384,
+   "value": 285.799972384,
+   "shift": 0.0,
+   "tol_abs": 0.1,
+   "ratio": 0.0
+  },
+  "pza_head_day45_m": {
+   "ref": 282.198757862,
+   "value": 274.545020554,
+   "shift": -7.653737307999961,
+   "tol_abs": 0.1,
+   "ratio": 76.53737307999961
+  },
+  "gallery_inflow_day50_L_per_min": {
+   "ref": 154.46333210533058,
+   "value": 78.47522251291129,
+   "shift": -75.98810959241929,
+   "tol_abs": 3.0892666421066117,
+   "ratio": 24.597459007488585
+  },
+  "pzb_peak_flood_m": {
+   "ref": 280.617616723,
+   "value": 274.810166613,
+   "shift": -5.8074501100000475,
+   "tol_abs": 0.1,
+   "ratio": 58.074501100000475
+  },
+  "day_pza_below_280_m": {
+   "ref": null,
+   "value": 43.03062873862865,
+   "ratio": Infinity
+  }
+ },
+ "max_shift_over_tol": Infinity,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

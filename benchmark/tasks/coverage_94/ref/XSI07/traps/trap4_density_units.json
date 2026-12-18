@@ -1,0 +1,49 @@
+{
+ "trap": "trap4_density_units",
+ "wrong_setup": "sound water given the density of ocean water (1025 kg/m3) instead of 1012.9 kg/m3 for 18 g/L",
+ "options": {
+  "rho_sea": "1025.0"
+ },
+ "answer": {
+  "toe_2025_m": 112.5961,
+  "toe_advance_2100_m": 96.8314,
+  "year_w12_exceeds": 2069.1239,
+  "head_range_p1_2024_m": 0.1887,
+  "fw_head_w12_2100_m": 1.0775
+ },
+ "reference": {
+  "toe_2025_m": 104.0012,
+  "toe_advance_2100_m": 85.3921,
+  "year_w12_exceeds": 2078.9688,
+  "head_range_p1_2024_m": 0.1865,
+  "fw_head_w12_2100_m": 0.9909
+ },
+ "shift_in_units_of_tol": {
+  "toe_2025_m": 0.83,
+  "toe_advance_2100_m": 1.34,
+  "year_w12_exceeds": -1.64,
+  "head_range_p1_2024_m": 0.24,
+  "fw_head_w12_2100_m": 2.89
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 85.8,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": 0.6908384928156266,
+  "head_max_m": 1.3,
+  "canal_inflow_2024_m3d": 0.37496295273946856,
+  "w12_tds_2025_gL": 0.00303752494099,
+  "w12_tds_2100_gL": 10.4013791892,
+  "toe_2100_m": 209.42751783418612,
+  "w12_mf6_head_2100_m": 0.807703750337,
+  "toe_10yr_before_2025_m": 112.57870343220259,
+  "toe_every_15yr_from_2025": [
+   112.6,
+   120.7,
+   136.7,
+   156.4,
+   180.3,
+   209.4
+  ]
+ }
+}

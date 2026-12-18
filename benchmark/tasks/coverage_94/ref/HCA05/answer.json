@@ -1,0 +1,10 @@
+{
+ "phi_min_m2": 0.151011,
+ "specific_yield": 0.117965,
+ "recharge_fraction": 0.209836,
+ "head_ow2_end_2022_m": 61.659,
+ "verified": true,
+ "issues": [
+  "pumping.csv is labelled m3/d but the values are L/s (only then do they reproduce the metered yearly totals); converted with 86.4"
+ ]
+}

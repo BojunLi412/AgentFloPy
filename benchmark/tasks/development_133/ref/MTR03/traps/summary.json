@@ -1,0 +1,50 @@
+{
+  "t1_porosity_aquifer_basis": {
+    "time_to_mcl_5ug_yr": {
+      "value": 2.737411495212442,
+      "shift": -3.795713689170914,
+      "rel_shift": -0.5809950953096854,
+      "shift_over_tol": 9.683251588494757,
+      "outside_tol": true
+    },
+    "tce_pumped_3yr_ug_per_L": {
+      "value": 3.2969511409577477,
+      "shift": -45.41458236349322,
+      "rel_shift": -0.9323168271707872,
+      "shift_over_tol": 9.323168271707871,
+      "outside_tol": true
+    }
+  },
+  "t2_zeta_equals_alpha": {
+    "time_to_mcl_5ug_yr": {
+      "value": 3.1189070678811674,
+      "shift": -3.4142181165021883,
+      "rel_shift": -0.522601055412724,
+      "shift_over_tol": 8.710017590212066,
+      "outside_tol": true
+    },
+    "tce_pumped_3yr_ug_per_L": {
+      "value": 6.272441783109427,
+      "shift": -42.43909172134153,
+      "rel_shift": -0.8712329230502199,
+      "shift_over_tol": 8.712329230502199,
+      "outside_tol": true
+    }
+  },
+  "t3_cim_default_zero": {
+    "time_to_mcl_5ug_yr": {
+      "value": 3.1736985255292725,
+      "shift": -3.3594266588540833,
+      "rel_shift": -0.514214340616706,
+      "shift_over_tol": 8.570239010278433,
+      "outside_tol": true
+    },
+    "tce_pumped_3yr_ug_per_L": {
+      "value": 5.602378452086814,
+      "shift": -43.109155052364144,
+      "rel_shift": -0.8849886659475644,
+      "shift_over_tol": 8.849886659475644,
+      "outside_tol": true
+    }
+  }
+}

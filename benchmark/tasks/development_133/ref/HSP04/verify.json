@@ -1,0 +1,14 @@
+{
+ "no_newton": {
+  "mar_volume_m3": 993466.0420659571,
+  "peak_head_P1_m": 29.463536103688746
+ },
+ "dvclose_1e-4": {
+  "mar_volume_m3": 993466.0420659571,
+  "peak_head_P1_m": 29.46353207782145
+ },
+ "reference": {
+  "mar_volume_m3": 993466.0420659571,
+  "peak_head_P1_m": 29.463536103688746
+ }
+}

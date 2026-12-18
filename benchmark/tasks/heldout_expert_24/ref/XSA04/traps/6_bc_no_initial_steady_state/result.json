@@ -1,0 +1,47 @@
+{
+ "trap": "6_bc_no_initial_steady_state",
+ "description": "No pre-pumping steady state: the 120-day transient starts from uniform heads of 4850 ft.",
+ "answer": {
+  "depletion_day120_cfs": 1.9370418604214983,
+  "depletion_volume_acft": 311.51013445101063,
+  "depth_gauge_ft": 0.7337989843244941,
+  "depth_outlet_ft": 0.779620313279338,
+  "creek_gain_day120_cfs": 0.40383613075703756
+ },
+ "shifts": {
+  "depletion_day120_cfs": {
+   "value": 1.9370418604214983,
+   "reference": 1.9621899219354013,
+   "shift": 0.012816323859771077,
+   "shift_over_tol": 0.21360539766285128
+  },
+  "depletion_volume_acft": {
+   "value": 311.51013445101063,
+   "reference": 316.16986921750913,
+   "shift": 0.014738073485721172,
+   "shift_over_tol": 0.18422591857151466
+  },
+  "depth_gauge_ft": {
+   "value": 0.7337989843244941,
+   "reference": 0.7769774389271333,
+   "shift": 0.05557234025000901,
+   "shift_over_tol": 1.8524113416669672
+  },
+  "depth_outlet_ft": {
+   "value": 0.779620313279338,
+   "reference": 0.7924991441450402,
+   "shift": 0.016250908232331353,
+   "shift_over_tol": 0.5416969410777118
+  },
+  "creek_gain_day120_cfs": {
+   "value": 0.40383613075703756,
+   "reference": 0.8289046740972781,
+   "shift": 0.5128075116757703,
+   "shift_over_tol": 3.9446731667366945
+  }
+ },
+ "moved_beyond_tol": [
+  "depth_gauge_ft",
+  "creek_gain_day120_cfs"
+ ]
+}

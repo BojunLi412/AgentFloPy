@@ -1,0 +1,144 @@
+{
+ "reference": {
+  "compaction_total_mm": 334.45783175253734,
+  "compaction_aquitard_mm": 230.34184710367435,
+  "compaction_after_2008_low_mm": 23.06559026717798,
+  "days_to_150mm": 3440.2121646463306
+ },
+ "format_of_differences": "percent for the three compaction keys, days for days_to_150mm",
+ "time_steps_halved_120_per_interval": {
+  "compaction_total_mm": 0.029,
+  "compaction_aquitard_mm": 0.014,
+  "compaction_after_2008_low_mm": -0.111,
+  "days_to_150mm_abs_days": -0.67
+ },
+ "time_steps_540_per_interval": {
+  "compaction_total_mm": 0.051,
+  "compaction_aquitard_mm": 0.025,
+  "compaction_after_2008_low_mm": -0.198,
+  "days_to_150mm_abs_days": -1.2
+ },
+ "aquitard_30_layers": {
+  "compaction_total_mm": 0.15,
+  "compaction_aquitard_mm": 0.219,
+  "compaction_after_2008_low_mm": -1.022,
+  "days_to_150mm_abs_days": -3.41
+ },
+ "aquitard_60_layers": {
+  "compaction_total_mm": 0.188,
+  "compaction_aquitard_mm": 0.273,
+  "compaction_after_2008_low_mm": -1.318,
+  "days_to_150mm_abs_days": -4.29
+ },
+ "open_monthly_steps_6_per_interval": {
+  "compaction_total_mm": -0.516,
+  "compaction_aquitard_mm": -0.25,
+  "compaction_after_2008_low_mm": 2.025,
+  "days_to_150mm_abs_days": 11.93
+ },
+ "open_12_steps_per_interval": {
+  "compaction_total_mm": -0.227,
+  "compaction_aquitard_mm": -0.108,
+  "compaction_after_2008_low_mm": 0.92,
+  "days_to_150mm_abs_days": 5.31
+ },
+ "open_linearend_time_series_60_steps": {
+  "compaction_total_mm": 0.037,
+  "compaction_aquitard_mm": -0.002,
+  "compaction_after_2008_low_mm": -0.675,
+  "days_to_150mm_abs_days": -1.55
+ },
+ "open_linearend_time_series_12_steps": {
+  "compaction_total_mm": -0.031,
+  "compaction_aquitard_mm": -0.1,
+  "compaction_after_2008_low_mm": -2.307,
+  "days_to_150mm_abs_days": -3.04
+ },
+ "open_no_water_compressibility": {
+  "compaction_total_mm": 0.053,
+  "compaction_aquitard_mm": 0.078,
+  "compaction_after_2008_low_mm": -0.43,
+  "days_to_150mm_abs_days": -1.13
+ },
+ "open_ghb_conductance_100": {
+  "compaction_total_mm": -0.0,
+  "compaction_aquitard_mm": -0.0,
+  "compaction_after_2008_low_mm": 0.0,
+  "days_to_150mm_abs_days": 0.0
+ },
+ "open_ghb_conductance_1e6": {
+  "compaction_total_mm": 0.0,
+  "compaction_aquitard_mm": 0.0,
+  "compaction_after_2008_low_mm": -0.0,
+  "days_to_150mm_abs_days": -0.0
+ },
+ "open_transient_start_from_equilibrium_profile_no_steady_period": {
+  "compaction_total_mm": -0.0,
+  "compaction_aquitard_mm": -0.0,
+  "compaction_after_2008_low_mm": -0.0,
+  "days_to_150mm_abs_days": 0.0
+ },
+ "missing_value_spread": {
+  "sskv_0.0001": {
+   "compaction_total_mm": 81.88373535171752,
+   "compaction_aquitard_mm": 56.80265068663728,
+   "compaction_after_2008_low_mm": -5.267219700457616,
+   "days_to_150mm": null
+  },
+  "sskv_0.0002": {
+   "compaction_total_mm": 159.16062135431383,
+   "compaction_aquitard_mm": 111.49813669264395,
+   "compaction_after_2008_low_mm": -0.17001721775608303,
+   "days_to_150mm": 6380.491072312367
+  },
+  "sskv_0.001": {
+   "compaction_total_mm": 655.3067663950102,
+   "compaction_aquitard_mm": 426.9930817887091,
+   "compaction_after_2008_low_mm": 89.88895698230726,
+   "days_to_150mm": 1869.3547067740972
+  },
+  "sskv_1.2e-05": {
+   "compaction_total_mm": 9.725081295511938,
+   "compaction_aquitard_mm": 4.515628628529516,
+   "compaction_after_2008_low_mm": -7.657429913357998,
+   "days_to_150mm": null
+  }
+ },
+ "independent_python_solution_15_nodes": {
+  "values": {
+   "compaction_total_mm": 334.62609734948234,
+   "compaction_aquitard_mm": 230.3823773494873,
+   "compaction_after_2008_low_mm": 22.979029709512304,
+   "days_to_150mm": 3438.8003433514536
+  },
+  "difference_from_reference": {
+   "compaction_total_mm": 0.05,
+   "compaction_aquitard_mm": 0.018,
+   "compaction_after_2008_low_mm": -0.375,
+   "days_to_150mm_abs_days": -1.41
+  }
+ },
+ "independent_python_solution_150_nodes": {
+  "values": {
+   "compaction_total_mm": 335.29104741842843,
+   "compaction_aquitard_mm": 231.0473274184334,
+   "compaction_after_2008_low_mm": 22.647812430455815,
+   "days_to_150mm": 3434.2516679260502
+  },
+  "difference_from_reference": {
+   "compaction_total_mm": 0.249,
+   "compaction_aquitard_mm": 0.306,
+   "compaction_after_2008_low_mm": -1.811,
+   "days_to_150mm_abs_days": -5.96
+  }
+ },
+ "states": {
+  "min_head_lower_aquifer_m (top of lower aquifer -65)": -32.93566665965322,
+  "head_lag_at_last_measurement_m": [
+   -0.01433333488466193,
+   -0.05491666724349997
+  ],
+  "upper_sand_mm": 0.2854333334765945,
+  "lower_aquifer_mm": 103.8305513153864
+ }
+}

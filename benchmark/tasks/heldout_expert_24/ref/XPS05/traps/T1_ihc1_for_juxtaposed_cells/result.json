@@ -1,0 +1,48 @@
+{
+ "trap": "T1_ihc1_for_juxtaposed_cells",
+ "trap_type": "mf6_behavior",
+ "description": "Fault connections entered with IHC = 1: for horizontal connections MF6 then uses the mean of the two cells' full thicknesses as the flow thickness, not their vertical overlap (IHC = 2 does), so every partly juxtaposed connection is too conductive.",
+ "options": {
+  "ihc": 1
+ },
+ "answer": {
+  "tce_supply_well_2025_ugL": 40.23,
+  "crossfault_flow_m3d": 1144.1,
+  "frac_crossfault_into_lower_sand": 0.173,
+  "tce_mass_crossed_fault_kg": 526.336
+ },
+ "shifts": {
+  "tce_supply_well_2025_ugL": {
+   "ref": 12.91,
+   "value": 40.23,
+   "shift": 2.116189,
+   "shift_over_tol": 4.232,
+   "beyond_tol": true
+  },
+  "crossfault_flow_m3d": {
+   "ref": 844.7,
+   "value": 1144.1,
+   "shift": 0.354445,
+   "shift_over_tol": 2.727,
+   "beyond_tol": true
+  },
+  "frac_crossfault_into_lower_sand": {
+   "ref": 0.1578,
+   "value": 0.173,
+   "shift": 0.0152,
+   "shift_over_tol": 0.304,
+   "beyond_tol": false
+  },
+  "tce_mass_crossed_fault_kg": {
+   "ref": 285.99,
+   "value": 526.336,
+   "shift": 0.8404,
+   "shift_over_tol": 2.101,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "n_exchanges": 440
+ }
+}

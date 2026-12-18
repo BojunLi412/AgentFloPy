@@ -1,0 +1,39 @@
+{
+ "trap": "2_storage_setting_storativity",
+ "type": "storage_setting",
+ "what": "Storativity S of the 60 ft aquifer entered directly as specific storage SS (not divided by the thickness).",
+ "keys": {
+  "phi_min_ft2": {
+   "trap": 1.4415478735487508,
+   "reference": 0.0023375224234995252,
+   "shift_over_tol": 15392.48
+  },
+  "k_aquifer_ft_per_d": {
+   "trap": 67.5313440037316,
+   "reference": 84.96798458761785,
+   "shift_over_tol": 6.84
+  },
+  "storativity": {
+   "trap": 1.0000000078717393e-05,
+   "reference": 0.0001516061300861743,
+   "shift_over_tol": 18.68
+  },
+  "kv_clay_ft_per_d": {
+   "trap": 0.04261040670062087,
+   "reference": 0.01982228137035149,
+   "shift_over_tol": 22.99
+  },
+  "drawdown_hollis_180d_ft": {
+   "trap": 1.465378073179977,
+   "reference": 1.5253030907000493,
+   "shift_over_tol": 1.31
+  },
+  "watertable_decline_tw1_180d_ft": {
+   "trap": 1.7328391828599479,
+   "reference": 1.0734741555299934,
+   "shift_over_tol": 15.36
+  }
+ },
+ "max_shift_over_tol": 15392.48,
+ "moves_a_key_beyond_tol": true
+}

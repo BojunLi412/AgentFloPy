@@ -1,0 +1,18 @@
+{
+ "gage_temp_aug2030_F": [
+  "abs",
+  0.3
+ ],
+ "basin_warming_at_gage_aug2030_F": [
+  "abs",
+  0.1
+ ],
+ "gw_discharge_to_creek_aug2030_cfs": [
+  "rel",
+  0.05
+ ],
+ "bw2_temp_end_aug2030_F": [
+  "abs",
+  1.0
+ ]
+}

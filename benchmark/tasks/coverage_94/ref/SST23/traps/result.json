@@ -1,0 +1,21 @@
+{
+ "trap": "storage_setting",
+ "description": "STO with iconvert = 0 in all layers: the specific yield 0.1 of layer 1 is ignored (storage Ss x thickness = 1.5e-4), the mean water-table drawdown becomes 5.23 m instead of 0.02 m",
+ "keys": {
+  "drawdown_150m_m": {
+   "reference": 0.6770275033770474,
+   "trap": 5.9853567862164905,
+   "shift": 5.308329282839443,
+   "tolerance": 0.027081100135081897,
+   "shift_over_tol": 196.01601324766085
+  },
+  "drawdown_300m_m": {
+   "reference": 0.33339512634818647,
+   "trap": 5.600850334678427,
+   "shift": 5.26745520833024,
+   "tolerance": 0.013335805053927459,
+   "shift_over_tol": 394.9859185125797
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

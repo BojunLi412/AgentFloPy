@@ -1,0 +1,360 @@
+{
+ "EPT01": {
+  "answer": {
+   "travel_time_yr": 4.529418422287157
+  },
+  "reference_script": "ref/EPT01/model.py",
+  "verification": "Closed form q = dh / sum(L_i/K_i) between CHD cell centres, t = sum(n_i L_i)/q = 4.5294 yr; model 4.5294 yr (rel diff 1e-13). Legitimate end-point variants (CHD cell centre 4.547, aquifer edge 4.564 yr) are within the 1.5 % tolerance. Trap runs (ref/EPT01/traps): no_extend_perlen1d: travel_time_yr 99.9% vs tol 1.5% -> outside tol; no_extend_perlen365d: travel_time_yr 77.9% vs tol 1.5% -> outside tol"
+ },
+ "EPT02": {
+  "answer": {
+   "travel_time_yr": 61.68631860666569
+  },
+  "reference_script": "ref/EPT02/model.py",
+  "verification": "Closed form t = (n b / W) ln(1490/305) = 61.686 yr; model 61.686 yr (rel diff 6e-10). End at x = 1500 m gives 61.95 yr (+0.4 %), within tol. Trap runs (ref/EPT02/traps): rch_mm_as_cm: travel_time_yr 62.1% vs tol 1.0% -> outside tol; rch_not_converted_from_per_year: travel_time_yr 99.7% vs tol 1.0% -> outside tol"
+ },
+ "EPT03": {
+  "answer": {
+   "mean_travel_time_d": 113.66022729937731
+  },
+  "reference_script": "ref/EPT03/model.py",
+  "verification": "Closed form t = pi n b r^2 / Q = 113.628 d; model 113.660 d (+0.03 %). Finer Voronoi grid (5401 cells) 113.689 d, coarser (1453 cells) 113.676 d (both within 0.03 %). Trap runs (ref/EPT03/traps): Q_Lps_as_m3d_x86400_over_1e3_wrong: mean_travel_time_d 900.0% vs tol 2.0% -> outside tol; Q_Lps_read_as_m3_per_hour: mean_travel_time_d 260.0% vs tol 2.0% -> outside tol"
+ },
+ "EPT04": {
+  "answer": {
+   "capture_fraction": 0.53
+  },
+  "reference_script": "ref/EPT04/model.py",
+  "verification": "Grid refinement 20 m -> 10 m: 0.53 -> 0.53; 400 particles: 0.53. Infinite-aquifer dividing streamline at the release line gives 0.542 (boundary effects -0.012). Trap runs (ref/EPT04/traps): K_ft_per_d_not_converted: capture_fraction 0.36 vs tol 0.02 -> outside tol; gpm_as_imperial_gpm: capture_fraction 0.09 vs tol 0.02 -> outside tol; gpm_converted_as_L_per_min: capture_fraction 0.38 vs tol 0.02 -> outside tol"
+ },
+ "EPT05": {
+  "answer": {
+   "travel_time_yr": 2.9606380951658617
+  },
+  "reference_script": "ref/EPT05/model.py",
+  "verification": "Closed form series vertical flow: 2.96064 yr; model 2.96064 yr; splitting clay and silt into 4 sub-layers each: identical. Trap runs (ref/EPT05/traps): clay_ft_converted_wrong_direction: travel_time_yr 87.0% vs tol 2.0% -> outside tol; clay_ft_per_d_not_converted: travel_time_yr 66.7% vs tol 2.0% -> outside tol"
+ },
+ "MPT01": {
+  "answer": {
+   "frac_well_A": 0.55859375,
+   "frac_well_B": 0.35546875,
+   "median_travel_time_A_yr": 8.551716714131654
+  },
+  "reference_script": "ref/MPT01/model.py",
+  "verification": "FMI (separate flow simulation, budget/head files) vs GWF-PRT exchange: identical answers. Standard (non-Newton) formulation: |d| = 0 / 0.004 / 0.6 %. 32 x 32 lattice (sensitivity): |d| = 0.003 / 0.001 / 0.5 %. Trap runs (ref/MPT01/traps): icelltype_confined: frac_well_A 0.309 vs tol 0.03, frac_well_B 0.168 vs tol 0.03, median_travel_time_A_yr 20.3% vs tol 5.0% -> outside tol; no_extend_tracking_perlen_10yr: frac_well_A 0.0352 vs tol 0.03, frac_well_B 0 vs tol 0.03, median_travel_time_A_yr 2.0% vs tol 5.0% -> outside tol; no_extend_tracking_perlen_1d: frac_well_A 0.559 vs tol 0.03, frac_well_B 0.355 vs tol 0.03, median_travel_time_A_yr no value vs tol 5.0% -> outside tol; weak_sink_pass_through: frac_well_A 0.559 vs tol 0.03, frac_well_B 0.355 vs tol 0.03, median_travel_time_A_yr no value vs tol 5.0% -> outside tol"
+ },
+ "MPT02": {
+  "answer": {
+   "frac_captured": 0.56,
+   "median_travel_time_yr": 25.81676320947817
+  },
+  "reference_script": "ref/MPT02/model.py",
+  "verification": "Grid refinement 20 m -> 10 m: |d frac| = 0.02, median time 0.9 %; non-Newton: 0 / 0.04 %; 40 x 40 lattice: 0.009 / 0.01 %; WEL with equal split instead of MAW: 0.0075 / 0.05 % (MAW choice not critical). Trap runs (ref/MPT02/traps): clay_kv_ftd_not_converted: frac_captured 0.16 vs tol 0.06, median_travel_time_yr 7.6% vs tol 4.0% -> outside tol; recharge_distributed_no_iflowface: frac_captured 0.56 vs tol 0.06, median_travel_time_yr no value vs tol 4.0% -> outside tol"
+ },
+ "MPT03": {
+  "answer": {
+   "frac_to_creek": 0.5416666666666666,
+   "median_travel_time_creek_yr": 2.635314542496322
+  },
+  "reference_script": "ref/MPT03/model.py",
+  "verification": "Alternative uniform 12.5 m DIS grid: |d frac| = 0.000, median time 1.3 %; quadtree refined one more level (6.25 m): 0.016 / 1.6 % (< tol/2). Trap runs (ref/MPT03/traps): creek_as_RIV_not_DRN: frac_to_creek 0.109 vs tol 0.05, median_travel_time_creek_yr 17.1% vs tol 5.0% -> outside tol; no_stop_zone_weak_sink_pass_through: frac_to_creek 0.542 vs tol 0.05, median_travel_time_creek_yr no value vs tol 5.0% -> outside tol"
+ },
+ "MPT04": {
+  "answer": {
+   "frac_captured": 0.30578512396694213,
+   "first_arrival_yr": 5.148245904162292
+  },
+  "reference_script": "ref/MPT04/model.py",
+  "verification": "Time-step refinement (24, 72, 480 uniform steps vs 120 geometric): |d frac| = 0, first arrival <= 0.2 %. 241-particle line: 0.003 / 0. A 10 m grid changes the answer by 0.066 / 2.9 %, so the 20 m grid is specified in the text. Trap runs (ref/MPT04/traps): release_at_pumping_start: frac_captured 0.132 vs tol 0.04, first_arrival_yr 2.9% vs tol 3.0% -> outside tol; sto_iconvert_0: frac_captured 0.0826 vs tol 0.04, first_arrival_yr 3.7% vs tol 3.0% -> outside tol; travel_time_from_pumping_start: frac_captured 0 vs tol 0.04, first_arrival_yr 9.7% vs tol 3.0% -> outside tol"
+ },
+ "MPT05": {
+  "answer": {
+   "tot_distance_2yr_m": 417.69550743304603,
+   "tot_distance_10yr_m": 1231.8343969594698
+  },
+  "reference_script": "ref/MPT05/model.py",
+  "verification": "Backward tracking (flopy HeadFile/CellBudgetFile.reverse + PRT via FMI). Forward check from the answered points: arrivals 1.995 yr and 9.990 yr. 10 m grid: 0.6 % / 0.3 %; 80-particle ring: 0.14 % / 0.08 %. Trap runs (ref/MPT05/traps): anisotropy_axes_swapped: tot_distance_2yr_m 47.8% vs tol 4.0%, tot_distance_10yr_m 51.5% vs tol 4.0% -> outside tol; icelltype_confined: tot_distance_2yr_m 17.1% vs tol 4.0%, tot_distance_10yr_m 10.9% vs tol 4.0% -> outside tol; mgd_imperial_gallons: tot_distance_2yr_m 6.9% vs tol 4.0%, tot_distance_10yr_m 5.0% vs tol 4.0% -> outside tol"
+ },
+ "MPT06": {
+  "answer": {
+   "median_travel_time_yr": 22.845810327603473,
+   "first_arrival_yr": 20.915531403065486
+  },
+  "reference_script": "ref/MPT06/model_fixed.py",
+  "verification": "Grid refinement 20 m -> 10 m with the fault faces re-derived: 0.9 % / 1.1 %; 20 x 20 lattice: 0.15 % / 0.36 %. Trap runs (ref/MPT06/traps): fault_k_ftd_not_converted: median_travel_time_yr 36.1% vs tol 4.0%, first_arrival_yr 35.8% vs tol 4.0% -> outside tol; hfb_column_faces_only: median_travel_time_yr 49.7% vs tol 4.0%, first_arrival_yr 50.8% vs tol 4.0% -> outside tol",
+  "original_answer": {
+   "median_travel_time_yr": 20.33675061842998,
+   "first_arrival_yr": 18.638469883586904
+  },
+  "correction": {
+   "date": "2026-11-10",
+   "class": "B1",
+   "register": "docs/reviews/adjudications.json",
+   "register_decided": "2026-10-14",
+   "evidence": "docs/reviews/adjudication_2026-10-14/",
+   "applies_to_text_sha1": [
+    "c33ad74b138d1cf162957f7bd927e9890073d951"
+   ],
+   "text_fix_for_future_use": "Name the face rule and the length scaling.",
+   "corrected_script": true,
+   "text_fixed": "2026-11-16",
+   "text_fix_record": "docs/reviews/textfix_2026-11-16/MPT06/"
+  },
+  "alternative_answers": [
+   {
+    "answer": {
+     "median_travel_time_yr": 22.75,
+     "first_arrival_yr": 21.04
+    },
+    "what": "the key until 2026-11-16 (runs on the request text before the text fix)",
+    "applies_to_text_sha1": [
+     "c33ad74b138d1cf162957f7bd927e9890073d951"
+    ],
+    "source": "docs/reviews/textfix_2026-11-16/MPT06/"
+   }
+  ],
+  "reference_script_original": "ref/MPT06/model.py",
+  "verification_fixed": {
+   "unit": "shift from answer_new in tolerances (tol = 4 % of answer_new); own runs, script and output in bench3_runs/_textfix_2026-11-16/MPT06/robust.py, robust.json",
+   "grid_10m_whole_model_faces_and_factor_rederived": {
+    "median_travel_time_yr": 0.204,
+    "first_arrival_yr": 0.264
+   },
+   "grid_5m_whole_model_faces_and_factor_rederived": {
+    "median_travel_time_yr": 0.069,
+    "first_arrival_yr": 0.309
+   },
+   "solver_closure_1e-12_instead_of_1e-10": {
+    "median_travel_time_yr": 0.0,
+    "first_arrival_yr": 0.0
+   },
+   "particle_lattice_20x20_instead_of_10x10": {
+    "median_travel_time_yr": 0.044,
+    "first_arrival_yr": 0.091
+   },
+   "exact_per_face_factor_instead_of_the_global_factor": {
+    "median_travel_time_yr": 0.066,
+    "first_arrival_yr": 0.179
+   },
+   "largest_tol": 0.309,
+   "below_half_tolerance": true
+  }
+ },
+ "HPT01": {
+  "answer": {
+   "q_min_m3_per_d": 344.11865234375
+  },
+  "reference_script": "ref/HPT01/model.py",
+  "verification": "Bisection to 0.2 %: capture 1.0 at 1.01 q_min, 0.985 at 0.99 q_min, 0.975 at 0.97 q_min. Non-Newton q_min differs by 0.1 %; a 20 x 40 lattice (sensitivity) by 0.6 %. Trap runs (ref/HPT01/traps): icelltype_confined: q_min_m3_per_d 48.1% vs tol 4.0% -> outside tol; k_west_ftd_not_converted: q_min_m3_per_d 71.8% vs tol 4.0% -> outside tol; river_as_chd: q_min_m3_per_d 23.2% vs tol 4.0% -> outside tol; weak_sink_pass_through: q_min_m3_per_d 8.1% vs tol 4.0% -> outside tol"
+ },
+ "HPT02": {
+  "answer": {
+   "contributing_area_ha": 172.375,
+   "median_travel_time_yr": 33.309368620847394
+  },
+  "reference_script": "ref/HPT02/model.py",
+  "verification": "Mass balance of the answered area: area x recharge = Q within 0.1 % (172.375 vs 172.56 ha). Grid refinement to 12.5 m: 0.05 % / 0.6 %; 4 particles per cell: 0.17 % / 0.23 %. Trap runs (ref/HPT02/traps): recharge_distributed_no_iflowface: contributing_area_ha 2.6% vs tol 3.0%, median_travel_time_yr 136.5% vs tol 5.0% -> outside tol; recharge_inch_taken_as_cm: contributing_area_ha 154.1% vs tol 3.0%, median_travel_time_yr 131.2% vs tol 5.0% -> outside tol; specific_yield_as_porosity: contributing_area_ha 0.0% vs tol 3.0%, median_travel_time_yr 48.3% vs tol 5.0% -> outside tol; upper_sand_icelltype_0: contributing_area_ha 0.0% vs tol 3.0%, median_travel_time_yr 37.6% vs tol 5.0% -> outside tol"
+ },
+ "HPT03": {
+  "answer": {
+   "frac_captured": 0.5345345345345346,
+   "mean_travel_time_d": 1576.5480644242666
+  },
+  "reference_script": "ref/HPT03/model_fixed.py",
+  "verification": "Tripled time steps: |d frac| = 0, mean time 0.004 %. Counting any entry into the well cell (pumping or not) instead of capture while pumping: identical here. Trap runs (ref/HPT03/traps): release_frequency_whole_run: frac_captured 0.268 vs tol 0.04, mean_travel_time_d 0.0% vs tol 4.0% -> outside tol; season_volume_over_365d: frac_captured 0.279 vs tol 0.04, mean_travel_time_d 17.8% vs tol 4.0% -> outside tol; travel_time_from_sim_start: frac_captured 0 vs tol 0.04, mean_travel_time_d 18.5% vs tol 4.0% -> outside tol; well_never_switched_off: frac_captured 0.348 vs tol 0.04, mean_travel_time_d 22.9% vs tol 4.0% -> outside tol",
+  "original_answer": {
+   "frac_captured": 0.5435435435435435,
+   "mean_travel_time_d": 1577.5997539641958
+  },
+  "correction": {
+   "date": "2026-11-10",
+   "class": "B1",
+   "register": "docs/reviews/adjudications.json",
+   "register_decided": "2026-10-29",
+   "evidence": "docs/reviews/adjudication_2026-10-29/HPT03/",
+   "applies_to_text_sha1": [
+    "9f1498b42fe52ab046690237a2989eaa7aaee560"
+   ],
+   "text_fix_for_future_use": "Define capture as 'in the well cell at any time while the well is pumping; particles still tracked at the end of year 6 are not captured', and key to the weak-sink stops during pumping periods.",
+   "corrected_script": true,
+   "text_fixed": "2026-11-16",
+   "text_fix_record": "docs/reviews/textfix_2026-11-16/HPT03/"
+  },
+  "alternative_answers": [
+   {
+    "answer": {
+     "frac_captured": 0.5345,
+     "mean_travel_time_d": 1576.5
+    },
+    "what": "the key until 2026-11-16 (runs on the request text before the text fix)",
+    "applies_to_text_sha1": [
+     "9f1498b42fe52ab046690237a2989eaa7aaee560"
+    ],
+    "source": "docs/reviews/textfix_2026-11-16/HPT03/"
+   }
+  ],
+  "reference_script_original": "ref/HPT03/model.py",
+  "verification_fixed": {
+   "unit": "shift from answer_new in tolerances (0.04 absolute, 4 % of answer_new); own runs: bench3_runs/_textfix_2026-11-16/HPT03/robust.py, robust.json",
+   "time_steps_x3_about_3.4_days": {
+    "frac_captured": 0.0,
+    "mean_travel_time_d": 0.001
+   },
+   "time_steps_x10_about_1_day": {
+    "frac_captured": 0.0,
+    "mean_travel_time_d": 0.001
+   },
+   "solver_closure_1e-9_instead_of_1e-7": {
+    "frac_captured": 0.0,
+    "mean_travel_time_d": 0.0
+   },
+   "standard_formulation_instead_of_newton": {
+    "frac_captured": 0.075,
+    "mean_travel_time_d": 0.036
+   },
+   "release_at_mid_depth_instead_of_the_water_table": {
+    "frac_captured": 0.0,
+    "mean_travel_time_d": 0.0
+   },
+   "largest_tol": 0.075,
+   "below_half_tolerance": true,
+   "grid": "not varied: the request prescribes the 20 m grid, and capture is defined on the well cell",
+   "adjudicator_quoted": "docs/reviews/adjudication_2026-10-29/HPT03/results/*.json: identical counts (178 / 181 / 169) with a steady MF6 run or the Dupuit profile as initial condition, release at the water table or at mid-depth, and 3x time steps"
+  }
+ },
+ "HPT04": {
+  "answer": {
+   "frac_well": 0.7,
+   "frac_wetland": 0.3,
+   "median_travel_time_well_yr": 6.320971592538304
+  },
+  "reference_script": "ref/HPT04/model_fixed.py",
+  "verification": "WEL split by the MAW connection flows (32.8 % upper / 67.2 % lower) reproduces the answer exactly (alternative formulation). Non-Newton: 0.0125 / 0.0125 / 0.35 %; 40 x 40 lattice: 0.005 / 0.005 / 0.17 %. Trap runs (ref/HPT04/traps): gpm_imperial: frac_well 0.13 vs tol 0.05, frac_wetland 0.13 vs tol 0.05, median_travel_time_well_yr 2.2% vs tol 5.0% -> outside tol; specific_yield_as_porosity: frac_well 0 vs tol 0.05, frac_wetland 0 vs tol 0.05, median_travel_time_well_yr 60.0% vs tol 5.0% -> outside tol; well_lower_screen_only_WEL: frac_well 0.77 vs tol 0.05, frac_wetland 0.72 vs tol 0.05, median_travel_time_well_yr no value vs tol 5.0% -> outside tol; wetland_no_stop_zone: frac_well 0 vs tol 0.05, frac_wetland 0.23 vs tol 0.05, median_travel_time_well_yr 0.0% vs tol 5.0% -> outside tol",
+  "original_answer": {
+   "frac_well": 0.77,
+   "frac_wetland": 0.23,
+   "median_travel_time_well_yr": 6.229638468417494
+  },
+  "correction": {
+   "date": "2026-11-10",
+   "class": "B1",
+   "register": "docs/reviews/adjudications.json",
+   "register_decided": "2026-10-29",
+   "evidence": "docs/reviews/adjudication_2026-10-29/HPT04/",
+   "applies_to_text_sha1": [
+    "a9ce8f2eaa05c544c983ca5c70d3dabf9f923bdc"
+   ],
+   "text_fix_for_future_use": "Either say the upper connection spans the full saturated thickness of layer 1 (MAW THIEM), which keys the current answer, or keep the 18-24 m screen and key 0.70 / 0.30 / 6.32.",
+   "corrected_script": true,
+   "text_fixed": "2026-11-16",
+   "text_fix_record": "docs/reviews/textfix_2026-11-16/HPT04/"
+  },
+  "alternative_answers": [
+   {
+    "answer": {
+     "frac_well": 0.7,
+     "frac_wetland": 0.3,
+     "median_travel_time_well_yr": 6.32
+    },
+    "what": "the key until 2026-11-16 (runs on the request text before the text fix)",
+    "applies_to_text_sha1": [
+     "a9ce8f2eaa05c544c983ca5c70d3dabf9f923bdc"
+    ],
+    "source": "docs/reviews/textfix_2026-11-16/HPT04/"
+   }
+  ],
+  "reference_script_original": "ref/HPT04/model.py",
+  "verification_fixed": {
+   "unit": "shift from answer_new in tolerances (0.05, 0.05, 5 % of answer_new); own runs: bench3_runs/_textfix_2026-11-16/HPT04/robust.py, robust.json",
+   "solver_closure_1e-10_instead_of_1e-8": {
+    "frac_well": 0.0,
+    "frac_wetland": 0.0,
+    "median_travel_time_well_yr": 0.0
+   },
+   "standard_formulation_instead_of_newton": {
+    "frac_well": 0.0,
+    "frac_wetland": 0.0,
+    "median_travel_time_well_yr": 0.068
+   },
+   "grid_8.33m_cells_split_3x3_capture_on_the_25m_footprint": {
+    "frac_well": 0.0,
+    "frac_wetland": 0.0,
+    "median_travel_time_well_yr": 0.048
+   },
+   "particle_lattice_40x40_instead_of_the_prescribed_20x20": {
+    "frac_well": 0.275,
+    "frac_wetland": 0.275,
+    "median_travel_time_well_yr": 0.052
+   },
+   "effective_radius_sqrt(A/8pi)_or_0.2dx_instead_of_4.95m": [
+    {
+     "frac_well": 0.0,
+     "frac_wetland": 0.0,
+     "median_travel_time_well_yr": 0.002
+    },
+    {
+     "frac_well": 0.0,
+     "frac_wetland": 0.0,
+     "median_travel_time_well_yr": 0.003
+    }
+   ],
+   "largest_tol": 0.275,
+   "below_half_tolerance": true,
+   "vertical_resolution_quoted_from_adjudicator": "docs/reviews/adjudication_2026-10-29/HPT04/REPORT.txt and results/sub_*.json (screen resolved by sublayers of the upper sand): 2 m sublayers 0.70 / 0.30 / 6.350, 1 m sublayers 0.70 / 0.30 / 6.353 (0 / 0 / 0.10 tol); the coarse split 32-28-24-21-18 gives 0.65 / 0.35 / 6.18 (1.0 / 1.0 / 0.45 tol). The request prescribes three layers, so this is not a solver freedom.",
+   "say_plainly": "The fractions are counts of 400 particles and move in steps (a lattice row is 0.05 = 1 tolerance). The reference sits at the lower edge of its 0.70 plateau: an upper-screen conductance 5 % lower gives 0.6775 (0.45 tol), 10 % lower 0.6525 (0.95 tol), 20 % lower 0.65; 5 to 10 % higher 0.70, 20 % higher 0.7175, 30 % higher 0.75. See NOTES.txt.",
+   "upper_conductance_scan_tol": {
+    "upper_cond_x0.8": {
+     "frac_well": 1.0,
+     "frac_wetland": 1.0,
+     "median_travel_time_well_yr": 0.095
+    },
+    "upper_cond_x0.9": {
+     "frac_well": 0.95,
+     "frac_wetland": 0.95,
+     "median_travel_time_well_yr": 0.072
+    },
+    "upper_cond_x0.95": {
+     "frac_well": 0.45,
+     "frac_wetland": 0.45,
+     "median_travel_time_well_yr": 0.036
+    },
+    "upper_cond_x1.05": {
+     "frac_well": 0.0,
+     "frac_wetland": 0.0,
+     "median_travel_time_well_yr": 0.076
+    },
+    "upper_cond_x1.1": {
+     "frac_well": 0.0,
+     "frac_wetland": 0.0,
+     "median_travel_time_well_yr": 0.17
+    },
+    "upper_cond_x1.2": {
+     "frac_well": 0.35,
+     "frac_wetland": 0.35,
+     "median_travel_time_well_yr": 0.232
+    },
+    "upper_cond_x1.3": {
+     "frac_well": 1.0,
+     "frac_wetland": 1.0,
+     "median_travel_time_well_yr": 0.123
+    }
+   }
+  }
+ },
+ "HPT05": {
+  "answer": {
+   "river_fraction": 0.42456127402254495,
+   "min_travel_time_d": 87.01086597955059
+  },
+  "reference_script": "ref/HPT05/model.py",
+  "verification": "GWT budget: WEL mass out / Q = 0.42456 = cell concentration. Transient GWT over 100 yr (100 steps): |d| = 0.0011. Uniform 10 m DIS grid: 0.009 / 0.7 %; quadtree refined to 5 m: 0.004 / 2.8 % (< tol/2 of 3.5 %). Trap runs (ref/HPT05/traps): bed_k_ftd_not_converted: river_fraction 0.0283 vs tol 0.03, min_travel_time_d 16.4% vs tol 7.0% -> outside tol; gwt_over_1day_period: river_fraction 0.425 vs tol 0.03, min_travel_time_d 0.0% vs tol 7.0% -> outside tol; riv_missing_from_ssm: river_fraction 0.425 vs tol 0.03, min_travel_time_d 0.0% vs tol 7.0% -> outside tol; riv_no_iflowface: river_fraction 0 vs tol 0.03, min_travel_time_d 151.7% vs tol 7.0% -> outside tol"
+ },
+ "HPT06": {
+  "answer": {
+   "median_travel_time_yr": 9.487628612670207,
+   "first_arrival_yr": 7.026795972147346
+  },
+  "reference_script": "ref/HPT06/model.py",
+  "verification": "Grid refinement 10 m -> 5 m: 0.8 % / 1.2 %; 16 x 16 lattice: 0.8 % / 2.2 %. Without retardation the median drops by 40 % (between 1/R1 = 0.60 and 1/R2 = 0.75 of the retarded value, as expected). Trap runs (ref/HPT06/traps): bulk_density_kg_m3_not_converted: median_travel_time_yr 39542.9% vs tol 4.0%, first_arrival_yr 39562.7% vs tol 5.0% -> outside tol; no_extend_tracking: median_travel_time_yr no value vs tol 4.0%, first_arrival_yr no value vs tol 5.0% -> outside tol; recharge_distributed_no_iflowface: median_travel_time_yr 31.0% vs tol 4.0%, first_arrival_yr 40.5% vs tol 5.0% -> outside tol; travel_time_from_t0: median_travel_time_yr 10.0% vs tol 4.0%, first_arrival_yr 0.0% vs tol 5.0% -> outside tol"
+ }
+}

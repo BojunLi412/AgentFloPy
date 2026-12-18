@@ -1,0 +1,12 @@
+{
+  "t1_loading_as_N_not_NO3": {
+    "no3_wellA_mg_per_L": {
+      "value": 0.18654636170823358,
+      "rel_shift": -0.7741033369487333
+    },
+    "no3_wellB_mg_per_L": {
+      "value": 0.17335106713718368,
+      "rel_shift": -0.7741033369485831
+    }
+  }
+}

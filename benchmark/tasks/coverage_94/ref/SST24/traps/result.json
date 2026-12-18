@@ -1,0 +1,21 @@
+{
+ "trap": "storage_setting",
+ "description": "STO written with TRANSIENT for period 2 only: period 1 is then transient as well (listing: ['OUTPUT CONTROL FOR STRESS PERIOD 2 IS REPEATED USING SETTINGS FROM A PREVIOUS STRESS PERIOD.', 'STRESS PERIOD 2 IS TRANSIENT']), so the 'pre-pumping' heads are not at equilibrium; with both periods steady the keys become 2.587 m and 20.735 m",
+ "keys": {
+  "drawdown_obs_m": {
+   "reference": 1.3372408492229333,
+   "trap": 1.8016027879441587,
+   "shift": 0.46436193872122544,
+   "tolerance": 0.040117225476687994,
+   "shift_over_tol": 11.5751259765226
+  },
+  "head_obs_end_m": {
+   "reference": 21.984793048471623,
+   "trap": 23.19807701050883,
+   "shift": 1.213283962037206,
+   "tolerance": 0.04,
+   "shift_over_tol": 30.33209905093015
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

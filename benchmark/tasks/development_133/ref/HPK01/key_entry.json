@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "lake_stage_m": 27.271444189697863,
+  "gauge_flow_cfs": 4.39520940276339,
+  "wellbore_head_m": 14.697062043003003
+ },
+ "reference_script": "ref/HPK01/model.py",
+ "verification": "Grid fixed in text. GWF budget discrepancy 0.00%. Weir closed form from the simulated lake outflow (4.858 cfs): stage 27.27144 m = MF6 stage. Well-bore head by Thiem with MF6 effective radius 0.14*sqrt(2)*100 m, saturated thickness of layer 2 and the simulated cell head 20.584 m: 14.707 m vs MAW 14.697 m (0.01 m). Traps (tol stage 0.01 m, gauge 2%, well-bore 0.05 m): no outlet mover -> gauge 0 cfs (-1 (-50.0x tol)), well-bore -0.1313 (-2.6x tol); LAK no TIME_CONVERSION -> stage +3.657 (+365.7x tol), gauge -0.5888 (-29.4x tol); SFR no TIME_CONVERSION -> gauge 0 (-1 (-50.0x tol)), stage -0.04123 (-4.1x tol); lake cells active -> gauge +0.06021 (+3.0x tol), stage +0.002478 (+0.2x tol); cell head reported -> well-bore +5.887 (+117.7x tol). All traps reach Normal termination."
+}

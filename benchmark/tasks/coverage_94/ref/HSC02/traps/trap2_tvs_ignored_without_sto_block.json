@@ -1,0 +1,26 @@
+{
+ "what": "TVS file correct, but the STO file has PERIOD blocks only in periods 1 and 2: MF6 6.8.1 never reads the TVS data of periods 4 and 9",
+ "keys": {
+  "head_p12_ref_m": {
+   "reference": 425.8375,
+   "trap": 425.8375,
+   "shift_in_tol": 0.0
+  },
+  "river_volume_change_1000m3": {
+   "reference": 153.4907,
+   "trap": 449.52,
+   "shift_in_tol": 38.57
+  },
+  "drawdown_p7_end_m": {
+   "reference": -0.2064,
+   "trap": -0.1998,
+   "shift_in_tol": 0.46
+  },
+  "river_gain_change_Ls": {
+   "reference": 5.9661,
+   "trap": 5.7399,
+   "shift_in_tol": -0.76
+  }
+ },
+ "max_abs_shift_in_tol": 38.57
+}

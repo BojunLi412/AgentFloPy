@@ -1,0 +1,17 @@
+{
+  "reference_dt10": {
+    "lake_cl_10yr_mg_per_L": 70.24158486330796,
+    "lake_cl_30yr_mg_per_L": 133.60208526993577,
+    "_stage": 48.34581002716937
+  },
+  "dt5": {
+    "lake_cl_10yr_mg_per_L": 70.23308392570263,
+    "lake_cl_30yr_mg_per_L": 133.6032147253626,
+    "_stage": 48.34581002716937
+  },
+  "upstream_scheme": {
+    "lake_cl_10yr_mg_per_L": 71.55143356502994,
+    "lake_cl_30yr_mg_per_L": 133.0028702509709,
+    "_stage": 48.34581002716937
+  }
+}

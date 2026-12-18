@@ -1,0 +1,26 @@
+{
+ "what": "the storage created by dredging is not filled from the aquifer (DISABLE_STORAGE_CHANGE_INTEGRATION, equivalent to restarting with a new Sy)",
+ "keys": {
+  "head_p12_ref_m": {
+   "reference": 425.8375,
+   "trap": 425.8375,
+   "shift_in_tol": 0.0
+  },
+  "river_volume_change_1000m3": {
+   "reference": 153.4907,
+   "trap": 456.8802,
+   "shift_in_tol": 39.53
+  },
+  "drawdown_p7_end_m": {
+   "reference": -0.2064,
+   "trap": -0.2067,
+   "shift_in_tol": -0.02
+  },
+  "river_gain_change_Ls": {
+   "reference": 5.9661,
+   "trap": 5.979,
+   "shift_in_tol": 0.04
+  }
+ },
+ "max_abs_shift_in_tol": 39.53
+}

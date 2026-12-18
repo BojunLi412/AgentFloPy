@@ -1,0 +1,38 @@
+{
+ "ref": {
+  "max_rate_L_per_s": 56.2001953125,
+  "depletion_at_max_rate_L_per_s": 26.606390146007925,
+  "_well_level": 10.001551004994756,
+  "_baseline_gauge": 186.58614138132597
+ },
+ "dmin2.5": {
+  "max_rate_L_per_s": 56.2001953125,
+  "depletion_at_max_rate_L_per_s": 27.327294720526254,
+  "_well_level": 10.001391313132476,
+  "_baseline_gauge": 187.11852345819838
+ },
+ "dmin10": {
+  "max_rate_L_per_s": 56.2728271484375,
+  "depletion_at_max_rate_L_per_s": 27.94107695979372,
+  "_well_level": 10.003324938209882,
+  "_baseline_gauge": 187.43007266149345
+ },
+ "growth1.1_dmax25": {
+  "max_rate_L_per_s": 56.229248046875,
+  "depletion_at_max_rate_L_per_s": 27.292271656767895,
+  "_well_level": 10.000245056811208,
+  "_baseline_gauge": 187.008883305003
+ },
+ "lower_unit_3_sublayers": {
+  "max_rate_L_per_s": 56.4471435546875,
+  "depletion_at_max_rate_L_per_s": 26.798408786792947,
+  "_well_level": 10.003435574656244,
+  "_baseline_gauge": 186.61363145736254
+ },
+ "nstp80": {
+  "max_rate_L_per_s": 56.171142578125,
+  "depletion_at_max_rate_L_per_s": 26.805973690117725,
+  "_well_level": 10.003427046686122,
+  "_baseline_gauge": 186.5861486901545
+ }
+}

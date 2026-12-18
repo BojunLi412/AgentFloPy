@@ -1,0 +1,8 @@
+{
+ "peak_outflow_L_per_s": 19.413257045405174,
+ "time_below_100Lps_after_peak_min": null,
+ "time_of_peak_min": 40.0,
+ "outflow_volume_m3": 71.10156930501768,
+ "rain_volume_m3": 2100.0000000000005,
+ "q_at_60min_L_per_s": 8.81285778440907
+}

@@ -1,0 +1,41 @@
+{
+ "task": "XSS13",
+ "trap": 4,
+ "name": "rows_counted_from_south",
+ "trap_type": "grid_numbering",
+ "description": "Monitoring cells located with the row index counted from the grid origin (south) instead of from the north.",
+ "keys": {
+  "age_wellfield_yr": {
+   "ref": 100.2739201827219,
+   "value": 100.2739201827219,
+   "shift": 0.0,
+   "tol_abs": 4.010956807308876,
+   "ratio": 0.0
+  },
+  "age_pw3_yr": {
+   "ref": 106.44138198916819,
+   "value": 106.44138198916819,
+   "shift": 0.0,
+   "tol_abs": 4.257655279566728,
+   "ratio": 0.0
+  },
+  "age_mw_r7_yr": {
+   "ref": 145.18282599187538,
+   "value": 101.24898515799951,
+   "shift": -43.93384083387586,
+   "tol_abs": 7.259141299593769,
+   "ratio": 6.052209072763807
+  },
+  "age_mw_w2_yr": {
+   "ref": 78.42756590469853,
+   "value": 72.97233497392794,
+   "shift": -5.455230930770583,
+   "tol_abs": 3.9213782952349265,
+   "ratio": 1.3911514064836645
+  }
+ },
+ "max_shift_over_tol": 6.052209072763807,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

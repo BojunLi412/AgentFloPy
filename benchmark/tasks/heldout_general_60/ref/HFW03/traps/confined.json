@@ -1,0 +1,37 @@
+{
+ "variant": "confined",
+ "trap": "ICELLTYPE left at 0 (transmissivity from the full 25 m thickness)",
+ "trap_type": "default_values",
+ "keys": {
+  "Q_min_per_well_L_per_s": {
+   "reference": 13.050644206433109,
+   "trap_value": 17.944465703975123,
+   "abs_shift": 4.893821497542014,
+   "rel_shift": 0.3749869677030718,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 12.499565590102394
+  },
+  "min_wellbore_level_12Lps_m": {
+   "reference": 11.062676471397161,
+   "trap_value": 13.849008008483368,
+   "abs_shift": 2.786331537086207,
+   "rel_shift": 0.2518677595146473,
+   "tol": [
+    "abs",
+    0.2
+   ],
+   "shift_over_tol": 9.287771790287358
+  }
+ },
+ "keys_outside_tol": [
+  "Q_min_per_well_L_per_s",
+  "min_wellbore_level_12Lps_m"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "pit_max_head_12Lps_m": 15.424031403705083
+ }
+}

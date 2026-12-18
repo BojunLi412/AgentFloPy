@@ -1,0 +1,8 @@
+{
+ "time_to_limit_days": 1910.245,
+ "subsidence_3yr_ft": 0.1126,
+ "subsidence_25yr_ft": 0.4866,
+ "drawdown_25yr_ft": 41.9609,
+ "verified": true,
+ "issues": []
+}

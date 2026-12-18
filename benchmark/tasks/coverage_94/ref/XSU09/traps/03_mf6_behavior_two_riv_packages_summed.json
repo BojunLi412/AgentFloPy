@@ -1,0 +1,29 @@
+{
+ "trap": "both RIV records summed: Mill Creek is included in the river discharge",
+ "trap_type": "mf6_behavior",
+ "answer": {
+  "capture_base": 0.25,
+  "capture_worst": 0.3611111111111111,
+  "capture_best": 0.0,
+  "capture_mean_corners": 0.2326388888888889,
+  "river_discharge_base_cfs": 14.084165896300826,
+  "river_discharge_min_cfs": 8.782807737345506
+ },
+ "reference": {
+  "capture_base": 0.25,
+  "capture_worst": 0.3611111111111111,
+  "capture_best": 0.0,
+  "capture_mean_corners": 0.2326388888888889,
+  "river_discharge_base_cfs": 13.395208634989675,
+  "river_discharge_min_cfs": 8.318579629024553
+ },
+ "shift_over_tol": {
+  "capture_base": 0.0,
+  "capture_worst": 0.0,
+  "capture_best": 0.0,
+  "capture_mean_corners": 0.0,
+  "river_discharge_base_cfs": 2.5716555825473404,
+  "river_discharge_min_cfs": 2.790308736729545
+ },
+ "moves_a_key_beyond_tol": true
+}

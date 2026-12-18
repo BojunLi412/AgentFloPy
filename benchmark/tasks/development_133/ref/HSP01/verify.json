@@ -1,0 +1,22 @@
+{
+ "dx2.5_dz0.5_dt7.5": {
+  "chloride_pumped_year10_mg_per_L": 220.18383306781712,
+  "time_chloride_exceeds_250_yr": Infinity
+ },
+ "dt7.5": {
+  "chloride_pumped_year10_mg_per_L": 281.76058028253664,
+  "time_chloride_exceeds_250_yr": 7.216331782440491
+ },
+ "dx2.5_dz0.5": {
+  "chloride_pumped_year10_mg_per_L": 220.03870651801293,
+  "time_chloride_exceeds_250_yr": Infinity
+ },
+ "upstream": {
+  "chloride_pumped_year10_mg_per_L": 352.0455939659688,
+  "time_chloride_exceeds_250_yr": 5.09408413947044
+ },
+ "reference": {
+  "chloride_pumped_year10_mg_per_L": 281.5012116500856,
+  "time_chloride_exceeds_250_yr": 7.244403917539041
+ }
+}

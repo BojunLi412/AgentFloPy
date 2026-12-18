@@ -1,0 +1,18 @@
+{
+  "trap": "trap2_depletion_from_pumped_run_only",
+  "kwargs": {
+    "single_run": true
+  },
+  "answer": {
+    "t40_days": 75.38206848405952,
+    "depletion_fraction_180d": 0.7498693228657594
+  },
+  "reference": {
+    "t40_days": 296.5661293568278,
+    "depletion_fraction_180d": 0.30927528004978383
+  },
+  "shift": {
+    "t40_rel": -0.7458169999131629,
+    "dep180_abs": 0.44059404281597553
+  }
+}

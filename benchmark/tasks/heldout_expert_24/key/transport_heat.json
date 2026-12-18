@@ -1,0 +1,584 @@
+{
+ "XTH01": {
+  "answer": {
+   "influent_tce_end2026_ug_per_L": 482.49,
+   "influent_tce_end2030_ug_per_L": 137.759,
+   "tce_removed_2026_2030_kg": 175.223,
+   "days_to_influent_below_100_ug_per_L": 2255.451,
+   "tce_remaining_end2030_kg": 82.104
+  },
+  "reference_script": "ref/XTH01/model.py",
+  "verification": "Script ref/XTH01/verify.py (results in ref/XTH01/verification.json). (1) Refinement: 6 instead of 3 steps per month changes the keys by <=0.28%; 5 m instead of 10 m cells by <=0.21%; both together by <=0.47% (all far below tol/2 = 2-3%). Upstream instead of TVD advection changes keys by <=1.6%. (2) Analytical limit: a single no-flow cell with the reference MST/IST mapping (MST porosity 0.2769 and bulk density 1.916 per mobile-domain volume, IST porosity 0.4286, bulk density 1.514, VOLFRAC 0.35, ZETAIM 1e-3/d, Kd 0.12/0.45 L/kg, first-order decay in all phases) reproduces the closed-form two-box solution written in per-aquifer quantities (theta_m 0.18, theta_im 0.15, capacities 0.3295 and 0.3885) to within 0.06% of C0 over 1000 days - this proves the VOLFRAC/porosity/bulk-density conversion. (3) TCE mass balance from the MF6 budget CSVs: initial mass 330.88 kg (both domains, dissolved + sorbed) - 175.22 kg removed by the wells - 30.07 kg decayed in the mobile domain - 43.48 kg decayed in the immobile domain (IST budget) - 0.00 kg across the CHDs = 82.104 kg, identical (rel. diff 1e-9) to the remaining-mass key computed from Cm, Cim and sorption; the well removal from the budget equals the key computed as sum(Q*C*dt).",
+  "tol": {
+   "influent_tce_end2026_ug_per_L": [
+    "rel",
+    0.05
+   ],
+   "influent_tce_end2030_ug_per_L": [
+    "rel",
+    0.05
+   ],
+   "tce_removed_2026_2030_kg": [
+    "rel",
+    0.05
+   ],
+   "days_to_influent_below_100_ug_per_L": [
+    "rel",
+    0.04
+   ],
+   "tce_remaining_end2030_kg": [
+    "rel",
+    0.06
+   ]
+  },
+  "traps": {
+   "T1_porosity_per_aquifer_volume": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "influent_tce_end2026_ug_per_L",
+     "influent_tce_end2030_ug_per_L",
+     "tce_removed_2026_2030_kg",
+     "days_to_influent_below_100_ug_per_L",
+     "tce_remaining_end2030_kg"
+    ],
+    "max_shift_over_tol": 5.27
+   },
+   "T2_cim_default_zero": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "influent_tce_end2026_ug_per_L",
+     "influent_tce_end2030_ug_per_L",
+     "tce_removed_2026_2030_kg",
+     "days_to_influent_below_100_ug_per_L",
+     "tce_remaining_end2030_kg"
+    ],
+    "max_shift_over_tol": 14.05
+   },
+   "T3_sorption_keyword_missing": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "influent_tce_end2026_ug_per_L",
+     "influent_tce_end2030_ug_per_L",
+     "tce_removed_2026_2030_kg",
+     "days_to_influent_below_100_ug_per_L",
+     "tce_remaining_end2030_kg"
+    ],
+    "max_shift_over_tol": 13.88
+   },
+   "T4_bulk_density_per_aquifer": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "tce_remaining_end2030_kg"
+    ],
+    "max_shift_over_tol": 1.54
+   },
+   "T5_unweighted_influent": {
+    "type": "output_extraction",
+    "keys_beyond_tol": [
+     "influent_tce_end2026_ug_per_L",
+     "influent_tce_end2030_ug_per_L",
+     "days_to_influent_below_100_ug_per_L"
+    ],
+    "max_shift_over_tol": 4.96
+   },
+   "T6_mass_mobile_only": {
+    "type": "output_extraction",
+    "keys_beyond_tol": [
+     "tce_remaining_end2030_kg"
+    ],
+    "max_shift_over_tol": 12.93
+   },
+   "T7_mass_units": {
+    "type": "unit_conversion",
+    "keys_beyond_tol": [
+     "tce_removed_2026_2030_kg",
+     "tce_remaining_end2030_kg"
+    ],
+    "max_shift_over_tol": 19.98
+   }
+  }
+ },
+ "XTH02": {
+  "answer": {
+   "drain_tds_2045_mg_per_L": 1819.321,
+   "drain_salt_2045_tonnes": 828.494,
+   "salt_storage_gain_2026_2045_tonnes": 10361.899,
+   "mw3_tds_end2045_mg_per_L": 2045.089
+  },
+  "reference_script": "ref/XTH02/model.py",
+  "verification": "Script ref/XTH02/verify.py (results in ref/XTH02/verification.json). (1) Time-step refinement: 2 and 4 steps per month change keys by <=0.14%. Grid refinement: 16.7 m and 10 m cells (canal line and MW-3 stay at cell centres, drained-area polygon edges on cell faces) change keys by <=0.56% (tol/2 = 2-3%). XT3D on (default) vs off changes keys by <=0.26% (the reference uses XT3D_OFF because with XT3D the convertible top layer produced local non-physical concentration oscillations in an earlier drain-line version of this model); upstream instead of TVD by <=0.67%. (2) Salt mass balance: the storage-gain key (10,361.9 t, integrated STORAGE-AQUEOUS terms of the GWT budget file) equals the sum of all boundary inflows minus outflows from the GWT listing budget over the 240 monthly periods (10,361.9 t); the 2045 drain salt key computed as drained water x cell TDS (828.494 t) equals the SSM_DRN-1 cumulative-budget difference (828.495 t).",
+  "tol": {
+   "drain_tds_2045_mg_per_L": [
+    "rel",
+    0.04
+   ],
+   "drain_salt_2045_tonnes": [
+    "rel",
+    0.04
+   ],
+   "salt_storage_gain_2026_2045_tonnes": [
+    "rel",
+    0.06
+   ],
+   "mw3_tds_end2045_mg_per_L": [
+    "rel",
+    0.04
+   ]
+  },
+  "traps": {
+   "T1_evt_aux": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "drain_tds_2045_mg_per_L",
+     "drain_salt_2045_tonnes",
+     "salt_storage_gain_2026_2045_tonnes"
+    ],
+    "max_shift_over_tol": 6.6
+   },
+   "T2_ssm_record_lumped": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "drain_salt_2045_tonnes"
+    ],
+    "max_shift_over_tol": 6.8
+   },
+   "T3_atv_not_ath2": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "mw3_tds_end2045_mg_per_L"
+    ],
+    "max_shift_over_tol": 1.81
+   },
+   "T4_ghb_bottom_not_in_ssm": {
+    "type": "missing_ssm",
+    "keys_beyond_tol": [
+     "salt_storage_gain_2026_2045_tonnes",
+     "mw3_tds_end2045_mg_per_L"
+    ],
+    "max_shift_over_tol": 11.82
+   },
+   "T5_recharge_tds_canal": {
+    "type": "inlet_type",
+    "keys_beyond_tol": [
+     "drain_tds_2045_mg_per_L",
+     "drain_salt_2045_tonnes",
+     "salt_storage_gain_2026_2045_tonnes"
+    ],
+    "max_shift_over_tol": 11.65
+   },
+   "T6_canal_units_uncorrected": {
+    "type": "data_issue",
+    "keys_beyond_tol": [
+     "drain_tds_2045_mg_per_L",
+     "drain_salt_2045_tonnes",
+     "salt_storage_gain_2026_2045_tonnes"
+    ],
+    "max_shift_over_tol": 15.88
+   },
+   "T7_storage_sign": {
+    "type": "sign_convention",
+    "keys_beyond_tol": [
+     "salt_storage_gain_2026_2045_tonnes"
+    ],
+    "max_shift_over_tol": 33.33
+   },
+   "T8_unweighted_drain_tds": {
+    "type": "output_extraction",
+    "keys_beyond_tol": [
+     "drain_tds_2045_mg_per_L"
+    ],
+    "max_shift_over_tol": 2.85
+   }
+  }
+ },
+ "XTH03": {
+  "answer": {
+   "vc_pw4_2030_ug_per_L": 6.7387,
+   "cdce_pw4_2030_ug_per_L": 24.7932,
+   "vc_pw4_peak_ug_per_L": 25.0214,
+   "year_vc_pw4_first_exceeds_10_ug_per_L": 1998.1127
+  },
+  "reference_script": "ref/XTH03/model.py",
+  "verification": "Script ref/XTH03/verify.py (results in ref/XTH03/verification.json). (1) Refinement: 2 instead of 1 time step per quarter changes the keys by <=1.2% (threshold year +0.06 yr); 5 m instead of 10 m cells by <=1.3% (threshold year +0.04 yr) - below tol/2 (2.5-3%, 0.15 yr). (2) Alternative formulation: offline sequential coupling (ref/XTH03/offline_chain.py: each species run separately with the MF6 executable, daughter SRC loadings per stress period computed from the saved end-of-step parent concentrations) reproduces all four keys to 1e-9 relative - this checks the API coupling, the molar yields and the sorbed-phase production term. (3) Analytical limit: a single no-flow cell with the 4-species chain coupled through the API (SRC SMASSRATE) matches the closed-form Bateman solution with retardation (dC_i/dt = -k_i C_i + y_i k_{i-1} R_{i-1}/R_i C_{i-1}) within 0.35-1.0% (first-order implicit time-stepping error at dt = 30 d; VC peak 79.72 vs 79.71 ug/L). (4) The ATV value (only used for vertical flow) changed from 0.02 to 0.8 m moves keys by <0.15%, while leaving ATH2 unset (trap T1) moves VC in 2030 by 13% and the threshold time by 0.45 yr.",
+  "tol": {
+   "vc_pw4_2030_ug_per_L": [
+    "rel",
+    0.06
+   ],
+   "cdce_pw4_2030_ug_per_L": [
+    "rel",
+    0.05
+   ],
+   "vc_pw4_peak_ug_per_L": [
+    "rel",
+    0.05
+   ],
+   "year_vc_pw4_first_exceeds_10_ug_per_L": [
+    "abs",
+    0.3
+   ]
+  },
+  "traps": {
+   "T1_atv_not_ath2": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "vc_pw4_2030_ug_per_L",
+     "cdce_pw4_2030_ug_per_L",
+     "year_vc_pw4_first_exceeds_10_ug_per_L"
+    ],
+    "max_shift_over_tol": 2.23
+   },
+   "T2_decay_keyword_missing": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "vc_pw4_2030_ug_per_L",
+     "cdce_pw4_2030_ug_per_L",
+     "vc_pw4_peak_ug_per_L",
+     "year_vc_pw4_first_exceeds_10_ug_per_L"
+    ],
+    "max_shift_over_tol": 270.28
+   },
+   "T3_sorption_keyword_missing": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "vc_pw4_2030_ug_per_L",
+     "cdce_pw4_2030_ug_per_L",
+     "vc_pw4_peak_ug_per_L",
+     "year_vc_pw4_first_exceeds_10_ug_per_L"
+    ],
+    "max_shift_over_tol": 69.82
+   },
+   "T4_no_molar_yield": {
+    "type": "unit_conversion",
+    "keys_beyond_tol": [
+     "vc_pw4_2030_ug_per_L",
+     "cdce_pw4_2030_ug_per_L",
+     "vc_pw4_peak_ug_per_L",
+     "year_vc_pw4_first_exceeds_10_ug_per_L"
+    ],
+    "max_shift_over_tol": 33.07
+   },
+   "T5_dissolved_only_production": {
+    "type": "exchange_setup",
+    "keys_beyond_tol": [
+     "vc_pw4_2030_ug_per_L",
+     "cdce_pw4_2030_ug_per_L",
+     "vc_pw4_peak_ug_per_L"
+    ],
+    "max_shift_over_tol": 17.69
+   },
+   "T6_single_cell_for_pw4": {
+    "type": "cell_vs_wellbore",
+    "keys_beyond_tol": [
+     "vc_pw4_2030_ug_per_L",
+     "cdce_pw4_2030_ug_per_L",
+     "vc_pw4_peak_ug_per_L"
+    ],
+    "max_shift_over_tol": 12.52
+   },
+   "T7_lagged_coupling": {
+    "type": "api_timing",
+    "keys_beyond_tol": [
+     "vc_pw4_2030_ug_per_L",
+     "year_vc_pw4_first_exceeds_10_ug_per_L"
+    ],
+    "max_shift_over_tol": 2.25
+   }
+  }
+ },
+ "XTH04": {
+  "answer": {
+   "warm_extraction_temp_winter5_C": 15.6777,
+   "warm_recovery_efficiency_cycle5": 0.8044,
+   "cold_extraction_temp_summer5_C": 8.1917,
+   "warm_bubble_radius_14C_east_m": 71.1507,
+   "clay_temp_m38p5_above_W_end_sep2029_C": 15.4343,
+   "clay_temp_m33_above_W_end_sep2029_C": 13.5192
+  },
+  "reference_script": "ref/XTH04/model.py",
+  "verification": "Scripts ref/XTH04/verify.py (runs) and ref/XTH04/verify_post.py (post-processing; results in ref/XTH04/verification.json). (1) Time-step refinement (12 instead of 6 steps per month): changes of +0.025 C, +0.005, -0.022 C, -0.36 m, +0.007 C, +0.003 C for the six keys. Grid refinement (5 m instead of 10 m cells): +0.002 C, +0.0003, -0.001 C, +1.38 m, +0.088 C, +0.038 C - all below tol/2 (0.1 C, 0.01, 0.1 C, 1.75 m, 0.1 C, 0.05 C). Advection scheme: the prescribed UTVD is required - classic TVD does not converge (outer-iteration limit cycle next to the injecting MAW, even with a 0.05 C closure) and upstream weighting shifts the extraction temperatures by ~0.3 C. (2) Energy balance: the heat stored in the simulated temperature field at the end of 30 Sep 2029, computed independently from the reported properties (n*rho_w*c_w + (1-n)*rho_grain*c_s with rho_grain = dry bulk density/(1-n)), equals the net energy delivered by the two wells (injection at the operation-file temperatures, extraction at the MWE well temperatures, both relative to 11.5 C): 5.0757e12 J vs 5.0759e12 J (difference 3e-5). (3) Analytical checks of the GWE property mapping (traps/evidence_gwe_props.py): steady 1-D conduction between two CTP cells gives exactly porosity*KTW + (1-porosity)*KTS, and a heat pulse gives exactly porosity*rho_w*c_w + (1-porosity)*DENSITY_SOLID*c_s. Domain size: in development (smaller dispersivities) enlarging the model to 800 x 500 m and 18 layers changed the extraction temperatures by <0.01 C, so the lateral and vertical model limits do not influence the keys.",
+  "tol": {
+   "warm_extraction_temp_winter5_C": [
+    "abs",
+    0.2
+   ],
+   "warm_recovery_efficiency_cycle5": [
+    "abs",
+    0.02
+   ],
+   "cold_extraction_temp_summer5_C": [
+    "abs",
+    0.2
+   ],
+   "warm_bubble_radius_14C_east_m": [
+    "abs",
+    3.5
+   ],
+   "clay_temp_m38p5_above_W_end_sep2029_C": [
+    "abs",
+    0.2
+   ],
+   "clay_temp_m33_above_W_end_sep2029_C": [
+    "abs",
+    0.1
+   ]
+  },
+  "traps": {
+   "T1_density_solid_bulk": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "warm_bubble_radius_14C_east_m",
+     "clay_temp_m33_above_W_end_sep2029_C"
+    ],
+    "max_shift_over_tol": 2.15
+   },
+   "T2_kts_bulk": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "clay_temp_m33_above_W_end_sep2029_C"
+    ],
+    "max_shift_over_tol": 2.68
+   },
+   "T3_atv_not_ath2": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "clay_temp_m38p5_above_W_end_sep2029_C",
+     "clay_temp_m33_above_W_end_sep2029_C"
+    ],
+    "max_shift_over_tol": 1.65
+   },
+   "T4_conductivity_W_not_per_day": {
+    "type": "unit_conversion",
+    "keys_beyond_tol": [
+     "warm_extraction_temp_winter5_C",
+     "warm_recovery_efficiency_cycle5",
+     "cold_extraction_temp_summer5_C",
+     "warm_bubble_radius_14C_east_m",
+     "clay_temp_m38p5_above_W_end_sep2029_C",
+     "clay_temp_m33_above_W_end_sep2029_C"
+    ],
+    "max_shift_over_tol": 20.15
+   },
+   "T5_degF_season_uncorrected": {
+    "type": "data_issue",
+    "keys_beyond_tol": [
+     "warm_extraction_temp_winter5_C",
+     "warm_recovery_efficiency_cycle5",
+     "warm_bubble_radius_14C_east_m",
+     "clay_temp_m38p5_above_W_end_sep2029_C",
+     "clay_temp_m33_above_W_end_sep2029_C"
+    ],
+    "max_shift_over_tol": 43.41
+   },
+   "T6_cell_temp_for_well": {
+    "type": "cell_vs_wellbore",
+    "keys_beyond_tol": [
+     "warm_recovery_efficiency_cycle5"
+    ],
+    "max_shift_over_tol": 1.8
+   },
+   "T7_efficiency_vs_0C": {
+    "type": "output_extraction",
+    "keys_beyond_tol": [
+     "warm_recovery_efficiency_cycle5"
+    ],
+    "max_shift_over_tol": 9.08
+   },
+   "T8_mwe_injection_temp_missing": {
+    "type": "default_values",
+    "keys_beyond_tol": [
+     "warm_extraction_temp_winter5_C",
+     "warm_recovery_efficiency_cycle5",
+     "cold_extraction_temp_summer5_C",
+     "warm_bubble_radius_14C_east_m",
+     "clay_temp_m38p5_above_W_end_sep2029_C",
+     "clay_temp_m33_above_W_end_sep2029_C"
+    ],
+    "max_shift_over_tol": 123.28
+   }
+  }
+ },
+ "XTH05": {
+  "answer": {
+   "gage_temp_aug2030_F": 64.5615,
+   "basin_warming_at_gage_aug2030_F": 0.4363,
+   "gw_discharge_to_creek_aug2030_cfs": 0.9534,
+   "bw2_temp_end_aug2030_F": 80.4082
+  },
+  "reference_script": "ref/XTH05/model.py",
+  "verification": "Script ref/XTH05/verify.py (results in ref/XTH05/verification.json); every case re-runs the with-basin / no-basin pair. (1) Time-step refinement: 12 instead of 6 steps per month changes the keys by -0.003 F (gage), -0.004 F (warming), +0.0001 cfs, +0.15 F (BW-2). Grid refinement to 16.67 ft cells (creek line, basin edges and BW-2 stay at cell centres/faces): +0.024 F, -0.008 F, +0.0001 cfs, -0.35 F - all below tol/2 (0.15 F, 0.05 F, 2.5%, 0.5 F). XT3D on vs off: <=0.26 F (BW-2); upstream vs UTVD: <=0.18 F. (2) Alternative formulation: the identical model built in metres and m3/d (water density 1000 kg/m3, SFR LENGTH_CONVERSION 1, conductivities in J/d/m/C) instead of feet (density 28.3168 kg/ft3, LENGTH_CONVERSION 3.28081, J/d/ft/C) reproduces all four keys to 4 decimals, which checks every unit conversion including the SFR Manning factors and the EST water density. (3) Physical checks: the layer-1 water table stays between 505.5 and 516.6 ft (below land surface, above the layer bottom); the evidence models in traps/ confirm that SFE evaporation removes rho_w*L*Q_evap regardless of the SFE EVAPORATION temperature and that L = 0 leaves the stream temperature unchanged by evaporation.",
+  "tol": {
+   "gage_temp_aug2030_F": [
+    "abs",
+    0.3
+   ],
+   "basin_warming_at_gage_aug2030_F": [
+    "abs",
+    0.1
+   ],
+   "gw_discharge_to_creek_aug2030_cfs": [
+    "rel",
+    0.05
+   ],
+   "bw2_temp_end_aug2030_F": [
+    "abs",
+    1.0
+   ]
+  },
+  "traps": {
+   "T1_sfe_latent_heat_default": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "gage_temp_aug2030_F"
+    ],
+    "max_shift_over_tol": 4.41
+   },
+   "T2_ft_model_density_water_default": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "gage_temp_aug2030_F",
+     "basin_warming_at_gage_aug2030_F",
+     "bw2_temp_end_aug2030_F"
+    ],
+    "max_shift_over_tol": 8.12
+   },
+   "T3_sfr_unit_conversion_default": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "gage_temp_aug2030_F",
+     "basin_warming_at_gage_aug2030_F",
+     "gw_discharge_to_creek_aug2030_cfs",
+     "bw2_temp_end_aug2030_F"
+    ],
+    "max_shift_over_tol": 231.17
+   },
+   "T4_density_solid_bulk": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "bw2_temp_end_aug2030_F"
+    ],
+    "max_shift_over_tol": 2.26
+   },
+   "T5_atv_not_ath2": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "bw2_temp_end_aug2030_F"
+    ],
+    "max_shift_over_tol": 1.6
+   },
+   "T6_sfe_inflow_temp_missing": {
+    "type": "default_values",
+    "keys_beyond_tol": [
+     "gage_temp_aug2030_F",
+     "basin_warming_at_gage_aug2030_F"
+    ],
+    "max_shift_over_tol": 98.98
+   },
+   "T7_gw_temp_unconverted": {
+    "type": "unit_conversion",
+    "keys_beyond_tol": [
+     "gage_temp_aug2030_F",
+     "basin_warming_at_gage_aug2030_F",
+     "bw2_temp_end_aug2030_F"
+    ],
+    "max_shift_over_tol": 16.34
+   },
+   "T8_baseline_keeps_water": {
+    "type": "boundary_type",
+    "keys_beyond_tol": [
+     "basin_warming_at_gage_aug2030_F"
+    ],
+    "max_shift_over_tol": 4.18
+   }
+  }
+ },
+ "XTH06": {
+  "answer": {
+   "seepage_nitrate_fw_mgN_per_L": 10.4196,
+   "creek_inflow_nitrate_fw_mgN_per_L": 5.6733,
+   "pw1_nitrate_mgN_per_L": 13.6535,
+   "denitrification_kgN_per_yr": 3348.651
+  },
+  "reference_script": "ref/XTH06/model.py",
+  "verification": "Script ref/XTH06/verify.py (results in ref/XTH06/verification.json). (1) Steady state: 600 instead of 300 years and 12 instead of 4 steps per year change no key (0.00%); the PW-1 drift over the last 60 years is 1e-10 mg/L. (2) Grid refinement: the supplied flow model rebuilt with the same physics at 12.5 m cells (make_inputs.build_flow) changes the keys by <=1.7% (seepage FW 0.06%, creek FW 0.9%, PW-1 1.7%, denitrification 0.7%); XT3D on vs off <=1.4%; upstream vs TVD <=1.9% (tol/2 >= 2%). (3) Nitrate-N mass balance at steady state from the GWT budget CSV: inputs 9,285.1 kg N/yr (UZF recharge, lagoon, GHB) = boundary outputs 5,936.4 kg N/yr (seepage via UZF-GWD, creek, PW-1) + denitrification 3,348.7 kg N/yr, closure 4e-12. (4) The UZT trap was cross-checked with a minimal model (traps/evidence_uzt_gwd.py): with UZT the GWT budget shows no outflow for seepage, while the SSM path removes the solute at the cell concentration.",
+  "tol": {
+   "seepage_nitrate_fw_mgN_per_L": [
+    "rel",
+    0.04
+   ],
+   "creek_inflow_nitrate_fw_mgN_per_L": [
+    "rel",
+    0.05
+   ],
+   "pw1_nitrate_mgN_per_L": [
+    "rel",
+    0.05
+   ],
+   "denitrification_kgN_per_yr": [
+    "rel",
+    0.05
+   ]
+  },
+  "traps": {
+   "T1_uzt_with_uzf_seepage": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "seepage_nitrate_fw_mgN_per_L",
+     "creek_inflow_nitrate_fw_mgN_per_L",
+     "denitrification_kgN_per_yr"
+    ],
+    "max_shift_over_tol": 43.31
+   },
+   "T2_decay_keyword_missing": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "seepage_nitrate_fw_mgN_per_L",
+     "creek_inflow_nitrate_fw_mgN_per_L",
+     "pw1_nitrate_mgN_per_L",
+     "denitrification_kgN_per_yr"
+    ],
+    "max_shift_over_tol": 30.03
+   },
+   "T3_atv_not_ath2": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "seepage_nitrate_fw_mgN_per_L",
+     "creek_inflow_nitrate_fw_mgN_per_L",
+     "pw1_nitrate_mgN_per_L",
+     "denitrification_kgN_per_yr"
+    ],
+    "max_shift_over_tol": 12.13
+   },
+   "T4_ghb_inflow_not_in_ssm": {
+    "type": "missing_ssm",
+    "keys_beyond_tol": [
+     "seepage_nitrate_fw_mgN_per_L",
+     "creek_inflow_nitrate_fw_mgN_per_L",
+     "pw1_nitrate_mgN_per_L",
+     "denitrification_kgN_per_yr"
+    ],
+    "max_shift_over_tol": 3.29
+   },
+   "T5_lagoon_as_no3": {
+    "type": "unit_conversion",
+    "keys_beyond_tol": [
+     "seepage_nitrate_fw_mgN_per_L",
+     "creek_inflow_nitrate_fw_mgN_per_L",
+     "pw1_nitrate_mgN_per_L",
+     "denitrification_kgN_per_yr"
+    ],
+    "max_shift_over_tol": 24.83
+   },
+   "T6_not_steady": {
+    "type": "time_discretization",
+    "keys_beyond_tol": [
+     "seepage_nitrate_fw_mgN_per_L",
+     "creek_inflow_nitrate_fw_mgN_per_L",
+     "pw1_nitrate_mgN_per_L",
+     "denitrification_kgN_per_yr"
+    ],
+    "max_shift_over_tol": 14.78
+   }
+  }
+ }
+}

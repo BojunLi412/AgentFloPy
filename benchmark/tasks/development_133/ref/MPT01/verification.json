@@ -1,0 +1,64 @@
+{
+ "reference": {
+  "frac_well_A": 0.55859375,
+  "frac_well_B": 0.35546875,
+  "median_travel_time_A_yr": 8.551716714131654
+ },
+ "fmi_two_simulations": {
+  "answer": {
+   "frac_well_A": 0.55859375,
+   "frac_well_B": 0.35546875,
+   "median_travel_time_A_yr": 8.551716714131654
+  },
+  "info": {
+   "status": {
+    "3": 256
+   },
+   "n": 256,
+   "frac_river": 0.0859375
+  },
+  "abs_diff": {
+   "frac_well_A": 0.0,
+   "frac_well_B": 0.0,
+   "median_travel_time_A_yr": 0.0
+  }
+ },
+ "no_newton": {
+  "answer": {
+   "frac_well_A": 0.55859375,
+   "frac_well_B": 0.359375,
+   "median_travel_time_A_yr": 8.602329967565325
+  },
+  "info": {
+   "status": {
+    "3": 256
+   },
+   "n": 256,
+   "frac_river": 0.08203125
+  },
+  "abs_diff": {
+   "frac_well_A": 0.0,
+   "frac_well_B": 0.00390625,
+   "median_travel_time_A_yr": 0.050613253433670735
+  }
+ },
+ "lattice_32x32": {
+  "answer": {
+   "frac_well_A": 0.5556640625,
+   "frac_well_B": 0.3544921875,
+   "median_travel_time_A_yr": 8.509076031867306
+  },
+  "info": {
+   "status": {
+    "3": 1024
+   },
+   "n": 1024,
+   "frac_river": 0.08984375
+  },
+  "abs_diff": {
+   "frac_well_A": 0.0029296875,
+   "frac_well_B": 0.0009765625,
+   "median_travel_time_A_yr": 0.042640682264348584
+  }
+ }
+}

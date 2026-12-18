@@ -1,0 +1,81 @@
+{
+ "reference_ft_days": {
+  "depletion_day120_cfs": 1.9621899219354013,
+  "depletion_volume_acft": 316.16986921750913,
+  "depth_gauge_ft": 0.7769774389271333,
+  "depth_outlet_ft": 0.7924991441450402,
+  "creek_gain_day120_cfs": 0.8289046740972781
+ },
+ "SI_m_seconds": {
+  "depletion_day120_cfs": 1.9621903705932677,
+  "depletion_volume_acft": 316.169965369158,
+  "depth_gauge_ft": 0.7769754445234867,
+  "depth_outlet_ft": 0.7924994389832136,
+  "creek_gain_day120_cfs": 0.8289075333142518
+ },
+ "ft_seconds": {
+  "depletion_day120_cfs": 1.9621901760983746,
+  "depletion_volume_acft": 316.1699133908784,
+  "depth_gauge_ft": 0.7769774706830503,
+  "depth_outlet_ft": 0.7924992067801213,
+  "creek_gain_day120_cfs": 0.8289067613038007
+ },
+ "dt_half_day": {
+  "depletion_day120_cfs": 1.9633138559482717,
+  "depletion_volume_acft": 315.711554880729,
+  "depth_gauge_ft": 0.7773713215201496,
+  "depth_outlet_ft": 0.7930606737227208,
+  "creek_gain_day120_cfs": 0.8220074619134463
+ },
+ "grid_refine3": {
+  "depletion_day120_cfs": 1.9131045874180614,
+  "depletion_volume_acft": 304.8086033578527,
+  "depth_gauge_ft": 0.7775436428155444,
+  "depth_outlet_ft": 0.7939895815106865,
+  "creek_gain_day120_cfs": 0.8789731869856319
+ },
+ "outlet_normal_depth_check": {
+  "Q_out_cfs": 15.424646754154452,
+  "normal_depth_composite_ft": 0.7924290619982273,
+  "normal_depth_single_section_ft": 0.8063075171132408,
+  "model_outlet_depth_ft": 0.7924991441450402
+ },
+ "extra": {
+  "qout_base_day120": 17.386836676089853,
+  "qout_pump_day120": 15.424646754154452,
+  "gauge_reach": 33,
+  "nreach": 61,
+  "gain_base_day120": 2.7910801791718924,
+  "pump_cfs": 3.3420139
+ },
+ "relative_change_vs_reference": {
+  "SI_m_seconds": {
+   "depletion_day120_cfs": 2.2865160064205432e-07,
+   "depletion_volume_acft": 3.041138900595425e-07,
+   "depth_gauge_ft": -2.5668745921769817e-06,
+   "depth_outlet_ft": 3.7203595184878103e-07,
+   "creek_gain_day120_cfs": 3.449391785433371e-06
+  },
+  "ft_seconds": {
+   "depletion_day120_cfs": 1.295302613131693e-07,
+   "depletion_volume_acft": 1.397140383940332e-07,
+   "depth_gauge_ft": 4.087109279640448e-08,
+   "depth_outlet_ft": 7.903488803040876e-08,
+   "creek_gain_day120_cfs": 2.5180296213064214e-06
+  },
+  "dt_half_day": {
+   "depletion_day120_cfs": 0.0005727957321082226,
+   "depletion_volume_acft": -0.0014495825864571,
+   "depth_gauge_ft": 0.0005069421237767162,
+   "depth_outlet_ft": 0.0007085554373518182,
+   "creek_gain_day120_cfs": -0.008320875004527155
+  },
+  "grid_refine3": {
+   "depletion_day120_cfs": -0.025015587924804277,
+   "depletion_volume_acft": -0.03593405623304495,
+   "depth_gauge_ft": 0.0007287262924814599,
+   "depth_outlet_ft": 0.0018806800949346936,
+   "creek_gain_day120_cfs": 0.060403221809409026
+  }
+ }
+}

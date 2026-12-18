@@ -1,0 +1,45 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Granite Wash fault",
+    "kind": "existing fault"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      3600.0,
+      10000.0
+     ],
+     [
+      6600.0,
+      3000.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "planned grout curtain",
+    "kind": "cutoff wall"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      6600.0,
+      3000.0
+     ],
+     [
+      7457.143,
+      1000.0
+     ]
+    ]
+   }
+  }
+ ]
+}

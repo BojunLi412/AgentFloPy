@@ -1,0 +1,31 @@
+{
+ "trap": "18.5 L/s split per UZF cell as a volume rate (m3/d per cell) instead of a flux per unit area",
+ "kwargs": {
+  "finf": 24.974999999999998
+ },
+ "keys": {
+  "temp_mw1_150d_C": {
+   "value": 23.912329725554624,
+   "ref": 16.940257357160913,
+   "shift": 6.972072368393711,
+   "tol": [
+    "abs",
+    1.0
+   ],
+   "tol_abs": 1.0,
+   "shift_over_tol": 6.972072368393711
+  },
+  "temp_mw2_150d_C": {
+   "value": 23.925349496198102,
+   "ref": 18.568661771188744,
+   "shift": 5.356687725009358,
+   "tol": [
+    "abs",
+    1.0
+   ],
+   "tol_abs": 1.0,
+   "shift_over_tol": 5.356687725009358
+  }
+ },
+ "any_key_outside_tol": true
+}

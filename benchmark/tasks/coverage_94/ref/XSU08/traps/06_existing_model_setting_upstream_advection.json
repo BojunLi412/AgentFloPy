@@ -1,0 +1,23 @@
+{
+ "trap": "the delivered heat models use upstream weighting; the ADV files of both GWE models are left as they are although the request asks for the TVD scheme",
+ "trap_type": "existing_model_setting",
+ "answer": {
+  "heat_recovered_mean_MWh": 539.2933657152048,
+  "efficiency_p10": 0.3150960177427692,
+  "prob_efficiency_below_40pct": 0.20833333333333334,
+  "cooling_delivered_mean_MWh": 174.4427424967755
+ },
+ "reference": {
+  "heat_recovered_mean_MWh": 601.287455051305,
+  "efficiency_p10": 0.34663628494800003,
+  "prob_efficiency_below_40pct": 0.20833333333333334,
+  "cooling_delivered_mean_MWh": 216.46682451530145
+ },
+ "shift_over_tol": {
+  "heat_recovered_mean_MWh": 1.718370828442072,
+  "efficiency_p10": 1.2616106882092337,
+  "prob_efficiency_below_40pct": 0.0,
+  "cooling_delivered_mean_MWh": 1.9413636298598436
+ },
+ "moves_a_key_beyond_tol": true
+}

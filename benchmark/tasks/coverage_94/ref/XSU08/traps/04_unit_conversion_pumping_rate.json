@@ -1,0 +1,23 @@
+{
+ "trap": "well rates of the schedule (m3/h) written into the model, which runs in days, without the factor 24; the all energies come out 24 times too small",
+ "trap_type": "unit_conversion",
+ "answer": {
+  "heat_recovered_mean_MWh": 8.314850833020722,
+  "efficiency_p10": 0.05844478752446155,
+  "prob_efficiency_below_40pct": 0.9583333333333334,
+  "cooling_delivered_mean_MWh": 3.1453224982298167
+ },
+ "reference": {
+  "heat_recovered_mean_MWh": 601.287455051305,
+  "efficiency_p10": 0.34663628494800003,
+  "prob_efficiency_below_40pct": 0.20833333333333334,
+  "cooling_delivered_mean_MWh": 216.46682451530145
+ },
+ "shift_over_tol": {
+  "heat_recovered_mean_MWh": 16.436193128506474,
+  "efficiency_p10": 11.52765989694154,
+  "prob_efficiency_below_40pct": 15.0,
+  "cooling_delivered_mean_MWh": 9.8546972495544
+ },
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,26 @@
+{
+  "reference": {
+    "no3_wellA_mg_per_L": 0.8258039724380407,
+    "no3_wellB_mg_per_L": 0.7673910043448795
+  },
+  "analytical": {
+    "no3_wellA_mg_per_L": 0.8244398727428803,
+    "no3_wellB_mg_per_L": 0.7676487164165938
+  },
+  "fine_d1m": {
+    "no3_wellA_mg_per_L": 0.8247860198280632,
+    "no3_wellB_mg_per_L": 0.767593637650864
+  },
+  "longer_16000d": {
+    "no3_wellA_mg_per_L": 0.8258039725411318,
+    "no3_wellB_mg_per_L": 0.7673910049211947
+  },
+  "rel_err_vs_analytical": {
+    "no3_wellA_mg_per_L": 0.0016545775383498532,
+    "no3_wellB_mg_per_L": -0.00033571615011268374
+  },
+  "rel_change_fine": {
+    "no3_wellA_mg_per_L": -0.0012326806893071438,
+    "no3_wellB_mg_per_L": 0.00026405483624017113
+  }
+}

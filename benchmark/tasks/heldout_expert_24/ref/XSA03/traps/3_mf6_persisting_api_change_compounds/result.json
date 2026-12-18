@@ -1,0 +1,47 @@
+{
+ "trap": "3_mf6_persisting_api_change_compounds",
+ "description": "Planned rates as one WEL period block per month and Q scaled in place on Mondays. An API change persists until MF6 reads the next PERIOD block, so the factor compounds week after week within a month and is reset at each month start.",
+ "answer": {
+  "total_pumped_acft": 2496.6900246122227,
+  "min_spring_cfs": 1.6428509096487607,
+  "spring_jul31_cfs": 1.809671415790562,
+  "factor_week_aug04": 0.8169778163191994,
+  "spring_dec31_cfs": 2.4408469306899416
+ },
+ "shifts": {
+  "total_pumped_acft": {
+   "value": 2496.6900246122227,
+   "reference": 2593.9824904233046,
+   "shift": 0.037506986330969806,
+   "shift_over_tol": 3.7506986330969805
+  },
+  "min_spring_cfs": {
+   "value": 1.6428509096487607,
+   "reference": 1.514751498757137,
+   "shift": 0.08456793803916347,
+   "shift_over_tol": 4.228396901958174
+  },
+  "spring_jul31_cfs": {
+   "value": 1.809671415790562,
+   "reference": 1.7938234260922332,
+   "shift": 0.008834754562690126,
+   "shift_over_tol": 0.353390182507605
+  },
+  "factor_week_aug04": {
+   "value": 0.8169778163191994,
+   "reference": 0.8429254337704171,
+   "shift": 0.025947617451217653,
+   "shift_over_tol": 0.8649205817072552
+  },
+  "spring_dec31_cfs": {
+   "value": 2.4408469306899416,
+   "reference": 2.376553245081838,
+   "shift": 0.027053332695640822,
+   "shift_over_tol": 0.9017777565213607
+  }
+ },
+ "moved_beyond_tol": [
+  "total_pumped_acft",
+  "min_spring_cfs"
+ ]
+}

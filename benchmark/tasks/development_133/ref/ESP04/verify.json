@@ -1,0 +1,18 @@
+{
+ "closed_form": {
+  "head_rise_obs_day1p5_m": 0.689221957436932,
+  "head_rise_obs_day4_m": 1.6669844448328381
+ },
+ "dx12.5_dt0.005": {
+  "head_rise_obs_day1p5_m": 0.6880367046497851,
+  "head_rise_obs_day4_m": 1.666549747087373
+ },
+ "dx50_dt0.05": {
+  "head_rise_obs_day1p5_m": 0.6774671161373739,
+  "head_rise_obs_day4_m": 1.662597297594119
+ },
+ "reference": {
+  "head_rise_obs_day1p5_m": 0.6868558104901941,
+  "head_rise_obs_day4_m": 1.666113663623227
+ }
+}

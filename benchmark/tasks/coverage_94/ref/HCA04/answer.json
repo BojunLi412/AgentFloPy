@@ -1,0 +1,10 @@
+{
+ "phi_min": 10.8901,
+ "k_zone1_m_per_d": 42.3733,
+ "streambed_k_m_per_d": 0.234849,
+ "flow_s5_pred_L_per_s": 118.892,
+ "depletion_s5_L_per_s": 22.4203,
+ "sens_flow_s5_to_streambed_k_L_per_s": 5.03559,
+ "verified": true,
+ "issues": []
+}

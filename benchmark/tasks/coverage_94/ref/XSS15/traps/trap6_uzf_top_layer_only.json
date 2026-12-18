@@ -1,0 +1,48 @@
+{
+ "task": "XSS15",
+ "trap": 6,
+ "name": "uzf_top_layer_only",
+ "trap_type": "package_geometry",
+ "description": "UZF cells in the top layer only (no stacked cells with IVERTCON down to the water table): the water leaving the first metre reaches the water table at once and the bromide is not routed through the lower profile.",
+ "keys": {
+  "recharge_plot_mm": {
+   "ref": 809.1710036470287,
+   "value": 759.011946803582,
+   "shift": -50.159056843446706,
+   "tol_abs": 24.27513010941086,
+   "ratio": 2.0662734501266913
+  },
+  "head_ow1_m": {
+   "ref": 4.966688764099746,
+   "value": 4.942783635354526,
+   "shift": -0.023905128745219884,
+   "tol_abs": 0.02,
+   "ratio": 1.1952564372609942
+  },
+  "bromide_cup_mg_per_L": {
+   "ref": 29.931573624096263,
+   "value": 30.114188263605705,
+   "shift": 0.1826146395094419,
+   "tol_abs": 1.1972629449638506,
+   "ratio": 0.15252676137484206
+  },
+  "bromide_ow1_mg_per_L": {
+   "ref": 6.668066287951361,
+   "value": 5.827215182842024,
+   "shift": -0.840851105109337,
+   "tol_abs": 0.3334033143975681,
+   "ratio": 2.52202383359231
+  },
+  "t_exceed_d": {
+   "ref": 307.92830927928384,
+   "value": 182.91338811150487,
+   "shift": -125.01492116777897,
+   "tol_abs": 10.0,
+   "ratio": 12.501492116777897
+  }
+ },
+ "max_shift_over_tol": 12.501492116777897,
+ "proven": true,
+ "comfortable": true,
+ "note": "no UZF cell at the depth of the suction cup in this variant: the cup key is taken from the GWT cell at that place"
+}

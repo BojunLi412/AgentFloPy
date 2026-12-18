@@ -1,0 +1,18 @@
+{
+  "reference": {
+    "min_interception_rate_L_per_s": 0.97216796875,
+    "max_dca_mw_no_pumping_ug_per_L": 15.548929558416672
+  },
+  "max_conc_at_1.00q_ug_per_L": 5.002381528703627,
+  "max_conc_at_0.98q_ug_per_L": 5.106307865996471,
+  "dt7.5": {
+    "min_interception_rate_L_per_s": {
+      "value": 0.9873046875,
+      "rel_change": 0.0155700652938222
+    },
+    "max_dca_mw_no_pumping_ug_per_L": {
+      "value": 15.797660199651311,
+      "rel_change": 0.015996640816987966
+    }
+  }
+}

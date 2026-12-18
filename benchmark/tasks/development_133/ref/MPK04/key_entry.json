@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "lake_stage_m": 113.60912941719783,
+  "gw_inflow_to_lake_m3_per_d": 873.0617637326359
+ },
+ "reference_script": "ref/MPK04/model.py",
+ "verification": "Grid fixed in text (50 m). Lake water balance closes to 0.006 m3/d (gw in 873.06, gw out -943.71, rain 757.31, evap -686.65 m3/d). Information-only refinement to 25 m cells (same footprint): stage 113.626 m (+0.016 m), inflow 869.16 m3/d (-0.45%). Non-Newton and confined layer 2 give identical answers. Traps (tol stage 0.02 m abs, inflow 2% rel): lake cells active in layer 1 -> stage 113.753 (+0.144 m, 7.2x tol), inflow 838.6 (-3.9%, 2.0x tol); bedleak=K_sed -> inflow 1060.8 (+21.5%, 10.8x tol), stage +0.002 m; isotropic K33 -> inflow 1028.1 (+17.8%, 8.9x tol), stage -0.0005 m. All traps reach Normal termination."
+}

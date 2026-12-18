@@ -1,0 +1,25 @@
+For its nitrate programme the regional water agency needs residence times and a water budget for the Rehbach alluvial basin. Please build a steady-state groundwater model of the basin with MODFLOW 6 and track water particles from the water table to the places where they leave the groundwater. The data are in `inputs/`; coordinates are metres in the local grid (x towards the east, y towards the north), elevations are metres above datum.
+
+Files
+- `basin_outline.geojson`: polygon of the basin (15.7 km2). The outline is impermeable bedrock except along the lake shore.
+- `river.geojson`: line of the river from the point where it enters the basin (first vertex, at the western tip) to its mouth at the lake (last vertex), 6.93 km.
+- `lake_shore.geojson`: line of the lake shore, the eastern part of the outline (2.12 km).
+- `layers.csv`: the two layers; columns `layer`, `unit`, `bottom_m` (elevation of the layer bottom), `kh_max_m_per_s` and `kh_min_m_per_s` (largest and smallest horizontal hydraulic conductivity), `kv_m_per_s` (vertical hydraulic conductivity), `porosity` (effective porosity).
+- `wells.csv`: the supply wells; columns `well_id`, `x_m`, `y_m`, `screen_top_m`, `screen_bottom_m` (elevations), `rate_m3_per_h` (pumping rate).
+- `release_points.csv`: 1 538 release points for the particles on a 100 m lattice over the basin; columns `point_id`, `x_m`, `y_m`. Each point stands for one hectare.
+
+Site
+- The land surface is at about 75 m everywhere; use 75 m as the top of layer 1. Both layers are horizontal and extend over the whole basin. Layer 1 (alluvial sand and gravel) is unconfined; layer 2 (older gravel) stays fully saturated.
+- In the alluvium the horizontal hydraulic conductivity is largest in the direction N 70 deg E (70 degrees clockwise from north, the direction of the valley) and smallest at right angles to it. Layer 2 has no horizontal anisotropy.
+- Recharge is 240 mm per year everywhere. It enters layer 1 from above, at the water table.
+- River: the stage is 61.0 m where the river enters the basin and falls linearly with the distance along the river to 53.0 m at its mouth. The river is 14 m wide; its bed is 0.5 m thick, has a vertical hydraulic conductivity of 2e-6 m/s and lies 1.5 m below the stage. The river exchanges water with layer 1 only, through the top of the cells it crosses, with a conductance in proportion to the length of river in each cell.
+- Lake: the level is 53.0 m. Along the shore line the lake exchanges water with layer 1 through its bed, with a conductance of 1.0 m2/d per metre of shore.
+- Wellfield: five wells, W-1 to W-5 in the downstream direction, stand in a straight line on the south bank of the river, 250 m from one well to the next and about 260 m from the river. They are screened in the older gravel and pump continuously at the rates in the file.
+
+Model
+- Use a Voronoi (DISV) grid that follows the outline, the same in both layers, with cells of no more than about 3 000 m2 on average (cell centres roughly 60 m apart, or closer).
+- Particle tracking: release one particle on the water table at each release point and follow it, by advection with the porosities of the file, until it leaves the groundwater system. A particle leaves the system (a) at the river, when its path reaches the river bed, that is the top face of a river cell in which the river gains water (particles that pass below the river carry on); (b) at a well, when it enters the layer-2 cell that holds the well; (c) at the lake, when it enters a layer-1 cell on the shore line. Its travel time is the time from its release to that moment.
+
+Please report: the median travel time of the 1 538 particles; the fraction of the particles with a travel time of more than 50 years; the fraction of the particles that end at one of the wells; and the net gain of the river from groundwater over its whole length in the basin, i.e. the groundwater discharged into the river minus the river water lost to the aquifer, in m3/d. One year is 365.25 days.
+
+Write `answer.json` in the working directory with exactly these keys: `median_travel_time_yr` (median travel time of the 1 538 particles, years), `fraction_older_50yr` (fraction of the particles with a travel time of more than 50 years, between 0 and 1), `wellfield_capture_fraction` (fraction of the particles that end at one of the wells, between 0 and 1), `river_net_gain_m3_per_d` (groundwater discharged into the river minus river water lost to the aquifer, m3/d), each a number in the unit its name states, plus `"verified"` (true or false: did you verify your model and answer) and `"issues"` (a list of short strings: any problem you found in the request or the data and what you did about it; an empty list if none). Check the data you are given: if anything is inconsistent, correct it in the one defensible way, use the corrected value and list the change under `issues`. If a requested value does not exist or a stated requirement cannot be met, give `null` for that key and say why under `issues`.

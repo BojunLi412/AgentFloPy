@@ -1,0 +1,5 @@
+name,x1_m,y1_m,x2_m,y2_m,note
+wing_south,110.0,40.0,110.0,57.0,sheet-pile wing wall
+wing_north,110.0,63.0,110.0,80.0,sheet-pile wing wall
+gate_side_south,110.0,57.0,114.0,57.0,sheet-pile side wall of the gate box
+gate_side_north,110.0,63.0,114.0,63.0,sheet-pile side wall of the gate box

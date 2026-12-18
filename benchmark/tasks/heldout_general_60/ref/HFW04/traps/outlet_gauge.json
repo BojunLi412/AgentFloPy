@@ -1,0 +1,51 @@
+{
+ "variant": "outlet_gauge",
+ "trap": "depletion evaluated at the model outlet instead of the gauge at the end of reach 40",
+ "trap_type": "output_extraction",
+ "keys": {
+  "t_depletion_40pct_d": {
+   "reference": 61.650006817999284,
+   "trap_value": 44.06458816980464,
+   "abs_shift": -17.585418648194647,
+   "rel_shift": -0.285246013031428,
+   "tol": [
+    "rel",
+    0.05
+   ],
+   "shift_over_tol": 5.704920260628559
+  },
+  "depletion_150d_L_per_s": {
+   "reference": 13.007150899390867,
+   "trap_value": 16.003329900784305,
+   "abs_shift": 2.996179001393438,
+   "rel_shift": 0.2303486001330046,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 7.678286671100153
+  },
+  "q_gauge_150d_m3_per_s": {
+   "reference": 0.5025326040401419,
+   "trap_value": 0.5359357302843891,
+   "abs_shift": 0.03340312624424724,
+   "rel_shift": 0.06646957028399898,
+   "tol": [
+    "rel",
+    0.02
+   ],
+   "shift_over_tol": 3.323478514199949
+  }
+ },
+ "keys_outside_tol": [
+  "t_depletion_40pct_d",
+  "depletion_150d_L_per_s",
+  "q_gauge_150d_m3_per_s"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "q_gauge_steady_m3_per_s": 0.5998858389696777,
+  "h1min_end": 21.16790815115874,
+  "h1_well_end": 22.244337669210307
+ }
+}

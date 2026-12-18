@@ -1,0 +1,58 @@
+{
+ "trap": "T3_aux_name_not_buy_species",
+ "trap_type": "mf6_behavior",
+ "description": "Brine TDS put in a GHB auxiliary named TDS (used by SSM) while BUY/VSC look for their species name CONCENTRATION: BUY treats the boundary fluid as reference-density water and VSC applies no viscosity correction to the shale conductance.",
+ "options": {
+  "aux_name": "TDS"
+ },
+ "answer": {
+  "tds_pumped_10yr_mgL": 0.0,
+  "brine_inflow_10yr_m3d": 0.0,
+  "years_to_500_mgL": NaN,
+  "z_1gL_below_well_10yr_m": NaN
+ },
+ "shifts": {
+  "tds_pumped_10yr_mgL": {
+   "ref": 710.1,
+   "value": 0.0,
+   "shift": 1.0,
+   "shift_over_tol": 12.5,
+   "beyond_tol": true
+  },
+  "brine_inflow_10yr_m3d": {
+   "ref": 35.89,
+   "value": 0.0,
+   "shift": 1.0,
+   "shift_over_tol": 11.111,
+   "beyond_tol": true
+  },
+  "years_to_500_mgL": {
+   "ref": 5.52,
+   "value": NaN,
+   "shift_over_tol": null,
+   "beyond_tol": true
+  },
+  "z_1gL_below_well_10yr_m": {
+   "ref": -64.13,
+   "value": NaN,
+   "shift_over_tol": null,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "net_ghb_m3d": -7441.147084190963,
+  "cw_yearly": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

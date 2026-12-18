@@ -1,0 +1,69 @@
+{
+ "trap": "T2_effective_stress_formulation",
+ "trap_type": "mf6_behavior",
+ "description": "CSUB default (effective-stress) formulation used with the given constant Ske/Skv: MF6 converts specified specific-storage values to compression indices at the initial effective stress and then scales them with 1/effective stress, so storage falls as stress rises (HEAD_BASED keeps them constant). pcs0=+30 (the effective-stress sign convention).",
+ "options": {
+  "head_based": false,
+  "pcs_mode": "es_offset"
+ },
+ "answer": {
+  "ext_compaction_1950_2020_ft": 5.6226,
+  "subsidence_1950_2020_ft": 7.3232,
+  "ext_compaction_2012_2016_ft": 0.5125,
+  "ext_compaction_2016_2020_ft": -0.053,
+  "clay_compaction_1950_2020_ft": 0.4322
+ },
+ "shifts": {
+  "ext_compaction_1950_2020_ft": {
+   "ref": 9.6941,
+   "value": 5.6226,
+   "shift": 0.419998,
+   "shift_over_tol": 8.4,
+   "beyond_tol": true
+  },
+  "subsidence_1950_2020_ft": {
+   "ref": 12.3008,
+   "value": 7.3232,
+   "shift": 0.404657,
+   "shift_over_tol": 8.093,
+   "beyond_tol": true
+  },
+  "ext_compaction_2012_2016_ft": {
+   "ref": 1.3766,
+   "value": 0.5125,
+   "shift": 0.627706,
+   "shift_over_tol": 10.462,
+   "beyond_tol": true
+  },
+  "ext_compaction_2016_2020_ft": {
+   "ref": -0.0967,
+   "value": -0.053,
+   "shift": 0.0437,
+   "shift_over_tol": 1.748,
+   "beyond_tol": true
+  },
+  "clay_compaction_1950_2020_ft": {
+   "ref": 0.6394,
+   "value": 0.4322,
+   "shift": 0.324054,
+   "shift_over_tol": 3.241,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "head_L8_2020": -112.41468902597029,
+  "cmp_by_layer_2020": [
+   0.0,
+   0.0017,
+   0.047,
+   0.0799,
+   0.0911,
+   0.1012,
+   0.1113,
+   5.1904,
+   1.7006
+  ],
+  "inelastic_fraction_2020": 0.9837
+ }
+}

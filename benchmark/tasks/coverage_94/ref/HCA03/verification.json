@@ -1,0 +1,285 @@
+{
+ "reference": {
+  "phi_min_ft2": 0.0023375224234995252,
+  "k_aquifer_ft_per_d": 84.96798458761785,
+  "storativity": 0.0001516061300861743,
+  "kv_clay_ft_per_d": 0.01982228137035149,
+  "drawdown_hollis_180d_ft": 1.5253030907000493,
+  "watertable_decline_tw1_180d_ft": 1.0734741555299934
+ },
+ "identifiability": {
+  "sd_transformed": [
+   0.0010108223043945647,
+   0.004019862896348361,
+   0.005228625537563102
+  ],
+  "corr": [
+   [
+    1.0000000000000002,
+    -0.7046079262293864,
+    -0.8686144448336043
+   ],
+   [
+    -0.7046079262293864,
+    1.0000000000000002,
+    0.5270941773810283
+   ],
+   [
+    -0.8686144448336041,
+    0.5270941773810283,
+    0.9999999999999999
+   ]
+  ],
+  "cond_JTJ": 217.98830431767985
+ },
+ "multistart": [
+  {
+   "start": [
+    12.0,
+    2e-05,
+    0.0002
+   ],
+   "phi_min_ft2": 0.002337522427040996,
+   "k_aquifer_ft_per_d": 84.96798385851457,
+   "storativity": 0.00015160613515547084,
+   "kv_clay_ft_per_d": 0.0198222799836481,
+   "drawdown_hollis_180d_ft": 1.5253030979699815,
+   "watertable_decline_tw1_180d_ft": 1.0734741615699477
+  },
+  {
+   "start": [
+    450.0,
+    0.008,
+    0.8
+   ],
+   "phi_min_ft2": 0.0023375224289089542,
+   "k_aquifer_ft_per_d": 84.9679838455964,
+   "storativity": 0.00015160613400622708,
+   "kv_clay_ft_per_d": 0.019822277594982816,
+   "drawdown_hollis_180d_ft": 1.5253030964800018,
+   "watertable_decline_tw1_180d_ft": 1.0734741663700333
+  },
+  {
+   "start": [
+    15.0,
+    0.005,
+    0.5
+   ],
+   "phi_min_ft2": 0.002337522382031935,
+   "k_aquifer_ft_per_d": 84.96801441178334,
+   "storativity": 0.0001516059257738068,
+   "kv_clay_ft_per_d": 0.01982224446954454,
+   "drawdown_hollis_180d_ft": 1.5253034884699446,
+   "watertable_decline_tw1_180d_ft": 1.0734728446400368
+  },
+  {
+   "start": [
+    400.0,
+    3e-05,
+    0.0005
+   ],
+   "phi_min_ft2": 0.002337522381955778,
+   "k_aquifer_ft_per_d": 84.96797372020858,
+   "storativity": 0.00015160614761853416,
+   "kv_clay_ft_per_d": 0.01982226779111775,
+   "drawdown_hollis_180d_ft": 1.5253033737100168,
+   "watertable_decline_tw1_180d_ft": 1.0734739805900517
+  },
+  {
+   "start": [
+    100.0,
+    0.0001,
+    0.1
+   ],
+   "phi_min_ft2": 0.0023375224289089542,
+   "k_aquifer_ft_per_d": 84.96798384766845,
+   "storativity": 0.00015160613384512025,
+   "kv_clay_ft_per_d": 0.01982228373995136,
+   "drawdown_hollis_180d_ft": 1.5253030964800018,
+   "watertable_decline_tw1_180d_ft": 1.0734741663700333
+  },
+  {
+   "start": [
+    30.0,
+    0.001,
+    0.001
+   ],
+   "phi_min_ft2": 0.002337522421316073,
+   "k_aquifer_ft_per_d": 84.9679862534532,
+   "storativity": 0.00015160611493960353,
+   "kv_clay_ft_per_d": 0.019822275080595277,
+   "drawdown_hollis_180d_ft": 1.525303074260023,
+   "watertable_decline_tw1_180d_ft": 1.0734741423600553
+  },
+  {
+   "start": "stated, Nelder-Mead",
+   "phi_min_ft2": 0.002337522053526482,
+   "k_aquifer_ft_per_d": 84.96845498937591,
+   "storativity": 0.00015160255944790765,
+   "kv_clay_ft_per_d": 0.019821800421733152,
+   "drawdown_hollis_180d_ft": 1.525306744199952,
+   "watertable_decline_tw1_180d_ft": 1.0734575233700525,
+   "nfev": 179
+  }
+ ],
+ "optimiser_spread": {
+  "phi_min_ft2": 3.6997304308714063e-10,
+  "k_aquifer_ft_per_d": 0.00047040175806500883,
+  "storativity": 3.5706382666398934e-09,
+  "kv_clay_ft_per_d": 4.809486183372791e-07,
+  "drawdown_hollis_180d_ft": 3.6534999026116566e-06,
+  "watertable_decline_tw1_180d_ft": 1.6632159940854763e-05
+ },
+ "optimiser_spread_over_tol": {
+  "phi_min_ft2": 3.956892983867624e-06,
+  "k_aquifer_ft_per_d": 0.0001845407853118829,
+  "storativity": 0.00047104141034538783,
+  "kv_clay_ft_per_d": 0.00048526061087664885,
+  "drawdown_hollis_180d_ft": 7.984205292022444e-05,
+  "watertable_decline_tw1_180d_ft": 0.0003873442098064105
+ },
+ "missing_test_rate": {
+  "150 gpm": {
+   "answer": {
+    "phi_min_ft2": 0.0026226766239806415,
+    "k_aquifer_ft_per_d": 36.36271156216875,
+    "storativity": 6.39601946439327e-05,
+    "kv_clay_ft_per_d": 0.008485272142787397,
+    "drawdown_hollis_180d_ft": 3.088590377960031,
+    "watertable_decline_tw1_180d_ft": 1.1878272591400219
+   },
+   "shift_over_tol": {
+    "phi_min_ft2": 3.049748289197258,
+    "k_aquifer_ft_per_d": 19.068073408805716,
+    "storativity": 11.562320783786625,
+    "kv_clay_ft_per_d": 11.43865230822628,
+    "drawdown_hollis_180d_ft": 34.163424016982304,
+    "watertable_decline_tw1_180d_ft": 2.6631545580519895
+   }
+  },
+  "250 gpm": {
+   "answer": {
+    "phi_min_ft2": 0.0023496590012067487,
+    "k_aquifer_ft_per_d": 60.666926354706,
+    "storativity": 0.000107689662095612,
+    "kv_clay_ft_per_d": 0.01414613138977012,
+    "drawdown_hollis_180d_ft": 2.000054036379993,
+    "watertable_decline_tw1_180d_ft": 1.1274660750899557
+   },
+   "shift_over_tol": {
+    "phi_min_ft2": 0.12980172495044662,
+    "k_aquifer_ft_per_d": 9.533417537932742,
+    "storativity": 5.793495021025835,
+    "kv_clay_ft_per_d": 5.727040066206788,
+    "drawdown_hollis_180d_ft": 10.375007838869433,
+    "watertable_decline_tw1_180d_ft": 1.2574107928407816
+   }
+  },
+  "500 gpm": {
+   "answer": {
+    "phi_min_ft2": 0.0023822929050549,
+    "k_aquifer_ft_per_d": 121.41418427548706,
+    "storativity": 0.00021761748902296554,
+    "kv_clay_ft_per_d": 0.028369029494601804,
+    "drawdown_hollis_180d_ft": 1.1598634042200047,
+    "watertable_decline_tw1_180d_ft": 1.001796119389951
+   },
+   "shift_over_tol": {
+    "phi_min_ft2": 0.47882408640543317,
+    "k_aquifer_ft_per_d": 14.298012702375123,
+    "storativity": 8.708270424061322,
+    "kv_clay_ft_per_d": 8.62337484224578,
+    "drawdown_hollis_180d_ft": 7.986165475530143,
+    "watertable_decline_tw1_180d_ft": 1.6693004617482778
+   }
+  }
+ },
+ "layer1_T_varying_recalibrated": {
+  "answer": {
+   "phi_min_ft2": 0.002337522533914033,
+   "k_aquifer_ft_per_d": 84.96798437761349,
+   "storativity": 0.00015160613158289552,
+   "kv_clay_ft_per_d": 0.019822280065184248,
+   "drawdown_hollis_180d_ft": 1.5256368115200303,
+   "watertable_decline_tw1_180d_ft": 1.0794281104699621
+  },
+  "shift_over_tol": {
+   "phi_min_ft2": 1.1808924988473052e-06,
+   "k_aquifer_ft_per_d": 8.238568123073059e-08,
+   "storativity": 1.9744864277726478e-07,
+   "kv_clay_ft_per_d": 1.316868847998859e-06,
+   "drawdown_hollis_180d_ft": 0.007292994684481368,
+   "watertable_decline_tw1_180d_ft": 0.13866088226942871
+  }
+ },
+ "default_solver_settings_recalibrated": {
+  "answer": {
+   "phi_min_ft2": 0.0023339239242822934,
+   "k_aquifer_ft_per_d": 84.96525029278185,
+   "storativity": 0.0001516201549795557,
+   "kv_clay_ft_per_d": 0.019825076987566123,
+   "drawdown_hollis_180d_ft": 1.5252584717700302,
+   "watertable_decline_tw1_180d_ft": 1.0735627745999636
+  },
+  "shift_over_tol": {
+   "phi_min_ft2": 0.03848625344783325,
+   "k_aquifer_ft_per_d": 0.0010726765103638894,
+   "storativity": 0.0018501749729304142,
+   "kv_clay_ft_per_d": 0.0028206815980474378,
+   "drawdown_hollis_180d_ft": 0.0009750833630206761,
+   "watertable_decline_tw1_180d_ft": 0.002063837995394286
+  }
+ },
+ "two_steps_per_interval_recalibrated": {
+  "answer": {
+   "phi_min_ft2": 0.004130094241215583,
+   "k_aquifer_ft_per_d": 84.84005478161251,
+   "storativity": 0.0001633127697534737,
+   "kv_clay_ft_per_d": 0.019984600859838008,
+   "drawdown_hollis_180d_ft": 1.5277863837100085,
+   "watertable_decline_tw1_180d_ft": 1.0916228746200431
+  },
+  "shift_over_tol": {
+   "phi_min_ft2": 19.171707185512073,
+   "k_aquifer_ft_per_d": 0.05018745457528619,
+   "storativity": 1.544349118422223,
+   "kv_clay_ft_per_d": 0.16377478096875592,
+   "drawdown_hollis_180d_ft": 0.054268842809015574,
+   "watertable_decline_tw1_180d_ft": 0.42266315859950615
+  }
+ },
+ "prediction_time_step_halved": {
+  "change": {
+   "drawdown_hollis_180d_ft": 0.004012548709965813,
+   "watertable_decline_tw1_180d_ft": 0.01275726448000114
+  },
+  "shift_over_tol": {
+   "drawdown_hollis_180d_ft": 0.08768855480659965,
+   "watertable_decline_tw1_180d_ft": 0.2971022733589392
+  }
+ },
+ "hantush_jacob_check": {
+  "OW-1": {
+   "r_cell_centre_ft": 54.86499999999796,
+   "hantush_steady_ft": 8.073541692337567,
+   "model_48h_ft": 8.159281886599956,
+   "model_minus_watertable_decline_ft": 8.097511542459984,
+   "ratio": 1.0106198986181942
+  },
+  "OW-2": {
+   "r_cell_centre_ft": 170.9399999999987,
+   "hantush_steady_ft": 5.692784681757527,
+   "model_48h_ft": 5.756491793209989,
+   "model_minus_watertable_decline_ft": 5.694721449070016,
+   "ratio": 1.011190852107337
+  },
+  "OW-3": {
+   "r_cell_centre_ft": 484.34193298742764,
+   "hantush_steady_ft": 3.555127933824556,
+   "model_48h_ft": 3.6019611103699845,
+   "model_minus_watertable_decline_ft": 3.540190766230012,
+   "ratio": 1.0131734152517673
+  }
+ },
+ "leakage_factor_B_ft": 2267.9917126934815
+}

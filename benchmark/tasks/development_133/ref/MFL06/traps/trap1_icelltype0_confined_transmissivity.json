@@ -1,0 +1,21 @@
+{
+  "trap": "trap1_icelltype0_confined_transmissivity",
+  "kwargs": {
+    "confined": true
+  },
+  "answer": {
+    "rise_center_30d_m": 1.6433241402102094,
+    "rise_center_45d_m": 0.4392177643135913,
+    "rise_obs_45d_m": 0.3701216760701733
+  },
+  "reference": {
+    "rise_center_30d_m": 3.236290455991215,
+    "rise_center_45d_m": 1.1592653390685506,
+    "rise_obs_45d_m": 0.756644401170238
+  },
+  "rel_shift": {
+    "rise_center_30d_m": -0.49221982311013235,
+    "rise_center_45d_m": -0.6211240433820828,
+    "rise_obs_45d_m": -0.5108380165137846
+  }
+}

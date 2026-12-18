@@ -1,0 +1,18 @@
+{
+ "override": {
+  "rhob": 2650.0
+ },
+ "answer": {
+  "peak_atrazine_well_ug_per_L": 0.1865652205576172,
+  "time_well_exceeds_0p1_ug_per_L_yr": 10.897469228108987,
+  "_time_of_peak_yr": 15.78975412861567
+ },
+ "rel_shift": {
+  "peak_atrazine_well_ug_per_L": -0.15324541388523494,
+  "time_well_exceeds_0p1_ug_per_L_yr": 0.2546012303812235
+ },
+ "shift_over_tol": {
+  "peak_atrazine_well_ug_per_L": 3.0649082777046988,
+  "time_well_exceeds_0p1_ug_per_L_yr": 5.09202460762447
+ }
+}

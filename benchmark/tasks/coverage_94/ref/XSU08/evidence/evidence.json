@@ -1,0 +1,10 @@
+{
+ "A_well_cell_temperature_after_50_d_injection_RATE_24": 20.50834422,
+ "A_well_cell_temperature_no_MWE_RATE": 2.954482596,
+ "B_maw_rate_m3d_end_of_period_1_2_3": [
+  20.0,
+  20.0,
+  0.0
+ ],
+ "reading": "A: without the MWE RATE setting the injected water has 0 C (cell cools from 11 C toward 0). B: period 2 has no entry and the well keeps injecting 20 m3/d; RATE 0 in period 3 stops it."
+}

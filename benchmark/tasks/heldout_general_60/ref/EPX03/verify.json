@@ -1,0 +1,26 @@
+{
+ "theis": {
+  "drawdown_day1p5_m": 1.221592481630915,
+  "drawdown_day2p5_m": 0.2443568372920537
+ },
+ "coarse_7.5m": {
+  "drawdown_day1p5_m": 1.22369651391692,
+  "drawdown_day2p5_m": 0.24671078244900002,
+  "ncol": 115
+ },
+ "primary_5m": {
+  "drawdown_day1p5_m": 1.2234467452048392,
+  "drawdown_day2p5_m": 0.2467090995615564,
+  "ncol": 141
+ },
+ "fine_2.5m_mult1.1": {
+  "drawdown_day1p5_m": 1.2222142085407626,
+  "drawdown_day2p5_m": 0.2463883530708415,
+  "ncol": 247
+ },
+ "dt0.005": {
+  "drawdown_day1p5_m": 1.2237043135109644,
+  "drawdown_day2p5_m": 0.24538527165660184,
+  "ncol": 141
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "trap": "trap4_FLOW_JA_FACE_sign_reversed",
+  "kwargs": {
+    "fja_sign_trap": true
+  },
+  "answer": {
+    "h_obs_m": 53.527757375311715,
+    "q_fault_m3_per_d": -3695.475100354734
+  },
+  "reference": {
+    "h_obs_m": 53.527757375311715,
+    "q_fault_m3_per_d": 3695.475100354734
+  },
+  "shift": {
+    "h_obs_m_abs": 0.0,
+    "q_fault_rel": -2.0
+  }
+}

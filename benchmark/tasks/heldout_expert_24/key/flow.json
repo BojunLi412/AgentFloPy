@@ -1,0 +1,119 @@
+{
+ "XFW01": {
+  "answer": {
+   "pw3_level_ft": 48.379,
+   "pw3_upper_sand_pct": 26.331,
+   "mw1_drawdown_ft": 4.4373,
+   "mw2_drawdown_ft": 7.5144
+  },
+  "reference_script": "ref/XFW01/model.py",
+  "verification": "Refinement/alternative runs (ref/XFW01/verify.py -> ref/XFW01/verification.json): dt_4_steps_per_day: max |shift|/tol = 0.052; grid_33ft: max |shift|/tol = 0.077; newton: max |shift|/tol = 0.012; no_well_storage: max |shift|/tol = 0.000; strt_100: max |shift|/tol = 0.000. Hand/independent checks: {\"r0_ft\": 19.947114020071634, \"C_upper\": 871.6973246629989, \"C_lower\": 2350.0139948536935, \"h_cell_upper\": 99.24893973130894, \"h_cell_lower\": 89.11262098137998, \"h_well\": 48.3792961001196, \"q_upper_model\": 34213.19575952357, \"q_upper_hand_cu_h2_minus_60\": 34213.19575964128, \"q_lower_model\": 95723.88352773359, \"q_lower_hand_cl_h4_minus_hw\": 95723.88352788404, \"pump_rate_model\": 129937.5, \"pump_rate_from_meter_ft3d\": 129937.500432, \"upper_pct_hand\": 26.330501699581347, \"max_abs_budget_discrepancy_pct\": 0.0}",
+  "trap_runs": [
+   "T1_maw_cumulative_partial_screen: mf6_behavior max|shift|/tol = 21.833",
+   "T2_maw_no_flow_correction: mf6_behavior max|shift|/tol = 3.447",
+   "T3_maw_pw1_not_listed_after_shutdown: mf6_behavior max|shift|/tol = 15.061",
+   "T4_sto_period1_default_transient: mf6_behavior max|shift|/tol = 10.551",
+   "T5_obs_drawdown_type: mf6_behavior max|shift|/tol = 22.781",
+   "T6_mw2_screen_depths_used_as_elevations: data_issue max|shift|/tol = 13.464",
+   "T8_clay_kv_cm_s_without_cm_to_ft: unit_conversion max|shift|/tol = 8.931",
+   "T9_cell_head_as_well_level: cell_vs_wellbore max|shift|/tol = 50.87"
+  ],
+  "evidence_models": "ref/XFW01/traps/evidence/"
+ },
+ "XFW02": {
+  "answer": {
+   "gauge_baseline_cfs": 14.9447,
+   "gauge_depth_baseline_ft": 1.1945,
+   "max_rate_gpm": 814.1,
+   "depletion_pct_at_max": 57.586
+  },
+  "reference_script": "ref/XFW02/model.py",
+  "verification": "Refinement/alternative runs (ref/XFW02/verify.py -> ref/XFW02/verification.json): dt_240_steps: max |shift|/tol = 0.028; newton: max |shift|/tol = 0.240; grid_83ft: max |shift|/tol = 0.378. Hand/independent checks: {\"sfr_mass_balance_gauge_cfs\": 14.944745024465883, \"model_gauge_cfs\": 14.9447, \"manning_depth_hand_ft (composite conveyance, ft-s)\": 1.1948800725394793, \"model_depth_ft\": 1.1945, \"glover_depletion_pct\": 60.42467804982703, \"glover_inputs\": {\"distance_ft\": 1602.2175457229723, \"T_ft2d\": 7166.985825209302, \"Sy\": 0.18, \"t_d\": 120.0}, \"model_depletion_pct\": 57.586}",
+  "trap_runs": [
+   "T1_sfr_no_length_conversion: mf6_behavior max|shift|/tol = 7.56",
+   "T2_xs_stations_in_feet_as_xfraction: mf6_behavior max|shift|/tol = 29.987",
+   "T3_sto_period1_default_transient: mf6_behavior max|shift|/tol = 72.651",
+   "T4_wel_silently_dropped_in_dry_cell_search: mf6_behavior max|shift|/tol = 97.82",
+   "T5_streambed_K_m_per_d_as_ft_per_d: unit_conversion max|shift|/tol = 10.793",
+   "T6_single_time_step_season: time_discretization max|shift|/tol = 6.725",
+   "T7_well_row_counted_from_south: grid_numbering max|shift|/tol = 3.566"
+  ],
+  "evidence_models": "ref/XFW02/traps/evidence/"
+ },
+ "XFW03": {
+  "answer": {
+   "lake_stage_oct31_ft": 1047.622,
+   "outlet_cessation_day": 96.0,
+   "brook_gauge_jun15_cfs": 1.3982,
+   "lake_net_gw_inflow_acft_jun_sep": 90.67
+  },
+  "reference_script": "ref/XFW03/model.py",
+  "verification": "Refinement/alternative runs (ref/XFW03/verify.py -> ref/XFW03/verification.json): dt_6h: max |shift|/tol = 0.333; newton: max |shift|/tol = 0.004; grid_83ft: max |shift|/tol = 0.335. Hand/independent checks: {\"lak_budget_terms_jun_sep_acft\": {\"GWF\": 90.6744950193527, \"RAINFALL\": 23.43510866238136, \"EVAPORATION\": -110.29148014233222, \"RUNOFF\": 0.0, \"EXT-INFLOW\": 129.12396694214877, \"WITHDRAWAL\": -145.1900826446281, \"EXT-OUTFLOW\": 2.0525276407590256e-12, \"STORAGE\": 62.43575757246095, \"CONSTANT\": 0.0, \"FROM-MVR\": 0.0, \"TO-MVR\": -50.187831107228185}, \"lak_budget_sum_acft (should be ~0; STORAGE included)\": -6.569784265053613e-05, \"gw_term_jun_sep_acft\": 90.6744950193527, \"model_key_net_gw_inflow_acft\": 90.67, \"oct31_stage_ft\": 1047.622007597365, \"oct31_outflow_model_cfs\": 1.6693634497347363, \"oct31_outflow_weir_hand_cfs\": 1.6693634497254033}",
+  "trap_runs": [
+   "T1_lak_weir_time_conversion_only: mf6_behavior max|shift|/tol = 2.865",
+   "T2_mvr_june_block_without_lake_mover: mf6_behavior max|shift|/tol = 9.391",
+   "T3_sto_period1_default_transient: mf6_behavior max|shift|/tol = 7.987",
+   "T4_weir_width_metres_as_feet: unit_conversion max|shift|/tol = 6.895",
+   "T5_pan_coefficient_omitted: default_values max|shift|/tol = 2.199",
+   "T6_monthly_time_steps: time_discretization max|shift|/tol = 18.554",
+   "T7_lak_obs_sign_as_inflow: sign_convention max|shift|/tol = 40.0"
+  ],
+  "evidence_models": "ref/XFW03/traps/evidence/"
+ },
+ "XFW04": {
+  "answer": {
+   "arrival_day_mwb": 50.0,
+   "peak_rise_mwb_m": 0.9565,
+   "peak_day_mwb": 100.0,
+   "riparian_gwet_yr2_m3": 346609.8
+  },
+  "reference_script": "ref/XFW04/model.py",
+  "verification": "Refinement/alternative runs (ref/XFW04/verify.py -> ref/XFW04/verification.json): dt_12h: max |shift|/tol = 0.042; grid_16m: max |shift|/tol = 0.432; waves_7_40: max |shift|/tol = 0.008; waves_30_100: max |shift|/tol = 0.000. Hand/independent checks: {\"uzf_2yr_volumes_m3\": {\"INFILTRATION\": 809342.705544168, \"GWF\": -760085.0724610637, \"STORAGE\": 12341.57279391263, \"UZET\": -61599.30585634511, \"REJ-INF\": 0.0}, \"uzf_closure_m3\": -0.09997932820988353, \"front_velocity_m_per_d\": 1.1980058779971647, \"uz_thickness_below_basin_m\": 28.684242175627105, \"front_arrival_day_analytic\": 23.94332340303842, \"note\": \"MW-B lies 175 m down-gradient of the basin edge; its 0.5-m rise follows the front arrival by the lateral spreading time\", \"model_basin_recharge_arrival_day\": 24.0, \"model_basin_recharge_arrival_def\": \"first day the recharge to GWF from the 8 basin UZF columns (layers 1+2) exceeds twice its pre-operation value\"}",
+  "trap_runs": [
+   "T1_uzf_top_layer_only_standard: mf6_behavior max|shift|/tol = 999.0",
+   "T2_uzf_top_layer_only_newton: mf6_behavior max|shift|/tol = 1.353",
+   "T3_thti_dry_profile: mf6_behavior max|shift|/tol = 3.333",
+   "T4_simulate_et_without_linear_gwet: mf6_behavior max|shift|/tol = 5.0",
+   "T6_basin_rate_ft_as_m: unit_conversion max|shift|/tol = 4.355",
+   "T7_monthly_time_steps: time_discretization max|shift|/tol = 3.333"
+  ],
+  "evidence_models": "ref/XFW04/traps/evidence/"
+ },
+ "XFW05": {
+  "answer": {
+   "pz1_dh_ss_ft": 1.3721,
+   "pz1_dd_90d_ft": 8.5467,
+   "pz1_dd_2yr_ft": 12.7223
+  },
+  "reference_script": "ref/XFW05/model.py",
+  "verification": "Refinement/alternative runs (ref/XFW05/verify.py -> ref/XFW05/verification.json): dt_90_90: max |shift|/tol = 0.157; grid_fine_x3: max |shift|/tol = 0.248; dis_uniform_125ft: max |shift|/tol = 0.321. Hand/independent checks: {\"h1_ss\": 964.1612385814576, \"h2_ss\": 962.7891108477102, \"q_down_model_ft3d\": 17.6634667755356, \"q_down_hand_variablecv_ft3d\": 17.6634667730437, \"q_down_if_constant_cv_ft3d\": 7.132912114003188}",
+  "trap_runs": [
+   "T1_no_variablecv: mf6_behavior max|shift|/tol = 20.251",
+   "T2_no_ss_confined_only: mf6_behavior max|shift|/tol = 4.471",
+   "T3_sto_period1_default_transient: mf6_behavior max|shift|/tol = 8.694",
+   "T4_obs_drawdown_type: mf6_behavior max|shift|/tol = 5.662",
+   "T5_vka_ratio_inverted: unit_conversion max|shift|/tol = 13.72",
+   "T6_one_step_first_90_days: time_discretization max|shift|/tol = 3.696"
+  ],
+  "evidence_models": "ref/XFW05/traps/evidence/"
+ },
+ "XFW06": {
+  "answer": {
+   "k_fault_ft_per_d": 0.020321,
+   "spring_flow_ss_cfs": 1.2272,
+   "spring_flow_2yr_cfs": 1.1042,
+   "mw5_drawdown_2yr_ft": 1.3505
+  },
+  "reference_script": "ref/XFW06/model.py",
+  "verification": "Refinement/alternative runs (ref/XFW06/verify.py -> ref/XFW06/verification.json): dt_72_steps: max |shift|/tol = 0.210; newton: max |shift|/tol = 0.478; grid_fine: max |shift|/tol = 0.439. Hand/independent checks: {\"synthetic_true_k_fault\": 0.02, \"fitted_k_fault\": 0.020321, \"rmse_profile_ft\": {\"0.0100\": 2.3266, \"0.0150\": 1.0926, \"0.0180\": 0.4709, \"0.0203\": 0.1496, \"0.0230\": 0.4958, \"0.0260\": 0.9664, \"0.0300\": 1.5384}, \"spring_flow_ss_hand_cfs\": 1.2272290468827862, \"spring_flow_2yr_hand_cfs\": 1.1042035682549738, \"spring_flow_ss_model_cfs\": 1.2272, \"spring_flow_2yr_model_cfs\": 1.1042, \"max_abs_budget_discrepancy_pct\": 0.0}",
+  "trap_runs": [
+   "T1_hfb_year2_block_without_fault: mf6_behavior max|shift|/tol = 129.791",
+   "T2_obs_drawdown_type: mf6_behavior max|shift|/tol = 8.375",
+   "T3_sto_period1_default_transient: mf6_behavior max|shift|/tol = 32.912",
+   "T4_fault_K_entered_as_hydchr: unit_conversion max|shift|/tol = 9.5",
+   "T5_mw11_metres_uncorrected: data_issue max|shift|/tol = 16.32",
+   "T6_layer2_storativity_as_ss: storage_setting max|shift|/tol = 9.786"
+  ],
+  "evidence_models": "ref/XFW06/traps/evidence/"
+ }
+}

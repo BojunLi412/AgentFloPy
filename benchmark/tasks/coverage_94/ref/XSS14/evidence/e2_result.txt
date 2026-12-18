@@ -1,0 +1,6 @@
+width of the mixing zone (16 % to 84 %) at x = 787.5 m
+A  ALH 5, ATH1 0.5, ATH2 0.05 :   17.58 m   (line-source theory 2*sqrt(2*0.05*x) = 17.75 m)
+B  ALH 5, ATH1 0.5, ATV 0.05  :   57.40 m   (theory with alpha = 0.5 m: 56.12 m)
+C  ALH 5, ATH1 0.5, ATH2 0.5  :   57.40 m
+max |B - C| over all cells    : 0.00e+00
+=> ATV has no effect on horizontally flowing water; without ATH2 the vertical spreading uses ATH1.

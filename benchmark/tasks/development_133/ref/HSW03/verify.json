@@ -1,0 +1,33 @@
+{
+  "ref": {
+    "max_depth_at_inlet_m": 0.24390663693498915,
+    "duration_depth_above_5cm_min": 36.25666822635448
+  },
+  "dt2.5s": {
+    "max_depth_at_inlet_m": 0.24411367223167701,
+    "duration_depth_above_5cm_min": 36.19462391785872
+  },
+  "dt1s": {
+    "max_depth_at_inlet_m": 0.24423739771487085,
+    "duration_depth_above_5cm_min": 36.15716429661017
+  },
+  "mesh5m": {
+    "max_depth_at_inlet_m": 0.2496189994016902,
+    "duration_depth_above_5cm_min": 34.9411630773053
+  },
+  "cum_PCP_in,out_m3": [
+    272.0,
+    0.0
+  ],
+  "cum_CDB_in,out_m3": [
+    0.0,
+    267.0304
+  ],
+  "cum_STO_in,out_m3": [
+    112.3466,
+    117.3162
+  ],
+  "rain_volume_analytic_m3": 272.0,
+  "max_abs_diff_cdb_vs_rating_m3_per_s": 3.865949633732879e-05,
+  "peak_inlet_flow_m3_per_s": 0.2263325447165716
+}

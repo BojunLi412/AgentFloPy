@@ -1,0 +1,31 @@
+{
+ "trap": "streambed K 2.0e-5 m/s entered without x86400",
+ "kwargs": {
+  "rhk": 2e-05
+ },
+ "keys": {
+  "pumped_temp_60d_C": {
+   "value": 11.024604990678805,
+   "ref": 13.245334572470622,
+   "shift": -2.220729581791817,
+   "tol": [
+    "abs",
+    0.25
+   ],
+   "tol_abs": 0.25,
+   "shift_over_tol": 8.882918327167268
+  },
+  "pumped_temp_120d_C": {
+   "value": 11.040778124150394,
+   "ref": 14.265652042786032,
+   "shift": -3.2248739186356374,
+   "tol": [
+    "abs",
+    0.25
+   ],
+   "tol_abs": 0.25,
+   "shift_over_tol": 12.89949567454255
+  }
+ },
+ "any_key_outside_tol": true
+}

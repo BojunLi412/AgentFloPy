@@ -1,0 +1,36 @@
+{
+ "variant": "confined_l1",
+ "trap": "ICELLTYPE left at 0 for the water-table layer (transmissivity from the full 22 m layer)",
+ "trap_type": "default_values",
+ "keys": {
+  "K_sand_m_per_d": {
+   "reference": 14.073654719505726,
+   "trap_value": 4.209410919022422,
+   "abs_shift": -9.864243800483305,
+   "rel_shift": -0.7009013647898946,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "shift_over_tol": 17.522534119747366
+  },
+  "recharge_mm_per_yr": {
+   "reference": 280.5916118429081,
+   "trap_value": 277.7402734793926,
+   "abs_shift": -2.851338363515481,
+   "rel_shift": -0.01016188026715435,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 0.3387293422384784
+  }
+ },
+ "keys_outside_tol": [
+  "K_sand_m_per_d"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "fit_cost": 509.09889695965404
+ }
+}

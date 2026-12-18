@@ -1,0 +1,41 @@
+{
+ "task": "XSS12",
+ "trap": 8,
+ "name": "bearing_as_angle1",
+ "trap_type": "sign_convention",
+ "description": "ANGLE1 set to the bearing (70) instead of 90 - 70 = 20 degrees: ANGLE1 is measured counter-clockwise from the x axis (east), a bearing clockwise from north.",
+ "keys": {
+  "median_travel_time_yr": {
+   "ref": 26.03153201557977,
+   "value": 22.942168445108848,
+   "shift": -3.0893635704709226,
+   "tol_abs": 1.5618919209347861,
+   "ratio": 1.9779624499382458
+  },
+  "fraction_older_50yr": {
+   "ref": 0.26397919375812745,
+   "value": 0.2542262678803641,
+   "shift": -0.00975292587776333,
+   "tol_abs": 0.012,
+   "ratio": 0.8127438231469442
+  },
+  "wellfield_capture_fraction": {
+   "ref": 0.3842652795838752,
+   "value": 0.3732119635890767,
+   "shift": -0.011053315994798474,
+   "tol_abs": 0.03,
+   "ratio": 0.3684438664932825
+  },
+  "river_net_gain_m3_per_d": {
+   "ref": 3498.5910760507545,
+   "value": 4333.146981462081,
+   "shift": 834.5559054113269,
+   "tol_abs": 104.95773228152264,
+   "ratio": 7.951352294586941
+  }
+ },
+ "max_shift_over_tol": 7.951352294586941,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

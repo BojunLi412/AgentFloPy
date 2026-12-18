@@ -1,0 +1,72 @@
+{
+ "reference": {
+  "tds_pumped_10yr_mgL": 710.1,
+  "brine_inflow_10yr_m3d": 35.89,
+  "years_to_500_mgL": 5.52,
+  "z_1gL_below_well_10yr_m": -64.13
+ },
+ "checks": {
+  "vertical_refinement": {
+   "answer": {
+    "tds_pumped_10yr_mgL": 719.3,
+    "brine_inflow_10yr_m3d": 37.07,
+    "years_to_500_mgL": 5.42,
+    "z_1gL_below_well_10yr_m": -64.24
+   },
+   "shift_over_tol": {
+    "tds_pumped_10yr_mgL": 0.162,
+    "brine_inflow_10yr_m3d": 0.365,
+    "years_to_500_mgL": 0.2,
+    "z_1gL_below_well_10yr_m": 0.11
+   },
+   "all_below_half_tol": true
+  },
+  "lateral_refinement": {
+   "answer": {
+    "tds_pumped_10yr_mgL": 724.9,
+    "brine_inflow_10yr_m3d": 37.43,
+    "years_to_500_mgL": 5.39,
+    "z_1gL_below_well_10yr_m": -64.13
+   },
+   "shift_over_tol": {
+    "tds_pumped_10yr_mgL": 0.261,
+    "brine_inflow_10yr_m3d": 0.477,
+    "years_to_500_mgL": 0.26,
+    "z_1gL_below_well_10yr_m": 0.0
+   },
+   "all_below_half_tol": true
+  },
+  "nstp24": {
+   "answer": {
+    "tds_pumped_10yr_mgL": 710.5,
+    "brine_inflow_10yr_m3d": 35.88,
+    "years_to_500_mgL": 5.51,
+    "z_1gL_below_well_10yr_m": -64.13
+   },
+   "shift_over_tol": {
+    "tds_pumped_10yr_mgL": 0.007,
+    "brine_inflow_10yr_m3d": 0.003,
+    "years_to_500_mgL": 0.02,
+    "z_1gL_below_well_10yr_m": 0.0
+   },
+   "all_below_half_tol": true
+  },
+  "salt_mass_balance_kg": {
+   "in_brine_boundary": 16017937.0913,
+   "out_well": 4850250.2424,
+   "out_far_field": 0.0,
+   "stored": 11167684.749699999,
+   "closure_error": 2.099200000986457,
+   "percent_discrepancy": -0.0
+  },
+  "no_pumping_equilibrium": {
+   "answer": {
+    "tds_pumped_10yr_mgL": 0.0,
+    "brine_inflow_10yr_m3d": 0.0,
+    "years_to_500_mgL": NaN,
+    "z_1gL_below_well_10yr_m": NaN
+   },
+   "net_boundary_flow_m3d": -433.55481333341413
+  }
+ }
+}

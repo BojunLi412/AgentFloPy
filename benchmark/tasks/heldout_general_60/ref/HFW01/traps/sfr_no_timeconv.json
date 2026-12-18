@@ -1,0 +1,53 @@
+{
+ "variant": "sfr_no_timeconv",
+ "trap": "SFR TIME_CONVERSION not set although the model runs in days",
+ "trap_type": "unit_conversion",
+ "keys": {
+  "peak_lake_stage_m": {
+   "reference": 31.74995414188778,
+   "trap_value": 31.455027712840145,
+   "abs_shift": -0.294926429047635,
+   "rel_shift": -0.009289034803944423,
+   "tol": [
+    "abs",
+    0.02
+   ],
+   "shift_over_tol": 14.74632145238175
+  },
+  "lake_stage_30d_m": {
+   "reference": 31.005736915041908,
+   "trap_value": 31.007956427868198,
+   "abs_shift": 0.002219512826290071,
+   "rel_shift": 7.158394049371269e-05,
+   "tol": [
+    "abs",
+    0.01
+   ],
+   "shift_over_tol": 0.2219512826290071
+  },
+  "weir_outflow_30d_m3": {
+   "reference": 1244504.6453525042,
+   "trap_value": 614075.2526358085,
+   "abs_shift": -630429.3927166957,
+   "rel_shift": -0.5065705419991642,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 16.885684733305474
+  }
+ },
+ "keys_outside_tol": [
+  "peak_lake_stage_m",
+  "weir_outflow_30d_m3"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "t_peak_d": 2.0,
+  "stage_ss": 31.004320463927954,
+  "weir_ss_m3_per_d": 265.13952854258514,
+  "max_wt_above_land_ss": 0.09069644891692974,
+  "drn_seepage_total_m3": 576787.3221218569,
+  "drn_max_rate": 319839.08585657016
+ }
+}

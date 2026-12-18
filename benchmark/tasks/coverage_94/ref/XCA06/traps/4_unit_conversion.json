@@ -1,0 +1,43 @@
+{
+ "trap": "4_unit_conversion",
+ "type": "unit_conversion",
+ "what": "Pumping rates entered in L/s (not x 86.4 to m3/d) in the time series.",
+ "runs": {
+  "rate_no_conversion": {
+   "keys": {
+    "phi_min": {
+     "trap": 199324.57320747396,
+     "reference": 101.08992743576825,
+     "shift_over_tol": 49268.88
+    },
+    "k_gravel_m_per_d": {
+     "trap": 10.000000000000005,
+     "reference": 59.88448600855478,
+     "shift_over_tol": 41.65
+    },
+    "streambed_k_m_per_d": {
+     "trap": 0.020000000000000014,
+     "reference": 0.6030534549671361,
+     "shift_over_tol": 16.11
+    },
+    "drawdown_n1_90d_m": {
+     "trap": 0.04753396050000447,
+     "reference": 0.6885246566999967,
+     "shift_over_tol": 46.55
+    },
+    "depletion_90d_L_per_s": {
+     "trap": 0.16606514815428586,
+     "reference": 21.542064432970466,
+     "shift_over_tol": 49.61
+    },
+    "sens_depletion_to_streambed_k_L_per_s": {
+     "trap": 0.10379712671033658,
+     "reference": 3.430196774828431,
+     "shift_over_tol": 16.16
+    }
+   },
+   "max_shift_over_tol": 49268.88
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

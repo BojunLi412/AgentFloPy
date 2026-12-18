@@ -1,0 +1,32 @@
+{
+ "trap": "only K (not K33) of the channel zone multiplied",
+ "trap_type": "not listed unless beyond tolerance",
+ "answer": {
+  "peak_pw2_ugL": 135.37350481257,
+  "sd_prior_ugL": 74.55695636380003,
+  "s_peak_porosity_ugL": -293.4177895009088,
+  "s_peak_halflife_ugL": 337.04689367665526,
+  "sd_post_A_ugL": 74.33228444438492,
+  "sd_post_B_ugL": 54.84144695443681,
+  "sd_post_C_ugL": 29.32638309857224
+ },
+ "reference": {
+  "peak_pw2_ugL": 135.37350481257,
+  "sd_prior_ugL": 74.58842652901401,
+  "s_peak_porosity_ugL": -293.4177895009088,
+  "s_peak_halflife_ugL": 337.04689367665526,
+  "sd_post_A_ugL": 74.3569738175668,
+  "sd_post_B_ugL": 55.040316171196,
+  "sd_post_C_ugL": 29.20576970070116
+ },
+ "shift_over_tol": {
+  "peak_pw2_ugL": 0.0,
+  "sd_prior_ugL": 0.007031958950929941,
+  "s_peak_porosity_ugL": 0.0,
+  "s_peak_halflife_ugL": 0.0,
+  "sd_post_A_ugL": 0.00553397390863127,
+  "sd_post_B_ugL": 0.06021925702020172,
+  "sd_post_C_ugL": 0.04129779804029037
+ },
+ "moves_a_key_beyond_tol": false
+}

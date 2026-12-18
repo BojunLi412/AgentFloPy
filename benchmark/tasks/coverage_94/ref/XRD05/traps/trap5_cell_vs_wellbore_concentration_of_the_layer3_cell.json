@@ -1,0 +1,23 @@
+{
+ "what": "Correct model, but the pumped-water concentration is read from the upper screened cell instead of the well (MWT) concentration, which is the flow-weighted mix of both screened layers.",
+ "options": {},
+ "answer": {
+  "mass_removed_lb": 7.313982503663704,
+  "c_ew1_10yr_ug_L": 46.71412223095708,
+  "c_mw5_10yr_ug_L": 37.57483694803667,
+  "capture_fraction_ew1": 0.34375
+ },
+ "reference": {
+  "mass_removed_lb": 7.314,
+  "c_ew1_10yr_ug_L": 23.6891,
+  "c_mw5_10yr_ug_L": 37.5748,
+  "capture_fraction_ew1": 0.3438
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_lb": 0.0,
+  "c_ew1_10yr_ug_L": 12.15,
+  "c_mw5_10yr_ug_L": 0.0,
+  "capture_fraction_ew1": 0.0
+ },
+ "fails": true
+}

@@ -1,0 +1,41 @@
+{
+ "task": "HSS05",
+ "trap": 3,
+ "name": "stage_as_steps",
+ "trap_type": "time_discretization",
+ "description": "River stage held constant over each interval of the hydrograph table (one stress period per record with the value at the start of the interval) instead of varying linearly in time.",
+ "keys": {
+  "peak_head_rw4_ft": {
+   "ref": 21.6340181102,
+   "value": 21.7820284451,
+   "shift": 0.14801033490000037,
+   "tol_abs": 0.25,
+   "ratio": 0.5920413396000015
+  },
+  "peak_relief_flow_gpm": {
+   "ref": 2010.4298046747833,
+   "value": 2038.2693143536358,
+   "shift": 27.839509678852437,
+   "tol_abs": 80.41719218699133,
+   "ratio": 0.3461885316030207
+  },
+  "peak_channel_stage_ft": {
+   "ref": 8.289421707168573,
+   "value": 8.302292540733088,
+   "shift": 0.012870833564514683,
+   "tol_abs": 0.04,
+   "ratio": 0.3217708391128671
+  },
+  "relief_volume_acre_ft": {
+   "ref": 12.337438995142582,
+   "value": 13.941790072012019,
+   "shift": 1.6043510768694365,
+   "tol_abs": 0.4934975598057033,
+   "ratio": 3.250980769795683
+  }
+ },
+ "max_shift_over_tol": 3.250980769795683,
+ "proven": true,
+ "comfortable": true,
+ "note": "value_at_end_of_interval: peak_head_rw4_ft 21.7820 (0.6 tol), peak_relief_flow_gpm 2038.2693 (0.3 tol), peak_channel_stage_ft 8.3023 (0.3 tol), relief_volume_acre_ft 11.1382 (2.4 tol); one_time_step_per_record_linear_stage: peak_head_rw4_ft 21.5654 (0.3 tol), peak_relief_flow_gpm 1997.5299 (0.2 tol), peak_channel_stage_ft 8.2834 (0.1 tol), relief_volume_acre_ft 11.0868 (2.5 tol)"
+}

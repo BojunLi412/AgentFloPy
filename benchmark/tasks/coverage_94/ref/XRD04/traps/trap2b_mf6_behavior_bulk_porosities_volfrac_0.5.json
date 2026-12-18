@@ -1,0 +1,31 @@
+{
+ "what": "Same with VOLFRAC 0.5.",
+ "options": {
+  "mst_poro": 0.008,
+  "ist_poro": 0.22,
+  "ist_rhob": 2100.0,
+  "f_im": 0.5
+ },
+ "answer": {
+  "mass_removed_kg": 129.1806502175479,
+  "mass_left_at_shutdown_kg": 1610.0632053494646,
+  "c_ew1_shutdown_ug_L": 320.35507961720185,
+  "c_ew1_rebound_peak_ug_L": 1564.3624904121539,
+  "t_compliance_yr": null
+ },
+ "reference": {
+  "mass_removed_kg": 144.5722,
+  "mass_left_at_shutdown_kg": 1742.6899,
+  "c_ew1_shutdown_ug_L": 361.8695,
+  "c_ew1_rebound_peak_ug_L": 1769.1383,
+  "t_compliance_yr": null
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 2.13,
+  "mass_left_at_shutdown_kg": 2.54,
+  "c_ew1_shutdown_ug_L": 1.43,
+  "c_ew1_rebound_peak_ug_L": 1.45,
+  "t_compliance_yr": "correct (null)"
+ },
+ "fails": true
+}

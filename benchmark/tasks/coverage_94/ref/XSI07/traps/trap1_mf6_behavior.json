@@ -1,0 +1,49 @@
+{
+ "trap": "trap1_mf6_behavior",
+ "wrong_setup": "seabed GHB with the sea level as stage but no DENSITY aux (and an aux name BUY does not match): the 6 m of water above the seabed are silently treated as fresh water",
+ "options": {
+  "sea": "ghb_no_density"
+ },
+ "answer": {
+  "toe_2025_m": 94.6428,
+  "toe_advance_2100_m": 74.5775,
+  "year_w12_exceeds": 2090.3841,
+  "head_range_p1_2024_m": 0.1841,
+  "fw_head_w12_2100_m": 0.8965
+ },
+ "reference": {
+  "toe_2025_m": 104.0012,
+  "toe_advance_2100_m": 85.3921,
+  "year_w12_exceeds": 2078.9688,
+  "head_range_p1_2024_m": 0.1865,
+  "fw_head_w12_2100_m": 0.9909
+ },
+ "shift_in_units_of_tol": {
+  "toe_2025_m": -0.9,
+  "toe_advance_2100_m": -1.27,
+  "year_w12_exceeds": 1.9,
+  "head_range_p1_2024_m": -0.25,
+  "fw_head_w12_2100_m": -3.15
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 86.2,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": 0.5183011532904326,
+  "head_max_m": 1.3,
+  "canal_inflow_2024_m3d": 0.43999176059298734,
+  "w12_tds_2025_gL": 0.000435313250095,
+  "w12_tds_2100_gL": 4.88237264115,
+  "toe_2100_m": 169.22025629534474,
+  "w12_mf6_head_2100_m": 0.769974416258,
+  "toe_10yr_before_2025_m": 94.64499953359622,
+  "toe_every_15yr_from_2025": [
+   94.6,
+   101.4,
+   114.3,
+   129.3,
+   147.4,
+   169.2
+  ]
+ }
+}

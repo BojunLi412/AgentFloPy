@@ -1,0 +1,11 @@
+{
+ "answer": {
+  "frac_captured": 0.5435435435435435,
+  "mean_travel_time_d": 1869.3124611465162
+ },
+ "shift": {
+  "frac_captured": 0.0,
+  "mean_travel_time_d": 291.7127071823204
+ },
+ "rel_shift_time": 0.18490919921184326
+}

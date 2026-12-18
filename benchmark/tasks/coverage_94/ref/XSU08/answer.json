@@ -1,0 +1,6 @@
+{
+ "heat_recovered_mean_MWh": 601.287455051305,
+ "efficiency_p10": 0.34663628494800003,
+ "prob_efficiency_below_40pct": 0.20833333333333334,
+ "cooling_delivered_mean_MWh": 216.46682451530145
+}

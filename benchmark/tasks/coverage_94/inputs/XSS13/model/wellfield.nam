@@ -1,0 +1,16 @@
+# Cedar Flats wellfield model, regional + nested wellfield grid (feet, days)
+BEGIN options
+  SAVE_FLOWS
+  NEWTON
+END options
+
+BEGIN packages
+  DIS6  wellfield.dis  dis
+  NPF6  wellfield.npf  npf
+  IC6  wellfield.ic  ic
+  RCH6  wellfield.rcha  rcha_0
+  RIV6  wellfield.riv  riv_0
+  WEL6  wellfield.wel  wel_0
+  OC6  wellfield.oc  oc
+END packages
+

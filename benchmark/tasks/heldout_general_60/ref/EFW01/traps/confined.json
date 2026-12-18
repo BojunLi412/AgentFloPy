@@ -1,0 +1,49 @@
+{
+ "variant": "confined",
+ "trap": "ICELLTYPE left at the NPF default 0 (aquifer treated as confined with full cell thickness)",
+ "trap_type": "default_values",
+ "keys": {
+  "h_max_m": {
+   "reference": 22.116133618445748,
+   "trap_value": 22.008775684678824,
+   "abs_shift": -0.10735793376692371,
+   "rel_shift": -0.004854281296138619,
+   "tol": [
+    "abs",
+    0.02
+   ],
+   "shift_over_tol": 5.367896688346185
+  },
+  "q_west_m2_per_d": {
+   "reference": 0.28304390357006726,
+   "trap_value": 0.08864383422501305,
+   "abs_shift": -0.19440006934505422,
+   "rel_shift": -0.6868194894610428,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 22.89398298203476
+  },
+  "q_east_m2_per_d": {
+   "reference": 1.1902437648824125,
+   "trap_value": 1.3846438342249394,
+   "abs_shift": 0.19440006934252696,
+   "rel_shift": 0.16332794598737704,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 5.444264866245901
+  }
+ },
+ "keys_outside_tol": [
+  "h_max_m",
+  "q_west_m2_per_d",
+  "q_east_m2_per_d"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "x_hmax_m": 75.0
+ }
+}

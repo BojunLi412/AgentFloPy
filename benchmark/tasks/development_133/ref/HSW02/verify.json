@@ -1,0 +1,23 @@
+{
+  "ref_K": 0.2011132384036032,
+  "forward_outflow_volume_m3": 2649.8937,
+  "V_obs_m3": 2650.0,
+  "cum_PCP_in,out_m3": [
+    7440.0,
+    0.0
+  ],
+  "cum_ZDG_in,out_m3": [
+    0.0,
+    2649.8937
+  ],
+  "cum_STO_in,out_m3": [
+    1727.0656,
+    1727.0657
+  ],
+  "cum_infiltration_m3": 4790.1365,
+  "rain_volume_m3": 7440.000000000001,
+  "recalibrated_dt5.0": 0.20121081716132946,
+  "recalibrated_dt5.0_rel_diff": 0.00048519311061180463,
+  "recalibrated_dx10.0": 0.20307383526221942,
+  "recalibrated_dx10.0_rel_diff": 0.009748721039843233
+}

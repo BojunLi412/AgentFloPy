@@ -1,0 +1,32 @@
+{
+ "trap": "4_storage_setting_initial_state",
+ "description": "transient run started from a uniform head (the first upper-aquifer level) instead of the equilibrium profile: the preconsolidation state is anchored at heads that are too high in the lower part of the aquitard and in the lower aquifer",
+ "changed": {
+  "steady_start": false,
+  "strt_uniform": 6.76
+ },
+ "keys": {
+  "compaction_total_mm": {
+   "reference": 334.45783175253734,
+   "trap": 354.0317917399556,
+   "shift_over_tol": 2.34
+  },
+  "compaction_aquitard_mm": {
+   "reference": 230.34184710367435,
+   "trap": 243.99124709146076,
+   "shift_over_tol": 2.37
+  },
+  "compaction_after_2008_low_mm": {
+   "reference": 23.06559026717798,
+   "trap": 23.490503198626413,
+   "shift_over_tol": 0.23
+  },
+  "days_to_150mm": {
+   "reference": 3440.2121646463306,
+   "trap": 3068.819141279448,
+   "shift_over_tol": 6.19
+  }
+ },
+ "note": "",
+ "moves_a_key_beyond_tol": true
+}

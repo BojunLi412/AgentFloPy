@@ -1,0 +1,46 @@
+{
+ "trap": "6_bc_normal_depth_tail",
+ "description": "Tail represented with a normal-depth (ZDG) boundary instead of the free overfall (critical depth, CDB).",
+ "answer": {
+  "headgate_volume_acft": 205.02315336364754,
+  "seepage_volume_acft": 31.6279592725047,
+  "headgate_q_hour72_cfs": 34.64187951112493,
+  "gauge_depth_hour72_ft": 2.2244484195023375,
+  "tail_depth_hour72_ft": 2.1706270686176055
+ },
+ "shifts": {
+  "headgate_volume_acft": {
+   "value": 205.02315336364754,
+   "reference": 202.00925719932994,
+   "shift": 0.014919594310193808,
+   "shift_over_tol": 0.4973198103397936
+  },
+  "seepage_volume_acft": {
+   "value": 31.6279592725047,
+   "reference": 29.418410465891448,
+   "shift": 0.07510768840400357,
+   "shift_over_tol": 0.577751449261566
+  },
+  "headgate_q_hour72_cfs": {
+   "value": 34.64187951112493,
+   "reference": 34.37121221735779,
+   "shift": 0.007874825364188069,
+   "shift_over_tol": 0.3937412682094034
+  },
+  "gauge_depth_hour72_ft": {
+   "value": 2.2244484195023375,
+   "reference": 2.1731977631422694,
+   "shift": 0.023583061435680737,
+   "shift_over_tol": 0.7861020478560246
+  },
+  "tail_depth_hour72_ft": {
+   "value": 2.1706270686176055,
+   "reference": 0.7341147512842241,
+   "shift": 1.956795330458103,
+   "shift_over_tol": 65.2265110152701
+  }
+ },
+ "moved_beyond_tol": [
+  "tail_depth_hour72_ft"
+ ]
+}

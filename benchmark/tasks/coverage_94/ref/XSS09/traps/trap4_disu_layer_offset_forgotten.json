@@ -1,0 +1,48 @@
+{
+ "task": "XSS09",
+ "trap": 4,
+ "name": "disu_layer_offset_forgotten",
+ "trap_type": "grid_numbering",
+ "description": "MB3 is looked up by its coordinates among the cells and the node of layer 1 is used (the DISU grid has no layer index; layer 3 is node + 2 x 739): the head of the wrong layer is reported.",
+ "keys": {
+  "sump_volume_ML": {
+   "ref": 3721.9391745474773,
+   "value": 3721.9391745474773,
+   "shift": 0.0,
+   "tol_abs": 111.65817523642431,
+   "ratio": 0.0
+  },
+  "creek_flow_gauge_end_of_pumping_ML_per_d": {
+   "ref": 4.697765675998678,
+   "value": 4.697765675998678,
+   "shift": 0.0,
+   "tol_abs": 0.09395531351997356,
+   "ratio": 0.0
+  },
+  "creek_flow_gauge_2046_ML_per_d": {
+   "ref": 3.16010002721252,
+   "value": 3.16010002721252,
+   "shift": 0.0,
+   "tol_abs": 0.0632020005442504,
+   "ratio": 0.0
+  },
+  "drawdown_mb3_end_of_pumping_m": {
+   "ref": 22.59612364502246,
+   "value": 20.558652958462034,
+   "shift": -2.0374706865604253,
+   "tol_abs": 0.6778837093506738,
+   "ratio": 3.005634533557478
+  },
+  "pit_lake_days_to_165m": {
+   "ref": 1202.0801712711232,
+   "value": 1202.0801712711232,
+   "shift": 0.0,
+   "tol_abs": 60.104008563556164,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 3.005634533557478,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'mb3_layer_offset_forgotten': True}; non-converged steps 0; TVS 'Setting' lines 730; largest step discrepancy 0.00 %"
+}

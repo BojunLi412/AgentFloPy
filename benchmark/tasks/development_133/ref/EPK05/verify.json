@@ -1,0 +1,36 @@
+{
+ "analytical_image_well": {
+  "flow_rate_L_per_s": 20.64734089992201,
+  "well_water_level_m": 132.59003957216797
+ },
+ "dx20": {
+  "flow_rate_L_per_s": 20.609174341282426,
+  "well_water_level_m": 132.5826639938771,
+  "_dx_well": 20.0,
+  "_ncell": 11211
+ },
+ "dx10": {
+  "flow_rate_L_per_s": 20.610210956529627,
+  "well_water_level_m": 132.58286431680864,
+  "_dx_well": 10.0,
+  "_ncell": 25066
+ },
+ "dx5": {
+  "flow_rate_L_per_s": 20.609119885061506,
+  "well_water_level_m": 132.58265347036817,
+  "_dx_well": 5.0,
+  "_ncell": 63510
+ },
+ "dx10_far12km": {
+  "flow_rate_L_per_s": 20.629269507178737,
+  "well_water_level_m": 132.5865473272092,
+  "_dx_well": 10.0,
+  "_ncell": 41356
+ },
+ "trap_fwcond_as_m2d": {
+  "flow_rate_L_per_s": 5.320464275478037,
+  "well_water_level_m": 146.9875245360521,
+  "_dx_well": 10.0,
+  "_ncell": 25066
+ }
+}

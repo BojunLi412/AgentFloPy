@@ -1,0 +1,47 @@
+{
+ "trap": "7_sign_inlet_drainage_swapped",
+ "description": "CHD budget sign misread (positive taken as discharge to the ditch), so inlet and drainage are swapped.",
+ "answer": {
+  "inlet_m3": 2669.4806135847,
+  "net_drainage_m3": -829.5870461429392,
+  "h_mw_max_m": -0.34246525507580755,
+  "h_mw_min_m": -0.7792051964031973,
+  "weir_level_day122_m": -0.4747381320785329
+ },
+ "shifts": {
+  "inlet_m3": {
+   "value": 2669.4806135847,
+   "reference": 1839.893567441761,
+   "shift": 0.45088860617976945,
+   "shift_over_tol": 2.2544430308988472
+  },
+  "net_drainage_m3": {
+   "value": -829.5870461429392,
+   "reference": 829.5870461429392,
+   "shift": 2.0,
+   "shift_over_tol": 26.666666666666668
+  },
+  "h_mw_max_m": {
+   "value": -0.34246525507580755,
+   "reference": -0.34246525507580755,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "h_mw_min_m": {
+   "value": -0.7792051964031973,
+   "reference": -0.7792051964031973,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "weir_level_day122_m": {
+   "value": -0.4747381320785329,
+   "reference": -0.4747381320785329,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  }
+ },
+ "moved_beyond_tol": [
+  "inlet_m3",
+  "net_drainage_m3"
+ ]
+}

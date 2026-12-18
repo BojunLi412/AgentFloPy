@@ -1,0 +1,576 @@
+{
+ "tol": {
+  "median_travel_time_well_yr": [
+   "rel",
+   0.04
+  ],
+  "median_travel_time_brook_yr": [
+   "rel",
+   0.04
+  ],
+  "travel_time_site_a_yr": [
+   "rel",
+   0.04
+  ]
+ },
+ "reference": {
+  "median_travel_time_well_yr": 42.611980477241154,
+  "median_travel_time_brook_yr": 50.6343954783618,
+  "travel_time_site_a_yr": 49.52505325221026
+ },
+ "reference_state": {
+  "_median_by_termination_time_well_brook": [
+   42.611980477241154,
+   50.6343954783618
+  ],
+  "_n_release": 1504,
+  "_n_well": 563,
+  "_n_brook": 941,
+  "_n_other": 0,
+  "_status_counts": {
+   "5": 1504
+  },
+  "_site_a_destination": "well",
+  "_tt_well_min_max": [
+   19.478033349506198,
+   122.92545985273513
+  ],
+  "_tt_brook_min_max": [
+   0.337368686197922,
+   163.85688010977466
+  ],
+  "_tt_all_pct_10_50_90": [
+   6.55181596718845,
+   48.96600085810758,
+   81.26870065503105
+  ],
+  "_head_min_max_top_layer": [
+   50.0,
+   57.1022585666379
+  ],
+  "_head_min_max_gravel": [
+   55.091970057910686,
+   56.41127523487615
+  ],
+  "_min_sat_thickness_top": 10.0,
+  "_brook_outflow_m3d": 1613.5797444837463,
+  "_well_m3d": 960.0,
+  "_recharge_m3d": 2628.336755646817,
+  "_budget_pct": -0.0,
+  "_mf6_s": 0.6589884757995605
+ },
+ "independent": {
+  "python_pollock_tracker": {
+   "median_travel_time_well_yr": {
+    "value": 42.6170561380113,
+    "rel_diff": 0.00011911346793325173,
+    "diff_over_tol": 0.002977836698331293
+   },
+   "median_travel_time_brook_yr": {
+    "value": 50.65470000072824,
+    "rel_diff": 0.00040100256307229465,
+    "diff_over_tol": 0.010025064076807366
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.52505325536782,
+    "rel_diff": 6.375677763514886e-11,
+    "diff_over_tol": 1.5939194408787216e-09
+   },
+   "max_diff_over_tol": 0.010025064076807366,
+   "destinations_that_differ": 0,
+   "n_well": 563,
+   "n_brook": 941,
+   "max_abs_diff_single_particle_yr": 1.7192548211128056,
+   "share_of_particles_within_1pct": 0.9973404255319149
+  }
+ },
+ "refinement": {
+  "cells_16.7m": {
+   "median_travel_time_well_yr": {
+    "value": 42.15520194892644,
+    "rel_diff": -0.010719486003676337,
+    "diff_over_tol": 0.26798715009190843
+   },
+   "median_travel_time_brook_yr": {
+    "value": 49.87911996598354,
+    "rel_diff": -0.01491625416365483,
+    "diff_over_tol": 0.37290635409137074
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.003362120893684,
+    "rel_diff": -0.010533883298617042,
+    "diff_over_tol": 0.26334708246542604
+   },
+   "max_diff_over_tol": 0.37290635409137074,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   }
+  },
+  "9_layers": {
+   "median_travel_time_well_yr": {
+    "value": 43.13201897425944,
+    "rel_diff": 0.012204044289751748,
+    "diff_over_tol": 0.3051011072437937
+   },
+   "median_travel_time_brook_yr": {
+    "value": 51.17299964518338,
+    "rel_diff": 0.0106371205133029,
+    "diff_over_tol": 0.2659280128325725
+   },
+   "travel_time_site_a_yr": {
+    "value": 50.05193509820825,
+    "rel_diff": 0.010638693174438218,
+    "diff_over_tol": 0.26596732936095546
+   },
+   "max_diff_over_tol": 0.3051011072437937,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   }
+  },
+  "sand_in_3_layers_only": {
+   "median_travel_time_well_yr": {
+    "value": 43.134556015137576,
+    "rel_diff": 0.012263582495902314,
+    "diff_over_tol": 0.30658956239755786
+   },
+   "median_travel_time_brook_yr": {
+    "value": 51.2514133786043,
+    "rel_diff": 0.012185746357062266,
+    "diff_over_tol": 0.30464365892655665
+   },
+   "travel_time_site_a_yr": {
+    "value": 50.056924866299795,
+    "rel_diff": 0.010739445576785744,
+    "diff_over_tol": 0.2684861394196436
+   },
+   "max_diff_over_tol": 0.30658956239755786,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   }
+  },
+  "cells_16.7m_and_9_layers": {
+   "median_travel_time_well_yr": {
+    "value": 42.69776277123083,
+    "rel_diff": 0.0020131027243732724,
+    "diff_over_tol": 0.05032756810933181
+   },
+   "median_travel_time_brook_yr": {
+    "value": 50.44074993739094,
+    "rel_diff": -0.0038243873387135974,
+    "diff_over_tol": 0.09560968346783993
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.552115133825325,
+    "rel_diff": 0.0005464281174469843,
+    "diff_over_tol": 0.013660702936174607
+   },
+   "max_diff_over_tol": 0.09560968346783993,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   }
+  }
+ },
+ "balance": {
+  "recharge_m3d": 2628.336755646817,
+  "recharge_on_the_32_brook_cells_m3d_not_counted_by_mf6": 54.757015742642025,
+  "well_m3d": 960.0,
+  "brook_m3d": 1613.5797444837463,
+  "mf6_percent_discrepancy": -0.0
+ },
+ "open_choices": {
+  "NEWTON": {
+   "median_travel_time_well_yr": {
+    "value": 42.45722674751485,
+    "rel_diff": -0.003631695311813843,
+    "diff_over_tol": 0.09079238279534607
+   },
+   "median_travel_time_brook_yr": {
+    "value": 50.462002109945786,
+    "rel_diff": -0.0034046692329858796,
+    "diff_over_tol": 0.08511673082464699
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.36663752933966,
+    "rel_diff": -0.0031986986881943347,
+    "diff_over_tol": 0.07996746720485837
+   },
+   "max_diff_over_tol": 0.09079238279534607,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   },
+   "median_by_termination_time_well_brook": [
+    42.45722674751485,
+    50.462002109945786
+   ]
+  },
+  "VARIABLECV": {
+   "median_travel_time_well_yr": {
+    "value": 42.544942785744205,
+    "rel_diff": -0.0015732122925559144,
+    "diff_over_tol": 0.03933030731389786
+   },
+   "median_travel_time_brook_yr": {
+    "value": 50.551657333846954,
+    "rel_diff": -0.0016340304595955368,
+    "diff_over_tol": 0.04085076148988842
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.457653449532756,
+    "rel_diff": -0.001360923376180323,
+    "diff_over_tol": 0.034023084404508075
+   },
+   "max_diff_over_tol": 0.04085076148988842,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   },
+   "median_by_termination_time_well_brook": [
+    42.544942785744205,
+    50.551657333846954
+   ]
+  },
+  "VARIABLECV_DEWATERED": {
+   "median_travel_time_well_yr": {
+    "value": 42.544942785744205,
+    "rel_diff": -0.0015732122925559144,
+    "diff_over_tol": 0.03933030731389786
+   },
+   "median_travel_time_brook_yr": {
+    "value": 50.551657333846954,
+    "rel_diff": -0.0016340304595955368,
+    "diff_over_tol": 0.04085076148988842
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.457653449532756,
+    "rel_diff": -0.001360923376180323,
+    "diff_over_tol": 0.034023084404508075
+   },
+   "max_diff_over_tol": 0.04085076148988842,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   },
+   "median_by_termination_time_well_brook": [
+    42.544942785744205,
+    50.551657333846954
+   ]
+  },
+  "default_IMS_closure": {
+   "median_travel_time_well_yr": {
+    "value": 42.62908905136802,
+    "rel_diff": 0.00040149680759382633,
+    "diff_over_tol": 0.010037420189845658
+   },
+   "median_travel_time_brook_yr": {
+    "value": 50.64499029798631,
+    "rel_diff": 0.0002092415545680293,
+    "diff_over_tol": 0.005231038864200732
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.506536961587685,
+    "rel_diff": -0.00037387724811288603,
+    "diff_over_tol": 0.00934693120282215
+   },
+   "max_diff_over_tol": 0.010037420189845658,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   },
+   "median_by_termination_time_well_brook": [
+    42.62908905136802,
+    50.64499029798631
+   ]
+  },
+  "release_absolute_z_above_water_table": {
+   "median_travel_time_well_yr": {
+    "value": 42.611980477241154,
+    "rel_diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "median_travel_time_brook_yr": {
+    "value": 50.6343954783618,
+    "rel_diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.52505325221026,
+    "rel_diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "max_diff_over_tol": 0.0,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   },
+   "median_by_termination_time_well_brook": [
+    42.611980477241154,
+    50.6343954783618
+   ]
+  },
+  "no_EXTEND_TRACKING_but_period_of_1000_years": {
+   "median_travel_time_well_yr": {
+    "value": 42.611980477241154,
+    "rel_diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "median_travel_time_brook_yr": {
+    "value": 50.6343954783618,
+    "rel_diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.52505325221026,
+    "rel_diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "max_diff_over_tol": 0.0,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   },
+   "median_by_termination_time_well_brook": [
+    42.611980477241154,
+    50.6343954783618
+   ]
+  },
+  "EXTEND_TRACKING_with_10_time_steps": {
+   "median_travel_time_well_yr": {
+    "value": 42.61198048142787,
+    "rel_diff": 9.825207314406725e-11,
+    "diff_over_tol": 2.4563018286016813e-09
+   },
+   "median_travel_time_brook_yr": {
+    "value": 50.63439551993566,
+    "rel_diff": 8.210596647018065e-10,
+    "diff_over_tol": 2.0526491617545162e-08
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.52505326406006,
+    "rel_diff": 2.392688269736709e-10,
+    "diff_over_tol": 5.981720674341773e-09
+   },
+   "max_diff_over_tol": 2.0526491617545162e-08,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   },
+   "median_by_termination_time_well_brook": [
+    42.61198048142787,
+    50.63439551993566
+   ]
+  },
+  "STOP_AT_WEAK_SINK": {
+   "median_travel_time_well_yr": {
+    "value": 42.611980477241154,
+    "rel_diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "median_travel_time_brook_yr": {
+    "value": 50.6343954783618,
+    "rel_diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.52505325221026,
+    "rel_diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "max_diff_over_tol": 0.0,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   },
+   "median_by_termination_time_well_brook": [
+    42.611980477241154,
+    50.6343954783618
+   ]
+  },
+  "brook_with_IFLOWFACE_top_entry_time": {
+   "median_travel_time_well_yr": {
+    "value": 42.611980477241154,
+    "rel_diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "median_travel_time_brook_yr": {
+    "value": 50.6343954783618,
+    "rel_diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.52505325221026,
+    "rel_diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "max_diff_over_tol": 0.0,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "2": 941,
+    "5": 563
+   },
+   "median_by_termination_time_well_brook": [
+    42.611980477241154,
+    51.08892067536383
+   ]
+  }
+ },
+ "open_choices_max_diff_over_tol": 0.09079238279534607,
+ "solver_presets": {
+  "flopy_default_arguments": {
+   "median_travel_time_well_yr": {
+    "value": 42.62908905136802,
+    "rel_diff": 0.00040149680759382633,
+    "diff_over_tol": 0.010037420189845658
+   },
+   "median_travel_time_brook_yr": {
+    "value": 50.64499029798631,
+    "rel_diff": 0.0002092415545680293,
+    "diff_over_tol": 0.005231038864200732
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.506536961587685,
+    "rel_diff": -0.00037387724811288603,
+    "diff_over_tol": 0.00934693120282215
+   },
+   "max_diff_over_tol": 0.010037420189845658,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   }
+  },
+  "SIMPLE_preset": {
+   "median_travel_time_well_yr": {
+    "value": 42.62908905136802,
+    "rel_diff": 0.00040149680759382633,
+    "diff_over_tol": 0.010037420189845658
+   },
+   "median_travel_time_brook_yr": {
+    "value": 50.64499029798631,
+    "rel_diff": 0.0002092415545680293,
+    "diff_over_tol": 0.005231038864200732
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.506536961587685,
+    "rel_diff": -0.00037387724811288603,
+    "diff_over_tol": 0.00934693120282215
+   },
+   "max_diff_over_tol": 0.010037420189845658,
+   "_n_well": 563,
+   "_n_brook": 941,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   }
+  },
+  "MODERATE_preset": {
+   "median_travel_time_well_yr": {
+    "value": 42.62691555066133,
+    "rel_diff": 0.0003504900089812413,
+    "diff_over_tol": 0.008762250224531032
+   },
+   "median_travel_time_brook_yr": {
+    "value": 51.17581422834333,
+    "rel_diff": 0.0106927069014362,
+    "diff_over_tol": 0.267317672535905
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.63271654769856,
+    "rel_diff": 0.0021739157944971055,
+    "diff_over_tol": 0.05434789486242764
+   },
+   "max_diff_over_tol": 0.267317672535905,
+   "_n_well": 575,
+   "_n_brook": 929,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   }
+  },
+  "COMPLEX_preset": {
+   "median_travel_time_well_yr": {
+    "value": 42.581821419033844,
+    "rel_diff": -0.0007077600681671958,
+    "diff_over_tol": 0.017694001704179896
+   },
+   "median_travel_time_brook_yr": {
+    "value": 51.330284510654565,
+    "rel_diff": 0.013743405558977129,
+    "diff_over_tol": 0.3435851389744282
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.52050392588928,
+    "rel_diff": -9.185908994013836e-05,
+    "diff_over_tol": 0.002296477248503459
+   },
+   "max_diff_over_tol": 0.3435851389744282,
+   "_n_well": 573,
+   "_n_brook": 931,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   }
+  },
+  "SIMPLE_preset_BICGSTAB": {
+   "median_travel_time_well_yr": {
+    "value": 42.61261919066301,
+    "rel_diff": 1.4989057413039575e-05,
+    "diff_over_tol": 0.00037472643532598937
+   },
+   "median_travel_time_brook_yr": {
+    "value": 50.55180280935339,
+    "rel_diff": -0.001631157402554706,
+    "diff_over_tol": 0.04077893506386765
+   },
+   "travel_time_site_a_yr": {
+    "value": 49.513279677693745,
+    "rel_diff": -0.0002377296689931585,
+    "diff_over_tol": 0.005943241724828963
+   },
+   "max_diff_over_tol": 0.04077893506386765,
+   "_n_well": 560,
+   "_n_brook": 944,
+   "_n_other": 0,
+   "_status_counts": {
+    "5": 1504
+   }
+  }
+ },
+ "solver_presets_max_diff_over_tol": 0.3435851389744282,
+ "reference_median_by_termination_time_well_brook": [
+  42.611980477241154,
+  50.6343954783618
+ ],
+ "wall_s": 51.42091965675354
+}

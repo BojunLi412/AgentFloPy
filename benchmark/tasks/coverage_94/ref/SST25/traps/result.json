@@ -1,0 +1,21 @@
+{
+ "trap": "default_values",
+ "description": "MST given decay = 0.002 1/d but not the FIRST_ORDER_DECAY keyword: decay stays off (MF6 default); listing warning: WARNING. First- or zero-order decay is not active but decay was specified. DECAY will have no affect on simulation results.",
+ "keys": {
+  "conc_mw1_mg_per_L": {
+   "reference": 247.64516894083093,
+   "trap": 488.3362998241718,
+   "shift": 240.6911308833409,
+   "tolerance": 12.382258447041547,
+   "shift_over_tol": 19.438386939892087
+  },
+  "conc_mw2_mg_per_L": {
+   "reference": 148.56345284028797,
+   "trap": 466.01614094050626,
+   "shift": 317.4526881002183,
+   "tolerance": 7.428172642014399,
+   "shift_over_tol": 42.73630991082221
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

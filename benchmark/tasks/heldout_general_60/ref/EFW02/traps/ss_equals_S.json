@@ -1,0 +1,38 @@
+{
+ "variant": "ss_equals_S",
+ "trap": "storativity S entered as specific storage SS (not divided by the 18 m thickness)",
+ "trap_type": "storage_setting",
+ "keys": {
+  "drawdown_obs_6h_m": {
+   "reference": 1.7668835723976812,
+   "trap_value": 0.3692548532654243,
+   "abs_shift": -1.397628719132257,
+   "rel_shift": -0.7910134776088606,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 26.367115920295355
+  },
+  "drawdown_obs_36h_m": {
+   "reference": 2.7547205170341513,
+   "trap_value": 1.1901383469288476,
+   "abs_shift": -1.5645821701053038,
+   "rel_shift": -0.5679640313529153,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 18.93213437843051
+  }
+ },
+ "keys_outside_tol": [
+  "drawdown_obs_6h_m",
+  "drawdown_obs_36h_m"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "edge_drawdown_m": -1.7614354419492884e-11,
+  "ncell": 56169
+ }
+}

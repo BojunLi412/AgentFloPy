@@ -1,0 +1,70 @@
+{
+  "no_time_conversion": {
+    "gauge_flow_m3_per_s": {
+      "answer": 0.03308721460907325,
+      "shift_rel": -0.9512370099559518,
+      "shift_over_tol": 31.707900331865062
+    },
+    "gauge_nitrate_mgN_per_L": {
+      "answer": 7.280193974586887,
+      "shift_rel": 0.4908816831186327,
+      "shift_over_tol": 9.817633662372653
+    },
+    "ditch_load_kgN_per_d": {
+      "answer": 1.857422627614817,
+      "shift_rel": -0.870951350729534,
+      "shift_over_tol": 17.41902701459068
+    }
+  },
+  "no3_not_converted": {
+    "gauge_flow_m3_per_s": {
+      "answer": 0.6785312914401919,
+      "shift_rel": 0.0,
+      "shift_over_tol": 0.0
+    },
+    "gauge_nitrate_mgN_per_L": {
+      "answer": 7.6387687464964475,
+      "shift_rel": 0.5643127704405526,
+      "shift_over_tol": 11.286255408811051
+    },
+    "ditch_load_kgN_per_d": {
+      "answer": 28.974361600766326,
+      "shift_rel": 1.013059479551225,
+      "shift_over_tol": 20.2611895910245
+    }
+  },
+  "rch_missing_ssm": {
+    "gauge_flow_m3_per_s": {
+      "answer": 0.6785312914401919,
+      "shift_rel": 0.0,
+      "shift_over_tol": 0.0
+    },
+    "gauge_nitrate_mgN_per_L": {
+      "answer": 4.0789714832082895,
+      "shift_rel": -0.16468381316398106,
+      "shift_over_tol": 3.2936762632796213
+    },
+    "ditch_load_kgN_per_d": {
+      "answer": 10.137964911083268,
+      "shift_rel": -0.29564189717732736,
+      "shift_over_tol": 5.912837943546547
+    }
+  },
+  "sft_upstream_conc_missing": {
+    "gauge_flow_m3_per_s": {
+      "answer": 0.6785312914401919,
+      "shift_rel": 0.0,
+      "shift_over_tol": 0.0
+    },
+    "gauge_nitrate_mgN_per_L": {
+      "answer": 3.9944625582667816,
+      "shift_rel": -0.18199005647221522,
+      "shift_over_tol": 3.6398011294443045
+    },
+    "ditch_load_kgN_per_d": {
+      "answer": 4.284396969632323,
+      "shift_rel": -0.7023318044857016,
+      "shift_over_tol": 14.046636089714033
+    }
+  }
+}

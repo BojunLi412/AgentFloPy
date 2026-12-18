@@ -1,0 +1,28 @@
+A. VKS 0.5 m/d, column 1 m2; period 1 (1 d): 1.0 m/d applied with 100 g/m3; period 2 (1 d): 1.0 m/d of clean water
+   MF6 rejects : water infiltrated 1.0 m3 (applied 2.0, rejected 1.0); UZT budget: INFILTRATION 100.0 g, REJ-INF -50.0 g -> expected in the soil 50 g
+                 mass really in the column (storage + passed to groundwater): after period 1 71.04 g, after period 2 46.544 g   (period 2 removed -24.496 g with rejected clean water)
+   capped by hand (0.5 m/d applied): INFILTRATION 50.0 g, REJ-INF 0.0 g, mass in the column after period 1 50.0 g, after period 2 50.0 g
+B. 0.1 m/d infiltration in three periods; UZT INFILTRATION 100 g/m3 given in period 1 only
+   no later UZT block      : mass entering per period (g) = [10.0, 10.0, 10.0]
+   empty blocks in 2 and 3 : mass entering per period (g) = [10.0, 10.0, 10.0]
+   INFILTRATION 0 in period 2: mass entering per period (g) = [10.0, 0.0, 0.0]
+C. no infiltration, PET 5 mm/d, initial water content 0.20, extinction water content 0.10, 2 d
+   no ET keyword            : unsaturated-zone ET = -0.0 mm
+   SIMULATE_ET              : unsaturated-zone ET = 9.045 mm
+   SIMULATE_ET + UNSAT_ETWC : unsaturated-zone ET = 9.045 mm
+D. 0.01 m/d with 100 g/m3 for 1 d, then 1 d without; PET 5 mm/d, SIMULATE_ET
+   UZET not given (default 0): solute removed by ET = -0.0 g of 1.0 g
+   UZET 1e30 (ET takes solute): solute removed by ET = 0.006 g of 1.0 g
+E. 20 mm/d for 2 d then 28 d without rain, PET 4 mm/d, root zone 1 m, initial water content 0.12 (30 one-day periods)
+   NTRAILWAVES  3: ET   22.655 mm, recharge   36.862 mm
+   NTRAILWAVES  7: ET   28.586 mm, recharge   36.862 mm
+   NTRAILWAVES 15: ET   36.143 mm, recharge   36.862 mm
+   NTRAILWAVES 30: ET   37.905 mm, recharge   36.862 mm
+   NTRAILWAVES 60: ET   38.017 mm, recharge   36.862 mm
+F. as C with SIMULATE_ET, 2 d, PET 5 mm/d; top UZF cell 2 m thick (5 layers of 2 m) or 10 m thick (1 layer)
+   1 layer(s), EXTDP 1.0 m: ET = 9.045 mm
+   5 layer(s), EXTDP 1.0 m: ET = 9.045 mm
+   1 layer(s), EXTDP 3.0 m: ET = 9.682 mm
+   5 layer(s), EXTDP 3.0 m: ET = 6.332 mm
+G. one period of 1 d with NSTP 10; ATS record for it: DT0 0.02, DTMIN 1e-5, DTMAX 0.5, DTADJ 2, DTFAILADJ 5
+   time-step lengths used: [0.02, 0.04, 0.08, 0.16, 0.32, 0.38]

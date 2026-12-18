@@ -1,0 +1,12 @@
+srun: job 13826969 queued and waiting for resources
+srun: job 13826969 has been allocated resources
+---------------------------------------
+Begin Slurm Prolog: Oct-03-2026 11:52:44
+Job ID:    13826969
+User ID:   user
+Account:   SLURM_ACCOUNT
+Job name:  bash
+Partition: cpu-small
+QOS:       embers
+---------------------------------------
+trap4_gpm_converted_as_m3d 63982.42042149273 {'sub_bldg_ft': 0.499999995746308, 'sub_well_ft': 0.7588912766403537, 'sub_bldg_deep_only_ft': 0.2950391675197372, 'head_well': 393.4214959735169, 'head_bldg': 416.9162855865471}

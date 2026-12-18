@@ -1,0 +1,102 @@
+{
+ "trap": "trap7_mf6_behavior",
+ "wrong_setup": "creek chloride in an aux column named CONCENTRATION (listed in SSM): BUY only uses a column named DENSITY or named like its species (CHLORIDE), so the brackish creek keeps fresh-water density and about a quarter less creek water infiltrates",
+ "options": "{'creek_aux': 'CONCENTRATION'}",
+ "answer": {
+  "pw2_months_to_250": 38.267,
+  "pw2_chloride_dec2034_mgL": 1928.617,
+  "pw1_chloride_dec2034_mgL": 560.375,
+  "blend_chloride_dec2034_mgL": 963.253,
+  "ow5_chloride_dec2034_mgL": 9299.456
+ },
+ "reference": {
+  "pw2_months_to_250": 38.355,
+  "pw2_chloride_dec2034_mgL": 1855.614,
+  "pw1_chloride_dec2034_mgL": 716.688,
+  "blend_chloride_dec2034_mgL": 982.268,
+  "ow5_chloride_dec2034_mgL": 9113.131
+ },
+ "shift_in_units_of_tol": {
+  "pw2_months_to_250": -0.04,
+  "pw2_chloride_dec2034_mgL": 0.79,
+  "pw1_chloride_dec2034_mgL": -2.18,
+  "blend_chloride_dec2034_mgL": -0.39,
+  "ow5_chloride_dec2034_mgL": 0.26
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 9.0,
+  "flow_max_pct_discrepancy": 0.0,
+  "pw2_mass_balance_max_rel_diff (MWT concentration vs sum(q c)/sum(q) of its connections)": 1.1556462983397736e-05,
+  "head_min_m": -1.2662828756267137,
+  "head_max_m": 2.187166112830617,
+  "well_chloride_each_december": {
+   "PW-1": [
+    28.3,
+    28.6,
+    29.7,
+    44.9,
+    108.7,
+    211.8,
+    315.0,
+    421.0,
+    498.6,
+    560.4
+   ],
+   "PW-2": [
+    148.6,
+    169.9,
+    190.0,
+    327.1,
+    466.9,
+    789.3,
+    1149.8,
+    1481.0,
+    1741.1,
+    1928.6
+   ],
+   "PW-3": [
+    8323.8,
+    8443.3,
+    8531.4,
+    9496.8,
+    9876.5,
+    9876.5,
+    9876.5,
+    9876.5,
+    9876.5,
+    9876.5
+   ],
+   "PW-4": [
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0
+   ]
+  },
+  "rates_dec2034_m3d": [
+   -785.5,
+   -1023.4,
+   0.0,
+   -719.5
+  ],
+  "pw4_cell_row_col_1based": [
+   16,
+   28
+  ],
+  "plain_mean_screen_cells_dec2034": {
+   "1": 563.0026363,
+   "2": 1761.9180549999999,
+   "3": 11556.392077,
+   "4": 29.999999762500003
+  },
+  "blend_plain_mean_of_wells_dec2034": 839.6637974244999,
+  "blend_rate_weighted_of_cell_means_dec2034": 896.5974589654094
+ }
+}

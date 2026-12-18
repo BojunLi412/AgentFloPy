@@ -1,0 +1,25 @@
+{
+ "what": "No TVK at all (window never sealed).",
+ "options": {
+  "grout": false
+ },
+ "answer": {
+  "mass_removed_lb": 7.3844958960358404,
+  "c_ew1_10yr_ug_L": 21.594996521459777,
+  "c_mw5_10yr_ug_L": 2.969906893300031,
+  "capture_fraction_ew1": 0.3125
+ },
+ "reference": {
+  "mass_removed_lb": 7.314,
+  "c_ew1_10yr_ug_L": 23.6891,
+  "c_mw5_10yr_ug_L": 37.5748,
+  "capture_fraction_ew1": 0.3438
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_lb": 0.1,
+  "c_ew1_10yr_ug_L": 1.1,
+  "c_mw5_10yr_ug_L": 9.21,
+  "capture_fraction_ew1": 0.63
+ },
+ "fails": true
+}

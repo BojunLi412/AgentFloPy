@@ -1,0 +1,25 @@
+{
+ "what": "ADV_SCHEME of the GWE-GWE exchange left at its default (upstream); an open choice, below tol/2",
+ "keys": {
+  "temp_bw_present_C": {
+   "reference": 13.3275,
+   "trap": 13.3583,
+   "shift_in_tol": 0.1
+  },
+  "temp_rise_bw_C": {
+   "reference": 0.7039,
+   "trap": 0.7121,
+   "shift_in_tol": 0.14
+  },
+  "heat_stored_east_change_MWh": {
+   "reference": 2523.8436,
+   "trap": 2536.7508,
+   "shift_in_tol": 0.1
+  }
+ },
+ "max_abs_shift_in_tol": 0.14,
+ "temperature_range_C": [
+  11.0,
+  22.54
+ ]
+}

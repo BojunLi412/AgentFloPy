@@ -1,0 +1,94 @@
+{
+ "trap": "T5_thermal_conductivity_W",
+ "trap_type": "unit_conversion",
+ "description": "Thermal conductivities entered in W/m/C (0.58, 2.6) in a model whose time unit is days (needs J/d/m/C, x 86,400): conduction into the cap shale is ~86,400 times too weak.",
+ "options": {
+  "ktw_units": "W"
+ },
+ "answer": {
+  "maw_head_rise_m": 13.158,
+  "ow1_head_rise_m": 3.091,
+  "temp_top_8m_C": 59.3,
+  "r_37p5C_mid_m": 20.61,
+  "temp_caprock_4m_C": 15.0
+ },
+ "shifts": {
+  "maw_head_rise_m": {
+   "ref": 13.162,
+   "value": 13.158,
+   "shift": 0.000304,
+   "shift_over_tol": 0.006,
+   "beyond_tol": false
+  },
+  "ow1_head_rise_m": {
+   "ref": 3.102,
+   "value": 3.091,
+   "shift": 0.003546,
+   "shift_over_tol": 0.059,
+   "beyond_tol": false
+  },
+  "temp_top_8m_C": {
+   "ref": 58.89,
+   "value": 59.3,
+   "shift": 0.41,
+   "shift_over_tol": 0.41,
+   "beyond_tol": false
+  },
+  "r_37p5C_mid_m": {
+   "ref": 20.45,
+   "value": 20.61,
+   "shift": 0.007824,
+   "shift_over_tol": 0.196,
+   "beyond_tol": false
+  },
+  "temp_caprock_4m_C": {
+   "ref": 16.66,
+   "value": 15.0,
+   "shift": 1.66,
+   "shift_over_tol": 5.533,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "r375_top": 21.12,
+  "r375_bottom": 19.97,
+  "temp_bottom_8m_C": 59.19,
+  "T_top_profile": [
+   60.0,
+   60.0,
+   59.9,
+   59.9,
+   59.9,
+   59.8,
+   59.7,
+   59.5,
+   59.2,
+   58.6,
+   57.3,
+   54.7,
+   49.5,
+   40.4,
+   28.0,
+   18.3
+  ],
+  "T_bot_profile": [
+   60.0,
+   60.0,
+   60.0,
+   59.9,
+   59.9,
+   59.8,
+   59.7,
+   59.5,
+   59.1,
+   58.2,
+   56.6,
+   53.3,
+   47.1,
+   36.8,
+   24.6,
+   17.0
+  ]
+ }
+}

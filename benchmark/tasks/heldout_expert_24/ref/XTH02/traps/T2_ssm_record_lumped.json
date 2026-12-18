@@ -1,0 +1,52 @@
+{
+ "trap": "T2_ssm_record_lumped",
+ "trap_type": "mf6_behavior",
+ "description": "drain salt taken as the sum of all negative entries of the GWT budget-file 'SOURCE-SINK MIX' record, which lumps every SSM package (here also GHB-E outflow)",
+ "variant": {
+  "budget_all_negative_ssm": true
+ },
+ "keys": {
+  "drain_tds_2045_mg_per_L": {
+   "value": 1819.320997506527,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "drain_salt_2045_tonnes": {
+   "value": 1053.9079815511586,
+   "shift": 225.41362452217822,
+   "shift_over_tol": 6.801905849139456
+  },
+  "salt_storage_gain_2026_2045_tonnes": {
+   "value": 10361.899373704531,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "mw3_tds_end2045_mg_per_L": {
+   "value": 2045.0892622839635,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  }
+ },
+ "keys_beyond_tol": [
+  "drain_salt_2045_tonnes"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "drain_tds_2045_mg_per_L": [
+   "rel",
+   0.04
+  ],
+  "drain_salt_2045_tonnes": [
+   "rel",
+   0.04
+  ],
+  "salt_storage_gain_2026_2045_tonnes": [
+   "rel",
+   0.06
+  ],
+  "mw3_tds_end2045_mg_per_L": [
+   "rel",
+   0.04
+  ]
+ }
+}

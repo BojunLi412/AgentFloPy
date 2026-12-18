@@ -1,0 +1,31 @@
+{
+ "trap": "UZE INFILTRATION temperature not set (infiltrating water defaults to 0 degC)",
+ "kwargs": {
+  "set_inf_temp": false
+ },
+ "keys": {
+  "temp_mw1_150d_C": {
+   "value": 5.992826591531792,
+   "ref": 16.940257357160913,
+   "shift": -10.947430765629122,
+   "tol": [
+    "abs",
+    1.0
+   ],
+   "tol_abs": 1.0,
+   "shift_over_tol": 10.947430765629122
+  },
+  "temp_mw2_150d_C": {
+   "value": 4.61638677164936,
+   "ref": 18.568661771188744,
+   "shift": -13.952274999539384,
+   "tol": [
+    "abs",
+    1.0
+   ],
+   "tol_abs": 1.0,
+   "shift_over_tol": 13.952274999539384
+  }
+ },
+ "any_key_outside_tol": true
+}

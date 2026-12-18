@@ -1,0 +1,31 @@
+{
+ "trap": "30 m3/h entered as 30 m3/d",
+ "kwargs": {
+  "q": 30.0
+ },
+ "keys": {
+  "produced_temp_end_C": {
+   "value": 12.810409124570885,
+   "ref": 13.528930797421753,
+   "shift": -0.7185216728508674,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 2.3950722428362248
+  },
+  "recovered_energy_MWh": {
+   "value": 13.648060071642982,
+   "ref": 508.29470522530585,
+   "shift": -494.64664515366286,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "tol_abs": 20.331788209012235,
+   "shift_over_tol": 24.328732921504987
+  }
+ },
+ "any_key_outside_tol": true
+}

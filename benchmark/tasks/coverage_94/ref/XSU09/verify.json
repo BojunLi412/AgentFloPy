@@ -1,0 +1,236 @@
+{
+ "capture_by_path_through_cells": {
+  "largest_difference": 0.0,
+  "cases": [
+   {
+    "case": "base",
+    "reference": 0.25,
+    "by_path": 0.25
+   },
+   {
+    "case": {
+     "k_mult": 0.6,
+     "recharge": 9.0,
+     "porosity": 0.22,
+     "ghb_head": 292.0
+    },
+    "reference": 0.3611111111111111,
+    "by_path": 0.3611111111111111
+   },
+   {
+    "case": {
+     "k_mult": 0.6,
+     "recharge": 9.0,
+     "porosity": 0.22,
+     "ghb_head": 300.0
+    },
+    "reference": 0.2916666666666667,
+    "by_path": 0.2916666666666667
+   },
+   {
+    "case": {
+     "k_mult": 0.6,
+     "recharge": 9.0,
+     "porosity": 0.3,
+     "ghb_head": 292.0
+    },
+    "reference": 0.0,
+    "by_path": 0.0
+   },
+   {
+    "case": {
+     "k_mult": 0.6,
+     "recharge": 9.0,
+     "porosity": 0.3,
+     "ghb_head": 300.0
+    },
+    "reference": 0.0,
+    "by_path": 0.0
+   },
+   {
+    "case": {
+     "k_mult": 0.6,
+     "recharge": 15.0,
+     "porosity": 0.22,
+     "ghb_head": 292.0
+    },
+    "reference": 0.3472222222222222,
+    "by_path": 0.3472222222222222
+   },
+   {
+    "case": {
+     "k_mult": 0.6,
+     "recharge": 15.0,
+     "porosity": 0.22,
+     "ghb_head": 300.0
+    },
+    "reference": 0.3263888888888889,
+    "by_path": 0.3263888888888889
+   },
+   {
+    "case": {
+     "k_mult": 0.6,
+     "recharge": 15.0,
+     "porosity": 0.3,
+     "ghb_head": 292.0
+    },
+    "reference": 0.3472222222222222,
+    "by_path": 0.3472222222222222
+   },
+   {
+    "case": {
+     "k_mult": 0.6,
+     "recharge": 15.0,
+     "porosity": 0.3,
+     "ghb_head": 300.0
+    },
+    "reference": 0.3263888888888889,
+    "by_path": 0.3263888888888889
+   },
+   {
+    "case": {
+     "k_mult": 1.6,
+     "recharge": 9.0,
+     "porosity": 0.22,
+     "ghb_head": 292.0
+    },
+    "reference": 0.25,
+    "by_path": 0.25
+   },
+   {
+    "case": {
+     "k_mult": 1.6,
+     "recharge": 9.0,
+     "porosity": 0.22,
+     "ghb_head": 300.0
+    },
+    "reference": 0.24305555555555555,
+    "by_path": 0.24305555555555555
+   },
+   {
+    "case": {
+     "k_mult": 1.6,
+     "recharge": 9.0,
+     "porosity": 0.3,
+     "ghb_head": 292.0
+    },
+    "reference": 0.1597222222222222,
+    "by_path": 0.1597222222222222
+   },
+   {
+    "case": {
+     "k_mult": 1.6,
+     "recharge": 9.0,
+     "porosity": 0.3,
+     "ghb_head": 300.0
+    },
+    "reference": 0.1111111111111111,
+    "by_path": 0.1111111111111111
+   },
+   {
+    "case": {
+     "k_mult": 1.6,
+     "recharge": 15.0,
+     "porosity": 0.22,
+     "ghb_head": 292.0
+    },
+    "reference": 0.25,
+    "by_path": 0.25
+   },
+   {
+    "case": {
+     "k_mult": 1.6,
+     "recharge": 15.0,
+     "porosity": 0.22,
+     "ghb_head": 300.0
+    },
+    "reference": 0.22916666666666666,
+    "by_path": 0.22916666666666666
+   },
+   {
+    "case": {
+     "k_mult": 1.6,
+     "recharge": 15.0,
+     "porosity": 0.3,
+     "ghb_head": 292.0
+    },
+    "reference": 0.25,
+    "by_path": 0.25
+   },
+   {
+    "case": {
+     "k_mult": 1.6,
+     "recharge": 15.0,
+     "porosity": 0.3,
+     "ghb_head": 300.0
+    },
+    "reference": 0.22916666666666666,
+    "by_path": 0.22916666666666666
+   }
+  ]
+ },
+ "release_at_0.99_of_saturated_thickness": {
+  "answer": {
+   "capture_base": 0.25,
+   "capture_worst": 0.3611111111111111,
+   "capture_best": 0.0,
+   "capture_mean_corners": 0.2339409722222222,
+   "river_discharge_base_cfs": 13.395208634989675,
+   "river_discharge_min_cfs": 8.318579629024553
+  },
+  "change_over_tol": {
+   "capture_base": 0.0,
+   "capture_worst": 0.0,
+   "capture_best": 0.0,
+   "capture_mean_corners": 0.06510416666666574,
+   "river_discharge_base_cfs": 0.0,
+   "river_discharge_min_cfs": 0.0
+  }
+ },
+ "flow_budget_base_ft3_per_d": {
+  "listing": {
+   "WEL_IN": 0.0,
+   "RIV_IN": 0.0,
+   "RIV2_IN": 0.0,
+   "GHB_IN": 633888.0625,
+   "RCH_IN": 666721.4375,
+   "TOTAL_IN": 1300609.5,
+   "WEL_OUT": 83737.5,
+   "RIV_OUT": 59525.90625,
+   "RIV2_OUT": 1157346.0,
+   "GHB_OUT": 0.0,
+   "RCH_OUT": 0.0,
+   "TOTAL_OUT": 1300609.375,
+   "IN-OUT": 0.03396499902009964,
+   "PERCENT_DISCREPANCY": 0.0,
+   "tslen": 9131.2001953125
+  },
+  "river_key_cfs": 13.395208634989675,
+  "river_from_listing_cfs": [
+   0.6889572482638889,
+   13.395208333333333
+  ],
+  "physical_state": {
+   "min_saturated_thickness_layer1_ft": 33.97686371491321,
+   "min_depth_to_water_ft": 6.115426170103717
+  }
+ },
+ "default_exit_solve_tolerance_1e-5": {
+  "answer": {
+   "capture_base": 0.25,
+   "capture_worst": 0.3611111111111111,
+   "capture_best": 0.0,
+   "capture_mean_corners": 0.2326388888888889,
+   "river_discharge_base_cfs": 13.395208634989675,
+   "river_discharge_min_cfs": 8.318579629024553
+  },
+  "change_over_tol": {
+   "capture_base": 0.0,
+   "capture_worst": 0.0,
+   "capture_best": 0.0,
+   "capture_mean_corners": 0.0,
+   "river_discharge_base_cfs": 0.0,
+   "river_discharge_min_cfs": 0.0
+  }
+ }
+}

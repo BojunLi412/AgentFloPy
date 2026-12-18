@@ -1,0 +1,30 @@
+{
+ "trap": "4_default_values_sgm_sgs",
+ "description": "SGM and SGS left at the CSUB defaults 1.7 and 2.0 (not in the handed-over file) instead of 118/62.4 and 131/62.4",
+ "changed": {
+  "sgm_sgs": "default"
+ },
+ "keys": {
+  "subsidence_A_ft": {
+   "reference": 0.198356495132413,
+   "trap": 0.19345903935647327,
+   "shift_over_tol": 0.82
+  },
+  "extra_subsidence_B_ft": {
+   "reference": 0.029061228018725127,
+   "trap": 0.02671011476375207,
+   "shift_over_tol": 2.7
+  },
+  "change_subsidence_C_ft": {
+   "reference": -0.07520616309651589,
+   "trap": -0.07359179054320791,
+   "shift_over_tol": 0.72
+  },
+  "watertable_change_C_ft": {
+   "reference": 1.4583304830750876,
+   "trap": 1.464132123028321,
+   "shift_over_tol": 0.08
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

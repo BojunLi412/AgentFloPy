@@ -1,0 +1,18 @@
+{
+  "trap": "trap3_reach_length_sqrt_cell_area",
+  "kwargs": {
+    "reach_len": "cellsize"
+  },
+  "answer": {
+    "t40_days": 270.5533306349942,
+    "depletion_fraction_180d": 0.3245934156107488
+  },
+  "reference": {
+    "t40_days": 296.5661293568278,
+    "depletion_fraction_180d": 0.30927528004978383
+  },
+  "shift": {
+    "t40_rel": -0.08771331634616653,
+    "dep180_abs": 0.015318135560964952
+  }
+}

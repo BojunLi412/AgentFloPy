@@ -1,0 +1,32 @@
+{
+ "trap": "3_mf6_behavior_thick_times_rnb",
+ "description": "THICK given as the aggregate clay thickness (90 ft / 40 ft) with RNB = n_equiv; CSUB uses THICK x RNB as the system thickness",
+ "changed": {
+  "lens_mode": "equivalent_total"
+ },
+ "keys": {
+  "time_to_limit_days": {
+   "reference": 1910.244983737766,
+   "trap": 2225.1538594014733,
+   "shift_over_tol": 6.59
+  },
+  "subsidence_3yr_ft": {
+   "reference": 0.1125602963886258,
+   "trap": 0.09677447858089072,
+   "shift_over_tol": 5.61
+  },
+  "subsidence_25yr_ft": {
+   "reference": 0.4865633655300456,
+   "trap": 0.7911625301270621,
+   "shift_over_tol": 20.87
+  },
+  "drawdown_25yr_ft": {
+   "reference": 41.96094009658327,
+   "trap": 33.594899989750786,
+   "shift_over_tol": 6.65
+  }
+ },
+ "note": "",
+ "max_abs_budget_discrepancy_pct": 0.0,
+ "moves_a_key_beyond_tol": true
+}

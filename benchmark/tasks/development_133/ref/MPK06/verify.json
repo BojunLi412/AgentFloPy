@@ -1,0 +1,30 @@
+{
+ "base": {
+  "nitrate_gauge_mg_per_L": 6.506440959613849,
+  "nitrate_load_gauge_kg_per_d": 143.1305146149134,
+  "_qout_m3s": 0.25460973037272705,
+  "_c_5yr_earlier": 6.506440946965447,
+  "_net_gw_to_stream_m3s": -0.08203456670606037,
+  "_depth_gauge_m": 0.09970173237671531
+ },
+ "refine2": {
+  "nitrate_gauge_mg_per_L": 6.490017935287765,
+  "nitrate_load_gauge_kg_per_d": 144.37132727286487,
+  "_qout_m3s": 0.2574668441119552,
+  "_c_5yr_earlier": 6.490017922624625,
+  "_net_gw_to_stream_m3s": -0.08489168044528853,
+  "_depth_gauge_m": 0.10037151767672015
+ },
+ "rel_change_conc": -0.0025241179360610965,
+ "rel_change_load": 0.008669099397076994,
+ "sft_budget_terms_g_per_d": {
+  "GWF": 30754.043517314694,
+  "RAINFALL": 0.0,
+  "EVAPORATION": 0.0,
+  "RUNOFF": 0.0,
+  "EXT-INFLOW": 112376.47109759999,
+  "EXT-OUTFLOW": -143130.5146149134,
+  "STORAGE": -1.3361420858615247e-09,
+  "CONSTANT": 0.0
+ }
+}

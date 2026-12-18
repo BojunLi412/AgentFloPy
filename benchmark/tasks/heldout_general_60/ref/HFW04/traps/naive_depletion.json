@@ -1,0 +1,50 @@
+{
+ "variant": "naive_depletion",
+ "trap": "depletion taken as Q(start) - Q(t) from the pumping run, ignoring the natural dry-season recession",
+ "trap_type": "output_extraction",
+ "keys": {
+  "t_depletion_40pct_d": {
+   "reference": 61.650006817999284,
+   "trap_value": 12.64232913309754,
+   "abs_shift": -49.00767768490174,
+   "rel_shift": -0.7949338566916996,
+   "tol": [
+    "rel",
+    0.05
+   ],
+   "shift_over_tol": 15.89867713383399
+  },
+  "depletion_150d_L_per_s": {
+   "reference": 13.007150899390867,
+   "trap_value": 45.11256891403154,
+   "abs_shift": 32.10541801464068,
+   "rel_shift": 2.468289809426613,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 82.27632698088709
+  },
+  "q_gauge_150d_m3_per_s": {
+   "reference": 0.5025326040401419,
+   "trap_value": 0.5025326040401419,
+   "abs_shift": 0.0,
+   "rel_shift": 0.0,
+   "tol": [
+    "rel",
+    0.02
+   ],
+   "shift_over_tol": 0.0
+  }
+ },
+ "keys_outside_tol": [
+  "t_depletion_40pct_d",
+  "depletion_150d_L_per_s"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "q_gauge_steady_m3_per_s": 0.5476451729541735,
+  "h1min_end": 21.16790815115874,
+  "h1_well_end": 22.244337669210307
+ }
+}

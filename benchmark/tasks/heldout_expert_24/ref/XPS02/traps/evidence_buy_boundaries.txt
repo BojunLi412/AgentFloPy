@@ -1,0 +1,15 @@
+A. toe of the 0.5-seawater line after 40 yr (m from the coast):
+   A1_chd_hydraulic_cnc            241.4
+   A2_chd_freshwater_cnc           317.9
+   A3_chd_hydraulic_ssm_only         0.0
+   A4_ghb_aux_CONCENTRATION        239.3
+   A5_ghb_aux_SALINITY               0.0
+B. net GHB flow of a deep brine boundary (m3/d per m; + = into the aquifer):
+   B1_pointwater_elev           -0.023432667260574688
+   B2_pointwater_noelev         -0.05872997604337818
+   B3_freshwater_elev           0.14682493989487538
+   B4_aux_TDS                   -0.14725461741611143
+C. concentration 9 m below the source level, 60 m downstream:
+   C1_ath1_only                 2.803e-02
+   C2_ath2_0.02                 1.052e-07
+   C3_atv_0.02                  2.803e-02

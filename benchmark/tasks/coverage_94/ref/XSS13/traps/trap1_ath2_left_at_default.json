@@ -1,0 +1,41 @@
+{
+ "task": "XSS13",
+ "trap": 1,
+ "name": "ath2_left_at_default",
+ "trap_type": "mf6_behavior",
+ "description": "Vertical transverse dispersivity entered as ATV only (ALH 100, ATH1 10, ATV 1): ATV acts on vertical flow; for water moving along the layers MF6 uses ATH2, which defaults to ATH1 = 10 ft, ten times the stated value.",
+ "keys": {
+  "age_wellfield_yr": {
+   "ref": 100.2739201827219,
+   "value": 91.61357182314768,
+   "shift": -8.660348359574215,
+   "tol_abs": 4.010956807308876,
+   "ratio": 2.159172680142825
+  },
+  "age_pw3_yr": {
+   "ref": 106.44138198916819,
+   "value": 94.57294667905252,
+   "shift": -11.868435310115672,
+   "tol_abs": 4.257655279566728,
+   "ratio": 2.7875519577816643
+  },
+  "age_mw_r7_yr": {
+   "ref": 145.18282599187538,
+   "value": 125.5966873565453,
+   "shift": -19.586138635330073,
+   "tol_abs": 7.259141299593769,
+   "ratio": 2.698134369753367
+  },
+  "age_mw_w2_yr": {
+   "ref": 78.42756590469853,
+   "value": 90.8420973520534,
+   "shift": 12.414531447354875,
+   "tol_abs": 3.9213782952349265,
+   "ratio": 3.1658591731484886
+  }
+ },
+ "max_shift_over_tol": 3.1658591731484886,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

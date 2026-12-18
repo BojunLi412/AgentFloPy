@@ -1,0 +1,5 @@
+phase,days,warm_well_m3_per_h,cold_well_m3_per_h
+charge,150,20,-20
+rest_autumn,32,0,0
+discharge,150,-20,20
+rest_spring,33,0,0

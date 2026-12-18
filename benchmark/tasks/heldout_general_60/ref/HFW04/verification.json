@@ -1,0 +1,3 @@
+{
+ "text": "Time steps 75 / 300 (reference) / 600: t40 62.28 / 61.65 / 61.55 d; depletion 12.985 / 13.007 / 13.011 L/s; gauge flow 0.50253 vs 0.50251 m3/s; the whole-stream (outlet) depletion at 150 d is 16.00 L/s < 25 L/s pumping, as required by mass balance. Trap runs (ref/HFW04/traps/): iconvert0: t_depletion_40pct_d 61.65 -> 0.1481 (20.0 x tol); naive_depletion: depletion_150d_L_per_s 13.01 -> 45.11 (82.3 x tol); outlet_gauge: depletion_150d_L_per_s 13.01 -> 16 (7.7 x tol); recharge_persists: q_gauge_150d_m3_per_s 0.5025 -> 0.5346 (3.2 x tol)."
+}

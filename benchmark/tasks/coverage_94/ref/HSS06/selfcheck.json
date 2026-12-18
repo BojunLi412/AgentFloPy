@@ -1,0 +1,33 @@
+{
+ "parent_inactive_cells": 180,
+ "reservoir_cells": [
+  158,
+  600
+ ],
+ "wall_faces": 180,
+ "exchange_records": 1530,
+ "listing": {
+  "reservoir_seepage_L_per_min": 4882.908680555555,
+  "trench_total_L_per_min": 4882.908680555555,
+  "parent": {
+   "GHB_in": 4188.4194,
+   "CHD_in": 0.0,
+   "FLOW-JA-FACE_in": 6989.5358,
+   "FLOW-JA-FACE-CHD_in": 0.0,
+   "GHB_out": 0.0,
+   "CHD_out": 244.1702,
+   "FLOW-JA-FACE_out": 4146.5666,
+   "FLOW-JA-FACE-CHD_out": 6787.2183
+  },
+  "child": {
+   "GHB_in": 2842.9691,
+   "CHD_in": 0.0,
+   "FLOW-JA-FACE_in": 4146.5666,
+   "FLOW-JA-FACE-CHD_in": 0.0,
+   "GHB_out": 0.0,
+   "CHD_out": 0.0,
+   "FLOW-JA-FACE_out": 6989.5358,
+   "FLOW-JA-FACE-CHD_out": 0.0
+  }
+ }
+}

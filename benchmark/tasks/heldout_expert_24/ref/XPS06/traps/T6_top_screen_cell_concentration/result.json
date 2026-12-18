@@ -1,0 +1,59 @@
+{
+ "trap": "T6_top_screen_cell_concentration",
+ "trap_type": "output_extraction",
+ "description": "Pumped TDS read from the top screened cell instead of the flow-weighted average over the screened cells.",
+ "options": {
+  "wellconc": "top_cell"
+ },
+ "answer": {
+  "tds_pumped_10yr_mgL": 18.3,
+  "brine_inflow_10yr_m3d": 35.89,
+  "years_to_500_mgL": NaN,
+  "z_1gL_below_well_10yr_m": -64.13
+ },
+ "shifts": {
+  "tds_pumped_10yr_mgL": {
+   "ref": 710.1,
+   "value": 18.3,
+   "shift": 0.974229,
+   "shift_over_tol": 12.178,
+   "beyond_tol": true
+  },
+  "brine_inflow_10yr_m3d": {
+   "ref": 35.89,
+   "value": 35.89,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "years_to_500_mgL": {
+   "ref": 5.52,
+   "value": NaN,
+   "shift_over_tol": null,
+   "beyond_tol": true
+  },
+  "z_1gL_below_well_10yr_m": {
+   "ref": -64.13,
+   "value": -64.13,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "net_ghb_m3d": -206.06409916446535,
+  "cw_yearly": [
+   0.5,
+   1.5,
+   2.9,
+   4.6,
+   6.5,
+   8.6,
+   10.8,
+   13.2,
+   15.7,
+   18.3
+  ]
+ }
+}

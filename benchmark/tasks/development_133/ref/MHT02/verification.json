@@ -1,0 +1,30 @@
+{
+ "ref": {
+  "stream_temp_1km_20d_C": 17.235206543749065,
+  "stream_temp_outlet_20d_C": 14.045049648227902
+ },
+ "dt0.125": {
+  "stream_temp_1km_20d_C": 17.23525618255618,
+  "stream_temp_outlet_20d_C": 14.045118931849101
+ },
+ "dx10_dt0.125": {
+  "stream_temp_1km_20d_C": 17.386886558305058,
+  "stream_temp_outlet_20d_C": 14.228147482585808
+ },
+ "upstream": {
+  "stream_temp_1km_20d_C": 17.235200971225485,
+  "stream_temp_outlet_20d_C": 14.045040279618792
+ },
+ "sfe_budget_last_step_J_per_d": {
+  "FLOW-JA-FACE": 0.0,
+  "GWF": 105281935109.97485,
+  "RAINFALL": 0.0,
+  "EVAPORATION": 0.0,
+  "RUNOFF": 0.0,
+  "EXT-INFLOW": 278353152000.00006,
+  "EXT-OUTFLOW": -336446226419.07,
+  "STRMBD-COND": -47163544765.97399,
+  "STORAGE": -25315924.930578988,
+  "CONSTANT": 0.0
+ }
+}

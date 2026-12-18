@@ -1,0 +1,15 @@
+{
+  "trap": "trap3_static_period_not_steady_state",
+  "kwargs": {
+    "sp1_transient": true
+  },
+  "answer": {
+    "K_gouge_m_per_d": 0.015847706908912226
+  },
+  "reference": {
+    "K_gouge_m_per_d": 0.005011484952294922
+  },
+  "shift": {
+    "K_rel": 2.162277660168379
+  }
+}

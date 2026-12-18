@@ -1,0 +1,22 @@
+{
+ "refined_dx1.25_dz0.5_dt10": {
+  "toe_distance_m": 143.03972028347619,
+  "inland_head_m": 1.3710610162708197
+ },
+ "dt10": {
+  "toe_distance_m": 140.0941615250133,
+  "inland_head_m": 1.36647711787589
+ },
+ "upstream_scheme": {
+  "toe_distance_m": 139.4248788191009,
+  "inland_head_m": 1.3605186788540342
+ },
+ "coarse_dx5_dz2": {
+  "toe_distance_m": 134.31644931522024,
+  "inland_head_m": 1.3562133503990985
+ },
+ "reference": {
+  "toe_distance_m": 140.09964057133098,
+  "inland_head_m": 1.3663865094294736
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "task": "HSS06",
+ "trap": 2,
+ "name": "ihc_1_on_split_layers",
+ "trap_type": "exchange_setup",
+ "description": "All horizontal exchange connections entered with IHC = 1 although every parent layer of the alluvium meets four child layers: MF6 then combines the transmissivities of the two cells, each with its own full thickness, instead of using the overlap.",
+ "keys": {
+  "reservoir_seepage_L_per_min": {
+   "ref": 4882.908690592356,
+   "value": 5233.838763696581,
+   "shift": 350.9300731042249,
+   "tol_abs": 146.48726071777068,
+   "ratio": 2.3956354387726826
+  },
+  "trench_inflow_north_L_per_min": {
+   "ref": 2493.952945424587,
+   "value": 2680.7956426899736,
+   "shift": 186.8426972653865,
+   "tol_abs": 74.81858836273761,
+   "ratio": 2.4972764302840145
+  },
+  "trench_inflow_south_L_per_min": {
+   "ref": 2388.9557451582,
+   "value": 2553.0431209950552,
+   "shift": 164.08737583685524,
+   "tol_abs": 71.668672354746,
+   "ratio": 2.289527215247614
+  },
+  "head_pz_a_m": {
+   "ref": 101.1690319398568,
+   "value": 100.3740885935234,
+   "shift": -0.7949433463333975,
+   "tol_abs": 0.25,
+   "ratio": 3.17977338533359
+  },
+  "head_pz_b_m": {
+   "ref": 111.22819078748991,
+   "value": 111.10169400862333,
+   "shift": -0.1264967788665814,
+   "tol_abs": 0.25,
+   "ratio": 0.5059871154663256
+  },
+  "head_pz_c_m": {
+   "ref": 108.98382337119507,
+   "value": 108.3773505947473,
+   "shift": -0.6064727764477738,
+   "tol_abs": 0.25,
+   "ratio": 2.425891105791095
+  }
+ },
+ "max_shift_over_tol": 3.17977338533359,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

@@ -1,0 +1,29 @@
+{
+ "ref_dx10": {
+  "gauge_flow_L_per_s": 67.29727174948906,
+  "well_water_level_m": 21.12869857109529,
+  "_depth_mid": 0.05769600458291535
+ },
+ "dx25": {
+  "gauge_flow_L_per_s": 67.26679413881135,
+  "well_water_level_m": 21.179856474226533,
+  "_depth_mid": 0.05760960573096696
+ },
+ "dx5": {
+  "gauge_flow_L_per_s": 67.30723692656228,
+  "well_water_level_m": 21.100940331733753,
+  "_depth_mid": 0.05772497565439849
+ },
+ "nstp90": {
+  "gauge_flow_L_per_s": 67.20403913832838,
+  "well_water_level_m": 21.124885882056113,
+  "_depth_mid": 0.05766680999943574
+ },
+ "balance_L_per_s": {
+  "inflow": 40.0,
+  "net_gw_exchange": 2.2972717494890738,
+  "from_mvr": 25.0,
+  "sum": 67.29727174948907,
+  "pump_rate": 25.0
+ }
+}

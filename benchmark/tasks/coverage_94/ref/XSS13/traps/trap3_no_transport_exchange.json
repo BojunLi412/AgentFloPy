@@ -1,0 +1,41 @@
+{
+ "task": "XSS13",
+ "trap": 3,
+ "name": "no_transport_exchange",
+ "trap_type": "exchange_setup",
+ "description": "Two transport models without a GWT-GWT exchange: MF6 runs normally, and the water that crosses the GWF-GWF exchange carries no age, so the wellfield model receives its inflow with age 0.",
+ "keys": {
+  "age_wellfield_yr": {
+   "ref": 100.2739201827219,
+   "value": 15.209208619413607,
+   "shift": -85.0647115633083,
+   "tol_abs": 4.010956807308876,
+   "ratio": 21.208084666556626
+  },
+  "age_pw3_yr": {
+   "ref": 106.44138198916819,
+   "value": 9.214567507607429,
+   "shift": -97.22681448156077,
+   "tol_abs": 4.257655279566728,
+   "ratio": 22.835764780716318
+  },
+  "age_mw_r7_yr": {
+   "ref": 145.18282599187538,
+   "value": 145.2424721731571,
+   "shift": 0.059646181281721056,
+   "tol_abs": 7.259141299593769,
+   "ratio": 0.008216699306439859
+  },
+  "age_mw_w2_yr": {
+   "ref": 78.42756590469853,
+   "value": 19.024129817327577,
+   "shift": -59.40343608737095,
+   "tol_abs": 3.9213782952349265,
+   "ratio": 15.148611435819696
+  }
+ },
+ "max_shift_over_tol": 22.835764780716318,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

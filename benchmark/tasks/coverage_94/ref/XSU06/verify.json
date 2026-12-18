@@ -1,0 +1,104 @@
+{
+ "sources_of_wellfield_water_at_end_of_drought": [
+  {
+   "set": 1,
+   "wellfield_m3d": 3888.0,
+   "from_stream_m3d": 2274.0206067699382,
+   "from_lake_m3d": 111.12262510372966,
+   "from_storage_m3d": 1502.8567678069408,
+   "recharge_change_m3d": 0.0,
+   "residual_m3d": -3.193913471477572e-07
+  },
+  {
+   "set": 10,
+   "wellfield_m3d": 3888.0,
+   "from_stream_m3d": 2645.701600632019,
+   "from_lake_m3d": 74.3735813043204,
+   "from_storage_m3d": 1167.9248180508182,
+   "recharge_change_m3d": 0.0,
+   "residual_m3d": -1.284229256270919e-08
+  },
+  {
+   "set": 20,
+   "wellfield_m3d": 3888.0,
+   "from_stream_m3d": 1386.4500498034713,
+   "from_lake_m3d": 149.43018562109137,
+   "from_storage_m3d": 2352.119764318894,
+   "recharge_change_m3d": 0.0,
+   "residual_m3d": -2.565434442658443e-07
+  },
+  {
+   "set": 30,
+   "wellfield_m3d": 3888.0,
+   "from_stream_m3d": 2207.853909654902,
+   "from_lake_m3d": 247.43884520843494,
+   "from_storage_m3d": 1432.7072447089665,
+   "recharge_change_m3d": 0.0,
+   "residual_m3d": -4.2769647734530736e-07
+  }
+ ],
+ "time_step_halved": {
+  "answer": {
+   "gauge_mean_Ls": 105.15134269469135,
+   "gauge_p5_Ls": 64.00473596827545,
+   "prob_below_min": 0.6333333333333333,
+   "drawdown_hollins_p95_m": 1.1895630197153393,
+   "lake_outflow_mean_Ls": 294.7907347403699,
+   "max_wellfield_rate_Ls": null
+  },
+  "prob_below_min_without_wellfield": 0.2,
+  "change_over_tol": {
+   "gauge_mean_Ls": 0.03088298738960751,
+   "gauge_p5_Ls": 0.03249577581733304,
+   "prob_below_min": 0.0,
+   "drawdown_hollins_p95_m": 0.019937562914722522,
+   "lake_outflow_mean_Ls": 0.005945041129005149,
+   "max_wellfield_rate_Ls": 0.0
+  }
+ },
+ "closure_of_the_delivered_model": {
+  "answer": {
+   "gauge_mean_Ls": 105.2814214678472,
+   "gauge_p5_Ls": 64.1089197400405,
+   "prob_below_min": 0.6333333333333333,
+   "drawdown_hollins_p95_m": 1.1883780928754504,
+   "lake_outflow_mean_Ls": 294.8433337317899,
+   "max_wellfield_rate_Ls": null
+  },
+  "prob_below_min_without_wellfield": 0.2,
+  "change_over_tol": {
+   "gauge_mean_Ls": 5.368617557932164e-06,
+   "gauge_p5_Ls": 6.3487729637113505e-06,
+   "prob_below_min": 0.0,
+   "drawdown_hollins_p95_m": 4.349332074232685e-06,
+   "lake_outflow_mean_Ls": 1.5060458167760199e-06,
+   "max_wellfield_rate_Ls": 0.0
+  }
+ },
+ "infeasibility_proof_monotone_response": [
+  {
+   "wellfield_Ls": 0.0,
+   "prob_below_min": 0.2,
+   "gauge_mean_Ls": 133.78081886408953,
+   "all_sets_lower_than_at_previous_rate": true
+  },
+  {
+   "wellfield_Ls": 15.0,
+   "prob_below_min": 0.3333333333333333,
+   "gauge_mean_Ls": 124.21256072675537,
+   "all_sets_lower_than_at_previous_rate": true
+  },
+  {
+   "wellfield_Ls": 30.0,
+   "prob_below_min": 0.4666666666666667,
+   "gauge_mean_Ls": 114.68533441261188,
+   "all_sets_lower_than_at_previous_rate": true
+  },
+  {
+   "wellfield_Ls": 45.0,
+   "prob_below_min": 0.6333333333333333,
+   "gauge_mean_Ls": 105.28139885922454,
+   "all_sets_lower_than_at_previous_rate": true
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "trap": "1_mf6_wel_bound_ignored",
+ "description": "Daily rates written to the WEL 'BOUND' array (classic MF6 API examples). In MF6 6.8.1 the well rate lives in the separate 'Q' array; writes to BOUND are silently ignored, so the wells keep the rate written in the WEL input file.",
+ "answer": {
+  "total_pumped_mgal": 172.8,
+  "q_day61_gpm": 1000.0,
+  "q_day120_gpm": 1000.0,
+  "max_h_pz1_days31_60_ft": 88.99228072350179,
+  "pond_seepage_day120_gpm": 71.51166574225944
+ },
+ "shifts": {
+  "total_pumped_mgal": {
+   "value": 172.8,
+   "reference": 380.346328437333,
+   "shift": 0.5456772234138417,
+   "shift_over_tol": 27.283861170692084
+  },
+  "q_day61_gpm": {
+   "value": 1000.0,
+   "reference": 2379.3589291571943,
+   "shift": 0.5797187268613503,
+   "shift_over_tol": 28.985936343067515
+  },
+  "q_day120_gpm": {
+   "value": 1000.0,
+   "reference": 2734.4474775739636,
+   "shift": 0.6342954076824278,
+   "shift_over_tol": 31.714770384121387
+  },
+  "max_h_pz1_days31_60_ft": {
+   "value": 88.99228072350179,
+   "reference": 83.69665690655094,
+   "shift": 5.295623816950851,
+   "shift_over_tol": 52.95623816950851
+  },
+  "pond_seepage_day120_gpm": {
+   "value": 71.51166574225944,
+   "reference": 258.79026696627955,
+   "shift": 0.7236694154669371,
+   "shift_over_tol": 14.473388309338741
+  }
+ },
+ "moved_beyond_tol": [
+  "total_pumped_mgal",
+  "q_day61_gpm",
+  "q_day120_gpm",
+  "max_h_pz1_days31_60_ft",
+  "pond_seepage_day120_gpm"
+ ]
+}

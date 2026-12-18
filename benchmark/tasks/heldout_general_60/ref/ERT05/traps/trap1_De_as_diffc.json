@@ -1,0 +1,17 @@
+{
+ "override": {
+  "divide_by_porosity": false
+ },
+ "answer": {
+  "conc_0p30m_25yr_mg_per_L": 15.645589573140215,
+  "mass_into_clay_25yr_g_per_m2": 26.567415592476227
+ },
+ "rel_shift": {
+  "conc_0p30m_25yr_mg_per_L": -0.32876693843475735,
+  "mass_into_clay_25yr_g_per_m2": -0.33177629299357203
+ },
+ "shift_over_tol": {
+  "conc_0p30m_25yr_mg_per_L": 10.958897947825246,
+  "mass_into_clay_25yr_g_per_m2": 11.059209766452401
+ }
+}

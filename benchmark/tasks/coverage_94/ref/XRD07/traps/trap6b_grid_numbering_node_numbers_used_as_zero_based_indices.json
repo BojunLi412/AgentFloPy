@@ -1,0 +1,25 @@
+{
+ "what": "Node numbers of benzene_2026.csv (counted from 1, as in the MODFLOW files) used directly as 0-based array indices: the start plume is shifted by one node.",
+ "options": {
+  "node_base": 0
+ },
+ "answer": {
+  "c_mwa_30yr_ug_L": 4.311046426498441,
+  "c_mwc_2yr_ug_L": 3.207354358668025,
+  "t_mwb_below_10_yr": 10.177145762796137,
+  "mass_degraded_kg": 55.70151200142647
+ },
+ "reference": {
+  "c_mwa_30yr_ug_L": 4.311,
+  "c_mwc_2yr_ug_L": 5.4822,
+  "t_mwb_below_10_yr": 10.7371,
+  "mass_degraded_kg": 55.7129
+ },
+ "shift_in_units_of_tol": {
+  "c_mwa_30yr_ug_L": 0.0,
+  "c_mwc_2yr_ug_L": 4.15,
+  "t_mwb_below_10_yr": 1.04,
+  "mass_degraded_kg": 0.01
+ },
+ "fails": true
+}

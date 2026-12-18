@@ -1,0 +1,46 @@
+{
+ "task": "XSS10",
+ "trap": 1,
+ "name": "tvk_k_only",
+ "trap_type": "mf6_behavior",
+ "description": "Curtain cells changed with a TVK entry for K alone: K22 and K33 keep the absolute values NPF derived from the delivered ratios, so the conductance across the curtain (y direction) does not change at all.",
+ "keys": {
+  "pza_head_before_m": {
+   "ref": 285.799972384,
+   "value": 285.799972384,
+   "shift": 0.0,
+   "tol_abs": 0.1,
+   "ratio": 0.0
+  },
+  "pza_head_day45_m": {
+   "ref": 282.198757862,
+   "value": 285.825448826,
+   "shift": 3.6266909640000335,
+   "tol_abs": 0.1,
+   "ratio": 36.266909640000335
+  },
+  "gallery_inflow_day50_L_per_min": {
+   "ref": 154.46333210533058,
+   "value": 178.7368410487577,
+   "shift": 24.273508943427117,
+   "tol_abs": 3.0892666421066117,
+   "ratio": 7.857369322731783
+  },
+  "pzb_peak_flood_m": {
+   "ref": 280.617616723,
+   "value": 282.430059419,
+   "shift": 1.8124426959999482,
+   "tol_abs": 0.1,
+   "ratio": 18.124426959999482
+  },
+  "day_pza_below_280_m": {
+   "ref": null,
+   "value": null,
+   "ratio": null
+  }
+ },
+ "max_shift_over_tol": 36.266909640000335,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

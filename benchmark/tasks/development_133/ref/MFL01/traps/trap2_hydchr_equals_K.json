@@ -1,0 +1,21 @@
+{
+  "trap": "trap2_hydchr_equals_K",
+  "kwargs": {
+    "hydchr_trap": true
+  },
+  "answer": {
+    "h_obsW_m": 42.47826377513519,
+    "h_obsE_m": 35.73234551215702,
+    "q_river_m3_per_d": 4540.364876084157
+  },
+  "reference": {
+    "h_obsW_m": 42.10684498703528,
+    "h_obsE_m": 36.16472365081598,
+    "q_river_m3_per_d": 4929.743692947823
+  },
+  "shift": {
+    "h_obsW_m": 0.37141878809990914,
+    "h_obsE_m": -0.4323781386589616,
+    "q_river_m3_per_d": -389.37881686366563
+  }
+}

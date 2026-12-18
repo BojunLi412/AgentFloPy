@@ -1,0 +1,15 @@
+{
+  "trap": "trap4_riverbed_conductance_per_metre_used_per_cell",
+  "kwargs": {
+    "cond_per_cell": true
+  },
+  "answer": {
+    "Q_total_gpm": 568.8858032226562
+  },
+  "reference": {
+    "Q_total_gpm": 674.1256713867188
+  },
+  "shift": {
+    "Q_rel": -0.1561131293925916
+  }
+}

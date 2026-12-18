@@ -1,0 +1,11 @@
+{
+ "ext_compaction_1950_2020_ft": 9.6941,
+ "subsidence_1950_2020_ft": 12.3008,
+ "ext_compaction_2012_2016_ft": 1.3766,
+ "ext_compaction_2016_2020_ft": -0.0967,
+ "clay_compaction_1950_2020_ft": 0.6394,
+ "verified": true,
+ "issues": [
+  "hydrograph.csv: depth_to_water_ft column is in metres (1950 value 6.10 = 20 ft, consistent with the stated 1950 head of 100 ft amsl); converted to feet"
+ ]
+}

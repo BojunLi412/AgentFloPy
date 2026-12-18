@@ -1,0 +1,74 @@
+{
+ "reference_SI": {
+  "peak_outflow_cfs": 17.167404914059517,
+  "time_of_peak_min": 65.0,
+  "runoff_depth_in": 0.9516495459808262,
+  "infiltration_depth_in": 1.4784225488507798,
+  "max_depth_outlet_in": 1.2476768569690648
+ },
+ "water_balance_in": {
+  "rain": 2.430047244035433,
+  "runoff": 0.9516495459808262,
+  "infiltration": 1.4784225488507798,
+  "olf_storage_end": -2.4850796173092604e-05,
+  "gwf_storage_gain": 1.4784222044191022
+ },
+ "ft_seconds_cdb_width_compensated": {
+  "peak_outflow_cfs": 17.167021967243272,
+  "time_of_peak_min": 65.0,
+  "runoff_depth_in": 0.9516295087549229,
+  "infiltration_depth_in": 1.4784572487906436,
+  "max_depth_outlet_in": 1.2476576888566342
+ },
+ "dt_15s": {
+  "peak_outflow_cfs": 17.50790505758803,
+  "time_of_peak_min": 65.0,
+  "runoff_depth_in": 0.9533884255007183,
+  "infiltration_depth_in": 1.4766644136213138,
+  "max_depth_outlet_in": 1.2709491020809764
+ },
+ "dt_60s": {
+  "peak_outflow_cfs": 16.578983352093356,
+  "time_of_peak_min": 65.0,
+  "runoff_depth_in": 0.9482858412036257,
+  "infiltration_depth_in": 1.4817792684464393,
+  "max_depth_outlet_in": 1.2088699598098174
+ },
+ "grid_10ft": {
+  "peak_outflow_cfs": 17.698338833333203,
+  "time_of_peak_min": 65.0,
+  "runoff_depth_in": 0.9604909446871622,
+  "infiltration_depth_in": 1.4695773332037665,
+  "max_depth_outlet_in": 1.316193314029988
+ },
+ "relative_change_vs_reference": {
+  "ft_seconds_cdb_width_compensated": {
+   "peak_outflow_cfs": -2.2306622239185744e-05,
+   "time_of_peak_min": 0.0,
+   "runoff_depth_in": -2.1055257145756627e-05,
+   "infiltration_depth_in": 2.3470921686555064e-05,
+   "max_depth_outlet_in": -1.536304238037932e-05
+  },
+  "dt_15s": {
+   "peak_outflow_cfs": 0.01983410685733021,
+   "time_of_peak_min": 0.0,
+   "runoff_depth_in": 0.0018272267635035375,
+   "infiltration_depth_in": -0.0011891967089061545,
+   "max_depth_outlet_in": 0.018652461959137414
+  },
+  "dt_60s": {
+   "peak_outflow_cfs": -0.03427551018408519,
+   "time_of_peak_min": 0.0,
+   "runoff_depth_in": -0.0035346045100391036,
+   "infiltration_depth_in": 0.0022704737547926965,
+   "max_depth_outlet_in": -0.031103323703157895
+  },
+  "grid_10ft": {
+   "peak_outflow_cfs": 0.03092685947186281,
+   "time_of_peak_min": 0.0,
+   "runoff_depth_in": 0.009290603608940493,
+   "infiltration_depth_in": -0.005982873877220683,
+   "max_depth_outlet_in": 0.054915226389121
+  }
+ }
+}

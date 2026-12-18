@@ -1,0 +1,18 @@
+{
+  "scan Q -> max footprint head": {
+    "0": 10.275422838619804,
+    "200": 9.025903764367529,
+    "400": 7.802523884594398,
+    "600": 6.218959228684364,
+    "700": 5.236886767542569
+  },
+  "max head at Q*": 5.500160267852981,
+  "max head at 0.99 Q*": 5.567636710791971,
+  "controlling cell centre (x, y)": [
+    775.0,
+    395.0
+  ],
+  "Q* with dvclose 1e-8": 674.1256713867188,
+  "Q* with standard (non-Newton) formulation": 671.1959838867188,
+  "min head in well cells at Q* (aquifer bottom -4 m)": 2.4084971722845223
+}

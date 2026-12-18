@@ -1,0 +1,36 @@
+{
+ "trap": "W/m/K conductivities entered without x86400",
+ "kwargs": {
+  "wpk": 1.0
+ },
+ "keys": {
+  "max_rate_L_per_s": {
+   "value": 10.73382568359375,
+   "ref": 13.42120361328125,
+   "shift": -2.6873779296875,
+   "tol": [
+    "rel",
+    0.05
+   ],
+   "tol_abs": 0.6710601806640626,
+   "shift_over_tol": 4.004675001023225
+  },
+  "extraction_temp_5yr_C": {
+   "value": 14.96619974687508,
+   "ref": 15.395102819729676,
+   "shift": -0.4289030728545953,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 1.4296769095153177
+  }
+ },
+ "full_result": {
+  "max_rate_L_per_s": 10.73382568359375,
+  "extraction_temp_5yr_C": 14.96619974687508,
+  "neighbour_temp_5yr_C": 13.500329150444868
+ },
+ "any_key_outside_tol": true
+}

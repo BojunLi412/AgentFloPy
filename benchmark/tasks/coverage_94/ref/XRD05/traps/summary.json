@@ -1,0 +1,230 @@
+{
+ "trap1_mf6_behavior_tvk_changes_K_but_not_K33": {
+  "what": "TVK lists only K for the grout cells: the vertical conductivity of the window keeps its old value and the window still leaks (identical to no grouting at all, see trap1b).",
+  "options": {
+   "tvk_k33": false
+  },
+  "answer": {
+   "mass_removed_lb": 7.386485884068734,
+   "c_ew1_10yr_ug_L": 21.60350078432048,
+   "c_mw5_10yr_ug_L": 3.2799840134443112,
+   "capture_fraction_ew1": 0.3125
+  },
+  "reference": {
+   "mass_removed_lb": 7.314,
+   "c_ew1_10yr_ug_L": 23.6891,
+   "c_mw5_10yr_ug_L": 37.5748,
+   "capture_fraction_ew1": 0.3438
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_lb": 0.1,
+   "c_ew1_10yr_ug_L": 1.1,
+   "c_mw5_10yr_ug_L": 9.13,
+   "capture_fraction_ew1": 0.63
+  },
+  "fails": true
+ },
+ "trap1b_no_grouting_for_comparison": {
+  "what": "No TVK at all (window never sealed).",
+  "options": {
+   "grout": false
+  },
+  "answer": {
+   "mass_removed_lb": 7.3844958960358404,
+   "c_ew1_10yr_ug_L": 21.594996521459777,
+   "c_mw5_10yr_ug_L": 2.969906893300031,
+   "capture_fraction_ew1": 0.3125
+  },
+  "reference": {
+   "mass_removed_lb": 7.314,
+   "c_ew1_10yr_ug_L": 23.6891,
+   "c_mw5_10yr_ug_L": 37.5748,
+   "capture_fraction_ew1": 0.3438
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_lb": 0.1,
+   "c_ew1_10yr_ug_L": 1.1,
+   "c_mw5_10yr_ug_L": 9.21,
+   "capture_fraction_ew1": 0.63
+  },
+  "fails": true
+ },
+ "trap2_mf6_behavior_no_mwt_for_the_open_borehole": {
+  "what": "GWT without an MWT package: the water that the open borehole OW-3 takes from the upper sand leaves at the cell concentration, the water it puts into the gravel enters with concentration zero.",
+  "options": {
+   "mwt": false
+  },
+  "answer": {
+   "mass_removed_lb": 4.568634226302905,
+   "c_ew1_10yr_ug_L": 23.51161571843834,
+   "c_mw5_10yr_ug_L": 36.954994748276775,
+   "capture_fraction_ew1": 0.34375
+  },
+  "reference": {
+   "mass_removed_lb": 7.314,
+   "c_ew1_10yr_ug_L": 23.6891,
+   "c_mw5_10yr_ug_L": 37.5748,
+   "capture_fraction_ew1": 0.3438
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_lb": 3.75,
+   "c_ew1_10yr_ug_L": 0.09,
+   "c_mw5_10yr_ug_L": 0.16,
+   "capture_fraction_ew1": 0.0
+  },
+  "fails": true
+ },
+ "trap3_mf6_behavior_ath2_defaults_to_ath1": {
+  "what": "DSP with ALH = 10, ATH1 = 1 and ATV = 0.1 only: ATH2 (transverse vertical dispersivity for horizontal flow) silently takes the value of ATH1 = 1 ft.",
+  "options": {
+   "dsp": {
+    "ath2": null,
+    "atv": 0.1
+   }
+  },
+  "answer": {
+   "mass_removed_lb": 7.403975819550798,
+   "c_ew1_10yr_ug_L": 21.166468467510228,
+   "c_mw5_10yr_ug_L": 70.24399618828137,
+   "capture_fraction_ew1": 0.34375
+  },
+  "reference": {
+   "mass_removed_lb": 7.314,
+   "c_ew1_10yr_ug_L": 23.6891,
+   "c_mw5_10yr_ug_L": 37.5748,
+   "capture_fraction_ew1": 0.3438
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_lb": 0.12,
+   "c_ew1_10yr_ug_L": 1.33,
+   "c_mw5_10yr_ug_L": 8.69,
+   "capture_fraction_ew1": 0.0
+  },
+  "fails": true
+ },
+ "trap4_weak_sink_particles_pass_the_ew1_cells": {
+  "what": "PRT default: EW-1 takes only part of the water passing its two cells (weak sinks), so no particle stops there.",
+  "options": {
+   "stop_rule": "none"
+  },
+  "answer": {
+   "mass_removed_lb": 7.313982503663704,
+   "c_ew1_10yr_ug_L": 23.6891146819552,
+   "c_mw5_10yr_ug_L": 37.57483694803667,
+   "capture_fraction_ew1": 0.0
+  },
+  "reference": {
+   "mass_removed_lb": 7.314,
+   "c_ew1_10yr_ug_L": 23.6891,
+   "c_mw5_10yr_ug_L": 37.5748,
+   "capture_fraction_ew1": 0.3438
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_lb": 0.0,
+   "c_ew1_10yr_ug_L": 0.0,
+   "c_mw5_10yr_ug_L": 0.0,
+   "capture_fraction_ew1": 6.88
+  },
+  "fails": true
+ },
+ "trap5_cell_vs_wellbore_concentration_of_the_layer3_cell": {
+  "what": "Correct model, but the pumped-water concentration is read from the upper screened cell instead of the well (MWT) concentration, which is the flow-weighted mix of both screened layers.",
+  "options": {},
+  "answer": {
+   "mass_removed_lb": 7.313982503663704,
+   "c_ew1_10yr_ug_L": 46.71412223095708,
+   "c_mw5_10yr_ug_L": 37.57483694803667,
+   "capture_fraction_ew1": 0.34375
+  },
+  "reference": {
+   "mass_removed_lb": 7.314,
+   "c_ew1_10yr_ug_L": 23.6891,
+   "c_mw5_10yr_ug_L": 37.5748,
+   "capture_fraction_ew1": 0.3438
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_lb": 0.0,
+   "c_ew1_10yr_ug_L": 12.15,
+   "c_mw5_10yr_ug_L": 0.0,
+   "capture_fraction_ew1": 0.0
+  },
+  "fails": true
+ },
+ "trap6_missing_ssm_boundary_inflow_without_concentration": {
+  "what": "No auxiliary concentration / SSM entry for the GHB inflow: the gravel inflow is clean.",
+  "options": {
+   "ghb_conc": false
+  },
+  "answer": {
+   "mass_removed_lb": 6.1987613498216545,
+   "c_ew1_10yr_ug_L": 9.860900757350054,
+   "c_mw5_10yr_ug_L": 37.15771001354661,
+   "capture_fraction_ew1": 0.34375
+  },
+  "reference": {
+   "mass_removed_lb": 7.314,
+   "c_ew1_10yr_ug_L": 23.6891,
+   "c_mw5_10yr_ug_L": 37.5748,
+   "capture_fraction_ew1": 0.3438
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_lb": 1.52,
+   "c_ew1_10yr_ug_L": 7.3,
+   "c_mw5_10yr_ug_L": 0.11,
+   "capture_fraction_ew1": 0.0
+  },
+  "fails": true
+ },
+ "trap7_package_geometry_ew1_connected_to_layer_3_only": {
+  "what": "EW-1 connected to layer 3 only although its screen (-12 to -34 ft) spans layers 3 and 4.",
+  "options": {
+   "ew_layers": [
+    3
+   ]
+  },
+  "answer": {
+   "mass_removed_lb": 12.866346856591333,
+   "c_ew1_10yr_ug_L": 39.34657578036584,
+   "c_mw5_10yr_ug_L": 37.55570728236074,
+   "capture_fraction_ew1": 0.5625
+  },
+  "reference": {
+   "mass_removed_lb": 7.314,
+   "c_ew1_10yr_ug_L": 23.6891,
+   "c_mw5_10yr_ug_L": 37.5748,
+   "capture_fraction_ew1": 0.3438
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_lb": 7.59,
+   "c_ew1_10yr_ug_L": 8.26,
+   "c_mw5_10yr_ug_L": 0.01,
+   "capture_fraction_ew1": 4.37
+  },
+  "fails": true
+ },
+ "trap8_unit_conversion_mass_without_litres_per_cubic_foot": {
+  "what": "Model mass (ug/L x ft3) converted to pounds as if it were micrograms (factor 28.3 L/ft3 forgotten).",
+  "options": {
+   "lb": 2.20462262e-09
+  },
+  "answer": {
+   "mass_removed_lb": 0.25829085080212866,
+   "c_ew1_10yr_ug_L": 23.6891146819552,
+   "c_mw5_10yr_ug_L": 37.57483694803667,
+   "capture_fraction_ew1": 0.34375
+  },
+  "reference": {
+   "mass_removed_lb": 7.314,
+   "c_ew1_10yr_ug_L": 23.6891,
+   "c_mw5_10yr_ug_L": 37.5748,
+   "capture_fraction_ew1": 0.3438
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_lb": 9.65,
+   "c_ew1_10yr_ug_L": 0.0,
+   "c_mw5_10yr_ug_L": 0.0,
+   "capture_fraction_ew1": 0.0
+  },
+  "fails": true
+ }
+}

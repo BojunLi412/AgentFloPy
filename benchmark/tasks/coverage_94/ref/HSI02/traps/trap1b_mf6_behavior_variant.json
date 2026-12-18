@@ -1,0 +1,38 @@
+{
+ "trap": "trap1b_mf6_behavior_variant",
+ "wrong_setup": "edge heads below the interface entered as SEAWAT-style equivalent freshwater heads",
+ "answer": {
+  "days_to_250_seasonal": 65.27433232194703,
+  "cl_end_season2_mgL": 8026.8,
+  "days_to_250_continuous": 132.68092338374845
+ },
+ "reference": {
+  "days_to_250_seasonal": 412.0,
+  "cl_end_season2_mgL": 495.9,
+  "days_to_250_continuous": null
+ },
+ "shift_in_units_of_tol": {
+  "days_to_250_seasonal": -14.03,
+  "cl_end_season2_mgL": 101.24,
+  "days_to_250_continuous": "WRONG: a number (132.7) where the reference is null"
+ },
+ "normal_termination": true,
+ "diag_A": {
+  "mf6_seconds": 29.3,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_ft": 0.4279610159806052,
+  "head_max_ft": 2.875
+ },
+ "diag_B": {
+  "mf6_seconds": 26.5,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_ft": 0.4159047137391771,
+  "head_max_ft": 2.875
+ },
+ "season_end_A": [
+  2277.67,
+  8026.8,
+  9219.67
+ ],
+ "max_chloride_continuous_mgL": 9073.1704427271
+}

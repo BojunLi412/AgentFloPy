@@ -1,0 +1,12 @@
+{
+ "reference": {
+  "travel_time_d": 6088.358241850309
+ },
+ "closed_form_d": 6088.35824342049,
+ "rel_diff_closed_form": 2.5789892443839335e-10,
+ "long_stress_period_without_extend_tracking_d": 6088.358241850309,
+ "grid_x3_time_to_x980_note": "refined grid ends tracking at x = 986.67 m (first refined river cell)",
+ "grid_x3_d": 6122.256681332017,
+ "grid_x3_closed_form_to_x986.67_d": 6122.256678347383,
+ "rel_diff_default_solver": 0.006779938473346125
+}

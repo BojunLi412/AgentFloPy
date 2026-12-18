@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "recharge_to_water_table_m3": 56019.05316546284,
+  "total_et_m3": 280737.21652155224
+ },
+ "reference_script": "ref/MPK05/model.py",
+ "verification": "Time-step and wave convergence: daily steps recharge 56019 m3 / ET 280737 m3; half-day steps 55935 / 280614 (-0.15 % / -0.04 %); 6 steps per month 56773 / 281787 (+1.3 % / +0.4 %); 80 wave sets / 14 trailing waves 56019 / 280738; grid is specified, but a 25 m grid gives 56360 / 280436 (+0.6 % / -0.1 %), all < tol/2. Traps (ref/MPK05/traps/trap_results.json): thti left at residual 0.08 -> recharge 1134 m3 (-98 %, 19.6x tol), ET -33 % (11x tol); no LINEAR_GWET -> ET 252551 m3 (-10.0 %, 3.3x tol; recharge +1.5 %, 0.3x tol)."
+}

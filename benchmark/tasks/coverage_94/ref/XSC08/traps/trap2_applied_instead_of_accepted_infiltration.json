@@ -1,0 +1,16 @@
+{
+ "what": "infiltrated volume and delivered heat taken from the applied rate (schedule, or the UZF / UZE budget term INFILTRATION) without the rejected part (REJ-INF)",
+ "keys": {
+  "infiltrated_winter_1000m3": {
+   "reference": 547.5,
+   "trap": 709.56,
+   "shift_in_tol": 9.87
+  },
+  "heat_delivered_change_MWh": {
+   "reference": -2692.0437,
+   "trap": -1970.0364,
+   "shift_in_tol": 8.94
+  }
+ },
+ "max_abs_shift_in_tol": 9.87
+}

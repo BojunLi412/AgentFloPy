@@ -1,0 +1,162 @@
+{
+ "reference": {
+  "head_p12_ref_m": 425.83749683012604,
+  "river_volume_change_1000m3": 153.49073052971065,
+  "drawdown_p7_end_m": -0.2064217796533967,
+  "river_gain_change_Ls": 5.96606239073072
+ },
+ "runtime_reference_s": 4.7,
+ "variants": {
+  "nstp_12": {
+   "head_p12_ref_m": {
+    "value": 425.8313,
+    "change_in_tol": -0.206
+   },
+   "river_volume_change_1000m3": {
+    "value": 153.208,
+    "change_in_tol": -0.037
+   },
+   "drawdown_p7_end_m": {
+    "value": -0.2071,
+    "change_in_tol": -0.05
+   },
+   "river_gain_change_Ls": {
+    "value": 6.0063,
+    "change_in_tol": 0.135
+   }
+  },
+  "nstp_24": {
+   "head_p12_ref_m": {
+    "value": 425.828,
+    "change_in_tol": -0.317
+   },
+   "river_volume_change_1000m3": {
+    "value": 153.0541,
+    "change_in_tol": -0.057
+   },
+   "drawdown_p7_end_m": {
+    "value": -0.2075,
+    "change_in_tol": -0.075
+   },
+   "river_gain_change_Ls": {
+    "value": 6.0283,
+    "change_in_tol": 0.208
+   }
+  },
+  "sy_also_in_silt_cells": {
+   "head_p12_ref_m": {
+    "value": 425.8375,
+    "change_in_tol": 0.0
+   },
+   "river_volume_change_1000m3": {
+    "value": 153.4907,
+    "change_in_tol": 0.0
+   },
+   "drawdown_p7_end_m": {
+    "value": -0.2064,
+    "change_in_tol": 0.0
+   },
+   "river_gain_change_Ls": {
+    "value": 5.9661,
+    "change_in_tol": 0.0
+   }
+  },
+  "ss_of_water_4.6e-6": {
+   "head_p12_ref_m": {
+    "value": 425.8375,
+    "change_in_tol": 0.0
+   },
+   "river_volume_change_1000m3": {
+    "value": 153.499,
+    "change_in_tol": 0.001
+   },
+   "drawdown_p7_end_m": {
+    "value": -0.2064,
+    "change_in_tol": 0.0
+   },
+   "river_gain_change_Ls": {
+    "value": 5.966,
+    "change_in_tol": -0.0
+   }
+  },
+  "grid_25m": {
+   "head_p12_ref_m": {
+    "value": 425.8433,
+    "change_in_tol": 0.194
+   },
+   "river_volume_change_1000m3": {
+    "value": 153.8216,
+    "change_in_tol": 0.043
+   },
+   "drawdown_p7_end_m": {
+    "value": -0.2119,
+    "change_in_tol": -0.38
+   },
+   "river_gain_change_Ls": {
+    "value": 5.9723,
+    "change_in_tol": 0.021
+   }
+  },
+  "grid_25m_nstp_12": {
+   "head_p12_ref_m": {
+    "value": 425.8371,
+    "change_in_tol": -0.014
+   },
+   "river_volume_change_1000m3": {
+    "value": 153.5338,
+    "change_in_tol": 0.006
+   },
+   "drawdown_p7_end_m": {
+    "value": -0.2127,
+    "change_in_tol": -0.431
+   },
+   "river_gain_change_Ls": {
+    "value": 6.0124,
+    "change_in_tol": 0.155
+   }
+  },
+  "alternative_fill_by_wells": {
+   "head_p12_ref_m": {
+    "value": 425.8375,
+    "change_in_tol": 0.0
+   },
+   "river_volume_change_1000m3": {
+    "value": 153.4915,
+    "change_in_tol": 0.0
+   },
+   "drawdown_p7_end_m": {
+    "value": -0.2064,
+    "change_in_tol": 0.0
+   },
+   "river_gain_change_Ls": {
+    "value": 5.9661,
+    "change_in_tol": -0.0
+   }
+  }
+ },
+ "fill_volume_m3": {
+  "stage1": 703589.6768892937,
+  "stage2": 508292.6548647899
+ },
+ "water_balance_difference_m3": {
+  "d_chd_inflow": 1687510.9409960695,
+  "d_recharge": -298519.6881943783,
+  "d_river_outflow": 153490.73052971065,
+  "net_inflow_difference": 1235500.5222719805,
+  "storage_difference_at_end_by_hand_from_heads": 1235517.056506105,
+  "closure_error_m3": -16.53423412446864
+ },
+ "states": {
+  "ref": {
+   "hmin_layer1": 424.05514129639255,
+   "hmax": 428.0,
+   "max_budget_discrepancy_pct": 0.0
+  },
+  "pit": {
+   "hmin_layer1": 424.05022752502634,
+   "hmax": 428.0,
+   "max_budget_discrepancy_pct": 0.0
+  },
+  "lake_level_end_m": 426.77583660080285
+ }
+}

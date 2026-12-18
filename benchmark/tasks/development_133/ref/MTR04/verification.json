@@ -1,0 +1,38 @@
+{
+  "reference": {
+    "plant_blend_no3n_15yr_mg_per_L": 9.389601813935295,
+    "pw2_no3n_15yr_mg_per_L": 8.505734231907345
+  },
+  "budget_blend_check": 9.389601815070815,
+  "gwt_listing_blend_check": 9.389601817440123,
+  "dt5": {
+    "plant_blend_no3n_15yr_mg_per_L": {
+      "value": 9.390332322432148,
+      "rel_change": 7.779973116307871e-05
+    },
+    "pw2_no3n_15yr_mg_per_L": {
+      "value": 8.506647363818397,
+      "rel_change": 0.00010735486039831464
+    }
+  },
+  "dt20": {
+    "plant_blend_no3n_15yr_mg_per_L": {
+      "value": 9.388120301918137,
+      "rel_change": -0.00015778219849098236
+    },
+    "pw2_no3n_15yr_mg_per_L": {
+      "value": 8.503882351392651,
+      "rel_change": -0.00021772141759936523
+    }
+  },
+  "d10m": {
+    "plant_blend_no3n_15yr_mg_per_L": {
+      "value": 9.42945780576147,
+      "rel_change": 0.004244694569158748
+    },
+    "pw2_no3n_15yr_mg_per_L": {
+      "value": 8.540734255079288,
+      "rel_change": 0.004114873827193898
+    }
+  }
+}

@@ -1,0 +1,6 @@
+reviewer set 1: natural wordings matched 32/32; unrelated questions matched 0/12
+reviewer set 2: natural wordings matched 20/20; unrelated questions matched 0/12
+own set: natural wordings matched 20/20; unrelated questions matched 0/12
+own set 3: natural wordings matched 22/22; unrelated questions matched 0/0
+own set 4: natural wordings matched 16/16; unrelated questions matched 0/12
+ALL NATURAL WORDINGS MATCH, NO UNRELATED QUESTION MATCHES

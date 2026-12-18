@@ -1,0 +1,93 @@
+{
+ "days": {
+  "stage_starts": [
+   0,
+   365,
+   912
+  ],
+  "pumping_stops": 1461,
+  "end": 6940
+ },
+ "new_cells_per_stage": [
+  78,
+  24,
+  83
+ ],
+ "new_cells_layers": [
+  [
+   1
+  ],
+  [
+   2
+  ],
+  [
+   1
+  ]
+ ],
+ "drains_per_stage": [
+  78,
+  78,
+  161
+ ],
+ "drain_elevations_per_stage": [
+  [
+   170.0
+  ],
+  [
+   140.0,
+   170.0
+  ],
+  [
+   140.0,
+   170.0
+  ]
+ ],
+ "node_MB3_1based": 1680,
+ "node_PITGAUGE_1based": 1010,
+ "reach_DISCHARGE_1based": 23,
+ "reach_GAUGE_1based": 31,
+ "bores": [
+  {
+   "bore": "DW1",
+   "rate_m3_per_d": 518.4000000000001,
+   "connections_node_top_bottom": [
+    [
+     942,
+     165.0,
+     140.0
+    ],
+    [
+     1681,
+     140.0,
+     100.0
+    ]
+   ]
+  },
+  {
+   "bore": "DW2",
+   "rate_m3_per_d": 345.6,
+   "connections_node_top_bottom": [
+    [
+     1224,
+     165.0,
+     140.0
+    ],
+    [
+     1963,
+     140.0,
+     100.0
+    ]
+   ]
+  }
+ ],
+ "identical_to_model_py": {
+  "days": true,
+  "mined_cells": true,
+  "drains": true,
+  "MB3": true,
+  "PITGAUGE": true,
+  "reaches": true,
+  "bore_connections": true,
+  "bore_rates": true
+ }
+}

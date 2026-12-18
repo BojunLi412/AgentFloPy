@@ -1,0 +1,31 @@
+{
+ "trap": "1_mf6_behavior_chd_cells_do_not_compact",
+ "description": "aquifer heads prescribed with CHD: MF6 computes no compaction (coarse or interbed) in constant-head cells",
+ "changed": {
+  "driver": "chd"
+ },
+ "keys": {
+  "compaction_total_mm": {
+   "reference": 334.45783175253734,
+   "trap": 230.34184712415362,
+   "shift_over_tol": 12.45
+  },
+  "compaction_aquitard_mm": {
+   "reference": 230.34184710367435,
+   "trap": 230.34184712415362,
+   "shift_over_tol": 0.0
+  },
+  "compaction_after_2008_low_mm": {
+   "reference": 23.06559026717798,
+   "trap": 27.792870882697713,
+   "shift_over_tol": 2.56
+  },
+  "days_to_150mm": {
+   "reference": 3440.2121646463306,
+   "trap": 5271.53441289536,
+   "shift_over_tol": 30.52
+  }
+ },
+ "note": "",
+ "moves_a_key_beyond_tol": true
+}

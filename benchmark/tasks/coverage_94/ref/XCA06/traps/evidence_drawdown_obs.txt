@@ -1,0 +1,4 @@
+period  head     DRAWDOWN observation
+  1      8.000    2.000
+  2      7.500    2.500
+true drawdown caused by the well: 0.500 m; MF6 DRAWDOWN in period 2: 2.500 m (= strt 10 - head); already 2.000 m before any pumping

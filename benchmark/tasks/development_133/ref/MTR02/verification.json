@@ -1,0 +1,36 @@
+{
+  "reference": {
+    "time_well_exceeds_0p10_mgP_yr": 5.556141607675217,
+    "p_well_8yr_mg_per_L": 1.859862274182812
+  },
+  "dt5": {
+    "time_well_exceeds_0p10_mgP_yr": {
+      "value": 5.61288573819004,
+      "rel_change": 0.01021286614373491
+    },
+    "p_well_8yr_mg_per_L": {
+      "value": 1.8551472553834487,
+      "rel_change": -0.0025351440613713676
+    }
+  },
+  "d5m": {
+    "time_well_exceeds_0p10_mgP_yr": {
+      "value": 5.491147074833162,
+      "rel_change": -0.011697781919789868
+    },
+    "p_well_8yr_mg_per_L": {
+      "value": 2.035580318389384,
+      "rel_change": 0.09447906258745926
+    }
+  },
+  "dt20": {
+    "time_well_exceeds_0p10_mgP_yr": {
+      "value": 5.446062074262063,
+      "rel_change": -0.01981222603489645
+    },
+    "p_well_8yr_mg_per_L": {
+      "value": 1.8688110680350105,
+      "rel_change": 0.004811535766071995
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+ "what": "LKE left as provided: the lake is held at its observed temperature (STATUS CONSTANT)",
+ "keys": {
+  "lake_temp_present_C": {
+   "reference": 18.233,
+   "trap": 19.5,
+   "shift_in_tol": 2.53
+  },
+  "lake_temp_rise_C": {
+   "reference": 2.8457,
+   "trap": 0.0,
+   "shift_in_tol": -28.46
+  },
+  "lake_stage_rise_m": {
+   "reference": 0.0108,
+   "trap": 0.0108,
+   "shift_in_tol": 0.0
+  },
+  "outlet_flow_change_Ls": {
+   "reference": 19.5747,
+   "trap": 19.5747,
+   "shift_in_tol": 0.0
+  },
+  "well_temp_rise_C": {
+   "reference": 0.9238,
+   "trap": 0.0054,
+   "shift_in_tol": -18.37
+  },
+  "lake_heat_to_aquifer_change_GJ": {
+   "reference": 7503.5279,
+   "trap": 102.6861,
+   "shift_in_tol": -19.73
+  }
+ },
+ "max_abs_shift_in_tol": 28.46
+}

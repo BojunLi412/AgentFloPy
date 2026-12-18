@@ -1,0 +1,292 @@
+{
+ "tol": {
+  "seepage_gpm_per_100ft": [
+   "rel",
+   0.03
+  ],
+  "uplift_head_p1_ft": [
+   "abs",
+   0.3
+  ],
+  "uplift_force_kip_per_ft": [
+   "rel",
+   0.025
+  ]
+ },
+ "reference": {
+  "seepage_gpm_per_100ft": 30.923997633178022,
+  "uplift_head_p1_ft": 520.8298952321663,
+  "uplift_force_kip_per_ft": 59.415741543878525
+ },
+ "reference_state": {
+  "_exit_gradient_toe": 0.601518548680834,
+  "_q_in_ft3_per_d_per_ft": 59.52869130993079,
+  "_q_out_ft3_per_d_per_ft": 59.528690962962436,
+  "_budget_pct": 0.0,
+  "_mf6_s": 24.139410734176636,
+  "_hydchr_per_d": 0.13606299212598424,
+  "_pile_layers": [
+   1,
+   40
+  ],
+  "_head_min": 506.0,
+  "_head_max": 532.0,
+  "_head_drop_across_pile_top": 10.131469288797803,
+  "_head_upstream_of_pile_at_toe_level": 522.9408749184263,
+  "_head_downstream_of_pile_at_toe_level": 521.7180504474006,
+  "_head_first_cell_below_bed_at_toe": 506.0,
+  "_q_through_pile": 14.62610216152528,
+  "_q_below_pile": 44.90259002447311,
+  "base_heads_first_last": [
+   521.8685307112022,
+   506.70210747231437
+  ]
+ },
+ "independent_fem": {
+  "fem_node_spacing_1.0ft": {
+   "seepage_gpm_per_100ft": {
+    "value": 30.64585789038618,
+    "diff": -0.2781397427918435,
+    "diff_over_tol": 0.29981003328563877
+   },
+   "uplift_head_p1_ft": {
+    "value": 520.8058137464842,
+    "diff": -0.024081485682131643,
+    "diff_over_tol": 0.08027161894043881
+   },
+   "uplift_force_kip_per_ft": {
+    "value": 59.57883051651982,
+    "diff": 0.1630889726412974,
+    "diff_over_tol": 0.10979512728683606
+   },
+   "max_diff_over_tol": 0.29981003328563877,
+   "q_out_gpm_per_100ft": 30.645857912752774
+  },
+  "fem_node_spacing_0.5ft": {
+   "seepage_gpm_per_100ft": {
+    "value": 30.61297688838239,
+    "diff": -0.3110207447956306,
+    "diff_over_tol": 0.33525284417727824
+   },
+   "uplift_head_p1_ft": {
+    "value": 520.8126747026615,
+    "diff": -0.017220529504811566,
+    "diff_over_tol": 0.05740176501603855
+   },
+   "uplift_force_kip_per_ft": {
+    "value": 59.6756914752926,
+    "diff": 0.2599499314140772,
+    "diff_over_tol": 0.17500408118081243
+   },
+   "max_diff_over_tol": 0.33525284417727824,
+   "q_out_gpm_per_100ft": 30.612976972836066
+  },
+  "fem_node_spacing_0.25ft": {
+   "seepage_gpm_per_100ft": {
+    "value": 30.59700279623478,
+    "diff": -0.3269948369432427,
+    "diff_over_tol": 0.3524715021454336
+   },
+   "uplift_head_p1_ft": {
+    "value": 520.8167178258792,
+    "diff": -0.013177406287127269,
+    "diff_over_tol": 0.04392468762375756
+   },
+   "uplift_force_kip_per_ft": {
+    "value": 59.72278236596266,
+    "diff": 0.30704082208413297,
+    "diff_over_tol": 0.20670671718024983
+   },
+   "max_diff_over_tol": 0.3524715021454336,
+   "q_out_gpm_per_100ft": 30.597003115926405
+  }
+ },
+ "refinement": {
+  "cells_1ft": {
+   "seepage_gpm_per_100ft": {
+    "value": 31.237671802415147,
+    "diff": 0.31367416923712454,
+    "diff_over_tol": 0.33811300095365304
+   },
+   "uplift_head_p1_ft": {
+    "value": 520.9036388986103,
+    "diff": 0.07374366644398833,
+    "diff_over_tol": 0.24581222147996112
+   },
+   "uplift_force_kip_per_ft": {
+    "value": 59.242038980183146,
+    "diff": -0.17370256369537884,
+    "diff_over_tol": 0.11694043307839522
+   },
+   "max_diff_over_tol": 0.33811300095365304
+  },
+  "cells_0.25ft": {
+   "seepage_gpm_per_100ft": {
+    "value": 30.761272055578655,
+    "diff": -0.16272557759936745,
+    "diff_over_tol": 0.17540377490390716
+   },
+   "uplift_head_p1_ft": {
+    "value": 520.8212857976441,
+    "diff": -0.008609434522213633,
+    "diff_over_tol": 0.028698115074045443
+   },
+   "uplift_force_kip_per_ft": {
+    "value": 59.5437839250675,
+    "diff": 0.12804238118897615,
+    "diff_over_tol": 0.08620098166706669
+   },
+   "max_diff_over_tol": 0.17540377490390716,
+   "mf6_s": 86.48489999771118
+  }
+ },
+ "balance": {
+  "inflow_through_upstream_bed_ft3_per_d_per_ft": 59.52869130993079,
+  "outflow_through_downstream_bed_ft3_per_d_per_ft": 59.528690962962436,
+  "through_pile": 14.62610216152528,
+  "below_pile": 44.90259002447311,
+  "mf6_percent_discrepancy": 0.0
+ },
+ "open_choices": {
+  "river_level_on_bed_surface_GHB_half_cell": {
+   "seepage_gpm_per_100ft": {
+    "value": 30.603432875428773,
+    "diff": -0.3205647577492492,
+    "diff_over_tol": 0.3455404456993822
+   },
+   "uplift_head_p1_ft": {
+    "value": 520.8520866792416,
+    "diff": 0.022191447075215365,
+    "diff_over_tol": 0.07397149025071789
+   },
+   "uplift_force_kip_per_ft": {
+    "value": 60.01100564031242,
+    "diff": 0.595264096433894,
+    "diff_over_tol": 0.40074504228431884
+   },
+   "max_diff_over_tol": 0.40074504228431884,
+   "budget_pct": 0.0
+  },
+  "row_width_100ft": {
+   "seepage_gpm_per_100ft": {
+    "value": 30.923997772118422,
+    "diff": 1.3894040051809498e-07,
+    "diff_over_tol": 1.4976545849193758e-07
+   },
+   "uplift_head_p1_ft": {
+    "value": 520.8298952700261,
+    "diff": 3.785976332437713e-08,
+    "diff_over_tol": 1.261992110812571e-07
+   },
+   "uplift_force_kip_per_ft": {
+    "value": 59.415741688734165,
+    "diff": 1.4485564037158838e-07,
+    "diff_over_tol": 9.752004206805193e-08
+   },
+   "max_diff_over_tol": 1.4976545849193758e-07,
+   "budget_pct": -0.0
+  },
+  "K22_given_equal_K": {
+   "seepage_gpm_per_100ft": {
+    "value": 30.923997633178022,
+    "diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "uplift_head_p1_ft": {
+    "value": 520.8298952321663,
+    "diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "uplift_force_kip_per_ft": {
+    "value": 59.415741543878525,
+    "diff": 0.0,
+    "diff_over_tol": 0.0
+   },
+   "max_diff_over_tol": 0.0,
+   "budget_pct": 0.0
+  },
+  "closure_1e-5ft_1e-3ft3d": {
+   "seepage_gpm_per_100ft": {
+    "value": 30.92536874107568,
+    "diff": 0.0013711078976577085,
+    "diff_over_tol": 0.0014779329998252035
+   },
+   "uplift_head_p1_ft": {
+    "value": 520.8297879829713,
+    "diff": -0.00010724919502536068,
+    "diff_over_tol": 0.0003574973167512023
+   },
+   "uplift_force_kip_per_ft": {
+    "value": 59.41539879624443,
+    "diff": -0.00034274763409314346,
+    "diff_over_tol": 0.00023074533797749495
+   },
+   "max_diff_over_tol": 0.0014779329998252035,
+   "budget_pct": 0.0
+  }
+ },
+ "open_choices_max_diff_over_tol": 0.40074504228431884,
+ "solver_settings": {
+  "SIMPLE_preset_CG": {
+   "ends": "MF6 stops with an error: 1. MODEL **DAM** PRODUCES AN ASYMMETRIC COEFFICIENT MATRIX, BUT THE"
+  },
+  "SIMPLE_preset_BICGSTAB_default_iteration_limits": {
+   "ends": "MF6 stops with an error: 1.  Simulation convergence failure occurred 1 time(s)."
+  },
+  "SIMPLE_preset_BICGSTAB_200x200_iterations": {
+   "seepage_gpm_per_100ft": {
+    "value": 31.03995740060066,
+    "diff_over_tol": 0.12499436931166753
+   },
+   "uplift_head_p1_ft": {
+    "value": 520.8232088472463,
+    "diff_over_tol": 0.022287949733481582
+   },
+   "uplift_force_kip_per_ft": {
+    "value": 59.39590973606119,
+    "diff_over_tol": 0.013351214544843924
+   },
+   "budget_pct": 0.59,
+   "ends": "normal termination",
+   "max_diff_over_tol": 0.12499436931166753
+  },
+  "MODERATE_preset": {
+   "seepage_gpm_per_100ft": {
+    "value": 31.196055307324393,
+    "diff_over_tol": 0.29325410141937064
+   },
+   "uplift_head_p1_ft": {
+    "value": 520.7629633809703,
+    "diff_over_tol": 0.223106170653485
+   },
+   "uplift_force_kip_per_ft": {
+    "value": 59.180097638866954,
+    "diff_over_tol": 0.15864072307339497
+   },
+   "budget_pct": 2.0,
+   "ends": "normal termination",
+   "max_diff_over_tol": 0.29325410141937064
+  },
+  "COMPLEX_preset": {
+   "seepage_gpm_per_100ft": {
+    "value": 64.73841787045201,
+    "diff_over_tol": 36.44895315970282
+   },
+   "uplift_head_p1_ft": {
+    "value": 521.3217562030135,
+    "diff_over_tol": 1.639536569490474
+   },
+   "uplift_force_kip_per_ft": {
+    "value": 61.66704147873527,
+    "diff_over_tol": 1.5156252375940884
+   },
+   "budget_pct": -5.07,
+   "ends": "normal termination",
+   "max_diff_over_tol": 36.44895315970282
+  },
+  "XT3D_RHS_with_reference_closure": {
+   "ends": "MF6 stops with an error: 1.  Simulation convergence failure occurred 1 time(s)."
+  }
+ },
+ "wall_s": 517.6275947093964
+}

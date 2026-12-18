@@ -1,0 +1,46 @@
+{
+  "reference": {
+    "years_after_removal_to_5ug": 42.49897738049249,
+    "tce_5yr_after_removal_ug_per_L": 73.07928794955461
+  },
+  "dt5": {
+    "years_after_removal_to_5ug": {
+      "value": 42.48795069124287,
+      "rel_change": -0.0002594577547336432
+    },
+    "tce_5yr_after_removal_ug_per_L": {
+      "value": 72.6035031427658,
+      "rel_change": -0.006510528771397379
+    }
+  },
+  "dt30": {
+    "years_after_removal_to_5ug": {
+      "value": 42.542671684000716,
+      "rel_change": 0.0010281259974100293
+    },
+    "tce_5yr_after_removal_ug_per_L": {
+      "value": 75.21367472593533,
+      "rel_change": 0.029206452830438816
+    }
+  },
+  "dz_half": {
+    "years_after_removal_to_5ug": {
+      "value": 42.54459558134575,
+      "rel_change": 0.0010733952594869129
+    },
+    "tce_5yr_after_removal_ug_per_L": {
+      "value": 71.44854257323968,
+      "rel_change": -0.02231474090771943
+    }
+  },
+  "dx1": {
+    "years_after_removal_to_5ug": {
+      "value": 42.67583204320423,
+      "rel_change": 0.004161386311213185
+    },
+    "tce_5yr_after_removal_ug_per_L": {
+      "value": 73.66507208775839,
+      "rel_change": 0.008015734069660536
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+ "trap": "trap4_existing_model_setting",
+ "wrong_setup": "scenario runs started from the delivered initial condition (aquifer full of sea water) instead of from the end state of the 20-year run",
+ "options": {
+  "start": "delivered"
+ },
+ "answer": {
+  "lens_depth_mw1_today_m": 8.886,
+  "lens_thinning_mw1_drought_m": null,
+  "lens_depth_mw1_month60_m": 5.465,
+  "gallery_chloride_peak_mgL": 18230.626,
+  "gallery_chloride_month60_mgL": 2286.704,
+  "lens_thinning_mw2_channel_m": 1.491
+ },
+ "reference": {
+  "lens_depth_mw1_today_m": 8.886,
+  "lens_thinning_mw1_drought_m": 2.476,
+  "lens_depth_mw1_month60_m": 8.241,
+  "gallery_chloride_peak_mgL": 1970.622,
+  "gallery_chloride_month60_mgL": 713.35,
+  "lens_thinning_mw2_channel_m": 1.514
+ },
+ "shift_in_units_of_tol": {
+  "lens_depth_mw1_today_m": 0.0,
+  "lens_thinning_mw1_drought_m": "undefined",
+  "lens_depth_mw1_month60_m": -6.74,
+  "gallery_chloride_peak_mgL": 82.51,
+  "gallery_chloride_month60_mgL": 22.06,
+  "lens_thinning_mw2_channel_m": -0.15
+ },
+ "mf6_error": null,
+ "diag": {
+  "today": {
+   "mf6_seconds": 113.6,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_m": -0.014787144280104286,
+   "head_max_m": 0.25073880824359923,
+   "c_min": 0.0003340790489806035,
+   "c_max": 1.0277511785952336
+  },
+  "drought": {
+   "mf6_seconds": 27.5,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  "channel": {
+   "mf6_seconds": 58.4,
+   "flow_max_pct_discrepancy": 0.0,
+   "channel_cells": 19
+  },
+  "mw1_cell_1based": 291,
+  "mw2_cell_1based": 392,
+  "gallery_chloride_today_mgL": 257.4124738807916,
+  "lens_depth_mw2_today_m": 8.466761055432647,
+  "gallery_chloride_month": 1,
+  "lens_depth_mw1_by_6_months": [
+   NaN,
+   NaN,
+   NaN,
+   NaN,
+   1.493,
+   2.486,
+   3.295,
+   4.08,
+   4.792,
+   5.465
+  ],
+  "gallery_chloride_by_6_months": [
+   16286.4,
+   14413.6,
+   14791.4,
+   13999.0,
+   8758.1,
+   6159.1,
+   4624.0,
+   3601.1,
+   2868.0,
+   2286.7
+  ]
+ }
+}

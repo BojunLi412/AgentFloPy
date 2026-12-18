@@ -1,0 +1,5 @@
+point,x_m,y_m,layer,what
+MB3,3150.0,2540.0,3,monitoring bore in the fresh rock
+PITGAUGE,2660.0,2280.0,2,pit-lake level gauge (deepest part of the pit)
+DISCHARGE,2590.0,1070.0,,point where the mine water enters the creek
+GAUGE,3560.0,1190.0,,stream gauge on the creek

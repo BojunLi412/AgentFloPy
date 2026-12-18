@@ -1,0 +1,55 @@
+{
+ "trap": "T2_decay_keyword_missing",
+ "trap_type": "mf6_behavior",
+ "description": "DECAY/DECAY_SORBED given without FIRST_ORDER_DECAY: MF6 only warns; species do not degrade while the user's coupling still produces daughters",
+ "variant": {
+  "no_decay_kw": true
+ },
+ "keys": {
+  "vc_pw4_2030_ug_per_L": {
+   "value": 107.1022513797612,
+   "shift": 100.36354041414207,
+   "shift_over_tol": 248.22635695510186
+  },
+  "cdce_pw4_2030_ug_per_L": {
+   "value": 359.8501683579308,
+   "shift": 335.05692857892626,
+   "shift_over_tol": 270.2808762109904
+  },
+  "vc_pw4_peak_ug_per_L": {
+   "value": 238.3319748306403,
+   "shift": 213.31060810498062,
+   "shift_over_tol": 170.50276305348928
+  },
+  "year_vc_pw4_first_exceeds_10_ug_per_L": {
+   "value": 1995.950241247746,
+   "shift": -2.162441857784188,
+   "shift_over_tol": 7.208139525947294
+  }
+ },
+ "keys_beyond_tol": [
+  "vc_pw4_2030_ug_per_L",
+  "cdce_pw4_2030_ug_per_L",
+  "vc_pw4_peak_ug_per_L",
+  "year_vc_pw4_first_exceeds_10_ug_per_L"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "vc_pw4_2030_ug_per_L": [
+   "rel",
+   0.06
+  ],
+  "cdce_pw4_2030_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "vc_pw4_peak_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "year_vc_pw4_first_exceeds_10_ug_per_L": [
+   "abs",
+   0.3
+  ]
+ }
+}

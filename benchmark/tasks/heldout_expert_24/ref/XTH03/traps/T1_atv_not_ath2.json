@@ -1,0 +1,54 @@
+{
+ "trap": "T1_atv_not_ath2",
+ "trap_type": "mf6_behavior",
+ "description": "vertical transverse dispersivity entered as ATV only: for horizontal flow MF6 uses ATH2 (then equal to ATH1 = 0.8 m) for spreading in z",
+ "variant": {
+  "atv_only": true
+ },
+ "keys": {
+  "vc_pw4_2030_ug_per_L": {
+   "value": 5.837126053409382,
+   "shift": -0.9015849122097581,
+   "shift_over_tol": 2.2298649222619344
+  },
+  "cdce_pw4_2030_ug_per_L": {
+   "value": 23.43984459355834,
+   "shift": -1.3533951854461996,
+   "shift_over_tol": 1.091745328573222
+  },
+  "vc_pw4_peak_ug_per_L": {
+   "value": 24.28677149750296,
+   "shift": -0.7345952281567172,
+   "shift_over_tol": 0.587174342801492
+  },
+  "year_vc_pw4_first_exceeds_10_ug_per_L": {
+   "value": 1997.6642154469953,
+   "shift": -0.44846765853480974,
+   "shift_over_tol": 1.4948921951160326
+  }
+ },
+ "keys_beyond_tol": [
+  "vc_pw4_2030_ug_per_L",
+  "cdce_pw4_2030_ug_per_L",
+  "year_vc_pw4_first_exceeds_10_ug_per_L"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "vc_pw4_2030_ug_per_L": [
+   "rel",
+   0.06
+  ],
+  "cdce_pw4_2030_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "vc_pw4_peak_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "year_vc_pw4_first_exceeds_10_ug_per_L": [
+   "abs",
+   0.3
+  ]
+ }
+}

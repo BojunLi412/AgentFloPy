@@ -1,0 +1,35 @@
+{
+ "variant": "no_sto",
+ "trap": "STO package omitted because the water table is fixed -> MF6 runs the period as steady state and UZF passes infiltration straight to the water table",
+ "trap_type": "default_values",
+ "keys": {
+  "t_recharge_arrival_d": {
+   "reference": 818.1309781888476,
+   "trap_value": 0.5,
+   "abs_shift": -817.6309781888476,
+   "rel_shift": -0.999388850913448,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 33.312961697114936
+  },
+  "cum_recharge_3yr_mm": {
+   "reference": 694.0922142009307,
+   "trap_value": 2737.5,
+   "abs_shift": 2043.4077857990692,
+   "rel_shift": 2.944000442580284,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 98.13334808600946
+  }
+ },
+ "keys_outside_tol": [
+  "t_recharge_arrival_d",
+  "cum_recharge_3yr_mm"
+ ],
+ "outside_tol": true,
+ "extra": {}
+}

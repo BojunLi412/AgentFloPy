@@ -1,0 +1,15 @@
+{
+ "override": "output extraction: unweighted mean of drain-cell concentrations",
+ "answer": {
+  "tds_drain_outflow_25yr_mg_per_L": 1006.7168544281691,
+  "tds_obs_well_25yr_mg_per_L": 1240.8502570137496
+ },
+ "rel_shift": {
+  "tds_drain_outflow_25yr_mg_per_L": 0.1353192189918424,
+  "tds_obs_well_25yr_mg_per_L": 0.0
+ },
+ "shift_over_tol": {
+  "tds_drain_outflow_25yr_mg_per_L": 3.38298047479606,
+  "tds_obs_well_25yr_mg_per_L": 0.0
+ }
+}

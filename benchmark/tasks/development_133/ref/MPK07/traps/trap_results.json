@@ -1,0 +1,30 @@
+{
+ "cell_head": {
+  "answer": {
+   "gauge_flow_L_per_s": 67.29727174948906,
+   "well_water_level_m": 22.687447383772117
+  },
+  "shift": {
+   "gauge_flow_L_per_s": 0.0,
+   "well_water_level_m": 1.5587488126768285
+  },
+  "shift_over_tol": {
+   "gauge_flow_L_per_s": 0.0,
+   "well_water_level_m": 10.391658751178857
+  }
+ },
+ "iconvert0": {
+  "answer": {
+   "gauge_flow_L_per_s": 54.48779693952604,
+   "well_water_level_m": 20.72381967026401
+  },
+  "shift": {
+   "gauge_flow_L_per_s": -12.809474809963014,
+   "well_water_level_m": -0.4048789008312781
+  },
+  "shift_over_tol": {
+   "gauge_flow_L_per_s": 6.344722194011908,
+   "well_water_level_m": 2.699192672208521
+  }
+ }
+}

@@ -1,0 +1,4 @@
+start_day,end_day,rate_m3_per_h,injection_temp_C
+0.0,10.0,45.0,58.0
+10.0,20.0,50.0,60.0
+20.0,30.0,50.0,60.0

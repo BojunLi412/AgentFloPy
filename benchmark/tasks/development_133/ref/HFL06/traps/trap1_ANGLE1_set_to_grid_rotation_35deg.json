@@ -1,0 +1,18 @@
+{
+  "trap": "trap1_ANGLE1_set_to_grid_rotation_35deg",
+  "kwargs": {
+    "angle1": 35.0
+  },
+  "answer": {
+    "h_obs_m": 54.287070613102074,
+    "q_fault_m3_per_d": 1855.925663438207
+  },
+  "reference": {
+    "h_obs_m": 53.527757375311715,
+    "q_fault_m3_per_d": 3695.475100354734
+  },
+  "shift": {
+    "h_obs_m_abs": 0.7593132377903586,
+    "q_fault_rel": -0.49778428671862673
+  }
+}

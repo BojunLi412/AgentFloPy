@@ -1,0 +1,35 @@
+{
+ "trap": "temperature of the aquifer cell under the gauge reach read from the GWE temperature file instead of the reach temperature of SFE",
+ "trap_type": "output_extraction",
+ "answer": {
+  "t_gauge_C": 10.874166061472453,
+  "q_gauge_Ls": 165.54531776388887,
+  "excess_heat_GJ": 8558.610420259682,
+  "css_t_streambedk_K": -0.009682180299108722,
+  "css_t_bedconductivity_K": 0.3452092271173157,
+  "css_t_irrigationtemp_K": 0.10779564380509754,
+  "css_q_streambedk_Ls": 3.156996643517118,
+  "css_excess_inflowtemp_GJ": 71136.14204490822
+ },
+ "reference": {
+  "t_gauge_C": 17.6205298137,
+  "q_gauge_Ls": 165.54531776388887,
+  "excess_heat_GJ": 8558.610420259682,
+  "css_t_streambedk_K": -0.12641621999982533,
+  "css_t_bedconductivity_K": -0.2229231499999429,
+  "css_t_irrigationtemp_K": 2.08678840999994,
+  "css_q_streambedk_Ls": 3.156996643517118,
+  "css_excess_inflowtemp_GJ": 71136.14204490822
+ },
+ "shift_over_tol": {
+  "t_gauge_C": 44.975758348183646,
+  "q_gauge_Ls": 0.0,
+  "excess_heat_GJ": 0.0,
+  "css_t_streambedk_K": 9.23410300520597,
+  "css_t_bedconductivity_K": 25.485571019313344,
+  "css_t_irrigationtemp_K": 11.8542969947951,
+  "css_q_streambedk_Ls": 0.0,
+  "css_excess_inflowtemp_GJ": 0.0
+ },
+ "moves_a_key_beyond_tol": true
+}

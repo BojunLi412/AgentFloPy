@@ -1,0 +1,33 @@
+{
+ "trap": "3_storage_setting_iconvert",
+ "type": "storage_setting",
+ "what": "STO ICONVERT left at 0 (the delivered NPF has ICELLTYPE 0): SY is ignored and only SS x thickness acts.",
+ "runs": {
+  "iconvert_default": {
+   "keys": {
+    "phi_min_m2": {
+     "trap": 9488.83315172136,
+     "reference": 0.15101064401288278,
+     "shift_over_tol": 2094484.18
+    },
+    "specific_yield": {
+     "trap": 0.2,
+     "reference": 0.1179652286781074,
+     "shift_over_tol": 34.77
+    },
+    "recharge_fraction": {
+     "trap": 0.1463450333021595,
+     "reference": 0.20983559873601146,
+     "shift_over_tol": 15.13
+    },
+    "head_ow2_end_2022_m": {
+     "trap": 56.428741380599,
+     "reference": 61.659012980572,
+     "shift_over_tol": 174.34
+    }
+   },
+   "max_shift_over_tol": 2094484.18
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

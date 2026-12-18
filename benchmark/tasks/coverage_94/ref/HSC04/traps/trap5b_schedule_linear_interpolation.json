@@ -1,0 +1,25 @@
+{
+ "what": "monthly table interpolated linearly between month starts instead of holding each month's value",
+ "keys": {
+  "temp_bw_present_C": {
+   "reference": 13.3275,
+   "trap": 13.3275,
+   "shift_in_tol": 0.0
+  },
+  "temp_rise_bw_C": {
+   "reference": 0.7039,
+   "trap": 0.6213,
+   "shift_in_tol": -1.47
+  },
+  "heat_stored_east_change_MWh": {
+   "reference": 2523.8436,
+   "trap": 2260.4429,
+   "shift_in_tol": -2.09
+  }
+ },
+ "max_abs_shift_in_tol": 2.09,
+ "temperature_range_C": [
+  11.0,
+  22.05
+ ]
+}

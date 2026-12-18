@@ -1,0 +1,75 @@
+{
+ "trap": "T8_mwe_injection_temp_missing",
+ "trap_type": "default_values",
+ "description": "MWE RATE (injection) temperatures not set: injected water silently enters the wells at 0 degC",
+ "variant": {
+  "mwe_rate_temp_missing": true
+ },
+ "keys": {
+  "warm_extraction_temp_winter5_C": {
+   "value": 2.873280609339594,
+   "shift": -12.804383115309705,
+   "shift_over_tol": 64.02191557654852
+  },
+  "warm_recovery_efficiency_cycle5": {
+   "value": -1.6611090350348434,
+   "shift": -2.465534755183486,
+   "shift_over_tol": 123.2767377591743
+  },
+  "cold_extraction_temp_summer5_C": {
+   "value": 2.7809555024777346,
+   "shift": -5.410736222089712,
+   "shift_over_tol": 27.053681110448558
+  },
+  "warm_bubble_radius_14C_east_m": {
+   "value": 351.36548204368023,
+   "shift": 280.2147827034505,
+   "shift_over_tol": 80.06136648670015
+  },
+  "clay_temp_m38p5_above_W_end_sep2029_C": {
+   "value": 3.267357943385754,
+   "shift": -12.166910310891867,
+   "shift_over_tol": 60.83455155445933
+  },
+  "clay_temp_m33_above_W_end_sep2029_C": {
+   "value": 7.253091680172989,
+   "shift": -6.26611629027119,
+   "shift_over_tol": 62.6611629027119
+  }
+ },
+ "keys_beyond_tol": [
+  "warm_extraction_temp_winter5_C",
+  "warm_recovery_efficiency_cycle5",
+  "cold_extraction_temp_summer5_C",
+  "warm_bubble_radius_14C_east_m",
+  "clay_temp_m38p5_above_W_end_sep2029_C",
+  "clay_temp_m33_above_W_end_sep2029_C"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "warm_extraction_temp_winter5_C": [
+   "abs",
+   0.2
+  ],
+  "warm_recovery_efficiency_cycle5": [
+   "abs",
+   0.02
+  ],
+  "cold_extraction_temp_summer5_C": [
+   "abs",
+   0.2
+  ],
+  "warm_bubble_radius_14C_east_m": [
+   "abs",
+   3.5
+  ],
+  "clay_temp_m38p5_above_W_end_sep2029_C": [
+   "abs",
+   0.2
+  ],
+  "clay_temp_m33_above_W_end_sep2029_C": [
+   "abs",
+   0.1
+  ]
+ }
+}

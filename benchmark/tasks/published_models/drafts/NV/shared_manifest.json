@@ -1,0 +1,278 @@
+[
+ {
+  "path": "neversink_optimal/botm_000.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "botm_000.dat",
+  "sha1": "7aab9861d277a0980003a85bd9cf7a15cbd4122a"
+ },
+ {
+  "path": "neversink_optimal/botm_001.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "botm_001.dat",
+  "sha1": "723d34a5f5ae6e837746eb4d89e29c1e6a09423e"
+ },
+ {
+  "path": "neversink_optimal/botm_002.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "botm_002.dat",
+  "sha1": "5174a34a854a21668fd12d3a1aaf2c54480377fb"
+ },
+ {
+  "path": "neversink_optimal/chd_000.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "chd_000.dat",
+  "sha1": "96c85c96a422ffec6373e4d344d374bc322d2eea"
+ },
+ {
+  "path": "neversink_optimal/idomain_000.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "idomain_000.dat",
+  "sha1": "6a5a238cf58b51edb98e9ad1c404083fb9d92c69"
+ },
+ {
+  "path": "neversink_optimal/idomain_001.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "idomain_001.dat",
+  "sha1": "42090be332084a476512ba8da39e8d5c25dcd5f9"
+ },
+ {
+  "path": "neversink_optimal/idomain_002.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "idomain_002.dat",
+  "sha1": "058289aa5fe466483ef88eb1313c53af75f64911"
+ },
+ {
+  "path": "neversink_optimal/idomain_003.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "idomain_003.dat",
+  "sha1": "ea496693e51b490b5d1c1fb1763760b23738a84d"
+ },
+ {
+  "path": "neversink_optimal/irch.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "irch.dat",
+  "sha1": "083d8d91abeec0a76f608cd8152eb7f145377f49"
+ },
+ {
+  "path": "neversink_optimal/k0.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "k0.dat",
+  "sha1": "6185c9d9c190ead0bce675e1ba323b3148a3052a"
+ },
+ {
+  "path": "neversink_optimal/k1.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "k1.dat",
+  "sha1": "69d5d69a1f5b23362e37907111cc1f973b8677cc"
+ },
+ {
+  "path": "neversink_optimal/k2.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "k2.dat",
+  "sha1": "95de440ea40d204d549c23336b594ed601b8cb67"
+ },
+ {
+  "path": "neversink_optimal/k3.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "k3.dat",
+  "sha1": "94ea9f0d32b592ee8f077fb398ae1fba918e24d0"
+ },
+ {
+  "path": "neversink_optimal/k330.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "k330.dat",
+  "sha1": "eef4690273e2dbff09e82013b16f26c5e50d0c68"
+ },
+ {
+  "path": "neversink_optimal/k331.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "k331.dat",
+  "sha1": "26ee965e6a8bb0e4fc320391ccec15d4d56c5a8f"
+ },
+ {
+  "path": "neversink_optimal/k332.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "k332.dat",
+  "sha1": "45c8ba08fb11eac7532791bb91c97515ac340e0b"
+ },
+ {
+  "path": "neversink_optimal/k333.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "k333.dat",
+  "sha1": "3e78d445dec67add1d13ad5df8831983be96a538"
+ },
+ {
+  "path": "neversink_optimal/mfsim.ims",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "mfsim.ims",
+  "sha1": "b6cc8c71f6cd1bed0ea6b3ad7490d517fbf8ab8e"
+ },
+ {
+  "path": "neversink_optimal/mfsim.nam",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "mfsim.nam",
+  "sha1": "90e190ba3f7fed4ee3a2ed23d4f4d55e7a3679cc"
+ },
+ {
+  "path": "neversink_optimal/mfsim.tdis",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "mfsim.tdis",
+  "sha1": "ea3b6b2d0ed10b9fae055e15da9c6d9072357bb9"
+ },
+ {
+  "path": "neversink_optimal/neversink.chd",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink.chd",
+  "sha1": "1cbb00260909bb43566a1007fcfbbed01782f3f0"
+ },
+ {
+  "path": "neversink_optimal/neversink.dis",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink.dis",
+  "sha1": "6ce99fb00f0d5eb140e94af75f22f4aceaa26fc0"
+ },
+ {
+  "path": "neversink_optimal/neversink.ic",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink.ic",
+  "sha1": "276f952da0831cfbbea7604483521a5fd983ab17"
+ },
+ {
+  "path": "neversink_optimal/neversink.nam",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink.nam",
+  "sha1": "dbc5a4145e20c8649f4001606f0e19a131670054"
+ },
+ {
+  "path": "neversink_optimal/neversink.npf",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink.npf",
+  "sha1": "5c3b1ba9f04742a1a779dd217109d7a52fc7faf0"
+ },
+ {
+  "path": "neversink_optimal/neversink.obs",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink.obs",
+  "sha1": "7e1c1241da6bbb959dad531a2dcf22250a7d04ca"
+ },
+ {
+  "path": "neversink_optimal/neversink.oc",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink.oc",
+  "sha1": "589c545092795b05fbc336cc909c024e626ccb2e"
+ },
+ {
+  "path": "neversink_optimal/neversink.rcha",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink.rcha",
+  "sha1": "c1396040a3ccf1d7b0ea6588aad50dea2e9e791c"
+ },
+ {
+  "path": "neversink_optimal/neversink.sfr",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink.sfr",
+  "sha1": "c836213b55a36ec06fb1fd02ecf30eda9ffc1964"
+ },
+ {
+  "path": "neversink_optimal/neversink.sfr.obs",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink.sfr.obs",
+  "sha1": "0f1ae35ad986e1602f26d263933adb52377c79fb"
+ },
+ {
+  "path": "neversink_optimal/neversink.wel",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink.wel",
+  "sha1": "967e2a2c5699c00a5d21e02ebc70f2a297337a5e"
+ },
+ {
+  "path": "neversink_optimal/neversink_layer_5_new_botm_elevations.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink_layer_5_new_botm_elevations.dat",
+  "sha1": "b14526bd05198d96ed9016402deefad6ada42a24"
+ },
+ {
+  "path": "neversink_optimal/neversink_mp_forward_weak_NE.mpbas",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink_mp_forward_weak_NE.mpbas",
+  "sha1": "e90a8e53bb527da1fde64d99369a6b4033454d00"
+ },
+ {
+  "path": "neversink_optimal/neversink_mp_forward_weak_NE.mpnam",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink_mp_forward_weak_NE.mpnam",
+  "sha1": "18235932f463a9d13709827bb406c95b4f37b048"
+ },
+ {
+  "path": "neversink_optimal/neversink_mp_forward_weak_NE.mpsim",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink_mp_forward_weak_NE.mpsim",
+  "sha1": "da3234055b1bcf357eed751121ce3e14eb0ae3d8"
+ },
+ {
+  "path": "neversink_optimal/neversink_mp_forward_weak_S.mpbas",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink_mp_forward_weak_S.mpbas",
+  "sha1": "e90a8e53bb527da1fde64d99369a6b4033454d00"
+ },
+ {
+  "path": "neversink_optimal/neversink_mp_forward_weak_S.mpnam",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink_mp_forward_weak_S.mpnam",
+  "sha1": "f34c526b69989e72817a1edb815e7fdfa448836a"
+ },
+ {
+  "path": "neversink_optimal/neversink_mp_forward_weak_S.mpsim",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink_mp_forward_weak_S.mpsim",
+  "sha1": "a37b419ae01e81475ee377b5790fffcae3128dd5"
+ },
+ {
+  "path": "neversink_optimal/neversink_mp_forward_weak_W.mpbas",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink_mp_forward_weak_W.mpbas",
+  "sha1": "e90a8e53bb527da1fde64d99369a6b4033454d00"
+ },
+ {
+  "path": "neversink_optimal/neversink_mp_forward_weak_W.mpnam",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink_mp_forward_weak_W.mpnam",
+  "sha1": "23ba816c7f7bf7ce61fd30ef91b28bcd1125a972"
+ },
+ {
+  "path": "neversink_optimal/neversink_mp_forward_weak_W.mpsim",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink_mp_forward_weak_W.mpsim",
+  "sha1": "d725678e1e647dc0091438bd7564a9df77abcfaa"
+ },
+ {
+  "path": "neversink_optimal/neversink_packagedata.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "neversink_packagedata.dat",
+  "sha1": "9ca03baad31279636e77354e46952a2b640224aa"
+ },
+ {
+  "path": "neversink_optimal/rch_000.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "rch_000.dat",
+  "sha1": "55da3691458dc586cb2d60ee2affaf55ae882692"
+ },
+ {
+  "path": "neversink_optimal/top.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "top.dat",
+  "sha1": "fae2d1c97567c60d243ba67916f1b3dcdccd505a"
+ },
+ {
+  "path": "neversink_optimal/top_50m_from_lidar.tif",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "top_50m_from_lidar.tif",
+  "sha1": "fae2d1c97567c60d243ba67916f1b3dcdccd505a"
+ },
+ {
+  "path": "neversink_optimal/wel_000.dat",
+  "zip": "neversink/neversink_optimal.zip",
+  "member": "wel_000.dat",
+  "sha1": "b6c52538a7f5b357ca7aafe0a5033b374ac7d150"
+ }
+]

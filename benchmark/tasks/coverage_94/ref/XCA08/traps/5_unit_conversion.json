@@ -1,0 +1,48 @@
+{
+ "trap": "5_unit_conversion",
+ "type": "unit_conversion",
+ "what": "Well rates in L/s entered as m3/d (no factor 86.4), in calibration and prediction.",
+ "runs": {
+  "rates_no_conversion": {
+   "keys": {
+    "phi_min": {
+     "trap": 19.059644155729707,
+     "reference": 11.33712091179806,
+     "shift_over_tol": 17.03
+    },
+    "kmax_sandstone_m_per_d": {
+     "trap": 10.028196772323067,
+     "reference": 10.017446669974136,
+     "shift_over_tol": 0.04
+    },
+    "recharge_factor": {
+     "trap": 0.9727246421436113,
+     "reference": 1.1070729950651084,
+     "shift_over_tol": 6.07
+    },
+    "head_s07_pred_m": {
+     "trap": 121.45136127314,
+     "reference": 120.87013570024,
+     "shift_over_tol": 11.62
+    },
+    "spring_flow_drought_L_per_s": {
+     "trap": 11.943141095133528,
+     "reference": 10.580570940847725,
+     "shift_over_tol": 4.29
+    },
+    "max_rate_average_L_per_s": {
+     "trap": 40.0,
+     "reference": 24.267578125,
+     "shift_over_tol": 31.46
+    },
+    "max_rate_drought_L_per_s": {
+     "trap": null,
+     "reference": null,
+     "shift_over_tol": 0.0
+    }
+   },
+   "max_shift_over_tol": 31.46
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

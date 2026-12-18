@@ -1,0 +1,48 @@
+{
+ "task": "XSS09",
+ "trap": 8,
+ "name": "sump_volume_from_drn_term_only",
+ "trap_type": "output_extraction",
+ "description": "The sump volume is summed from the DRN budget term alone: with the mover that term holds only the 35 % that is not moved; the other 65 % is under DRN-TO-MVR.",
+ "keys": {
+  "sump_volume_ML": {
+   "ref": 3721.9391745474773,
+   "value": 1302.681459084799,
+   "shift": -2419.2577154626783,
+   "tol_abs": 111.65817523642431,
+   "ratio": 21.666642055901033
+  },
+  "creek_flow_gauge_end_of_pumping_ML_per_d": {
+   "ref": 4.697765675998678,
+   "value": 4.697765675998678,
+   "shift": 0.0,
+   "tol_abs": 0.09395531351997356,
+   "ratio": 0.0
+  },
+  "creek_flow_gauge_2046_ML_per_d": {
+   "ref": 3.16010002721252,
+   "value": 3.16010002721252,
+   "shift": 0.0,
+   "tol_abs": 0.0632020005442504,
+   "ratio": 0.0
+  },
+  "drawdown_mb3_end_of_pumping_m": {
+   "ref": 22.59612364502246,
+   "value": 22.59612364502246,
+   "shift": 0.0,
+   "tol_abs": 0.6778837093506738,
+   "ratio": 0.0
+  },
+  "pit_lake_days_to_165m": {
+   "ref": 1202.0801712711232,
+   "value": 1202.0801712711232,
+   "shift": 0.0,
+   "tol_abs": 60.104008563556164,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 21.666642055901033,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'sump_from_drn_term': True}; non-converged steps 0; TVS 'Setting' lines 730; largest step discrepancy 0.00 %"
+}

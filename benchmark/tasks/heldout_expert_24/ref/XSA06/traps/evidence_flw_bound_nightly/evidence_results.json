@@ -1,0 +1,21 @@
+{
+ "write_None_80_in_step2_FLW_per_step_m3s": [
+  50.0,
+  50.0,
+  50.0,
+  50.0
+ ],
+ "write_BOUND_80_in_step2_FLW_per_step_m3s": [
+  50.0,
+  50.0,
+  50.0,
+  50.0
+ ],
+ "write_Q_80_in_step2_FLW_per_step_m3s": [
+  50.0,
+  80.0,
+  80.0,
+  80.0
+ ],
+ "modflowapi_on_CHF": "fails: BMI exception in get_grid_type(&c_int(1), &c_char_Array_17(b'')): Message from MODFLOW 6 'No BMI error reported'"
+}

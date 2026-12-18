@@ -1,0 +1,22 @@
+{
+  "T1_no_olf_sto": {
+    "fitted_K": 0.25595094186612594,
+    "shift_over_tol": 5.45341558793578,
+    "error": ""
+  },
+  "T2_rain_not_stopped": {
+    "fitted_K": 2.9596639175936112,
+    "shift_over_tol": 274.32810501057344,
+    "error": ""
+  },
+  "T3_gwf_confined_storage": {
+    "fitted_K": null,
+    "shift_over_tol": Infinity,
+    "error": ""
+  },
+  "T4_cfact_one_not_area": {
+    "fitted_K": 80.43980381176851,
+    "shift_over_tol": 7979.453884814708,
+    "error": ""
+  }
+}

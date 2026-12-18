@@ -1,0 +1,62 @@
+{
+ "reference": {
+  "toe_2024_m": 24.7,
+  "year_pumped_exceeds_250": 2035.91,
+  "chloride_pumped_2039_mgL": 594.9,
+  "toe_2039_m": 164.6
+ },
+ "checks": {
+  "refine2": {
+   "answer": {
+    "toe_2024_m": 27.3,
+    "year_pumped_exceeds_250": 2035.09,
+    "chloride_pumped_2039_mgL": 671.0,
+    "toe_2039_m": 168.2
+   },
+   "shift_over_tol": {
+    "toe_2024_m": 0.325,
+    "year_pumped_exceeds_250": 0.482,
+    "chloride_pumped_2039_mgL": 0.492,
+    "toe_2039_m": 0.36
+   },
+   "all_below_half_tol": true
+  },
+  "nstp24": {
+   "answer": {
+    "toe_2024_m": 25.0,
+    "year_pumped_exceeds_250": 2035.88,
+    "chloride_pumped_2039_mgL": 598.6,
+    "toe_2039_m": 164.9
+   },
+   "shift_over_tol": {
+    "toe_2024_m": 0.038,
+    "year_pumped_exceeds_250": 0.018,
+    "chloride_pumped_2039_mgL": 0.024,
+    "toe_2039_m": 0.03
+   },
+   "all_below_half_tol": true
+  },
+  "no_pumping_equilibrium": {
+   "toe_1990_from_ic": -291.3,
+   "toe_2024": -291.2,
+   "toe_2039": -291.2
+  },
+  "salt_budget": {
+   "cumulative_in": {
+    "STORAGE-AQUEOUS": 594001.8696,
+    "WEL": 0.0,
+    "GHB": 0.0,
+    "CHD": 0.0,
+    "CNC": 153159135.2263
+   },
+   "cumulative_out": {
+    "STORAGE-AQUEOUS": 85545076.6381,
+    "WEL": 807478.9508,
+    "GHB": 4195707.1713,
+    "CHD": 0.0,
+    "CNC": 63204874.3358
+   },
+   "percent_discrepancy": 0.0
+  }
+ }
+}

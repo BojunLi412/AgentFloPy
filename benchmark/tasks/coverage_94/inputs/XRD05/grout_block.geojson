@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "grout_block",
+    "layer": 2,
+    "note": "x east and y north of the south-west corner of the model, feet"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       420.0,
+       400.0
+      ],
+      [
+       500.0,
+       400.0
+      ],
+      [
+       500.0,
+       460.0
+      ],
+      [
+       420.0,
+       460.0
+      ],
+      [
+       420.0,
+       400.0
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "disu_single_model": {
+  "head_MW1_m": 20.164884483710892,
+  "lake_seepage_m3_per_d": -1149.944814498168
+ },
+ "reference": {
+  "head_MW1_m": 20.164884480427805,
+  "lake_seepage_m3_per_d": -1149.9448132107118
+ }
+}

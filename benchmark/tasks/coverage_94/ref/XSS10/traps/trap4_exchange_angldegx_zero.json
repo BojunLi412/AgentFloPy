@@ -1,0 +1,46 @@
+{
+ "task": "XSS10",
+ "trap": 4,
+ "name": "exchange_angldegx_zero",
+ "trap_type": "exchange_setup",
+ "description": "MF6 stops unless the exchange has the auxiliary column ANGLDEGX (the valley model is anisotropic); filled with zeros, every horizontal connection is computed with K, also on the north and south faces where K22 = 0.3 K applies.",
+ "keys": {
+  "pza_head_before_m": {
+   "ref": 285.799972384,
+   "value": 286.214368512,
+   "shift": 0.41439612800002124,
+   "tol_abs": 0.1,
+   "ratio": 4.143961280000212
+  },
+  "pza_head_day45_m": {
+   "ref": 282.198757862,
+   "value": 282.255356279,
+   "shift": 0.056598417000031986,
+   "tol_abs": 0.1,
+   "ratio": 0.5659841700003199
+  },
+  "gallery_inflow_day50_L_per_min": {
+   "ref": 154.46333210533058,
+   "value": 155.24047083052824,
+   "shift": 0.7771387251976591,
+   "tol_abs": 3.0892666421066117,
+   "ratio": 0.2515609091831963
+  },
+  "pzb_peak_flood_m": {
+   "ref": 280.617616723,
+   "value": 280.501788129,
+   "shift": -0.11582859400004963,
+   "tol_abs": 0.1,
+   "ratio": 1.1582859400004963
+  },
+  "day_pza_below_280_m": {
+   "ref": null,
+   "value": null,
+   "ratio": null
+  }
+ },
+ "max_shift_over_tol": 4.143961280000212,
+ "proven": true,
+ "comfortable": true,
+ "note": "ihc_1_for_all_horizontal_connections: pza_head_before_m 286.024 (2.2 tol), pza_head_day45_m 282.244 (0.5 tol), gallery_inflow_day50_L_per_min 155.359 (0.3 tol), pzb_peak_flood_m 280.578 (0.4 tol), day_pza_below_280_m null (- tol); no_ghost_nodes: pza_head_before_m 285.800 (0.0 tol), pza_head_day45_m 282.200 (0.0 tol), gallery_inflow_day50_L_per_min 154.556 (0.0 tol), pzb_peak_flood_m 280.620 (0.0 tol), day_pza_below_280_m null (- tol)"
+}

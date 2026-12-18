@@ -1,0 +1,234 @@
+{
+ "reference": {
+  "stage_15may_ft": 5223.742746220956,
+  "stage_30sep_ft": 5218.575496134972,
+  "seepage_jul_sep_acft": 80.82547480100872,
+  "toe_drain_peak_gpm": 566.9995960027082,
+  "head_pzn2_31aug_ft": 5208.277273540946
+ },
+ "reference_wall_s": 13.1,
+ "state": {
+  "stage_min_ft": 5204.955341843149,
+  "stage_max_ft": 5230.302087342582,
+  "stage_start_ft": 5206.566857142857,
+  "lined_cells": 139,
+  "release_delivered_max_abs_diff_acft_per_d": 0.0,
+  "diversion_max_abs_diff_acft_per_d": 0.0,
+  "overflow_days": 12,
+  "overflow_first_last_day": [
+   162.0,
+   173.0
+  ],
+  "overflow_volume_acft": 83.87163041052082,
+  "groundwater_inflow_to_reservoir_max_acft_per_d": 0.27336348672017985,
+  "layer1_land_max_head_ft": 5211.405563272602,
+  "ground_ft": 5214.0,
+  "layer2_land_max_head_ft": 5211.895107289597,
+  "layer1_under_embankment_max_head_ft": 5216.190781159009,
+  "layer1_min_saturated_thickness_outside_floor_ft": 2.0310757116076275,
+  "layer1_floor_min_head_minus_bottom_ft": 1.463066851021722,
+  "layer2_min_head_minus_top_ft": 1.5,
+  "gwf_max_percent_discrepancy": 0.0,
+  "toe_drain_peak_day": 76.0
+ },
+ "independent_checks": {
+  "stage_15may_from_balance_ft": 5223.7427486131255,
+  "stage_30sep_from_balance_ft": 5218.575497847194,
+  "stage_balance_max_abs_diff_ft": 3.5017037589568645e-06,
+  "diversion_total_acft": 2318.0,
+  "diversion_total_from_csv_acft": 2318.0,
+  "weir_hand_over_mf6_min_max": [
+   1.0000045784649945,
+   1.000004578464995
+  ],
+  "weir_head_max_ft": 0.30208734258212644,
+  "seepage_jul_sep_darcy_acft": 80.73627118308114,
+  "seepage_jul_sep_darcy_lined_part_acft": 23.987307825109852,
+  "seepage_jul_sep_mf6_lined_part_acft": 23.990564995507818,
+  "seepage_jul_sep_gwf_budget_acft": 80.82547480100872,
+  "toe_drain_peak_from_heads_gpm": 566.9995960027161,
+  "toe_drain_peak_day_from_heads": 76.0,
+  "head_pzn2_31aug_restart_ft": 5208.277273455522,
+  "head_pzn2_31aug_refined_grid_ft": 5208.266286289863
+ },
+ "runs": {
+  "B_dt_0.5": {
+   "answer": {
+    "stage_15may_ft": 5223.757039218192,
+    "stage_30sep_ft": 5218.564869007583,
+    "seepage_jul_sep_acft": 80.63485497246963,
+    "toe_drain_peak_gpm": 567.5941039404182,
+    "head_pzn2_31aug_ft": 5208.277287169936
+   },
+   "shift_over_tol": {
+    "stage_15may_ft": 0.1429,
+    "stage_30sep_ft": 0.1063,
+    "seepage_jul_sep_acft": 0.0472,
+    "toe_drain_peak_gpm": 0.0262,
+    "head_pzn2_31aug_ft": 0.0003
+   },
+   "wall_s": 21.2
+  },
+  "B_dt_0.25": {
+   "answer": {
+    "stage_15may_ft": 5223.764210342782,
+    "stage_30sep_ft": 5218.551308283061,
+    "seepage_jul_sep_acft": 80.51432003110172,
+    "toe_drain_peak_gpm": 567.8918067667414,
+    "head_pzn2_31aug_ft": 5208.276951766963
+   },
+   "shift_over_tol": {
+    "stage_15may_ft": 0.2146,
+    "stage_30sep_ft": 0.2419,
+    "seepage_jul_sep_acft": 0.077,
+    "toe_drain_peak_gpm": 0.0393,
+    "head_pzn2_31aug_ft": 0.0064
+   },
+   "wall_s": 36.4
+  },
+  "D_restart_at_liner_date": {
+   "answer": {
+    "stage_15may_ft": 5223.742746220956,
+    "stage_30sep_ft": 5218.575495608937,
+    "seepage_jul_sep_acft": 80.8254737469582,
+    "toe_drain_peak_gpm": 566.9995960027082,
+    "head_pzn2_31aug_ft": 5208.277273455522
+   },
+   "shift_over_tol": {
+    "stage_15may_ft": 0.0,
+    "stage_30sep_ft": 0.0,
+    "seepage_jul_sep_acft": 0.0,
+    "toe_drain_peak_gpm": 0.0,
+    "head_pzn2_31aug_ft": 0.0
+   },
+   "wall_s": 14.3
+  },
+  "D_compensated_k33_in_tvk": {
+   "answer": {
+    "stage_15may_ft": 5223.742746220956,
+    "stage_30sep_ft": 5218.575458823655,
+    "seepage_jul_sep_acft": 80.83311043530499,
+    "toe_drain_peak_gpm": 566.9995960027082,
+    "head_pzn2_31aug_ft": 5208.277453574966
+   },
+   "shift_over_tol": {
+    "stage_15may_ft": 0.0,
+    "stage_30sep_ft": 0.0004,
+    "seepage_jul_sep_acft": 0.0019,
+    "toe_drain_peak_gpm": 0.0,
+    "head_pzn2_31aug_ft": 0.0036
+   },
+   "wall_s": 13.5
+  },
+  "E_closure_at_stated_limits": {
+   "answer": {
+    "stage_15may_ft": 5223.738536641199,
+    "stage_30sep_ft": 5218.579652016731,
+    "seepage_jul_sep_acft": 80.82718537002405,
+    "toe_drain_peak_gpm": 566.5338217456069,
+    "head_pzn2_31aug_ft": 5208.276473762849
+   },
+   "shift_over_tol": {
+    "stage_15may_ft": 0.0421,
+    "stage_30sep_ft": 0.0416,
+    "seepage_jul_sep_acft": 0.0004,
+    "toe_drain_peak_gpm": 0.0205,
+    "head_pzn2_31aug_ft": 0.016
+   },
+   "wall_s": 8.8
+  },
+  "E_closure_at_stated_limits_delivered_relaxation": {
+   "answer": {
+    "stage_15may_ft": 5223.73843659128,
+    "stage_30sep_ft": 5218.576154104272,
+    "seepage_jul_sep_acft": 80.82120597361295,
+    "toe_drain_peak_gpm": 566.7375071609939,
+    "head_pzn2_31aug_ft": 5208.27736029159
+   },
+   "shift_over_tol": {
+    "stage_15may_ft": 0.0431,
+    "stage_30sep_ft": 0.0066,
+    "seepage_jul_sep_acft": 0.0011,
+    "toe_drain_peak_gpm": 0.0116,
+    "head_pzn2_31aug_ft": 0.0017
+   },
+   "wall_s": 11.8
+  },
+  "E_daily_stress_periods": {
+   "answer": {
+    "stage_15may_ft": 5223.742746220956,
+    "stage_30sep_ft": 5218.575496134972,
+    "seepage_jul_sep_acft": 80.82547480100872,
+    "toe_drain_peak_gpm": 566.9995960027082,
+    "head_pzn2_31aug_ft": 5208.277273540946
+   },
+   "shift_over_tol": {
+    "stage_15may_ft": 0.0,
+    "stage_30sep_ft": 0.0,
+    "seepage_jul_sep_acft": 0.0,
+    "toe_drain_peak_gpm": 0.0,
+    "head_pzn2_31aug_ft": 0.0
+   },
+   "wall_s": 14.1
+  },
+  "E_weir_length_conversion_3.2808399": {
+   "answer": {
+    "stage_15may_ft": 5223.742746220956,
+    "stage_30sep_ft": 5218.575496505735,
+    "seepage_jul_sep_acft": 80.82547448296695,
+    "toe_drain_peak_gpm": 566.9995960027082,
+    "head_pzn2_31aug_ft": 5208.277272984708
+   },
+   "shift_over_tol": {
+    "stage_15may_ft": 0.0,
+    "stage_30sep_ft": 0.0,
+    "seepage_jul_sep_acft": 0.0,
+    "toe_drain_peak_gpm": 0.0,
+    "head_pzn2_31aug_ft": 0.0
+   },
+   "wall_s": 13.0
+  },
+  "E_compensated_k33_without_api_at_stated_limits": {
+   "answer": {
+    "stage_15may_ft": 5223.738536641199,
+    "stage_30sep_ft": 5218.575991298992,
+    "seepage_jul_sep_acft": 80.83101052854532,
+    "toe_drain_peak_gpm": 566.5338217456069,
+    "head_pzn2_31aug_ft": 5208.276988577766
+   },
+   "shift_over_tol": {
+    "stage_15may_ft": 0.0421,
+    "stage_30sep_ft": 0.005,
+    "seepage_jul_sep_acft": 0.0014,
+    "toe_drain_peak_gpm": 0.0205,
+    "head_pzn2_31aug_ft": 0.0057
+   },
+   "wall_s": 9.4
+  },
+  "C_grid_refined_once": {
+   "answer": {
+    "stage_15may_ft": 5223.72815651333,
+    "stage_30sep_ft": 5218.591931186561,
+    "seepage_jul_sep_acft": 80.9004249115682,
+    "toe_drain_peak_gpm": 574.7254159532362,
+    "head_pzn2_31aug_ft": 5208.266286289863
+   },
+   "shift_over_tol": {
+    "stage_15may_ft": 0.1459,
+    "stage_30sep_ft": 0.1644,
+    "seepage_jul_sep_acft": 0.0185,
+    "toe_drain_peak_gpm": 0.3406,
+    "head_pzn2_31aug_ft": 0.2197
+   },
+   "wall_s": 58.7,
+   "ncpl": 8164,
+   "note": "K zones follow the 100-ft lattice, so both grids hold the same K field; piezometer = mean of the 4 cells that meet at the point"
+  }
+ },
+ "max_shift_over_tol": {
+  "B": 0.2419,
+  "C": 0.3406,
+  "D": 0.0036,
+  "E": 0.0431
+ }
+}

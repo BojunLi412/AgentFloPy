@@ -1,0 +1,33 @@
+{
+ "trap": "1_data_issue_pumping_label",
+ "type": "data_issue",
+ "what": "pumping.csv used as labelled (m3/d); the values are L/s (only that reading reproduces the metered yearly totals).",
+ "runs": {
+  "pumping_as_labelled": {
+   "keys": {
+    "phi_min_m2": {
+     "trap": 3.760113721180394,
+     "reference": 0.15101064401288278,
+     "shift_over_tol": 796.66
+    },
+    "specific_yield": {
+     "trap": 0.07590510081017583,
+     "reference": 0.1179652286781074,
+     "shift_over_tol": 17.83
+    },
+    "recharge_fraction": {
+     "trap": 0.15677185130301205,
+     "reference": 0.20983559873601146,
+     "shift_over_tol": 12.64
+    },
+    "head_ow2_end_2022_m": {
+     "trap": 61.772938847719,
+     "reference": 61.659012980572,
+     "shift_over_tol": 3.8
+    }
+   },
+   "max_shift_over_tol": 796.66
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,49 @@
+{
+ "reference": {
+  "conc_mw1_mg_per_L": 247.64516894083093,
+  "conc_mw2_mg_per_L": 148.56345284028797
+ },
+ "domenico_approximation_for_orientation": {
+  "conc_mw1_mg_per_L": 244.68959636295295,
+  "conc_mw2_mg_per_L": 143.0483778762931
+ },
+ "variants": {
+  "grid_x3": {
+   "conc_mw1_mg_per_L": 249.32241681806227,
+   "conc_mw2_mg_per_L": 149.43324033034074
+  },
+  "600_steps": {
+   "conc_mw1_mg_per_L": 247.64574587109578,
+   "conc_mw2_mg_per_L": 148.5755910416505
+  },
+  "75_steps": {
+   "conc_mw1_mg_per_L": 247.64384538056476,
+   "conc_mw2_mg_per_L": 148.53899985773182
+  },
+  "run_to_3000_d": {
+   "conc_mw1_mg_per_L": 247.64645846359778,
+   "conc_mw2_mg_per_L": 148.5943463854986
+  },
+  "tvd_scheme": {
+   "conc_mw1_mg_per_L": 246.80756605211553,
+   "conc_mw2_mg_per_L": 147.0492227583024
+  },
+  "default_closure_bicgstab": {
+   "conc_mw1_mg_per_L": 246.38350231216364,
+   "conc_mw2_mg_per_L": 147.2208111880117
+  },
+  "xt3d_off": {
+   "conc_mw1_mg_per_L": 247.64516894118015,
+   "conc_mw2_mg_per_L": 148.56345284066575
+  }
+ },
+ "max_rel_diff": {
+  "grid_x3": 0.0067727865817244215,
+  "600_steps": 8.170381833805251e-05,
+  "75_steps": 0.00016459621857622952,
+  "run_to_3000_d": 0.00020794848679139832,
+  "tvd_scheme": 0.010192480405079363,
+  "default_closure_bicgstab": 0.009037496279247437,
+  "xt3d_off": 2.5428548156014585e-12
+ }
+}

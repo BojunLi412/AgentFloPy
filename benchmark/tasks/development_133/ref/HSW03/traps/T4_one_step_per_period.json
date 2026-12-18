@@ -1,0 +1,14 @@
+{
+  "max_depth_at_inlet_m": {
+    "trap": 0.21380526311681258,
+    "ref": 0.24390663693498915,
+    "shift": -0.12341350853113434,
+    "shift_over_tol": 4.113783617704478
+  },
+  "duration_depth_above_5cm_min": {
+    "trap": Infinity,
+    "ref": 36.25666822635448,
+    "shift": Infinity,
+    "shift_over_tol": Infinity
+  }
+}

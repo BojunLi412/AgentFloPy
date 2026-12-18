@@ -1,0 +1,46 @@
+{
+ "task": "XSS10",
+ "trap": 5,
+ "name": "tvk_coarse_periods",
+ "trap_type": "time_discretization",
+ "description": "TVK changes act from the start of a stress period only: with 10-day stress periods the closure panel P4 (day 43) becomes effective on day 50, so the head on day 45 is still the pre-closure one.",
+ "keys": {
+  "pza_head_before_m": {
+   "ref": 285.799972384,
+   "value": 285.799972384,
+   "shift": 0.0,
+   "tol_abs": 0.1,
+   "ratio": 0.0
+  },
+  "pza_head_day45_m": {
+   "ref": 282.198757862,
+   "value": 285.75735763827083,
+   "shift": 3.558599776270853,
+   "tol_abs": 0.1,
+   "ratio": 35.58599776270853
+  },
+  "gallery_inflow_day50_L_per_min": {
+   "ref": 154.46333210533058,
+   "value": 165.95352737145103,
+   "shift": 11.490195266120452,
+   "tol_abs": 3.0892666421066117,
+   "ratio": 3.719392528151968
+  },
+  "pzb_peak_flood_m": {
+   "ref": 280.617616723,
+   "value": 280.617999837,
+   "shift": 0.0003831139999874722,
+   "tol_abs": 0.1,
+   "ratio": 0.003831139999874722
+  },
+  "day_pza_below_280_m": {
+   "ref": null,
+   "value": null,
+   "ratio": null
+  }
+ },
+ "max_shift_over_tol": 35.58599776270853,
+ "proven": true,
+ "comfortable": true,
+ "note": "7_day_periods: pza_head_before_m 285.800 (0.0 tol), pza_head_day45_m 285.757 (35.6 tol), gallery_inflow_day50_L_per_min 154.798 (0.1 tol), pzb_peak_flood_m 280.618 (0.0 tol), day_pza_below_280_m null (- tol); daily_steps_in_the_flood: pza_head_before_m 285.800 (0.0 tol), pza_head_day45_m 282.199 (0.0 tol), gallery_inflow_day50_L_per_min 154.463 (0.0 tol), pzb_peak_flood_m 280.368 (2.5 tol), day_pza_below_280_m null (- tol)"
+}

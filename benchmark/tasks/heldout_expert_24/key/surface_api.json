@@ -1,0 +1,74 @@
+{
+ "XSA01": {
+  "answer": {
+   "total_pumped_mgal": 380.346328437333,
+   "q_day61_gpm": 2379.3589291571943,
+   "q_day120_gpm": 2734.4474775739636,
+   "max_h_pz1_days31_60_ft": 83.69665690655094,
+   "pond_seepage_day120_gpm": 258.79026696627955
+  },
+  "reference_script": "ref/XSA01/model.py",
+  "verification": "Daily rule run with raw xmipy (writes WEL Q after prepare_solve). Alternative formulations: the same rule with modflowapi callbacks reproduces all keys exactly; replaying the logged daily rates as a WEL time series in a plain mf6 run (no API) reproduces them to <1e-8. Time-step refinement (two MF6 steps per day, decisions daily): max change 1.3e-04 relative. Grid refinement 3x (16.7-ft cells): total -0.62%, q61 -0.42%, q120 -0.60%, max head +0.019% (0.016 ft), pond seepage +1.63% (all < tol/2). Volume balance: list-file percent discrepancy 0.00 in every step. Physical check: layer-3 heads stay above its top (min 70.6 ft > 55 ft), layer-1 heads 96.0-99.8 ft (no drying, below land surface).",
+  "trap_runs": "ref/XSA01/traps/run_traps.py (results in traps/<n>_<name>/result.json)"
+ },
+ "XSA02": {
+  "answer": {
+   "inlet_m3": 1839.893567441761,
+   "net_drainage_m3": 829.5870461429392,
+   "h_mw_max_m": -0.34246525507580755,
+   "h_mw_min_m": -0.7792051964031973,
+   "weir_level_day122_m": -0.4747381320785329
+  },
+  "reference_script": "ref/XSA02/model.py",
+  "verification": "Daily weir rule run with raw xmipy, CHD HEAD written after prepare_time_step and before prepare_solve. Alternative formulations: writing HEAD after prepare_solve together with X of the CHD cells (modflowapi-compatible) gives identical keys; replaying the logged levels as a CHD time series in a plain mf6 run (no API) reproduces them to 1e-8. Time-step refinement (2 steps/day, daily decisions): inlet +100 m3 (+5.5 %), net drainage -19.6 m3 (-2.4 %), heads <=0.008 m, weir 0.001 m; (4 steps/day: inlet +9.3 %, net -3.6 %, heads <=0.012 m: still < tol/2). Grid refinement 2x: inlet +5.5 m3, net -2.1 m3, heads <=0.0035 m, weir 0.0026 m. List-file percent discrepancy 0.00 in every step; sensor heads stay between -0.78 and -0.34 m (below the surface, above the layer-1 bottom).",
+  "trap_runs": "ref/XSA02/traps/run_traps.py (results in traps/<n>_<name>/result.json)"
+ },
+ "XSA03": {
+  "answer": {
+   "total_pumped_acft": 2593.9824904233046,
+   "min_spring_cfs": 1.514751498757137,
+   "spring_jul31_cfs": 1.7938234260922332,
+   "factor_week_aug04": 0.8429254337704171,
+   "spring_dec31_cfs": 2.376553245081838
+  },
+  "reference_script": "ref/XSA03/model.py",
+  "verification": "Weekly rule run with raw xmipy (Q written every day after prepare_solve). Alternative formulation: replaying the applied daily rates as a STEPWISE WEL time series in a plain mf6 run (no API) reproduces all keys to <1e-6. Time-step refinement (2 steps/day): total -0.40 acft, spring values <=0.0007 cfs, factor -0.0002. Grid refinement 3x (166.7-ft cells, spring leakance per area kept): total +2.32 acft (+0.09 %), min spring +0.0003, Jul 31 +0.0028, factor +0.0017, Dec 31 +0.0213 cfs (all < tol/2). List-file percent discrepancy 0.00 in every step. Layer-2 heads stay above its top (min 846 ft > 820 ft); no dry cells. Planned total after the gallon correction = 2,835.1 acft.",
+  "trap_runs": "ref/XSA03/traps/run_traps.py (results in traps/<n>_<name>/result.json)"
+ },
+ "XSA04": {
+  "answer": {
+   "depletion_day120_cfs": 1.9621899219354013,
+   "depletion_volume_acft": 316.16986921750913,
+   "depth_gauge_ft": 0.7769774389271333,
+   "depth_outlet_ft": 0.7924991441450402,
+   "creek_gain_day120_cfs": 0.8289046740972781
+  },
+  "reference_script": "ref/XSA04/model.py",
+  "verification": "Reference in ft-days with DFW LENGTH_CONVERSION 3.28081, TIME_CONVERSION 86400 and the ZDG roughness divided by 3.28081**(1/3) x 86400 (ZDG ignores the DFW conversions). Alternative formulations: the same model in SI m-seconds (no conversion factors) and in ft-seconds give identical keys (max rel. change 3.4e-06 and 2.5e-06). Analytical check: outlet depth 0.7925 ft vs Manning normal depth for the outflow 15.425 cfs with MF6's sub-section (composite) conveyance 0.7924 ft (the single-section formula would give 0.8063 ft). Time-step refinement (0.5 d): <=0.15 % on depletion and depths, creek gain -0.83%. Grid refinement 3x (166.7-ft cells, reaches re-intersected): depletion -2.50%, volume -3.59%, depths +0.07% / +0.19%, gain +6.04% (all < tol/2). Creek budget: depletion = gain(base) - gain(pumped) at day 120.",
+  "trap_runs": "ref/XSA04/traps/run_traps.py (results in traps/<n>_<name>/result.json)"
+ },
+ "XSA05": {
+  "answer": {
+   "peak_outflow_cfs": 17.167404914059517,
+   "time_of_peak_min": 65.0,
+   "runoff_depth_in": 0.9516495459808262,
+   "infiltration_depth_in": 1.4784225488507798,
+   "max_depth_outlet_in": 1.2476768569690648
+  },
+  "reference_script": "ref/XSA05/model.py",
+  "verification": "Reference in SI m-seconds (no Manning or gravity conversion needed). Alternative formulation: the same model in ft-seconds with LENGTH_CONVERSION 3.28081 and the CDB width multiplied by sqrt(32.174/9.80665) gives identical keys (max rel. change 2.3e-05). Water balance: rain 2.4300 in = runoff 0.9516 + infiltration 1.4784 + end storage -2.5e-05; GWF storage gain 1.4784 in = infiltration. Time-step refinement: 15-s steps peak +1.98%, outlet depth +1.87%; 60-s steps peak -3.43%; volumes <=0.4 %; time of peak unchanged (65.0 min). Grid refinement (10-ft cells on the generating surface): peak +3.09%, runoff +0.93%, infiltration -0.60%, outlet depth +5.49%, time of peak unchanged (all < tol/2).",
+  "trap_runs": "ref/XSA05/traps/run_traps.py (results in traps/<n>_<name>/result.json)"
+ },
+ "XSA06": {
+  "answer": {
+   "headgate_volume_acft": 202.00925719932994,
+   "seepage_volume_acft": 29.418410465891448,
+   "headgate_q_hour72_cfs": 34.37121221735779,
+   "gauge_depth_hour72_ft": 2.1731977631422694,
+   "tail_depth_hour72_ft": 0.7341147512842241
+  },
+  "reference_script": "ref/XSA06/model.py",
+  "verification": "Reference in SI m-seconds run with raw xmipy on the develop-build libmf6 (FLW Q written after prepare_solve). Alternative formulations: replaying the logged gate flows as a STEPWISE FLW time series in a plain develop-build mf6 run (no API) reproduces all keys to 1e-12; ft-seconds with the CDB width scaled by sqrt(32.174/9.80665) gives tail depth -0.91% (exact only for rectangles) and <0.02 % elsewhere. Seepage from the CHF water balance (29.4184 acft) equals the CHF-GWF term of the GWF list budget (29.4184 acft). Time-step refinement (15-min steps, hourly decisions): volume +0.95%, seepage +0.62%, others <0.03 %. Grid refinement 3x (133-ft cells and reaches): volume -0.80%, seepage -6.09%, gate flow -0.70%, gauge depth +0.44%, tail depth -0.017% (all < tol/2).",
+  "trap_runs": "ref/XSA06/traps/run_traps.py (results in traps/<n>_<name>/result.json)"
+ }
+}

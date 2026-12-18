@@ -1,0 +1,102 @@
+{
+ "trap": "check_yearly_mean_rates",
+ "wrong_setup": "monthly plan replaced by yearly average rates",
+ "options": "{'plan_mode': 'annual_mean'}",
+ "answer": {
+  "pw2_months_to_250": 39.846,
+  "pw2_chloride_dec2034_mgL": 1934.634,
+  "pw1_chloride_dec2034_mgL": 726.671,
+  "blend_chloride_dec2034_mgL": 1022.692,
+  "ow5_chloride_dec2034_mgL": 9268.768
+ },
+ "reference": {
+  "pw2_months_to_250": 38.355,
+  "pw2_chloride_dec2034_mgL": 1855.614,
+  "pw1_chloride_dec2034_mgL": 716.688,
+  "blend_chloride_dec2034_mgL": 982.268,
+  "ow5_chloride_dec2034_mgL": 9113.131
+ },
+ "shift_in_units_of_tol": {
+  "pw2_months_to_250": 0.75,
+  "pw2_chloride_dec2034_mgL": 0.85,
+  "pw1_chloride_dec2034_mgL": 0.14,
+  "blend_chloride_dec2034_mgL": 0.82,
+  "ow5_chloride_dec2034_mgL": 0.21
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 8.0,
+  "flow_max_pct_discrepancy": 0.0,
+  "pw2_mass_balance_max_rel_diff (MWT concentration vs sum(q c)/sum(q) of its connections)": 7.628627058088785e-06,
+  "head_min_m": -0.6040036972095252,
+  "head_max_m": 2.563122734066109,
+  "well_chloride_each_december": {
+   "PW-1": [
+    28.3,
+    28.5,
+    29.5,
+    46.6,
+    129.4,
+    269.6,
+    412.9,
+    560.5,
+    660.6,
+    726.7
+   ],
+   "PW-2": [
+    154.2,
+    178.6,
+    202.1,
+    338.4,
+    471.6,
+    778.7,
+    1136.0,
+    1474.1,
+    1737.1,
+    1934.6
+   ],
+   "PW-3": [
+    8420.7,
+    8549.7,
+    8592.2,
+    9462.7,
+    9817.3,
+    9817.3,
+    9817.3,
+    9817.3,
+    9817.3,
+    9817.3
+   ],
+   "PW-4": [
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0
+   ]
+  },
+  "rates_dec2034_m3d": [
+   -590.7,
+   -765.4,
+   0.0,
+   -527.0
+  ],
+  "pw4_cell_row_col_1based": [
+   16,
+   28
+  ],
+  "plain_mean_screen_cells_dec2034": {
+   "1": 730.63781925,
+   "2": 1767.53890255,
+   "3": 11582.93674875,
+   "4": 29.99999763
+  },
+  "blend_plain_mean_of_wells_dec2034": 897.1017492340447,
+  "blend_rate_weighted_of_cell_means_dec2034": 956.0191785709069
+ }
+}

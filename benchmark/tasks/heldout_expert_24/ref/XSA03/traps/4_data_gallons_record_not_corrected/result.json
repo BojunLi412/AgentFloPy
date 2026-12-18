@@ -1,0 +1,50 @@
+{
+ "trap": "4_data_gallons_record_not_corrected",
+ "description": "PW-2 July record (49,203,566, in gallons) used as acre-ft.",
+ "answer": {
+  "total_pumped_acft": 33333740.35598314,
+  "min_spring_cfs": -0.0,
+  "spring_jul31_cfs": -0.0,
+  "factor_week_aug04": 0.6,
+  "spring_dec31_cfs": 3.647320547471043
+ },
+ "shifts": {
+  "total_pumped_acft": {
+   "value": 33333740.35598314,
+   "reference": 2593.9824904233046,
+   "shift": 12849.41070209518,
+   "shift_over_tol": 1284941.0702095178
+  },
+  "min_spring_cfs": {
+   "value": -0.0,
+   "reference": 1.514751498757137,
+   "shift": 1.0,
+   "shift_over_tol": 50.0
+  },
+  "spring_jul31_cfs": {
+   "value": -0.0,
+   "reference": 1.7938234260922332,
+   "shift": 1.0,
+   "shift_over_tol": 40.0
+  },
+  "factor_week_aug04": {
+   "value": 0.6,
+   "reference": 0.8429254337704171,
+   "shift": 0.2429254337704171,
+   "shift_over_tol": 8.097514459013903
+  },
+  "spring_dec31_cfs": {
+   "value": 3.647320547471043,
+   "reference": 2.376553245081838,
+   "shift": 0.5347102174205424,
+   "shift_over_tol": 17.82367391401808
+  }
+ },
+ "moved_beyond_tol": [
+  "total_pumped_acft",
+  "min_spring_cfs",
+  "spring_jul31_cfs",
+  "factor_week_aug04",
+  "spring_dec31_cfs"
+ ]
+}

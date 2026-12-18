@@ -1,0 +1,22 @@
+{
+ "basin_area_km2": 15.7325,
+ "river_length_m": 6927.955303267321,
+ "shore_length_m": 2121.0636123179556,
+ "n_release_points": 1538,
+ "well_spacing_m": [
+  250.0,
+  250.0,
+  250.0,
+  250.0
+ ],
+ "well_distance_to_river_m": [
+  260.44,
+  260.44,
+  260.44,
+  260.44,
+  260.44
+ ],
+ "w4_as_given_inside_basin": false,
+ "w4_as_given_distance_to_basin_m": 507.8188171978707,
+ "total_rate_m3_per_h": 200.0
+}

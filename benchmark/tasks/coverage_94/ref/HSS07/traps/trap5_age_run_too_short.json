@@ -1,0 +1,34 @@
+{
+ "task": "HSS07",
+ "trap": 5,
+ "name": "age_run_too_short",
+ "trap_type": "time_discretization",
+ "description": "Transport model stopped after 200 years: the age of the pumped water is still rising (the oldest water in the model is more than 300 years old).",
+ "keys": {
+  "mean_age_pumped_water_yr": {
+   "ref": 141.55766541783223,
+   "value": 121.76611024200565,
+   "shift": -19.791555175826574,
+   "tol_abs": 5.662306616713289,
+   "ratio": 3.495316752612501
+  },
+  "median_travel_time_yr": {
+   "ref": 118.39925653391822,
+   "value": 118.39925653391822,
+   "shift": 0.0,
+   "tol_abs": 4.735970261356729,
+   "ratio": 0.0
+  },
+  "area_100yr_zone_ha": {
+   "ref": 128.5,
+   "value": 128.5,
+   "shift": 0.0,
+   "tol_abs": 7.71,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 3.495316752612501,
+ "proven": true,
+ "comfortable": true,
+ "note": "after 100 years 85.52 yr, after 300 years 134.25 yr (change over the last 10 % of the run: 0.019)"
+}

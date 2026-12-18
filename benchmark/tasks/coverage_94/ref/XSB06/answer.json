@@ -1,0 +1,11 @@
+{
+ "compaction_l2_2025_mm": 23.015,
+ "compaction_l3_2025_mm": 95.251,
+ "days_to_100mm": 4088.508,
+ "residual_subsidence_2080_mm": 88.776,
+ "days_after_shutdown_back_to_50mm": null,
+ "verified": true,
+ "issues": [
+  "The subsidence at the site never falls back to 50 mm: after the shutdown only the elastic part rebounds; at the end of 2080 it is still 89 mm (inelastic compaction is permanent), so no such time exists"
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "reference": {
+  "frac_pw1_by_end_2024": 0.1259,
+  "frac_pw1_ultimate": 0.2244,
+  "median_tt_pw1_yr": 9.634,
+  "frac_river_ultimate": 0.1726,
+  "area_10yr_pw1_acres": 76.6
+ },
+ "checks": {
+  "grid_refinement_25m": {
+   "answer": {
+    "frac_pw1_by_end_2024": 0.1279,
+    "frac_pw1_ultimate": 0.2264,
+    "median_tt_pw1_yr": 9.656,
+    "frac_river_ultimate": 0.1848,
+    "area_10yr_pw1_acres": 77.84
+   },
+   "shift_over_tol": {
+    "frac_pw1_by_end_2024": 0.133,
+    "frac_pw1_ultimate": 0.133,
+    "median_tt_pw1_yr": 0.046,
+    "frac_river_ultimate": 0.407,
+    "area_10yr_pw1_acres": 0.202
+   },
+   "all_below_half_tol": true,
+   "diag": {
+    "n_released": 985,
+    "status_counts": {
+     "5": 803,
+     "2": 182
+    },
+    "n_pw1": 223,
+    "n_river": 182
+   }
+  },
+  "time_step_refinement_4": {
+   "answer": {
+    "frac_pw1_by_end_2024": 0.1259,
+    "frac_pw1_ultimate": 0.2244,
+    "median_tt_pw1_yr": 9.634,
+    "frac_river_ultimate": 0.1716,
+    "area_10yr_pw1_acres": 76.6
+   },
+   "shift_over_tol": {
+    "frac_pw1_by_end_2024": 0.0,
+    "frac_pw1_ultimate": 0.0,
+    "median_tt_pw1_yr": 0.0,
+    "frac_river_ultimate": 0.033,
+    "area_10yr_pw1_acres": 0.0
+   },
+   "all_below_half_tol": true,
+   "diag": {
+    "n_released": 985,
+    "status_counts": {
+     "5": 816,
+     "2": 169
+    },
+    "n_pw1": 221,
+    "n_river": 169
+   }
+  },
+  "exchange_instead_of_fmi": {
+   "answer": {
+    "frac_pw1_by_end_2024": 0.1259,
+    "frac_pw1_ultimate": 0.2244,
+    "median_tt_pw1_yr": 9.634,
+    "frac_river_ultimate": 0.1726,
+    "area_10yr_pw1_acres": 76.6
+   },
+   "shift_over_tol": {
+    "frac_pw1_by_end_2024": 0.0,
+    "frac_pw1_ultimate": 0.0,
+    "median_tt_pw1_yr": 0.0,
+    "frac_river_ultimate": 0.0,
+    "area_10yr_pw1_acres": 0.0
+   },
+   "all_below_half_tol": true,
+   "diag": {
+    "n_released": 985,
+    "status_counts": {
+     "5": 815,
+     "2": 170
+    },
+    "n_pw1": 221,
+    "n_river": 170
+   }
+  },
+  "balances": {
+   "max_abs_gwf_budget_percent_discrepancy": 0.0,
+   "particles_released": 985,
+   "termination_status_counts": {
+    "5": 815,
+    "2": 170
+   },
+   "no_timeouts": true,
+   "all_terminated": true
+  }
+ }
+}

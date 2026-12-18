@@ -1,0 +1,20 @@
+{
+  "reference": {
+    "cis_dce_supply_well_ug_per_L": 131.7306493544683,
+    "tce_to_creek_kg_per_yr": 12.69031905
+  },
+  "pce_decay_x_yield_g_per_d": 666.178675770367,
+  "tce_src_g_per_d": 666.1787,
+  "tce_decay_x_yield_g_per_d": 317.14586129842456,
+  "dce_src_g_per_d": 317.1459,
+  "nstp120": {
+    "cis_dce_supply_well_ug_per_L": {
+      "value": 131.73064935621426,
+      "rel_change": 1.3253905745288089e-11
+    },
+    "tce_to_creek_kg_per_yr": {
+      "value": 12.69031905,
+      "rel_change": 0.0
+    }
+  }
+}

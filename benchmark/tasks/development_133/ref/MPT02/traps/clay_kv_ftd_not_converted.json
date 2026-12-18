@@ -1,0 +1,20 @@
+{
+ "answer": {
+  "frac_captured": 0.4,
+  "median_travel_time_yr": 23.852406509054887
+ },
+ "info": {
+  "status": {
+   "5": 240,
+   "3": 160
+  },
+  "term_layers": {
+   "3": 387,
+   "4": 13
+  }
+ },
+ "shift": {
+  "frac_captured": 0.16000000000000003,
+  "median_travel_time_yr": 1.9643567004232843
+ }
+}

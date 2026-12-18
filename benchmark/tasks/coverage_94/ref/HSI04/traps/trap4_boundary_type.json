@@ -1,0 +1,78 @@
+{
+ "trap": "trap4_boundary_type",
+ "wrong_setup": "inland end as a fixed inflow (1.3222 m3/d per m, the 1996 inflow) instead of a fixed head",
+ "options": {
+  "inland": "flux",
+  "q_inland": "1.3222247908286437"
+ },
+ "answer": {
+  "toe_1996_m": 137.766,
+  "toe_2020_m": 137.767,
+  "years_to_half_brine_mw": null
+ },
+ "reference": {
+  "toe_1996_m": 137.782,
+  "toe_2020_m": 67.663,
+  "years_to_half_brine_mw": 4.685
+ },
+ "shift_in_units_of_tol": {
+  "toe_1996_m": -0.0,
+  "toe_2020_m": 12.95,
+  "years_to_half_brine_mw": "undefined (no crossing)"
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 33.7,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": -420.11067200812505,
+  "head_max_m": -412.64435224624447,
+  "inland_inflow_1996_m3d": null,
+  "toe_5yr_before_1996_m": 137.7654712067929,
+  "mw_tds_1996_gL": 197.534139209,
+  "mw_tds_2020_gL": 197.50103917,
+  "toe_every_4yr_from_1996": [
+   137.77,
+   137.77,
+   137.76,
+   137.77,
+   137.77,
+   137.77,
+   137.77
+  ],
+  "years_to_half_at_x": {
+   "75.0": NaN,
+   "85.0": NaN,
+   "95.0": NaN,
+   "105.0": NaN,
+   "115.0": NaN,
+   "125.0": NaN
+  },
+  "mw_tds_each_year_gL": [
+   197.53,
+   197.52,
+   197.48,
+   197.5,
+   197.5,
+   197.53,
+   197.52,
+   197.48,
+   197.5,
+   197.5,
+   197.53,
+   197.52,
+   197.48,
+   197.5,
+   197.5,
+   197.53,
+   197.52,
+   197.48,
+   197.5,
+   197.5,
+   197.53,
+   197.52,
+   197.48,
+   197.5,
+   197.5
+  ]
+ }
+}

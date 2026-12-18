@@ -1,0 +1,10 @@
+Reconstruct 30 years of land subsidence at a benchmark in an irrigated basin with MODFLOW 6 + CSUB (default effective-stress formulation with compression indices). Grid: 31 x 31 cells of 250 m, three layers: layer 1 water-table sand (top 50 m, bottom 25 m; Kh 20, Kv 2 m/d; specific yield 0.15; convertible), layer 2 clay aquitard (25 to 5 m; Kh 0.01, Kv 0.0004 m/d), layer 3 aquifer (5 to -55 m; Kh 2.5, Kv 0.25 m/d). Perimeter cells are held at 45.0 m in layer 1 and 44.0 m in layer 3. Start with a 1-day steady-state period, then simulate 1995-2024 (30 years of 365.25 days, 12 equal steps per year). Two wells in layer 3 at row 16, columns 14 and 18 (1-based) each pump half of the well-field total, which is metered as annual volumes (acre-feet per year, constant within each year): 1995-2014: 1400, 1520, 1640, 1760, 1880, 2000, 2080, 2160, 2240, 2320, 2400, 2440, 2480, 2520, 2560, 2600, 2600, 2640, 2640, 2680; 2015-2024: 1000 each year; supply it as a time series. CSUB data (all non-perimeter cells): layer 2 holds an 18 m no-delay clay interbed (Cc 0.25, Cr 0.025, void ratio 0.8); layer 3 holds eight slowly draining clay lenses, each 3.0 m thick (Cc 0.35, Cr 0.035, void ratio 0.9, vertical K 4e-6 m/d), with lens heads initially equal to the aquifer head. Coarse-grained material in every layer: recompression index 0.005, porosity 0.30. Unit weights: moist sediment 18.0 kN/m3, saturated sediment 20.5 kN/m3, water 9.80665 kN/m3. All interbeds are overconsolidated: their preconsolidation stress exceeds the initial (steady-state) effective stress by 40 kPa. No specific storage in STO. Report subsidence_end2014_m and subsidence_end2024_m: land subsidence (total compaction of all layers) beneath the benchmark at row 16, column 16, at the end of 2014 and the end of 2024, in metres.
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `subsidence_end2014_m`
+- `subsidence_end2024_m`
+
+Compute every value from MODFLOW 6 output written by your own model run.

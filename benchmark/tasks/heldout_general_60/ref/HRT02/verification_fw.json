@@ -1,0 +1,12 @@
+{
+ "reference": {
+  "no3N_pumped_15yr_mg_per_L": 5.328808060117953,
+  "time_pumped_exceeds_6_mgN_per_L_yr": 17.30817652241995
+ },
+ "flow_weighted_from_cells_15yr": {
+  "value": 5.328808694774155,
+  "q_layer1_m3d": 1047.418058589712,
+  "q_layer3_m3d": 3952.581941410317,
+  "rel_diff_vs_mwt": 1.1909909214402603e-07
+ }
+}

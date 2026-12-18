@@ -1,0 +1,9 @@
+{
+  "model": {
+    "outlet_flow_cfs": 6.988304301711485
+  },
+  "analytic_mass_balance_cfs": 6.9883043017114845,
+  "trap_vks_in_per_day": {
+    "outlet_flow_cfs": 19.947354782569644
+  }
+}

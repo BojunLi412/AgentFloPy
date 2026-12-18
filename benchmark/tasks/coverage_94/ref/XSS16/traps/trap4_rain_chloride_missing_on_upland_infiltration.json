@@ -1,0 +1,55 @@
+{
+ "task": "XSS16",
+ "trap": 4,
+ "name": "rain_chloride_missing_on_upland_infiltration",
+ "trap_type": "default_values",
+ "description": "The rain chloride is not entered as INFILTRATION concentration in UZT: the default is 0.",
+ "keys": {
+  "pond_stage_2022_08_31_m": {
+   "ref": 99.9575869736956,
+   "value": 99.9575869736956,
+   "shift": 0.0,
+   "tol_abs": 0.01,
+   "ratio": 0.0
+  },
+  "pond_chloride_2022_09_30_mg_per_L": {
+   "ref": 72.40524152731925,
+   "value": 71.71646738055563,
+   "shift": -0.6887741467636204,
+   "tol_abs": 2.1721572458195775,
+   "ratio": 0.3170922124027622
+  },
+  "pond_chloride_2023_09_30_mg_per_L": {
+   "ref": 58.85367939512874,
+   "value": 56.07261432839165,
+   "shift": -2.781065066737085,
+   "tol_abs": 1.765610381853862,
+   "ratio": 1.5751295389512903
+  },
+  "gw_chloride_p1_2023_09_30_mg_per_L": {
+   "ref": 80.0838048167635,
+   "value": 80.02982022424972,
+   "shift": -0.0539845925137854,
+   "tol_abs": 2.4025141445029052,
+   "ratio": 0.022470041492702694
+  },
+  "gw_chloride_p2_2023_09_30_mg_per_L": {
+   "ref": 31.70838009240716,
+   "value": 25.6019299106447,
+   "shift": -6.106450181762462,
+   "tol_abs": 0.9512514027722148,
+   "ratio": 6.41938625684708
+  },
+  "seepage_chloride_wy2023_kg": {
+   "ref": 1069.7507240999998,
+   "value": 1011.3940846999999,
+   "shift": -58.35663939999995,
+   "tol_abs": 32.092521723,
+   "ratio": 1.8183874705669216
+  }
+ },
+ "max_shift_over_tol": 6.41938625684708,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant of model.solve: {\"rain_uzt\": false}"
+}

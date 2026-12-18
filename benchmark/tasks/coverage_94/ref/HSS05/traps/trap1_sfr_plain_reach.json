@@ -1,0 +1,41 @@
+{
+ "task": "HSS05",
+ "trap": 1,
+ "name": "sfr_plain_reach",
+ "trap_type": "mf6_behavior",
+ "description": "Collector channel entered as a plain SFR reach (RWID = 3 ft, no cross-section table): MF6 then takes the wetted perimeter as the width only, so the wall friction of the narrow channel is ignored.",
+ "keys": {
+  "peak_head_rw4_ft": {
+   "ref": 21.6340181102,
+   "value": 21.6340181102,
+   "shift": 0.0,
+   "tol_abs": 0.25,
+   "ratio": 0.0
+  },
+  "peak_relief_flow_gpm": {
+   "ref": 2010.4298046747833,
+   "value": 2010.4298046747833,
+   "shift": 0.0,
+   "tol_abs": 80.41719218699133,
+   "ratio": 0.0
+  },
+  "peak_channel_stage_ft": {
+   "ref": 8.289421707168573,
+   "value": 8.0142164856764,
+   "shift": -0.27520522149217364,
+   "tol_abs": 0.04,
+   "ratio": 6.880130537304341
+  },
+  "relief_volume_acre_ft": {
+   "ref": 12.337438995142582,
+   "value": 12.337438995142582,
+   "shift": 0.0,
+   "tol_abs": 0.4934975598057033,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 6.880130537304341,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

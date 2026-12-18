@@ -1,0 +1,23 @@
+{
+ "critical_depth_m": 0.007416,
+ "SI": {
+  "brink_depth_m": 0.007416,
+  "mid_slope_depth_m": 0.010495
+ },
+ "ft_s_LENGTH_CONVERSION_3.28081_cdb_width_cell": {
+  "brink_depth_m": 0.01102,
+  "mid_slope_depth_m": 0.010495
+ },
+ "ft_s_LENGTH_CONVERSION_3.28081_cdb_width_x_sqrt(32.174/9.80665)": {
+  "brink_depth_m": 0.007416,
+  "mid_slope_depth_m": 0.010495
+ },
+ "ft_s_LENGTH_CONVERSION_1.486_cdb_compensated": {
+  "brink_depth_m": 0.007416,
+  "mid_slope_depth_m": 0.012305
+ },
+ "ft_s_no_LENGTH_CONVERSION_cdb_compensated": {
+  "brink_depth_m": 0.007416,
+  "mid_slope_depth_m": 0.013324
+ }
+}

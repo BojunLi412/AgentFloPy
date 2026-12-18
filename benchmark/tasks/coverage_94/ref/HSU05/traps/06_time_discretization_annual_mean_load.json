@@ -1,0 +1,35 @@
+{
+ "trap": "constant annual mean load instead of the monthly loads",
+ "trap_type": "not listed unless beyond tolerance",
+ "answer": {
+  "dT_well_K": -0.926816636072,
+  "t_half_kelvin_d": 939.7956278867276,
+  "energy_deficit_GJ": 226.34852863736882,
+  "css_dT_hk_K": 0.6937133609000057,
+  "css_dT_lambda_K": 0.22723509160000877,
+  "css_thalf_heatcap_d": 934.3719857803308,
+  "css_dT_porosity_K": 3.590000519082537e-08,
+  "css_energy_hk_GJ": -225.81156168663483
+ },
+ "reference": {
+  "dT_well_K": -0.920117609773,
+  "t_half_kelvin_d": 793.8452357691874,
+  "energy_deficit_GJ": 194.41904681973813,
+  "css_dT_hk_K": 0.7452288803999951,
+  "css_dT_lambda_K": 0.22736370429999875,
+  "css_thalf_heatcap_d": 994.0189682452569,
+  "css_dT_porosity_K": 0.0,
+  "css_energy_hk_GJ": -226.23778824609246
+ },
+ "shift_over_tol": {
+  "dT_well_K": 0.14561239189091923,
+  "t_half_kelvin_d": 3.677049015130089,
+  "energy_deficit_GJ": 3.2846042957133856,
+  "css_dT_hk_K": 0.8640888868990648,
+  "css_dT_lambda_K": 0.0056566944308878205,
+  "css_thalf_heatcap_d": 0.750073494198771,
+  "css_dT_porosity_K": 3.590000519082537e-06,
+  "css_energy_hk_GJ": 0.023549699785011143
+ },
+ "moves_a_key_beyond_tol": true
+}

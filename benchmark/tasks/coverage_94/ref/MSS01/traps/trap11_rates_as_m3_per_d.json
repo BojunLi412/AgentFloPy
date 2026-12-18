@@ -1,0 +1,34 @@
+{
+ "task": "MSS01",
+ "trap": 11,
+ "name": "rates_as_m3_per_d",
+ "trap_type": "unit_conversion",
+ "description": "Days model, 6.5 L/s entered as 6.5 m3/d.",
+ "keys": {
+  "water_table_upper_sand_at_house_m": {
+   "ref": -2.886005670588258,
+   "value": -2.561345083347957,
+   "shift": 0.324660587240301,
+   "tol_abs": 0.05,
+   "ratio": 6.49321174480602
+  },
+  "water_level_pit_centre_m": {
+   "ref": -18.735667225008573,
+   "value": -6.198871074580565,
+   "shift": 12.536796150428007,
+   "tol_abs": 0.35,
+   "ratio": 35.81941757265145
+  },
+  "leakage_through_silt_L_per_s": {
+   "ref": 23.3753211576581,
+   "value": 20.290480907621927,
+   "shift": -3.084840250036173,
+   "tol_abs": 0.467506423153162,
+   "ratio": 6.598498110956507
+  }
+ },
+ "max_shift_over_tol": 35.81941757265145,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant of trap 1 | state: dry cells outside ring by layer [0, 0, 0, 0], min saturated thickness upper sand outside ring 3.40 m"
+}

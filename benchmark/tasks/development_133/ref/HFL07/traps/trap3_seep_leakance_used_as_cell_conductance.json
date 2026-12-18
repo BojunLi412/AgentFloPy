@@ -1,0 +1,18 @@
+{
+  "trap": "trap3_seep_leakance_used_as_cell_conductance",
+  "kwargs": {
+    "drn_cond_trap": true
+  },
+  "answer": {
+    "t50_days": 593.5915259611037,
+    "q_spring_365d_m3_per_d": 76.6181525608811
+  },
+  "reference": {
+    "t50_days": 316.01103217375606,
+    "q_spring_365d_m3_per_d": 997.4266136234219
+  },
+  "rel_shift": {
+    "t50_days": 0.8783886178844613,
+    "q_spring_365d_m3_per_d": -0.9231841706303134
+  }
+}

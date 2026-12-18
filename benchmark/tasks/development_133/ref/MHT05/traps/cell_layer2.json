@@ -1,0 +1,31 @@
+{
+ "trap": "produced temperature read from the lower-layer aquifer cell at the production well",
+ "kwargs": {
+  "report": "cell1"
+ },
+ "keys": {
+  "produced_temp_1yr_C": {
+   "value": 16.6537273795321,
+   "ref": 16.236353793435445,
+   "shift": 0.4173735860966552,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 1.3912452869888507
+  },
+  "produced_temp_3yr_C": {
+   "value": 17.799930459903592,
+   "ref": 17.666141048587694,
+   "shift": 0.13378941131589883,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 0.44596470438632946
+  }
+ },
+ "any_key_outside_tol": true
+}

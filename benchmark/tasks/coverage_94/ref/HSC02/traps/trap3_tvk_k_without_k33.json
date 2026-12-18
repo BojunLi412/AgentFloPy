@@ -1,0 +1,26 @@
+{
+ "what": "TVK sets only K: K33 keeps the old value (the silt stays an aquitard under the lake)",
+ "keys": {
+  "head_p12_ref_m": {
+   "reference": 425.8375,
+   "trap": 425.8375,
+   "shift_in_tol": 0.0
+  },
+  "river_volume_change_1000m3": {
+   "reference": 153.4907,
+   "trap": 31.6945,
+   "shift_in_tol": -15.87
+  },
+  "drawdown_p7_end_m": {
+   "reference": -0.2064,
+   "trap": -0.1077,
+   "shift_in_tol": 6.83
+  },
+  "river_gain_change_Ls": {
+   "reference": 5.9661,
+   "trap": 4.241,
+   "shift_in_tol": -5.78
+  }
+ },
+ "max_abs_shift_in_tol": 15.87
+}

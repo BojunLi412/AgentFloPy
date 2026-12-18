@@ -1,0 +1,443 @@
+{
+ "tolerances": {
+  "lens_depth_mw1_today_m": [
+   "rel",
+   0.05
+  ],
+  "lens_thinning_mw1_drought_m": [
+   "rel",
+   0.1
+  ],
+  "lens_depth_mw1_month60_m": [
+   "rel",
+   0.05
+  ],
+  "gallery_chloride_peak_mgL": [
+   "rel",
+   0.1
+  ],
+  "gallery_chloride_month60_mgL": [
+   "rel",
+   0.1
+  ],
+  "lens_thinning_mw2_channel_m": [
+   "rel",
+   0.1
+  ]
+ },
+ "reference": {
+  "answer": {
+   "lens_depth_mw1_today_m": 8.886206925272978,
+   "lens_thinning_mw1_drought_m": 2.4760850515309416,
+   "lens_depth_mw1_month60_m": 8.24068225173779,
+   "gallery_chloride_peak_mgL": 1970.6216526001974,
+   "gallery_chloride_month60_mgL": 713.3503861787309,
+   "lens_thinning_mw2_channel_m": 1.5143551286702293
+  },
+  "diag": {
+   "today": {
+    "mf6_seconds": 112.1,
+    "flow_max_pct_discrepancy": 0.0,
+    "head_min_m": -0.014787144280104286,
+    "head_max_m": 0.25073880824359923,
+    "c_min": 0.0003340790489806035,
+    "c_max": 1.0277511785952336
+   },
+   "drought": {
+    "mf6_seconds": 28.9,
+    "flow_max_pct_discrepancy": 0.0
+   },
+   "channel": {
+    "mf6_seconds": 59.8,
+    "flow_max_pct_discrepancy": 0.0,
+    "channel_cells": 19
+   },
+   "mw1_cell_1based": 291,
+   "mw2_cell_1based": 392,
+   "gallery_chloride_today_mgL": 257.4124738807916,
+   "lens_depth_mw2_today_m": 8.466761055432647,
+   "gallery_chloride_month": 24,
+   "lens_depth_mw1_by_6_months": [
+    8.113,
+    7.504,
+    6.882,
+    6.41,
+    6.718,
+    7.15,
+    7.506,
+    7.796,
+    8.038,
+    8.241
+   ],
+   "gallery_chloride_by_6_months": [
+    414.9,
+    626.2,
+    1307.1,
+    1970.6,
+    1450.0,
+    1166.1,
+    991.5,
+    872.0,
+    783.4,
+    713.4
+   ]
+  }
+ },
+ "dt_half (480 / 2 per month / 240 steps)": {
+  "answer": {
+   "lens_depth_mw1_today_m": 8.88848208330394,
+   "lens_thinning_mw1_drought_m": 2.4817683853804233,
+   "lens_depth_mw1_month60_m": 8.237405474974006,
+   "gallery_chloride_peak_mgL": 1938.3022819156588,
+   "gallery_chloride_month60_mgL": 708.2712001820257,
+   "lens_thinning_mw2_channel_m": 1.5140189664500197
+  },
+  "shift_in_tol": {
+   "lens_depth_mw1_today_m": 0.005,
+   "lens_thinning_mw1_drought_m": 0.023,
+   "lens_depth_mw1_month60_m": -0.008,
+   "gallery_chloride_peak_mgL": -0.164,
+   "gallery_chloride_month60_mgL": -0.071,
+   "lens_thinning_mw2_channel_m": -0.002
+  },
+  "diag": {
+   "today": {
+    "mf6_seconds": 205.0,
+    "flow_max_pct_discrepancy": 0.0,
+    "head_min_m": -0.014792488293023024,
+    "head_max_m": 0.2507291012181078,
+    "c_min": 0.0003309123411247327,
+    "c_max": 1.0277785742846846
+   },
+   "drought": {
+    "mf6_seconds": 52.0,
+    "flow_max_pct_discrepancy": 0.0
+   },
+   "channel": {
+    "mf6_seconds": 106.1,
+    "flow_max_pct_discrepancy": 0.0,
+    "channel_cells": 19
+   },
+   "mw1_cell_1based": 291,
+   "mw2_cell_1based": 392,
+   "gallery_chloride_today_mgL": 256.28752237465727,
+   "lens_depth_mw2_today_m": 8.466573172944655,
+   "gallery_chloride_month": 24,
+   "lens_depth_mw1_by_6_months": [
+    8.102,
+    7.501,
+    6.876,
+    6.407,
+    6.72,
+    7.151,
+    7.505,
+    7.795,
+    8.036,
+    8.237
+   ],
+   "gallery_chloride_by_6_months": [
+    409.3,
+    610.7,
+    1272.5,
+    1938.3,
+    1423.9,
+    1148.7,
+    979.8,
+    863.7,
+    777.1,
+    708.3
+   ]
+  }
+ },
+ "alt_drought_recharge_by_time_series_multiplier": {
+  "answer": {
+   "lens_depth_mw1_today_m": 8.886206925272978,
+   "lens_thinning_mw1_drought_m": 2.4760850533034517,
+   "lens_depth_mw1_month60_m": 8.240682251209384,
+   "gallery_chloride_peak_mgL": 1970.621651901456,
+   "gallery_chloride_month60_mgL": 713.3503858276163,
+   "lens_thinning_mw2_channel_m": 1.5143551286702293
+  },
+  "shift_in_tol": {
+   "lens_depth_mw1_today_m": 0.0,
+   "lens_thinning_mw1_drought_m": 0.0,
+   "lens_depth_mw1_month60_m": -0.0,
+   "gallery_chloride_peak_mgL": -0.0,
+   "gallery_chloride_month60_mgL": -0.0,
+   "lens_thinning_mw2_channel_m": 0.0
+  },
+  "diag": {
+   "today": {
+    "mf6_seconds": 112.2,
+    "flow_max_pct_discrepancy": 0.0,
+    "head_min_m": -0.014787144280104286,
+    "head_max_m": 0.25073880824359923,
+    "c_min": 0.0003340790489806035,
+    "c_max": 1.0277511785952336
+   },
+   "drought": {
+    "mf6_seconds": 28.8,
+    "flow_max_pct_discrepancy": 0.0
+   },
+   "channel": {
+    "mf6_seconds": 60.0,
+    "flow_max_pct_discrepancy": 0.0,
+    "channel_cells": 19
+   },
+   "mw1_cell_1based": 291,
+   "mw2_cell_1based": 392,
+   "gallery_chloride_today_mgL": 257.4124738807916,
+   "lens_depth_mw2_today_m": 8.466761055432647,
+   "gallery_chloride_month": 24,
+   "lens_depth_mw1_by_6_months": [
+    8.113,
+    7.504,
+    6.882,
+    6.41,
+    6.718,
+    7.15,
+    7.506,
+    7.796,
+    8.038,
+    8.241
+   ],
+   "gallery_chloride_by_6_months": [
+    414.9,
+    626.2,
+    1307.1,
+    1970.6,
+    1450.0,
+    1166.1,
+    991.5,
+    872.0,
+    783.4,
+    713.4
+   ]
+  }
+ },
+ "alt_channel_density_from_SALINITY_aux": {
+  "answer": {
+   "lens_depth_mw1_today_m": 8.886206925272978,
+   "lens_thinning_mw1_drought_m": 2.4760850515309416,
+   "lens_depth_mw1_month60_m": 8.24068225173779,
+   "gallery_chloride_peak_mgL": 1970.6216526001974,
+   "gallery_chloride_month60_mgL": 713.3503861787309,
+   "lens_thinning_mw2_channel_m": 1.5143551286702293
+  },
+  "shift_in_tol": {
+   "lens_depth_mw1_today_m": 0.0,
+   "lens_thinning_mw1_drought_m": 0.0,
+   "lens_depth_mw1_month60_m": 0.0,
+   "gallery_chloride_peak_mgL": 0.0,
+   "gallery_chloride_month60_mgL": 0.0,
+   "lens_thinning_mw2_channel_m": 0.0
+  },
+  "diag": {
+   "today": {
+    "mf6_seconds": 111.9,
+    "flow_max_pct_discrepancy": 0.0,
+    "head_min_m": -0.014787144280104286,
+    "head_max_m": 0.25073880824359923,
+    "c_min": 0.0003340790489806035,
+    "c_max": 1.0277511785952336
+   },
+   "drought": {
+    "mf6_seconds": 28.8,
+    "flow_max_pct_discrepancy": 0.0
+   },
+   "channel": {
+    "mf6_seconds": 59.8,
+    "flow_max_pct_discrepancy": 0.0,
+    "channel_cells": 19
+   },
+   "mw1_cell_1based": 291,
+   "mw2_cell_1based": 392,
+   "gallery_chloride_today_mgL": 257.4124738807916,
+   "lens_depth_mw2_today_m": 8.466761055432647,
+   "gallery_chloride_month": 24,
+   "lens_depth_mw1_by_6_months": [
+    8.113,
+    7.504,
+    6.882,
+    6.41,
+    6.718,
+    7.15,
+    7.506,
+    7.796,
+    8.038,
+    8.241
+   ],
+   "gallery_chloride_by_6_months": [
+    414.9,
+    626.2,
+    1307.1,
+    1970.6,
+    1450.0,
+    1166.1,
+    991.5,
+    872.0,
+    783.4,
+    713.4
+   ]
+  }
+ },
+ "open_choice_recharge_kept_on_channel_cells": {
+  "answer": {
+   "lens_depth_mw1_today_m": 8.886206925272978,
+   "lens_thinning_mw1_drought_m": 2.4760850515309416,
+   "lens_depth_mw1_month60_m": 8.24068225173779,
+   "gallery_chloride_peak_mgL": 1970.6216526001974,
+   "gallery_chloride_month60_mgL": 713.3503861787309,
+   "lens_thinning_mw2_channel_m": 1.4801850779970316
+  },
+  "shift_in_tol": {
+   "lens_depth_mw1_today_m": 0.0,
+   "lens_thinning_mw1_drought_m": 0.0,
+   "lens_depth_mw1_month60_m": 0.0,
+   "gallery_chloride_peak_mgL": 0.0,
+   "gallery_chloride_month60_mgL": 0.0,
+   "lens_thinning_mw2_channel_m": -0.226
+  },
+  "diag": {
+   "today": {
+    "mf6_seconds": 112.4,
+    "flow_max_pct_discrepancy": 0.0,
+    "head_min_m": -0.014787144280104286,
+    "head_max_m": 0.25073880824359923,
+    "c_min": 0.0003340790489806035,
+    "c_max": 1.0277511785952336
+   },
+   "drought": {
+    "mf6_seconds": 28.8,
+    "flow_max_pct_discrepancy": 0.0
+   },
+   "channel": {
+    "mf6_seconds": 60.0,
+    "flow_max_pct_discrepancy": 0.0,
+    "channel_cells": 19
+   },
+   "mw1_cell_1based": 291,
+   "mw2_cell_1based": 392,
+   "gallery_chloride_today_mgL": 257.4124738807916,
+   "lens_depth_mw2_today_m": 8.466761055432647,
+   "gallery_chloride_month": 24,
+   "lens_depth_mw1_by_6_months": [
+    8.113,
+    7.504,
+    6.882,
+    6.41,
+    6.718,
+    7.15,
+    7.506,
+    7.796,
+    8.038,
+    8.241
+   ],
+   "gallery_chloride_by_6_months": [
+    414.9,
+    626.2,
+    1307.1,
+    1970.6,
+    1450.0,
+    1166.1,
+    991.5,
+    872.0,
+    783.4,
+    713.4
+   ]
+  }
+ },
+ "not_listed_channel_without_SSM_entry": {
+  "answer": {
+   "lens_depth_mw1_today_m": 8.886206925272978,
+   "lens_thinning_mw1_drought_m": 2.4760850515309416,
+   "lens_depth_mw1_month60_m": 8.24068225173779,
+   "gallery_chloride_peak_mgL": 1970.6216526001974,
+   "gallery_chloride_month60_mgL": 713.3503861787309,
+   "lens_thinning_mw2_channel_m": 1.4917145633368625
+  },
+  "shift_in_tol": {
+   "lens_depth_mw1_today_m": 0.0,
+   "lens_thinning_mw1_drought_m": 0.0,
+   "lens_depth_mw1_month60_m": 0.0,
+   "gallery_chloride_peak_mgL": 0.0,
+   "gallery_chloride_month60_mgL": 0.0,
+   "lens_thinning_mw2_channel_m": -0.15
+  },
+  "diag": {
+   "today": {
+    "mf6_seconds": 112.1,
+    "flow_max_pct_discrepancy": 0.0,
+    "head_min_m": -0.014787144280104286,
+    "head_max_m": 0.25073880824359923,
+    "c_min": 0.0003340790489806035,
+    "c_max": 1.0277511785952336
+   },
+   "drought": {
+    "mf6_seconds": 28.8,
+    "flow_max_pct_discrepancy": 0.0
+   },
+   "channel": {
+    "mf6_seconds": 59.7,
+    "flow_max_pct_discrepancy": 0.0,
+    "channel_cells": 19
+   },
+   "mw1_cell_1based": 291,
+   "mw2_cell_1based": 392,
+   "gallery_chloride_today_mgL": 257.4124738807916,
+   "lens_depth_mw2_today_m": 8.466761055432647,
+   "gallery_chloride_month": 24,
+   "lens_depth_mw1_by_6_months": [
+    8.113,
+    7.504,
+    6.882,
+    6.41,
+    6.718,
+    7.15,
+    7.506,
+    7.796,
+    8.038,
+    8.241
+   ],
+   "gallery_chloride_by_6_months": [
+    414.9,
+    626.2,
+    1307.1,
+    1970.6,
+    1450.0,
+    1166.1,
+    991.5,
+    872.0,
+    783.4,
+    713.4
+   ]
+  }
+ },
+ "alt_single_simulation": {
+  "answer": {
+   "lens_depth_mw1_today_m": 8.886206925272978,
+   "lens_thinning_mw1_drought_m": 2.476085104595822,
+   "lens_depth_mw1_month60_m": 8.240682256689258,
+   "gallery_chloride_peak_mgL": 1970.6216577669518,
+   "gallery_chloride_month60_mgL": 713.3503858627303,
+   "transport_max_pct_discrepancy": 0.0
+  },
+  "shift_in_tol": {
+   "lens_depth_mw1_today_m": 0.0,
+   "lens_thinning_mw1_drought_m": 0.0,
+   "lens_depth_mw1_month60_m": 0.0,
+   "gallery_chloride_peak_mgL": 0.0,
+   "gallery_chloride_month60_mgL": -0.0
+  },
+  "diag": null
+ },
+ "analytical_context": {
+  "strip_island_sharp_interface_depth_m (R 1.6 mm/d, half-width 230 m, K 20 / 40 / 60 m/d)": [
+   12.85,
+   9.09,
+   7.42
+  ],
+  "model_depth_of_half_sea_water_at_MW1_m": 8.886206925272978,
+  "model_max_head_m": 0.25073880824359923
+ }
+}

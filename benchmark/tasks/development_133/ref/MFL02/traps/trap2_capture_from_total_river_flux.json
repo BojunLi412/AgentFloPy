@@ -1,0 +1,18 @@
+{
+  "trap": "trap2_capture_from_total_river_flux",
+  "kwargs": {
+    "capture_from_total": true
+  },
+  "answer": {
+    "capture_fraction": 0.5531897083016831,
+    "river_net_to_aquifer_pumping_m3_per_d": 1911.8236318906168
+  },
+  "reference": {
+    "capture_fraction": 0.40316716792961044,
+    "river_net_to_aquifer_pumping_m3_per_d": 1911.8236318906168
+  },
+  "shift": {
+    "capture_fraction": 0.1500225403720727,
+    "river_net_to_aquifer_pumping_m3_per_d": 0.0
+  }
+}

@@ -1,0 +1,7 @@
+parameter,model_input,sd_log10
+k_channel,hydraulic conductivity of zone 2 in layer 2 (horizontal and vertical),0.15
+porosity,porosity (both layers),0.04
+alpha_L,longitudinal dispersivity (the transverse dispersivities keep their ratios to it),0.20
+half_life,first-order half-life (dissolved and sorbed phase alike),0.10
+kd,distribution coefficient,0.20
+source_conc,TCE concentration of the leak,0.15

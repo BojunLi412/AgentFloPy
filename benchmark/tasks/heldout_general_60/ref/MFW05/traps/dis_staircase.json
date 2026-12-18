@@ -1,0 +1,51 @@
+{
+ "variant": "dis_staircase",
+ "trap": "north-aligned grid with a staircase HFB along the oblique fault and no true-length correction",
+ "trap_type": "package_geometry",
+ "keys": {
+  "drawdown_PW_upper_m": {
+   "reference": 0.6266339500173714,
+   "trap_value": 0.6992497776162434,
+   "abs_shift": 0.07261582759887197,
+   "rel_shift": 0.11588237055598237,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 3.8627456851994126
+  },
+  "drawdown_PE_upper_m": {
+   "reference": 2.5956982672314766,
+   "trap_value": 2.518400949929783,
+   "abs_shift": -0.07729731730169354,
+   "rel_shift": -0.0297790071663982,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 0.9926335722132734
+  },
+  "drawdown_PW_lower_m": {
+   "reference": 0.4984988817855651,
+   "trap_value": 0.5029611741171877,
+   "abs_shift": 0.004462292331622542,
+   "rel_shift": 0.008951459059725728,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 0.29838196865752425
+  }
+ },
+ "keys_outside_tol": [
+  "drawdown_PW_upper_m"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "nhfb": 944,
+  "well_cell": [
+   157,
+   142
+  ]
+ }
+}

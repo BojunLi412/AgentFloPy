@@ -1,0 +1,26 @@
+{
+ "what": "stage-2 polygon used as given ([northing, easting]): no cell lies inside it",
+ "keys": {
+  "head_p12_ref_m": {
+   "reference": 425.8375,
+   "trap": 425.8375,
+   "shift_in_tol": 0.0
+  },
+  "river_volume_change_1000m3": {
+   "reference": 153.4907,
+   "trap": 48.8526,
+   "shift_in_tol": -13.63
+  },
+  "drawdown_p7_end_m": {
+   "reference": -0.2064,
+   "trap": -0.0712,
+   "shift_in_tol": 9.36
+  },
+  "river_gain_change_Ls": {
+   "reference": 5.9661,
+   "trap": 2.052,
+   "shift_in_tol": -13.12
+  }
+ },
+ "max_abs_shift_in_tol": 13.63
+}

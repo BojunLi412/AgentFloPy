@@ -1,0 +1,23 @@
+{
+ "trap": "PERIOD data of the advanced MAW package persist until changed: with no RATE 0 entries for the rest phases the wells keep pumping at the rate of the phase before",
+ "trap_type": "mf6_behavior",
+ "answer": {
+  "heat_recovered_mean_MWh": 689.7782141016636,
+  "efficiency_p10": 0.43772889326715386,
+  "prob_efficiency_below_40pct": 0.041666666666666664,
+  "cooling_delivered_mean_MWh": 251.96714606138826
+ },
+ "reference": {
+  "heat_recovered_mean_MWh": 601.287455051305,
+  "efficiency_p10": 0.34663628494800003,
+  "prob_efficiency_below_40pct": 0.20833333333333334,
+  "cooling_delivered_mean_MWh": 216.46682451530145
+ },
+ "shift_over_tol": {
+  "heat_recovered_mean_MWh": 2.452813495080822,
+  "efficiency_p10": 3.6437043327661534,
+  "prob_efficiency_below_40pct": 3.3333333333333335,
+  "cooling_delivered_mean_MWh": 1.6399890202841398
+ },
+ "moves_a_key_beyond_tol": true
+}

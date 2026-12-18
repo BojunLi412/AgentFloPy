@@ -1,0 +1,28 @@
+{
+ "trap": "unit_conversion",
+ "description": "recharge 300 mm/yr converted to 0.3 m but used per day (0.3 m/d instead of 0.000822 m/d); MF6 still terminates normally (the head rises above the layer top and the cells become confined); dividing by 12 instead of 365 gives a divide head of 49.1 m",
+ "keys": {
+  "head_divide_m": {
+   "reference": 12.168930571791112,
+   "trap": 459.7187500000208,
+   "shift": 447.5498194282297,
+   "tolerance": 0.05,
+   "shift_over_tol": 8950.996388564594
+  },
+  "head_mid_m": {
+   "reference": 11.677778708563068,
+   "trap": 352.8437500000193,
+   "shift": 341.16597129145623,
+   "tolerance": 0.05,
+   "shift_over_tol": 6823.319425829124
+  },
+  "stream_gain_m3_per_d": {
+   "reference": 36.06164352996578,
+   "trap": 13162.499999996016,
+   "shift": 13126.438356466051,
+   "tolerance": 1.0818493058989733,
+   "shift_over_tol": 12133.333436451676
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

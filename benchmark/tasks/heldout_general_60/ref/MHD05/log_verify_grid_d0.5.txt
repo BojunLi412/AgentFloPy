@@ -1,0 +1,19 @@
+srun: job 13827140 queued and waiting for resources
+srun: job 13827140 has been allocated resources
+---------------------------------------
+Begin Slurm Prolog: Oct-03-2026 11:59:53
+Job ID:    13827140
+User ID:   user
+Account:   SLURM_ACCOUNT
+Job name:  bash
+Partition: cpu-small
+QOS:       embers
+---------------------------------------
+Traceback (most recent call last):
+  File "/opt/agentflopy/scratch/bench4_hd_runs/stage/ref/MHD05/cases.py", line 15, in <module>
+    r = m.run(os.path.join(m.WSROOT, name), **CASES[name])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/agentflopy/scratch/bench4_hd_runs/stage/ref/MHD05/model.py", line 97, in run
+    raise RuntimeError("mf6 failed")
+RuntimeError: mf6 failed
+srun: error: atl1-1-02-005-2-1: task 0: Exited with exit code 1

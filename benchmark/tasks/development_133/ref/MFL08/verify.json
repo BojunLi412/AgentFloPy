@@ -1,0 +1,22 @@
+{
+  "window as active layer-2 cells with upper-sand K": {
+    "dd_wetland_m": 0.8982088273584417,
+    "window_down_flow_m3_per_d": 1347.903999494611,
+    "_ncpl": 2001
+  },
+  "window as active layer-2 cells with lower-sand K": {
+    "dd_wetland_m": 0.9026344177047214,
+    "window_down_flow_m3_per_d": 1355.6642928673484,
+    "_ncpl": 2001
+  },
+  "finer grid (2500/150 m2)": {
+    "dd_wetland_m": 0.8947327471976152,
+    "window_down_flow_m3_per_d": 1358.7059610076356,
+    "_ncpl": 2822
+  },
+  "coarser grid (10000/600 m2)": {
+    "dd_wetland_m": 0.8917247136991158,
+    "window_down_flow_m3_per_d": 1358.2167785111997,
+    "_ncpl": 1608
+  }
+}

@@ -1,0 +1,3 @@
+head imposed by GHB: final head -40.000 m, interbed compaction 0.8000 m
+head imposed by CHD: final head -40.000 m, interbed compaction 0.0000 m
+analytical b*Skv*dh = 0.8000 m. Result: identical heads, but the CHD cell has zero compaction.

@@ -1,0 +1,18 @@
+{
+ "single_12m_bed_rnb1": {
+  "subsidence_well_m": 0.11656450670687221,
+  "subsidence_benchmark_m": 0.023864570275270405
+ },
+ "pcs0_positive_sign": {
+  "subsidence_well_m": 0.1928723563130661,
+  "subsidence_benchmark_m": 0.06528257465074927
+ },
+ "storage_1_per_ft_used_as_1_per_m": {
+  "subsidence_well_m": 0.04862349091360579,
+  "subsidence_benchmark_m": 0.009734125569655087
+ },
+ "reference": {
+  "subsidence_well_m": 0.15952589543054121,
+  "subsidence_benchmark_m": 0.03193611405226536
+ }
+}

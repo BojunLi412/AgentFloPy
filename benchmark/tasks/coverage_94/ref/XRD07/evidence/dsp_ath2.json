@@ -1,0 +1,14 @@
+{
+ "ATH1_1__ATH2_0.01": {
+  "conc_layer5_column40": 0.4685026006748681,
+  "conc_layer10_column40": 1.5985583933779833e-05
+ },
+ "ATH1_1__ATV_0.01_only": {
+  "conc_layer5_column40": 22.52683271366006,
+  "conc_layer10_column40": 22.48213027298583
+ },
+ "ATH1_1__ATH2_1": {
+  "conc_layer5_column40": 22.52683271366006,
+  "conc_layer10_column40": 22.482130272985827
+ }
+}

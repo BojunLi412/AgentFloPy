@@ -1,0 +1,7 @@
+Stress periods (perlen, nstp): [(100.0, 1, 1.0), (100.0, 4, 1.0), (100.0, 2, 1.0)]
+period1_FIRST    release times: [0.0, 100.0, 200.0]
+period2_ALL      release times: [100.0, 125.0, 150.0, 175.0, 200.0, 250.0]
+period2_LAST     release times: [175.0, 250.0]
+releasetimes_0   release times: [0.0]
+no_schedule      release times: [0.0]
+Result: 'FIRST' given only in period 1 releases at t=0, 100 and 200 (start of every period); 'ALL'/'LAST' given in period 2 also apply to period 3. Only RELEASETIMES (or no schedule) gives a single release.

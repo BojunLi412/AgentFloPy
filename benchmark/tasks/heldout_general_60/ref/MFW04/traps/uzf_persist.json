@@ -1,0 +1,43 @@
+{
+ "variant": "uzf_persist",
+ "trap": "no UZF PERIOD block for the dry period -> MF6 keeps applying the basin infiltration",
+ "trap_type": "default_values",
+ "keys": {
+  "rise_centre_40d_m": {
+   "reference": 4.120207750384253,
+   "trap_value": 4.120207750384253,
+   "abs_shift": 0.0,
+   "rel_shift": 0.0,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 0.0
+  },
+  "rise_obs160_120d_m": {
+   "reference": 0.3231495306680543,
+   "trap_value": 2.582925335519789,
+   "abs_shift": 2.259775804851735,
+   "rel_shift": 6.992972572728327,
+   "tol": [
+    "rel",
+    0.05
+   ],
+   "shift_over_tol": 139.85945145456654
+  }
+ },
+ "keys_outside_tol": [
+  "rise_obs160_120d_m"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "peak_rise_centre_m": 4.944084084463313,
+  "t_peak_centre_d": 120.0,
+  "rise_obs160_40d_m": 1.7363761493396765,
+  "max_head": 42.94408408446331,
+  "cum_infiltration_m3": 720000.0,
+  "cum_recharge_m3": 707750.3033019028,
+  "cum_rejected_m3": 0.0,
+  "first_recharge_d": 1.0
+ }
+}

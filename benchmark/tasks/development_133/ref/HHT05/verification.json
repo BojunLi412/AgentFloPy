@@ -1,0 +1,44 @@
+{
+ "ref": {
+  "lake_temp_45d_C": 18.74255473990125,
+  "temp_mw_east_layer1_45d_C": 10.000225045214243
+ },
+ "dt0.25": {
+  "lake_temp_45d_C": 18.74974408041704,
+  "temp_mw_east_layer1_45d_C": 10.000217747692064
+ },
+ "dx3.33": {
+  "lake_temp_45d_C": 18.86993258847893,
+  "temp_mw_east_layer1_45d_C": 10.000000073649401
+ },
+ "upstream": {
+  "lake_temp_45d_C": 18.742523098678017,
+  "temp_mw_east_layer1_45d_C": 10.003704068195013
+ },
+ "lke_cumulative_budget_J": {
+  "IN_GWF": 14798142284.428,
+  "IN_RAINFALL": 0.0,
+  "IN_EVAPORATION": 0.0,
+  "IN_RUNOFF": 0.0,
+  "IN_EXT-INFLOW": 0.0,
+  "IN_WITHDRAWAL": 0.0,
+  "IN_EXT-OUTFLOW": 0.0,
+  "IN_LAKEBED-COND": 0.0,
+  "IN_STORAGE": 0.0,
+  "IN_TO-MVR": 0.0,
+  "IN_FROM-MVR": 8345400000000.0,
+  "IN_CONSTANT": 0.0,
+  "OUT_GWF": 332066349722.9936,
+  "OUT_RAINFALL": 0.0,
+  "OUT_EVAPORATION": 0.0,
+  "OUT_RUNOFF": 0.0,
+  "OUT_EXT-INFLOW": 0.0,
+  "OUT_WITHDRAWAL": 0.0,
+  "OUT_EXT-OUTFLOW": 6510600000000.0,
+  "OUT_LAKEBED-COND": 542087324204.821,
+  "OUT_STORAGE": 975443311335.3987,
+  "OUT_TO-MVR": 0.0,
+  "OUT_FROM-MVR": 0.0,
+  "OUT_CONSTANT": 0.0
+ }
+}

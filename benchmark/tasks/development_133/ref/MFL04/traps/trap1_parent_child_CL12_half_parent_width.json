@@ -1,0 +1,18 @@
+{
+  "trap": "trap1_parent_child_CL12_half_parent_width",
+  "kwargs": {
+    "cl_trap": true
+  },
+  "answer": {
+    "h_well_cell_m": 49.41249263457411,
+    "h_obs_layer1_m": 49.78401355430975
+  },
+  "reference": {
+    "h_well_cell_m": 49.546902702672554,
+    "h_obs_layer1_m": 49.79839496441708
+  },
+  "shift": {
+    "h_well_cell_m": -0.1344100680984468,
+    "h_obs_layer1_m": -0.014381410107326076
+  }
+}

@@ -1,0 +1,25 @@
+E1  TVK and K33OVERK (column of 3 cells, 10 ft thick, area 100 ft2, K = 1 ft/d, K33/K = 0.1; heads 10 and 0 ft
+    fixed in the top and bottom cell). Vertical flow = 10 ft * 100 ft2 / (5/K33_1 + 10/K33_2 + 5/K33_3).
+    period 1 as built (K33_2 = 0.1)                         MF6     5.000000 ft3/d   hand     5.000000
+    period 2 TVK: K = 0.01 only                             MF6     5.000000 ft3/d   hand     5.000000
+    period 3 TVK: K33 = 1.0 (a ratio: K33_2 = 0.01)         MF6     0.909091 ft3/d   hand     0.909091
+    period 4 TVK: K33 = 0.01 (read as ratio: K33_2 = 1e-4)  MF6     0.009990 ft3/d   hand     0.009990
+    -> the K change of period 2 does not touch the vertical flow (K33 keeps the absolute value 0.1 that the
+       ratio gave when NPF was read; had K33 followed K, the flow would be 0.099010).
+    -> a K33 entry in TVK is a ratio when NPF uses K33OVERK (periods 3 and 4).
+
+E2  LAK conductance and TVK (lake held at stage 105 ft above one column: cell 1 = 2 ft thick, K33 = 0.5 ft/d;
+    cell 2 = 10 ft thick, K33 = 5 ft/d, head fixed at 99 ft; area 100 ft2; no lakebed (bedleak = DNODATA)).
+    Seepage = 6 ft * 100 ft2 / (R_lake-to-cell + R_cell-1-lower-half + 5 ft/5 ft/d).
+    period 1, silt as built (K33 = 0.5)           MF6  120.00000 ft3/d   hand 600/(2+2+1) =  120.00000
+    period 2, TVK K = 0.01, K33 = 1.0 (ratio)     MF6    5.82524 ft3/d   hand with the full 2 ft at 0.01: 600/(100+100+1) = 2.98507;  with the upper half still at 0.5: 600/(2+100+1) = 5.82524
+    same cell with K = K33 = 0.01 in NPF from the start: MF6    2.98507 ft3/d
+    -> after the TVK change the lake still uses the conductance A*K33/(thickness/2) of the old K33; only the
+       lower half of the cell (cell-to-cell conductance) carries the new value: 95.1 % too much seepage here.
+       (gwf-lak.f90, lak_read_initial_attr: SATCOND is computed once and the pointers to NPF K are dropped.)
+
+E3  (side check of a lead, not used by the task) the column of E1 with K = 1 ft/d and no K33 in the NPF file;
+    TVK sets K = 0.01 in the middle cell in period 2.
+    period 1 MF6 50.000000 ft3/d (hand 1000/20 = 50);  period 2 MF6 50.000000 ft3/d (K33 following K would give 0.990099, K33 unchanged gives 50)
+    -> also without K33 in the NPF file a TVK change of K alone leaves the vertical conductance unchanged.
+

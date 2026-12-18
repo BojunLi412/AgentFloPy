@@ -1,0 +1,31 @@
+{
+ "theis_crossing_time_d": 0.3086646390442584,
+ "theis_s_at_0.30_0.35": [
+  3.1849153257946323,
+  3.2665896080213725
+ ],
+ "api_core5m": {
+  "volume_pumped_m3": 700.0,
+  "drawdown_piezometer_day5_m": 0.03879169932787363,
+  "t_off_d": 0.35,
+  "q_last_step": -0.0,
+  "s_at_toff": 3.234034587070255
+ },
+ "api_core2.5m": {
+  "volume_pumped_m3": 700.0,
+  "drawdown_piezometer_day5_m": 0.03874109233709078,
+  "t_off_d": 0.35,
+  "q_last_step": -0.0,
+  "s_at_toff": 3.2304046571191023
+ },
+ "api_core1.25m": {
+  "volume_pumped_m3": 700.0,
+  "drawdown_piezometer_day5_m": 0.03872582010173886,
+  "t_off_d": 0.35,
+  "q_last_step": -0.0,
+  "s_at_toff": 3.2293687917465803
+ },
+ "theis_residual_day5_given_toff": 0.03849662082577946,
+ "theis_volume_given_toff": 700.0,
+ "noapi_fixed_schedule_drawdown_day5": 0.038741092339037664
+}

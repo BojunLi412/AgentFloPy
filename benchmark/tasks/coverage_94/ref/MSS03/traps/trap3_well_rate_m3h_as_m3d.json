@@ -1,0 +1,32 @@
+{
+ "task": "MSS03",
+ "trap": 3,
+ "name": "well_rate_m3h_as_m3d",
+ "trap_type": "unit_conversion",
+ "description": "Model in metres and days with the well rate 40 m3/h entered as 40 m3/d (recharge and times converted correctly): the well takes 24 times too little, is no longer a strong sink and captures no particle; site A drains to the brook.",
+ "keys": {
+  "median_travel_time_well_yr": {
+   "ref": 42.611980477241154,
+   "value": null,
+   "ratio": Infinity
+  },
+  "median_travel_time_brook_yr": {
+   "ref": 50.6343954783618,
+   "value": 52.07927786200453,
+   "shift": 1.444882383642728,
+   "tol_abs": 2.025375819134472,
+   "ratio": 0.7133897669718338
+  },
+  "travel_time_site_a_yr": {
+   "ref": 49.52505325221026,
+   "value": 72.13670116853567,
+   "shift": 22.611647916325403,
+   "tol_abs": 1.9810021300884106,
+   "ratio": 11.414247149404257
+  }
+ },
+ "max_shift_over_tol": Infinity,
+ "proven": true,
+ "comfortable": true,
+ "note": "particles: 0 to the well, 1504 to the brook, 0 to neither; PRT status counts {5: 1504}; site A ends at the brook"
+}

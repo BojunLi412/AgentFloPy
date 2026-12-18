@@ -1,0 +1,44 @@
+{
+  "reference": {
+    "gauge_flow_m3_per_s": 0.6785312914401919,
+    "gauge_nitrate_mgN_per_L": 4.883146702398373,
+    "ditch_load_kgN_per_d": 14.393196969632328,
+    "_ditch_q": 0.10251353539027137,
+    "_c_W6": 1.6250334870908414,
+    "_gw_mean": 8.96181979929472
+  },
+  "300yr_4steps_per_yr": {
+    "gauge_flow_m3_per_s": 0.6785312914400499,
+    "gauge_nitrate_mgN_per_L": 4.883148044108725,
+    "ditch_load_kgN_per_d": 14.393201092104952,
+    "_ditch_q": 0.10251353539026335,
+    "_c_W6": 1.6250339525300284,
+    "_gw_mean": 8.961836957718825
+  },
+  "TVD_advection": {
+    "gauge_flow_m3_per_s": 0.6785312914401919,
+    "gauge_nitrate_mgN_per_L": 4.883827011188634,
+    "ditch_load_kgN_per_d": 14.3968633093859,
+    "_ditch_q": 0.10251353539027137,
+    "_c_W6": 1.6254474274327386,
+    "_gw_mean": 8.935646746390592
+  },
+  "sft_mass_balance_g_per_d": {
+    "inflows": 248832.0,
+    "gw_exchange_above_gauge": 51836.17819668675,
+    "ditch": 14393.196969632329,
+    "gauge_from_balance": 286274.9812270544,
+    "gauge_from_Q_times_C": 286274.9812265524,
+    "budget_terms": [
+      "FLOW-JA-FACE",
+      "GWF",
+      "RAINFALL",
+      "EVAPORATION",
+      "RUNOFF",
+      "EXT-INFLOW",
+      "EXT-OUTFLOW",
+      "STORAGE",
+      "CONSTANT"
+    ]
+  }
+}

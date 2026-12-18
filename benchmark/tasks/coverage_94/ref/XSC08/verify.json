@@ -1,0 +1,154 @@
+{
+ "reference": {
+  "temp_mw1_permit_C": 15.158740388216325,
+  "temp_change_mw1_C": -2.0143227121691414,
+  "infiltrated_winter_1000m3": 547.4999999999986,
+  "heat_delivered_change_MWh": -2692.0437110878493,
+  "head_change_basin_march_m": 1.4998232344343947,
+  "river_volume_change_1000m3": -28.2713339631398,
+  "heat_stored_site_change_MWh": -5564.433266615966
+ },
+ "runtime_reference_s": 6.1,
+ "variants": {
+  "24_steps_per_year": {
+   "temp_mw1_permit_C": {
+    "value": 15.1949,
+    "change_in_tol": 0.181
+   },
+   "temp_change_mw1_C": {
+    "value": -2.0259,
+    "change_in_tol": -0.116
+   },
+   "infiltrated_winter_1000m3": {
+    "value": 547.5,
+    "change_in_tol": 0.0
+   },
+   "heat_delivered_change_MWh": {
+    "value": -2692.0437,
+    "change_in_tol": -0.0
+   },
+   "head_change_basin_march_m": {
+    "value": 1.5123,
+    "change_in_tol": 0.208
+   },
+   "river_volume_change_1000m3": {
+    "value": -28.447,
+    "change_in_tol": -0.104
+   },
+   "heat_stored_site_change_MWh": {
+    "value": -5558.8961,
+    "change_in_tol": 0.02
+   }
+  },
+  "48_steps_per_year": {
+   "temp_mw1_permit_C": {
+    "value": 15.2134,
+    "change_in_tol": 0.273
+   },
+   "temp_change_mw1_C": {
+    "value": -2.0319,
+    "change_in_tol": -0.176
+   },
+   "infiltrated_winter_1000m3": {
+    "value": 547.5,
+    "change_in_tol": -0.0
+   },
+   "heat_delivered_change_MWh": {
+    "value": -2692.0437,
+    "change_in_tol": 0.0
+   },
+   "head_change_basin_march_m": {
+    "value": 1.5183,
+    "change_in_tol": 0.309
+   },
+   "river_volume_change_1000m3": {
+    "value": -28.5364,
+    "change_in_tol": -0.156
+   },
+   "heat_stored_site_change_MWh": {
+    "value": -5554.227,
+    "change_in_tol": 0.037
+   }
+  },
+  "two_time_series_instead_of_a_period_3_block": {
+   "temp_mw1_permit_C": {
+    "value": 15.1587,
+    "change_in_tol": 0.0
+   },
+   "temp_change_mw1_C": {
+    "value": -2.0143,
+    "change_in_tol": 0.0
+   },
+   "infiltrated_winter_1000m3": {
+    "value": 547.5,
+    "change_in_tol": 0.0
+   },
+   "heat_delivered_change_MWh": {
+    "value": -2692.0437,
+    "change_in_tol": 0.0
+   },
+   "head_change_basin_march_m": {
+    "value": 1.4998,
+    "change_in_tol": 0.0
+   },
+   "river_volume_change_1000m3": {
+    "value": -28.2713,
+    "change_in_tol": 0.0
+   },
+   "heat_stored_site_change_MWh": {
+    "value": -5564.4333,
+    "change_in_tol": 0.0
+   }
+  }
+ },
+ "infiltration_by_hand_2030": {
+  "permit": {
+   "infiltrated_m3": 630719.9999999999,
+   "model_m3": 630720.0,
+   "heat_MWh": 5131.257599999999,
+   "model_MWh": 5131.257599999999
+  },
+  "winter": {
+   "infiltrated_m3": 547500.0,
+   "model_m3": 547499.9999999986,
+   "heat_MWh": 2439.213888888889,
+   "model_MWh": 2439.2138889121497
+  }
+ },
+ "stored_heat_check_MWh": {
+  "permit": {
+   "hand_above_11C_end_2030": 12145.564696920399,
+   "budget_storage_gain_cells_from_0C": 12608.670449753976,
+   "budget_storage_gain_unsaturated_water_from_0C": 33.212947560937494,
+   "hand_from_0C_end_minus_start": 12874.551003181385
+  },
+  "winter": {
+   "hand_above_11C_end_2030": 6581.131430304433,
+   "budget_storage_gain_cells_from_0C": 7159.430766868005,
+   "budget_storage_gain_unsaturated_water_from_0C": 25.043994081272363,
+   "hand_from_0C_end_minus_start": 7465.417917561224
+  }
+ },
+ "states": {
+  "permit": {
+   "site_T_min_C": 12.644747492542583,
+   "site_T_max_C": 19.812397402805594,
+   "regional_T_max_C": 17.072598142595997,
+   "highest_head_at_basin_centre_m": 24.342484326683927,
+   "basin_floor_m": 30.0,
+   "max_energy_budget_discrepancy_of_a_time_step_pct": 0.28,
+   "cumulative_energy_budget_discrepancy_site_pct": 0.17,
+   "flow_budget_discrepancy_pct": 0.0
+  },
+  "winter": {
+   "site_T_min_C": 11.924181335069173,
+   "site_T_max_C": 15.589565671556441,
+   "regional_T_max_C": 14.227333769942325,
+   "highest_head_at_basin_centre_m": 26.297037789443777,
+   "basin_floor_m": 30.0,
+   "max_energy_budget_discrepancy_of_a_time_step_pct": 1.36,
+   "cumulative_energy_budget_discrepancy_site_pct": 0.14,
+   "flow_budget_discrepancy_pct": 0.0
+  }
+ }
+}

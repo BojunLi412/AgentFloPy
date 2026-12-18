@@ -1,0 +1,73 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "gate",
+    "description": "granular iron fill"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.0,
+       57.0
+      ],
+      [
+       114.0,
+       57.0
+      ],
+      [
+       114.0,
+       63.0
+      ],
+      [
+       110.0,
+       63.0
+      ],
+      [
+       110.0,
+       57.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "source_zone",
+    "description": "cells held at the source concentration"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       40.0,
+       52.0
+      ],
+      [
+       48.0,
+       52.0
+      ],
+      [
+       48.0,
+       68.0
+      ],
+      [
+       40.0,
+       68.0
+      ],
+      [
+       40.0,
+       52.0
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

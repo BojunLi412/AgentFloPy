@@ -1,0 +1,8 @@
+{
+  "t1_cnc_dirichlet_inlet": {
+    "conc_port_15min_mg_per_L": {
+      "value": 63.76058952259912,
+      "rel_shift": 0.32451244368793675
+    }
+  }
+}

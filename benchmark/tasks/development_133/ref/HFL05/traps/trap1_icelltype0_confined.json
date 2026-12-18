@@ -1,0 +1,15 @@
+{
+  "trap": "trap1_icelltype0_confined",
+  "kwargs": {
+    "confined": true
+  },
+  "answer": {
+    "Q_total_gpm": 1205.4290771484375
+  },
+  "reference": {
+    "Q_total_gpm": 674.1256713867188
+  },
+  "shift": {
+    "Q_rel": 0.7881370318813024
+  }
+}

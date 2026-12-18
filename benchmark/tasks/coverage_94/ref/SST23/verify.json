@@ -1,0 +1,58 @@
+{
+ "reference": {
+  "drawdown_150m_m": 0.6770275033770474,
+  "drawdown_300m_m": 0.33339512634818647
+ },
+ "variants": {
+  "grid_x3_160_steps": {
+   "drawdown_150m_m": 0.6714988993698192,
+   "drawdown_300m_m": 0.3326258420897297
+  },
+  "400_steps": {
+   "drawdown_150m_m": 0.6771046442191846,
+   "drawdown_300m_m": 0.33343160632739455
+  },
+  "20_steps_multiplier_1.2": {
+   "drawdown_150m_m": 0.6767914623945899,
+   "drawdown_300m_m": 0.33328173544912687
+  },
+  "newton": {
+   "drawdown_150m_m": 0.6770267610661129,
+   "drawdown_300m_m": 0.3333950861302206
+  },
+  "default_solver": {
+   "drawdown_150m_m": 0.6768725649058887,
+   "drawdown_300m_m": 0.33325707540801375
+  },
+  "all_layers_constant_thickness_icelltype_0": {
+   "drawdown_150m_m": 0.6768694732897806,
+   "drawdown_300m_m": 0.33334774996785654
+  },
+  "all_layers_convertible": {
+   "drawdown_150m_m": 0.6770275033770474,
+   "drawdown_300m_m": 0.33339512634817225
+  }
+ },
+ "max_rel_diff": {
+  "grid_x3_160_steps": 0.008165996181323854,
+  "400_steps": 0.00011394048506496723,
+  "20_steps_multiplier_1.2": 0.0003486431220004471,
+  "newton": 1.09642655699016e-06,
+  "default_solver": 0.00041407605949383974,
+  "all_layers_constant_thickness_icelltype_0": 0.00023341752953687234,
+  "all_layers_convertible": 4.263256414560601e-14
+ },
+ "pumped_volume_m3": 8000.0,
+ "storage_release_from_mean_drawdowns_m3": 8000.020308517291,
+ "mean_water_table_drawdown_m": 0.020720676747750133,
+ "max_water_table_drawdown_m": 0.20189392720214983,
+ "leakage_factor_B_m": 317.01734968294716,
+ "de_glee_fixed_water_table": {
+  "drawdown_150m_m": 0.6178140340695916,
+  "drawdown_300m_m": 0.289578017449858
+ },
+ "de_glee_plus_local_water_table_drawdown": {
+  "drawdown_150m_m": 0.7317449198107572,
+  "drawdown_300m_m": 0.3474195949819813
+ }
+}

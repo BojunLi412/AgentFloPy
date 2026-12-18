@@ -1,0 +1,22 @@
+{
+ "sea_heads_freshwater_equivalent": {
+  "lens_depth_centre_m": 25.687208221056242,
+  "head_centre_m": 1.893379728465366
+ },
+ "no_ssm_for_sea_boundary": {
+  "lens_depth_centre_m": 81.0,
+  "head_centre_m": 0.0585363906745045
+ },
+ "stopped_after_20_years": {
+  "lens_depth_centre_m": 22.005025345103768,
+  "head_centre_m": 0.5752023195731394
+ },
+ "recharge_inches_taken_as_cm": {
+  "lens_depth_centre_m": 21.73186730243809,
+  "head_centre_m": 0.543885408634908
+ },
+ "reference": {
+  "lens_depth_centre_m": 30.458142880437663,
+  "head_centre_m": 0.7624904367268803
+ }
+}

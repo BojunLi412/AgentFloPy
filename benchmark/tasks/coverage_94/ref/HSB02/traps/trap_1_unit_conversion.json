@@ -1,0 +1,32 @@
+{
+ "trap": "1_unit_conversion",
+ "description": "gal/min converted to m3/d (x5.451) and entered as if it were ft3/d (correct: x192.5)",
+ "changed": {
+  "gpm_to_cfd": 5.451
+ },
+ "keys": {
+  "time_to_limit_days": {
+   "reference": 1910.244983737766,
+   "trap": null,
+   "shift_over_tol": null
+  },
+  "subsidence_3yr_ft": {
+   "reference": 0.1125602963886258,
+   "trap": 0.0002999914366893171,
+   "shift_over_tol": 39.89
+  },
+  "subsidence_25yr_ft": {
+   "reference": 0.4865633655300456,
+   "trap": 0.0003620399031446155,
+   "shift_over_tol": 33.31
+  },
+  "drawdown_25yr_ft": {
+   "reference": 41.96094009658327,
+   "trap": 1.2529166950873787,
+   "shift_over_tol": 32.34
+  }
+ },
+ "note": "shift_over_tol null = the limit is never reached in the trap run (no value)",
+ "max_abs_budget_discrepancy_pct": 0.029999999329447746,
+ "moves_a_key_beyond_tol": true
+}

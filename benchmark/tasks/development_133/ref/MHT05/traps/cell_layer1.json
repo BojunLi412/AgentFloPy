@@ -1,0 +1,31 @@
+{
+ "trap": "produced temperature read from the upper-layer aquifer cell at the production well instead of the MWE well temperature",
+ "kwargs": {
+  "report": "cell0"
+ },
+ "keys": {
+  "produced_temp_1yr_C": {
+   "value": 13.676516394160592,
+   "ref": 16.236353793435445,
+   "shift": -2.559837399274853,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 8.532791330916178
+  },
+  "produced_temp_3yr_C": {
+   "value": 16.84557642088305,
+   "ref": 17.666141048587694,
+   "shift": -0.8205646277046448,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 2.7352154256821493
+  }
+ },
+ "any_key_outside_tol": true
+}

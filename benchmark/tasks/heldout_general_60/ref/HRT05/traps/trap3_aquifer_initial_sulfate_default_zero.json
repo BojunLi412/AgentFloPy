@@ -1,0 +1,34 @@
+{
+ "override": {
+  "aq_ic": false
+ },
+ "answer": {
+  "lake_sulfate_30yr_mg_per_L": 615.1862299496601,
+  "time_lake_exceeds_600_mg_per_L_yr": 29.178551186974715
+ },
+ "diag": {
+  "stage": 89.73441389146033,
+  "chd_west_in": 160.62254018854804,
+  "chd_east_in": 283.78364721992875,
+  "chd_east_out": -0.0,
+  "gw_to_lake": 558.0269952075216,
+  "lake_to_gw": 0.0,
+  "series": {
+   "0": 120.0,
+   "5": 190.2688843832209,
+   "10": 265.5662817667801,
+   "15": 347.5619329402936,
+   "20": 434.0907716317808,
+   "25": 523.5568937586769,
+   "30": 615.1862299496601
+  }
+ },
+ "rel_shift": {
+  "lake_sulfate_30yr_mg_per_L": -0.22583230749286587,
+  "time_lake_exceeds_600_mg_per_L_yr": 0.36528142210772696
+ },
+ "shift_over_tol": {
+  "lake_sulfate_30yr_mg_per_L": 5.645807687321646,
+  "time_lake_exceeds_600_mg_per_L_yr": 9.132035552693173
+ }
+}

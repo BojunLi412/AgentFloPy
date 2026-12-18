@@ -1,0 +1,38 @@
+{
+ "trap": "trap7b_missing_ssm_variant",
+ "wrong_setup": "edge cells with neither a fixed chloride nor an SSM entry: water entering the salt layers is fresh",
+ "answer": {
+  "days_to_250_seasonal": null,
+  "cl_end_season2_mgL": 40.59,
+  "days_to_250_continuous": null
+ },
+ "reference": {
+  "days_to_250_seasonal": 412.0,
+  "cl_end_season2_mgL": 495.9,
+  "days_to_250_continuous": null
+ },
+ "shift_in_units_of_tol": {
+  "days_to_250_seasonal": "no exceedance in the 3 years (the reference has one)",
+  "cl_end_season2_mgL": -6.12,
+  "days_to_250_continuous": "null as in the reference"
+ },
+ "normal_termination": true,
+ "diag_A": {
+  "mf6_seconds": 22.8,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_ft": -0.975609756,
+  "head_max_ft": 2.0
+ },
+ "diag_B": {
+  "mf6_seconds": 21.9,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_ft": -0.975609756,
+  "head_max_ft": 2.0
+ },
+ "season_end_A": [
+  27.96,
+  40.59,
+  20.94
+ ],
+ "max_chloride_continuous_mgL": 1.374364861183525
+}

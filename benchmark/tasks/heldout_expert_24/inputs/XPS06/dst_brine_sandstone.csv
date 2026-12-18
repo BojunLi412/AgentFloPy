@@ -1,0 +1,2 @@
+test,interval_top_elev_m,interval_bottom_elev_m,gauge_elev_m,shut_in_pressure_kPa,fluid_TDS_g_per_L,fluid_density_kg_per_m3,note
+DST-2,-90.0,-104.0,-90.0,902.0,120.0,1084.0,pressure is absolute minus atmospheric (gauge pressure) at the gauge elevation; recovered fluid sampled for TDS

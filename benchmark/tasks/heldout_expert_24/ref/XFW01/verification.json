@@ -1,0 +1,112 @@
+{
+ "runs": {
+  "reference": {
+   "pw3_level_ft": 48.379,
+   "pw3_upper_sand_pct": 26.331,
+   "mw1_drawdown_ft": 4.4373,
+   "mw2_drawdown_ft": 7.5144
+  },
+  "dt_4_steps_per_day": {
+   "pw3_level_ft": 48.354,
+   "pw3_upper_sand_pct": 26.324,
+   "mw1_drawdown_ft": 4.4417,
+   "mw2_drawdown_ft": 7.534
+  },
+  "grid_33ft": {
+   "pw3_level_ft": 48.373,
+   "pw3_upper_sand_pct": 26.326,
+   "mw1_drawdown_ft": 4.4273,
+   "mw2_drawdown_ft": 7.5433
+  },
+  "newton": {
+   "pw3_level_ft": 48.391,
+   "pw3_upper_sand_pct": 26.345,
+   "mw1_drawdown_ft": 4.4368,
+   "mw2_drawdown_ft": 7.5131
+  },
+  "no_well_storage": {
+   "pw3_level_ft": 48.379,
+   "pw3_upper_sand_pct": 26.331,
+   "mw1_drawdown_ft": 4.4373,
+   "mw2_drawdown_ft": 7.5145
+  },
+  "strt_100": {
+   "pw3_level_ft": 48.379,
+   "pw3_upper_sand_pct": 26.331,
+   "mw1_drawdown_ft": 4.4373,
+   "mw2_drawdown_ft": 7.5144
+  }
+ },
+ "max_shift_over_tol": {
+  "reference": {
+   "pw3_level_ft": 0.0,
+   "pw3_upper_sand_pct": 0.0,
+   "mw1_drawdown_ft": 0.0,
+   "mw2_drawdown_ft": 0.0
+  },
+  "dt_4_steps_per_day": {
+   "pw3_level_ft": 0.025,
+   "pw3_upper_sand_pct": 0.003,
+   "mw1_drawdown_ft": 0.02,
+   "mw2_drawdown_ft": 0.052
+  },
+  "grid_33ft": {
+   "pw3_level_ft": 0.006,
+   "pw3_upper_sand_pct": 0.002,
+   "mw1_drawdown_ft": 0.045,
+   "mw2_drawdown_ft": 0.077
+  },
+  "newton": {
+   "pw3_level_ft": 0.012,
+   "pw3_upper_sand_pct": 0.007,
+   "mw1_drawdown_ft": 0.002,
+   "mw2_drawdown_ft": 0.003
+  },
+  "no_well_storage": {
+   "pw3_level_ft": 0.0,
+   "pw3_upper_sand_pct": 0.0,
+   "mw1_drawdown_ft": 0.0,
+   "mw2_drawdown_ft": 0.0
+  },
+  "strt_100": {
+   "pw3_level_ft": 0.0,
+   "pw3_upper_sand_pct": 0.0,
+   "mw1_drawdown_ft": 0.0,
+   "mw2_drawdown_ft": 0.0
+  }
+ },
+ "hand_check": {
+  "r0_ft": 19.947114020071634,
+  "C_upper": 871.6973246629989,
+  "C_lower": 2350.0139948536935,
+  "h_cell_upper": 99.24893973130894,
+  "h_cell_lower": 89.11262098137998,
+  "h_well": 48.3792961001196,
+  "q_upper_model": 34213.19575952357,
+  "q_upper_hand_cu_h2_minus_60": 34213.19575964128,
+  "q_lower_model": 95723.88352773359,
+  "q_lower_hand_cl_h4_minus_hw": 95723.88352788404,
+  "pump_rate_model": 129937.5,
+  "pump_rate_from_meter_ft3d": 129937.500432,
+  "upper_pct_hand": 26.330501699581347,
+  "max_abs_budget_discrepancy_pct": 0.0
+ },
+ "tol": {
+  "pw3_level_ft": [
+   "abs",
+   1.0
+  ],
+  "pw3_upper_sand_pct": [
+   "abs",
+   2.0
+  ],
+  "mw1_drawdown_ft": [
+   "rel",
+   0.05
+  ],
+  "mw2_drawdown_ft": [
+   "rel",
+   0.05
+  ]
+ }
+}

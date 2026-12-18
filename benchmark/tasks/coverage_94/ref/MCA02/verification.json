@@ -1,0 +1,154 @@
+{
+ "reference": {
+  "phi_min": 38.87432599369129,
+  "alpha_l_m": 2.190963387699003,
+  "porosity": 0.3097978528718606,
+  "conc_pb1_day200_mg_per_L": 2.35075448631,
+  "peak_conc_pb1_mg_per_L": 2.95371699467
+ },
+ "identifiability": {
+  "sd_transformed": [
+   0.006518491920574296,
+   0.002027478946201018
+  ],
+  "corr": [
+   [
+    1.0,
+    0.2187542126187124
+   ],
+   [
+    0.2187542126187124,
+    0.9999999999999998
+   ]
+  ],
+  "cond_JTJ": 10.967137861481385
+ },
+ "multistart": [
+  {
+   "start": [
+    0.35,
+    0.16
+   ],
+   "phi_min": 38.87432598648155,
+   "alpha_l_m": 2.1909633970710725,
+   "porosity": 0.30979785523285114,
+   "conc_pb1_day200_mg_per_L": 2.35075423704,
+   "peak_conc_pb1_mg_per_L": 2.95371689719
+  },
+  {
+   "start": [
+    7.5,
+    0.44
+   ],
+   "phi_min": 38.87432596716032,
+   "alpha_l_m": 2.190963420937921,
+   "porosity": 0.3097978590919823,
+   "conc_pb1_day200_mg_per_L": 2.35075423668,
+   "peak_conc_pb1_mg_per_L": 2.95371688682
+  },
+  {
+   "start": [
+    0.4,
+    0.43
+   ],
+   "phi_min": 38.87432597538989,
+   "alpha_l_m": 2.1909638594581544,
+   "porosity": 0.3097978550212893,
+   "conc_pb1_day200_mg_per_L": 2.35075406992,
+   "peak_conc_pb1_mg_per_L": 2.95371638164
+  },
+  {
+   "start": [
+    7.0,
+    0.17
+   ],
+   "phi_min": 38.87432596657881,
+   "alpha_l_m": 2.190963565929455,
+   "porosity": 0.30979785870837695,
+   "conc_pb1_day200_mg_per_L": 2.35075418103,
+   "peak_conc_pb1_mg_per_L": 2.9537167167
+  },
+  {
+   "start": [
+    1.5,
+    0.35
+   ],
+   "phi_min": 38.87432597341403,
+   "alpha_l_m": 2.1909637661393715,
+   "porosity": 0.30979789453319767,
+   "conc_pb1_day200_mg_per_L": 2.35075335958,
+   "peak_conc_pb1_mg_per_L": 2.95371621298
+  },
+  {
+   "start": [
+    4.0,
+    0.22
+   ],
+   "phi_min": 38.874325996205684,
+   "alpha_l_m": 2.1909633851385597,
+   "porosity": 0.30979785604334414,
+   "conc_pb1_day200_mg_per_L": 2.35075423723,
+   "peak_conc_pb1_mg_per_L": 2.95371690238
+  },
+  {
+   "start": "stated, Nelder-Mead",
+   "phi_min": 38.87432630779566,
+   "alpha_l_m": 2.190943687064316,
+   "porosity": 0.3097970453684093,
+   "conc_pb1_day200_mg_per_L": 2.35078172165,
+   "peak_conc_pb1_mg_per_L": 2.95374672116,
+   "nfev": 132
+  }
+ ],
+ "optimiser_spread": {
+  "phi_min": 3.1410436918122286e-07,
+  "alpha_l_m": 1.9700634687147556e-05,
+  "porosity": 8.075034513277402e-07,
+  "conc_pb1_day200_mg_per_L": 2.7235340000153485e-05,
+  "peak_conc_pb1_mg_per_L": 2.9726489999770678e-05
+ },
+ "optimiser_spread_over_tol": {
+  "phi_min": 2.693331748330052e-07,
+  "alpha_l_m": 0.00029972560317157387,
+  "porosity": 0.000130327477069659,
+  "conc_pb1_day200_mg_per_L": 0.00023171573346993828,
+  "peak_conc_pb1_mg_per_L": 0.00014377279327036941
+ },
+ "fixed_parameter_runs": {
+  "f_base": {
+   "phi_min": 38.87432599369129,
+   "conc_pb1_day200_mg_per_L": 2.35075448631,
+   "peak_conc_pb1_mg_per_L": 2.95371699467
+  },
+  "f_dt2": {
+   "phi_min": 42.91708340605303,
+   "conc_pb1_day200_mg_per_L": 2.37430505225,
+   "peak_conc_pb1_mg_per_L": 2.98896752108
+  },
+  "f_dx2": {
+   "phi_min": 44.385186195531375,
+   "conc_pb1_day200_mg_per_L": 2.375156950135,
+   "peak_conc_pb1_mg_per_L": 3.017519697275
+  },
+  "f_dx2dt2": {
+   "phi_min": 49.829372075081125,
+   "conc_pb1_day200_mg_per_L": 2.3976674267174998,
+   "peak_conc_pb1_mg_per_L": 3.053020430965
+  }
+ },
+ "f_dt2_shift_over_tol": {
+  "phi_min": 3.466518761866821,
+  "conc_pb1_day200_mg_per_L": 0.2003660193112507,
+  "peak_conc_pb1_mg_per_L": 0.1704899113974011
+ },
+ "f_dx2_shift_over_tol": {
+  "phi_min": 4.72536398679033,
+  "conc_pb1_day200_mg_per_L": 0.20761388709124412,
+  "peak_conc_pb1_mg_per_L": 0.30858311128526345
+ },
+ "f_dx2dt2_shift_over_tol": {
+  "phi_min": 9.393557145460363,
+  "conc_pb1_day200_mg_per_L": 0.3991309231202563,
+  "peak_conc_pb1_mg_per_L": 0.4802831554478339
+ }
+}

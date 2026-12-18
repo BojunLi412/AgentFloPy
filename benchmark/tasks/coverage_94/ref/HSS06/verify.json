@@ -1,0 +1,231 @@
+{
+ "reference": {
+  "reservoir_seepage_L_per_min": 4882.908690592356,
+  "trench_inflow_north_L_per_min": 2493.952945424587,
+  "trench_inflow_south_L_per_min": 2388.9557451582,
+  "head_pz_a_m": 101.1690319398568,
+  "head_pz_b_m": 111.22819078748991,
+  "head_pz_c_m": 108.98382337119507
+ },
+ "tol": {
+  "reservoir_seepage_L_per_min": [
+   "rel",
+   0.03
+  ],
+  "trench_inflow_north_L_per_min": [
+   "rel",
+   0.03
+  ],
+  "trench_inflow_south_L_per_min": [
+   "rel",
+   0.03
+  ],
+  "head_pz_a_m": [
+   "abs",
+   0.25
+  ],
+  "head_pz_b_m": [
+   "abs",
+   0.25
+  ],
+  "head_pz_c_m": [
+   "abs",
+   0.25
+  ]
+ },
+ "refinement_f3": {
+  "note": "both grids refined 3 x in x, y and z (parent 20 m / 9 layers, child 4 m / 27 layers)",
+  "answer": {
+   "reservoir_seepage_L_per_min": 4929.641517202943,
+   "trench_inflow_north_L_per_min": 2509.046690024405,
+   "trench_inflow_south_L_per_min": 2420.594828333242,
+   "head_pz_a_m": 101.23303632948517,
+   "head_pz_b_m": 111.12462089622326,
+   "head_pz_c_m": 109.01339447594017
+  },
+  "shift_over_tol": {
+   "reservoir_seepage_L_per_min": 0.319,
+   "trench_inflow_north_L_per_min": 0.202,
+   "trench_inflow_south_L_per_min": 0.441,
+   "head_pz_a_m": 0.256,
+   "head_pz_b_m": 0.414,
+   "head_pz_c_m": 0.118
+  },
+  "max_shift_over_tol": 0.441,
+  "mf6_s": 7.47,
+  "balance_L_per_min": -1.154703947274053e-06
+ },
+ "independent_single_grid": {
+  "note": "one uniform 12 m, 9-layer grid over the whole valley; no exchange, CHD record complete",
+  "answer": {
+   "reservoir_seepage_L_per_min": 4894.549430159237,
+   "trench_inflow_north_L_per_min": 2499.162197749057,
+   "trench_inflow_south_L_per_min": 2395.3872323820283,
+   "head_pz_a_m": 101.15927105496803,
+   "head_pz_b_m": 111.21563928912089,
+   "head_pz_c_m": 109.08570609411926
+  },
+  "shift_over_tol": {
+   "reservoir_seepage_L_per_min": 0.079,
+   "trench_inflow_north_L_per_min": 0.07,
+   "trench_inflow_south_L_per_min": 0.09,
+   "head_pz_a_m": 0.039,
+   "head_pz_b_m": 0.05,
+   "head_pz_c_m": 0.408
+  },
+  "max_shift_over_tol": 0.408,
+  "mf6_s": 0.59,
+  "balance_L_per_min": 2.815138739404372e-08
+ },
+ "independent_single_grid_f3": {
+  "note": "one uniform 4 m, 27-layer grid (the converged answer without any exchange)",
+  "answer": {
+   "reservoir_seepage_L_per_min": 4927.06621488795,
+   "trench_inflow_north_L_per_min": 2507.646301445393,
+   "trench_inflow_south_L_per_min": 2419.419909511144,
+   "head_pz_a_m": 101.22941180996848,
+   "head_pz_b_m": 111.11464918646311,
+   "head_pz_c_m": 109.01623421012518
+  },
+  "shift_over_tol": {
+   "reservoir_seepage_L_per_min": 0.301,
+   "trench_inflow_north_L_per_min": 0.183,
+   "trench_inflow_south_L_per_min": 0.425,
+   "head_pz_a_m": 0.242,
+   "head_pz_b_m": 0.454,
+   "head_pz_c_m": 0.13
+  },
+  "max_shift_over_tol": 0.454,
+  "mf6_s": 42.36,
+  "balance_L_per_min": 3.931413377560804e-06
+ },
+ "open_choices": {
+  "ghost_nodes_from_flopy_Lgr": {
+   "note": "exchange and ghost nodes from flopy 3.11.0 Lgr (corrections only for parent layer 1)",
+   "answer": {
+    "reservoir_seepage_L_per_min": 4894.127984667954,
+    "trench_inflow_north_L_per_min": 2499.6129302126974,
+    "trench_inflow_south_L_per_min": 2394.515054405645,
+    "head_pz_a_m": 101.15553861731416,
+    "head_pz_b_m": 111.21603737434316,
+    "head_pz_c_m": 108.96290760109648
+   },
+   "shift_over_tol": {
+    "reservoir_seepage_L_per_min": 0.077,
+    "trench_inflow_north_L_per_min": 0.076,
+    "trench_inflow_south_L_per_min": 0.078,
+    "head_pz_a_m": 0.054,
+    "head_pz_b_m": 0.049,
+    "head_pz_c_m": 0.084
+   },
+   "max_shift_over_tol": 0.084,
+   "mf6_s": 0.3,
+   "balance_L_per_min": 4.961104120108454e-08
+  },
+  "ghost_nodes_explicit": {
+   "note": "EXPLICIT option of the GNC file",
+   "answer": {
+    "reservoir_seepage_L_per_min": 4882.908690218355,
+    "trench_inflow_north_L_per_min": 2493.9529454196445,
+    "trench_inflow_south_L_per_min": 2388.9557451765113,
+    "head_pz_a_m": 101.16903194017061,
+    "head_pz_b_m": 111.22819078789998,
+    "head_pz_c_m": 108.98382337079985
+   },
+   "shift_over_tol": {
+    "reservoir_seepage_L_per_min": 0.0,
+    "trench_inflow_north_L_per_min": 0.0,
+    "trench_inflow_south_L_per_min": 0.0,
+    "head_pz_a_m": 0.0,
+    "head_pz_b_m": 0.0,
+    "head_pz_c_m": 0.0
+   },
+   "max_shift_over_tol": 0.0,
+   "mf6_s": 0.56,
+   "balance_L_per_min": -3.77800309555217e-07
+  },
+  "no_ghost_nodes": {
+   "note": "exchange without ghost nodes",
+   "answer": {
+    "reservoir_seepage_L_per_min": 4896.386500049099,
+    "trench_inflow_north_L_per_min": 2500.7482120297286,
+    "trench_inflow_south_L_per_min": 2395.6382879969256,
+    "head_pz_a_m": 101.15432219528097,
+    "head_pz_b_m": 111.21503477561828,
+    "head_pz_c_m": 108.97826667243126
+   },
+   "shift_over_tol": {
+    "reservoir_seepage_L_per_min": 0.092,
+    "trench_inflow_north_L_per_min": 0.091,
+    "trench_inflow_south_L_per_min": 0.093,
+    "head_pz_a_m": 0.059,
+    "head_pz_b_m": 0.053,
+    "head_pz_c_m": 0.022
+   },
+   "max_shift_over_tol": 0.093,
+   "mf6_s": 0.26,
+   "balance_L_per_min": 2.2444623937190045e-08
+  },
+  "default_ims_closure": {
+   "note": "outer_dvclose 1e-6 m, rclose 1e-3 m3/d",
+   "answer": {
+    "reservoir_seepage_L_per_min": 4882.9086918925905,
+    "trench_inflow_north_L_per_min": 2493.952947407534,
+    "trench_inflow_south_L_per_min": 2388.955742240718,
+    "head_pz_a_m": 101.16903193786126,
+    "head_pz_b_m": 111.22819078404245,
+    "head_pz_c_m": 108.98382336292069
+   },
+   "shift_over_tol": {
+    "reservoir_seepage_L_per_min": 0.0,
+    "trench_inflow_north_L_per_min": 0.0,
+    "trench_inflow_south_L_per_min": 0.0,
+    "head_pz_a_m": 0.0,
+    "head_pz_b_m": 0.0,
+    "head_pz_c_m": 0.0
+   },
+   "max_shift_over_tol": 0.0,
+   "mf6_s": 0.28,
+   "balance_L_per_min": 2.2443386013845966e-06
+  }
+ },
+ "water_balance": {
+  "reservoir_minus_trench_L_per_min": 9.568326378131234e-09,
+  "note": "steady state, only two boundaries: reservoir seepage must equal trench north + south"
+ },
+ "states": {
+  "n_ihc2": 1360,
+  "n_gnc_with_correction": 1224,
+  "n_exchange_flows_into_trench_cells": 400,
+  "min_net_inflow_of_a_trench_cell_m3_per_d": 63.48403460012344,
+  "cell_pz_a": [
+   "child",
+   5,
+   31,
+   20
+  ],
+  "cell_pz_b": [
+   "child",
+   1,
+   31,
+   5
+  ],
+  "cell_pz_c": [
+   "parent",
+   2,
+   14,
+   14
+  ],
+  "chd_budget_record_L_per_min": 169.56265193818496,
+  "parent_hmin": 97.0,
+  "parent_hmax": 117.89273234459579,
+  "parent_hmax_top_valley_floor_downstream_of_toe": 97.0,
+  "parent_percent_discrepancy": 0.0,
+  "child_hmin": 98.58337832288511,
+  "child_hmax": 115.97058347017462,
+  "child_hmax_top_valley_floor_downstream_of_toe": null,
+  "child_percent_discrepancy": 0.0,
+  "note": "all layers confined by design; heads lie between the trench level 97.0 and the reservoir level 118.0; every trench cell gains water; the top-layer head on the valley floor downstream of the toe is the trench level; heads above 100 m occur only under the reservoir, under the dam and in the abutments"
+ },
+ "seconds": 76.1
+}

@@ -1,0 +1,67 @@
+{
+ "trap": "trap4_missing_ssm",
+ "wrong_setup": "barrier wells not listed in SSM: the injected water has TDS 0 instead of 700 mg/L",
+ "options": {
+  "ssm_barrier": "False"
+ },
+ "answer": {
+  "toe_2050_no_barrier_ft": 3909.506,
+  "tds_wells_2050_full_capacity_mgL": 605.389,
+  "min_injection_afy": 50.0
+ },
+ "reference": {
+  "toe_2050_no_barrier_ft": 3909.506,
+  "tds_wells_2050_full_capacity_mgL": 1128.889,
+  "min_injection_afy": 50.0
+ },
+ "shift_in_units_of_tol": {
+  "toe_2050_no_barrier_ft": -0.0,
+  "min_injection_afy": 0.0,
+  "tds_wells_2050_full_capacity_mgL": -4.64
+ },
+ "mf6_error": null,
+ "runs": [
+  {
+   "q_afy": 0.0,
+   "toe_2050_ft": 3909.505750286948,
+   "tds_wells_2050_mgL": 535.6565152749796,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 150.0,
+   "toe_2050_ft": 197.11103680451004,
+   "tds_wells_2050_mgL": 605.3894361669882,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 75.0,
+   "toe_2050_ft": 1643.1142635647539,
+   "tds_wells_2050_mgL": 2055.9821610165286,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 35.0,
+   "toe_2050_ft": 3166.1798064191257,
+   "tds_wells_2050_mgL": 1646.165175888641,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 55.0,
+   "toe_2050_ft": 2806.0336401014633,
+   "tds_wells_2050_mgL": 2087.474514950199,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 45.0,
+   "toe_2050_ft": 3015.1682235123876,
+   "tds_wells_2050_mgL": 1924.7098475279743,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 50.0,
+   "toe_2050_ft": 2912.9307658328694,
+   "tds_wells_2050_mgL": 2024.511609159715,
+   "flow_max_pct_discrepancy": 0.0
+  }
+ ]
+}

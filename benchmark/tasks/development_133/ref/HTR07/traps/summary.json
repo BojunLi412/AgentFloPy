@@ -1,0 +1,66 @@
+{
+  "t1_rate_not_divided_by_porosity": {
+    "wellfield_nitrate_25yr_mg_per_L_as_NO3": {
+      "value": 15.055592699075774,
+      "shift": 2.5869841609600144,
+      "rel_shift": 0.20747978036617037,
+      "shift_over_tol": 4.149595607323407,
+      "outside_tol": true
+    },
+    "denitrification_year25_kgN_per_yr": {
+      "value": 593.9998292249998,
+      "shift": -1047.1573449410453,
+      "rel_shift": -0.6380603646163012,
+      "shift_over_tol": 12.761207292326024,
+      "outside_tol": true
+    }
+  },
+  "t2_rate_per_year_used_per_day": {
+    "wellfield_nitrate_25yr_mg_per_L_as_NO3": {
+      "value": 10.5137703447216,
+      "shift": -1.9548381933941599,
+      "rel_shift": -0.15678078170618168,
+      "shift_over_tol": 3.135615634123633,
+      "outside_tol": true
+    },
+    "denitrification_year25_kgN_per_yr": {
+      "value": 2432.4336327185542,
+      "shift": 791.2764585525092,
+      "rel_shift": 0.48214544652287605,
+      "shift_over_tol": 9.642908930457521,
+      "outside_tol": true
+    }
+  },
+  "t3_reported_as_N": {
+    "wellfield_nitrate_25yr_mg_per_L_as_NO3": {
+      "value": 2.816617061084302,
+      "shift": -9.651991477031459,
+      "rel_shift": -0.7741033369943343,
+      "shift_over_tol": 15.482066739886685,
+      "outside_tol": true
+    },
+    "denitrification_year25_kgN_per_yr": {
+      "value": 1641.157174166045,
+      "shift": 0.0,
+      "rel_shift": 0.0,
+      "shift_over_tol": 0.0,
+      "outside_tol": false
+    }
+  },
+  "t4_unweighted_wellfield_mean": {
+    "wellfield_nitrate_25yr_mg_per_L_as_NO3": {
+      "value": 14.8568801402866,
+      "shift": 2.388271602170841,
+      "rel_shift": 0.19154275273540294,
+      "shift_over_tol": 3.8308550547080586,
+      "outside_tol": true
+    },
+    "denitrification_year25_kgN_per_yr": {
+      "value": 1641.157174166045,
+      "shift": 0.0,
+      "rel_shift": 0.0,
+      "shift_over_tol": 0.0,
+      "outside_tol": false
+    }
+  }
+}

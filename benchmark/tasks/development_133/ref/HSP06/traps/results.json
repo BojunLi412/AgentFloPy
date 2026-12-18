@@ -1,0 +1,26 @@
+{
+ "wall_only_in_layer1": {
+  "time_centre_reaches_minus1m_d": Infinity,
+  "neighbour_drawdown_day60_m": 0.25638396496143656
+ },
+ "wall_effective_from_t0": {
+  "time_centre_reaches_minus1m_d": 3.7923859208764545,
+  "neighbour_drawdown_day60_m": 0.2533114103662646
+ },
+ "water_table_layer_confined": {
+  "time_centre_reaches_minus1m_d": 20.0,
+  "neighbour_drawdown_day60_m": 0.27551572098235866
+ },
+ "wall_k_cm_s_misconverted_x1000": {
+  "time_centre_reaches_minus1m_d": Infinity,
+  "neighbour_drawdown_day60_m": 0.2568048483203551
+ },
+ "one_time_step_per_period": {
+  "time_centre_reaches_minus1m_d": 20.0,
+  "neighbour_drawdown_day60_m": 0.22335912732560992
+ },
+ "reference": {
+  "time_centre_reaches_minus1m_d": 23.559474109252363,
+  "neighbour_drawdown_day60_m": 0.24697054690439213
+ }
+}

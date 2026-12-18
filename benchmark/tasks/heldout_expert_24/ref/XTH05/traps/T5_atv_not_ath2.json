@@ -1,0 +1,52 @@
+{
+ "trap": "T5_atv_not_ath2",
+ "trap_type": "mf6_behavior",
+ "description": "vertical transverse thermal dispersivity entered as ATV only: for horizontal flow MF6 uses ATH2 (defaults to ATH1)",
+ "variant": {
+  "atv_only": true
+ },
+ "keys": {
+  "gage_temp_aug2030_F": {
+   "value": 64.54552494006833,
+   "shift": -0.015942605698313628,
+   "shift_over_tol": 0.05314201899437876
+  },
+  "basin_warming_at_gage_aug2030_F": {
+   "value": 0.42630898299425724,
+   "shift": -0.010037983074482781,
+   "shift_over_tol": 0.10037983074482781
+  },
+  "gw_discharge_to_creek_aug2030_cfs": {
+   "value": 0.9533942005618736,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "bw2_temp_end_aug2030_F": {
+   "value": 78.80379346932395,
+   "shift": -1.6044061660284115,
+   "shift_over_tol": 1.6044061660284115
+  }
+ },
+ "keys_beyond_tol": [
+  "bw2_temp_end_aug2030_F"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "gage_temp_aug2030_F": [
+   "abs",
+   0.3
+  ],
+  "basin_warming_at_gage_aug2030_F": [
+   "abs",
+   0.1
+  ],
+  "gw_discharge_to_creek_aug2030_cfs": [
+   "rel",
+   0.05
+  ],
+  "bw2_temp_end_aug2030_F": [
+   "abs",
+   1.0
+  ]
+ }
+}

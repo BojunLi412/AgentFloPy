@@ -1,0 +1,3 @@
+{
+ "text": "Alternative formulation: north-aligned 20 m DIS grid with a staircase HFB whose hydraulic characteristic is scaled by 1/(cos30+sin30): PW upper 0.6296, PE upper 2.6000, PW lower 0.4992 m vs fault-aligned DISV 0.6266, 2.5957, 0.4985 m; DISV refinement (disv6p67): 0.6275, 2.5954, 0.4993 m. Trap runs (ref/MFW05/traps/): all_layers: drawdown_PW_lower_m 0.4985 -> 0.3943 (7.0 x tol); dis_staircase: drawdown_PW_upper_m 0.6266 -> 0.6992 (3.9 x tol); hydchr_is_K: drawdown_PW_upper_m 0.6266 -> 0.7168 (4.8 x tol)."
+}

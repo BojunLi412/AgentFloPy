@@ -1,0 +1,38 @@
+{
+  "confined_storage": {
+    "depletion_60d_L_per_s": {
+      "answer": 14.428498020421287,
+      "shift_rel": 1.2678349426911129,
+      "shift_over_tol": 25.356698853822255
+    },
+    "depletion_365d_L_per_s": {
+      "answer": 14.428498020950647,
+      "shift_rel": 0.14771394959696948,
+      "shift_over_tol": 2.9542789919393897
+    }
+  },
+  "rlen_valley": {
+    "depletion_60d_L_per_s": {
+      "answer": 5.686609409986229,
+      "shift_rel": -0.10619306963551067,
+      "shift_over_tol": 2.1238613927102135
+    },
+    "depletion_365d_L_per_s": {
+      "answer": 12.162168550851556,
+      "shift_rel": -0.03256108273408509,
+      "shift_over_tol": 0.6512216546817018
+    }
+  },
+  "total_exchange": {
+    "depletion_60d_L_per_s": {
+      "answer": 9.230514625653424,
+      "shift_rel": 0.45082901750760285,
+      "shift_over_tol": 9.016580350152056
+    },
+    "depletion_365d_L_per_s": {
+      "answer": 19.798458585613826,
+      "shift_rel": 0.5748671182705496,
+      "shift_over_tol": 11.497342365410992
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "trap": "default_values",
+ "description": "MST given bulk_density and distcoef but not the SORPTION keyword: sorption stays off (MF6 default), retardation factor 1 instead of 2; listing warnings: WARNING. Sorption is not active but BULK_DENSITY was specified. BULK_DENSITY will have no affect on simulation results. | WARNING. Sorption is not active but distribution coefficient was specified. DISTCOEF will have no affect on simulation results.",
+ "keys": {
+  "conc_200m_mg_per_L": {
+   "reference": 54.210703239061225,
+   "trap": 99.45049963744097,
+   "shift": 45.239796398379745,
+   "tolerance": 2.7105351619530613,
+   "shift_over_tol": 16.69035585053339
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

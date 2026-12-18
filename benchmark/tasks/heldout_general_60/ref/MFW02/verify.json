@@ -1,0 +1,21 @@
+{
+ "reference": {
+  "q_gauge_with_pumping_m3_per_s": 0.8060562143898845,
+  "stream_gain_with_pumping_L_per_s": 6.056214389884489,
+  "streamflow_depletion_L_per_s": 6.10089158291329
+ },
+ "riv_alternative": {
+  "stream_gain_with_pumping_L_per_s": 6.056207592660637,
+  "streamflow_depletion_L_per_s": 6.100896388155862,
+  "q_gauge_with_pumping_m3_per_s": 0.8060562075926607
+ },
+ "standard_formulation": {
+  "q_gauge_with_pumping_m3_per_s": 0.8061505538053035,
+  "stream_gain_with_pumping_L_per_s": 6.150553805303947,
+  "streamflow_depletion_L_per_s": 6.104525845262624
+ },
+ "budget_identity": {
+  "depletion_from_gauges": 6.10089158291329,
+  "depletion_from_gain": 6.1008915829143815
+ }
+}

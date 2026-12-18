@@ -1,0 +1,28 @@
+{
+ "task": "MSS03",
+ "trap": 2,
+ "name": "tracking_stops_after_1_day_step",
+ "trap_type": "default_values",
+ "description": "Steady-state run with the usual single 1-day time step and without EXTEND_TRACKING: PRT stops every particle at the end of the time step (status 10), none has reached an outlet.",
+ "keys": {
+  "median_travel_time_well_yr": {
+   "ref": 42.611980477241154,
+   "value": null,
+   "ratio": Infinity
+  },
+  "median_travel_time_brook_yr": {
+   "ref": 50.6343954783618,
+   "value": null,
+   "ratio": Infinity
+  },
+  "travel_time_site_a_yr": {
+   "ref": 49.52505325221026,
+   "value": null,
+   "ratio": Infinity
+  }
+ },
+ "max_shift_over_tol": Infinity,
+ "proven": true,
+ "comfortable": true,
+ "note": "particles: 0 to the well, 0 to the brook, 1504 to neither; PRT status counts {10: 1504}; site A ends at the neither"
+}

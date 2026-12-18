@@ -1,0 +1,18 @@
+{
+  "T1_hyetograph_ts_linear": {
+    "max_depth_at_inlet_m": 2.3,
+    "duration_depth_above_5cm_min": 4.56
+  },
+  "T2_rain_not_stopped": {
+    "max_depth_at_inlet_m": 3.77,
+    "duration_depth_above_5cm_min": Infinity
+  },
+  "T3_zdg_inlet": {
+    "max_depth_at_inlet_m": 8.93,
+    "duration_depth_above_5cm_min": 12.59
+  },
+  "T4_one_step_per_period": {
+    "max_depth_at_inlet_m": 4.11,
+    "duration_depth_above_5cm_min": Infinity
+  }
+}

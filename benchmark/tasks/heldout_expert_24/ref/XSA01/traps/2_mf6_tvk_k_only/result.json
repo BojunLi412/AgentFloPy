@@ -1,0 +1,50 @@
+{
+ "trap": "2_mf6_tvk_k_only",
+ "description": "Pond cells changed with TVK 'K 150' only. TVK K changes K11 only: K33 was copied from K (or read) when NPF loaded and is not updated, so the excavated clay keeps Kv = 0.005 ft/d (layer 1: 0.8 ft/d).",
+ "answer": {
+  "total_pumped_mgal": 364.83019414013637,
+  "q_day61_gpm": 2299.392940756405,
+  "q_day120_gpm": 2590.0941004584574,
+  "max_h_pz1_days31_60_ft": 83.07239417794949,
+  "pond_seepage_day120_gpm": -4.049632500485994
+ },
+ "shifts": {
+  "total_pumped_mgal": {
+   "value": 364.83019414013637,
+   "reference": 380.346328437333,
+   "shift": 0.04079475240616951,
+   "shift_over_tol": 2.0397376203084754
+  },
+  "q_day61_gpm": {
+   "value": 2299.392940756405,
+   "reference": 2379.3589291571943,
+   "shift": 0.033608207412874194,
+   "shift_over_tol": 1.6804103706437097
+  },
+  "q_day120_gpm": {
+   "value": 2590.0941004584574,
+   "reference": 2734.4474775739636,
+   "shift": 0.052790692927690945,
+   "shift_over_tol": 2.639534646384547
+  },
+  "max_h_pz1_days31_60_ft": {
+   "value": 83.07239417794949,
+   "reference": 83.69665690655094,
+   "shift": 0.624262728601451,
+   "shift_over_tol": 6.2426272860145104
+  },
+  "pond_seepage_day120_gpm": {
+   "value": -4.049632500485994,
+   "reference": 258.79026696627955,
+   "shift": 1.0156483184161391,
+   "shift_over_tol": 20.31296636832278
+  }
+ },
+ "moved_beyond_tol": [
+  "total_pumped_mgal",
+  "q_day61_gpm",
+  "q_day120_gpm",
+  "max_h_pz1_days31_60_ft",
+  "pond_seepage_day120_gpm"
+ ]
+}

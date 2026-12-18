@@ -1,0 +1,65 @@
+{
+ "trap": "T1_porosity_per_aquifer_volume",
+ "trap_type": "mf6_behavior",
+ "description": "tracer-test porosities (per aquifer volume, MT3DMS PRSITY/PRSITY2 convention) typed into MST/IST; MF6 defines MST porosity per mobile-domain volume and IST porosity per immobile-domain volume and multiplies by (1-VOLFRAC) and VOLFRAC; aquifer dry bulk density used in both domains",
+ "variant": {
+  "per_aquifer_porosity": true
+ },
+ "keys": {
+  "influent_tce_end2026_ug_per_L": {
+   "value": 445.81037066175907,
+   "shift": -36.67950567353887,
+   "shift_over_tol": 1.5204259186590305
+  },
+  "influent_tce_end2030_ug_per_L": {
+   "value": 111.19873242229254,
+   "shift": -26.559924207202087,
+   "shift_over_tol": 3.856008015327221
+  },
+  "tce_removed_2026_2030_kg": {
+   "value": 158.88997621251178,
+   "shift": -16.333502539918186,
+   "shift_over_tol": 1.864305246786647
+  },
+  "days_to_influent_below_100_ug_per_L": {
+   "value": 1950.2464639029733,
+   "shift": -305.20482293286955,
+   "shift_over_tol": 3.382968463054674
+  },
+  "tce_remaining_end2030_kg": {
+   "value": 56.155439885003624,
+   "shift": -25.94886785423666,
+   "shift_over_tol": 5.26745968405806
+  }
+ },
+ "keys_beyond_tol": [
+  "influent_tce_end2026_ug_per_L",
+  "influent_tce_end2030_ug_per_L",
+  "tce_removed_2026_2030_kg",
+  "days_to_influent_below_100_ug_per_L",
+  "tce_remaining_end2030_kg"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "influent_tce_end2026_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "influent_tce_end2030_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "tce_removed_2026_2030_kg": [
+   "rel",
+   0.05
+  ],
+  "days_to_influent_below_100_ug_per_L": [
+   "rel",
+   0.04
+  ],
+  "tce_remaining_end2030_kg": [
+   "rel",
+   0.06
+  ]
+ }
+}

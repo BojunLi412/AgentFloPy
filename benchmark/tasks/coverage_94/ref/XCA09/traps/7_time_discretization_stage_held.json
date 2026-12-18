@@ -1,0 +1,43 @@
+{
+ "trap": "7_time_discretization_stage_held",
+ "type": "time_discretization",
+ "what": "Stage readings held until the next reading (METHOD STEPWISE, or one stage per time step taken at a step edge) instead of varying linearly between readings: every 2-hour step then sees the stage at its start, about one hour late on average.",
+ "runs": {
+  "ts_stepwise": {
+   "keys": {
+    "phi_min": {
+     "trap": 439.6674480342141,
+     "reference": 387.3283785281098,
+     "shift_over_tol": 3.38
+    },
+    "riverbed_leakance_per_d": {
+     "trap": 0.11977874631839491,
+     "reference": 0.12032463899163563,
+     "shift_over_tol": 0.15
+    },
+    "specific_storage_per_m": {
+     "trap": 6.891184598466705e-05,
+     "reference": 7.881949168579885e-05,
+     "shift_over_tol": 3.14
+    },
+    "peak_head_pz3_design_m": {
+     "trap": 30.0269449065241,
+     "reference": 30.02026356308102,
+     "shift_over_tol": 0.67
+    },
+    "max_river_inflow_volume_design_m3": {
+     "trap": 15943.288898343515,
+     "reference": 15988.822327793627,
+     "shift_over_tol": 0.14
+    },
+    "peak_ditch_flow_design_L_per_s": {
+     "trap": 22.062649887393853,
+     "reference": 22.02453607238324,
+     "shift_over_tol": 0.06
+    }
+   },
+   "max_shift_over_tol": 3.38
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

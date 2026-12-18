@@ -1,0 +1,12 @@
+{
+ "answer": {
+  "frac_well": 0.77,
+  "frac_wetland": 0.23,
+  "median_travel_time_well_yr": 2.49185538736699
+ },
+ "shift": {
+  "frac_well": 0.0,
+  "frac_wetland": 0.0,
+  "median_travel_time_well_yr": 3.7377830810505035
+ }
+}

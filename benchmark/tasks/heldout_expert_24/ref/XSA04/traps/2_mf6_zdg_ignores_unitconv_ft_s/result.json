@@ -1,0 +1,46 @@
+{
+ "trap": "2_mf6_zdg_ignores_unitconv_ft_s",
+ "description": "Model in ft and seconds with the correct DFW LENGTH_CONVERSION 3.28081, ZDG roughness entered as n=0.035 as documented. ZDG uses a unit factor frozen at 1.0 (it ignores the DFW conversions), so its outflow is 1.486x too small.",
+ "answer": {
+  "depletion_day120_cfs": 1.9608940309699392,
+  "depletion_volume_acft": 315.9212674524189,
+  "depth_gauge_ft": 0.777011704497454,
+  "depth_outlet_ft": 0.9973581389976971,
+  "creek_gain_day120_cfs": 0.8254239506196244
+ },
+ "shifts": {
+  "depletion_day120_cfs": {
+   "value": 1.9608940309699392,
+   "reference": 1.9621899219354013,
+   "shift": 0.0006604309557272223,
+   "shift_over_tol": 0.011007182595453706
+  },
+  "depletion_volume_acft": {
+   "value": 315.9212674524189,
+   "reference": 316.16986921750913,
+   "shift": 0.000786291766845218,
+   "shift_over_tol": 0.009828647085565224
+  },
+  "depth_gauge_ft": {
+   "value": 0.777011704497454,
+   "reference": 0.7769774389271333,
+   "shift": 4.410111362825088e-05,
+   "shift_over_tol": 0.001470037120941696
+  },
+  "depth_outlet_ft": {
+   "value": 0.9973581389976971,
+   "reference": 0.7924991441450402,
+   "shift": 0.25849743355074767,
+   "shift_over_tol": 8.616581118358257
+  },
+  "creek_gain_day120_cfs": {
+   "value": 0.8254239506196244,
+   "reference": 0.8289046740972781,
+   "shift": 0.004199184280682708,
+   "shift_over_tol": 0.032301417543713136
+  }
+ },
+ "moved_beyond_tol": [
+  "depth_outlet_ft"
+ ]
+}

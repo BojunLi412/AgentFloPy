@@ -1,0 +1,621 @@
+{
+ "tol": {
+  "water_table_upper_sand_at_house_m": [
+   "abs",
+   0.05
+  ],
+  "water_level_pit_centre_m": [
+   "abs",
+   0.35
+  ],
+  "leakage_through_silt_L_per_s": [
+   "rel",
+   0.02
+  ]
+ },
+ "reference": {
+  "water_table_upper_sand_at_house_m": -2.886005670588258,
+  "water_level_pit_centre_m": -18.735667225008573,
+  "leakage_through_silt_L_per_s": 23.3753211576581
+ },
+ "reference_state": {
+  "_heads_centre": [
+   -1e+30,
+   -7.500000000000002,
+   -18.735667225008573,
+   -19.673423056924666
+  ],
+  "_heads_house": [
+   -2.886005670588258,
+   -5.181902408733025,
+   -10.559257507197273,
+   -11.012185430884806
+  ],
+  "_leak_inside_ring_Lps": -7.379523961900156e-17,
+  "_chd_in_Lps_by_layer": [
+   23.375466385054786,
+   0.0,
+   14.999033930347592,
+   13.625065366345217
+  ],
+  "_pumped_Lps": 52.0,
+  "_budget_pct": -0.0,
+  "_mf6_s": 3.451267957687378,
+  "_ndry_by_layer": [
+   63,
+   0,
+   0,
+   0
+  ],
+  "_ndry_outside_ring": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "_n_cells_lower_sand_below_silt_base": 5017,
+  "_min_silt_head_minus_silt_top_outside": 0.7878960203732337,
+  "_min_sat_upper_sand_outside": 3.0538790911511255,
+  "_min_sat_L3": 5.264332774991427,
+  "_ring_rows_cols_1based": [
+   60,
+   66,
+   57,
+   65
+  ],
+  "_h_lower_outside_wall_west": -12.000770172346789,
+  "_h_upper_outside_wall_west": -2.9266582010524136,
+  "_well_levels": [
+   -21.071372406837956,
+   -22.338985296559095,
+   -22.338461589037145,
+   -21.069775794389134,
+   -21.07699307593177,
+   -22.344643417487806,
+   -22.344117451921814,
+   -21.07538964483568
+  ]
+ },
+ "refinement": {
+  "cells_2.5m": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.8977402419657095,
+    "diff": -0.011734571377451264,
+    "diff_over_tol": 0.23469142754902528
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.655164915937373,
+    "diff": 0.08050230907119982,
+    "diff_over_tol": 0.2300065973462852
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.34321641967395,
+    "diff": -0.03210473798414881,
+    "diff_over_tol": 0.0686722928160301
+   },
+   "max_diff_over_tol": 0.23469142754902528,
+   "mf6_s": 95.7482099533081
+  },
+  "cells_1.67m": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.9019572134126617,
+    "diff": -0.015951542824403475,
+    "diff_over_tol": 0.3190308564880695
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.66996131041302,
+    "diff": 0.0657059145955543,
+    "diff_over_tol": 0.1877311845587266
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.33364127705488,
+    "diff": -0.04167988060321903,
+    "diff_over_tol": 0.08915359990586502
+   },
+   "max_diff_over_tol": 0.3190308564880695,
+   "mf6_s": 114.76973628997803
+  }
+ },
+ "independent": {
+  "explicit_drain_barrier_injection": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.88598325672038,
+    "diff": 2.2413867878157134e-05,
+    "diff_over_tol": 0.0004482773575631427
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.73566356674562,
+    "diff": 3.658262951233837e-06,
+    "diff_over_tol": 1.0452179860668106e-05
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.375362848707375,
+    "diff": 4.169104927598255e-05,
+    "diff_over_tol": 8.917748978675304e-05
+   },
+   "max_diff_over_tol": 0.0004482773575631427,
+   "iterations": [
+    {
+     "iter": 1,
+     "cells_in_zone": 4852,
+     "zone_changes": 935,
+     "sum_abs_change_injection_m3s": 0.007676408107212815,
+     "water_table_upper_sand_at_house_m": -2.8953506528777835,
+     "water_level_pit_centre_m": -19.210233218054327,
+     "leakage_through_silt_L_per_s": 15.914777590335053
+    },
+    {
+     "iter": 2,
+     "cells_in_zone": 5787,
+     "zone_changes": 599,
+     "sum_abs_change_injection_m3s": 0.001615348420816642,
+     "water_table_upper_sand_at_house_m": -2.888517937645579,
+     "water_level_pit_centre_m": -18.78277056977436,
+     "leakage_through_silt_L_per_s": 14.138527357060738
+    },
+    {
+     "iter": 3,
+     "cells_in_zone": 5188,
+     "zone_changes": 171,
+     "sum_abs_change_injection_m3s": 0.0010359217057419531,
+     "water_table_upper_sand_at_house_m": -2.8860532764374796,
+     "water_level_pit_centre_m": -18.73588782367105,
+     "leakage_through_silt_L_per_s": 15.11222427841322
+    },
+    {
+     "iter": 4,
+     "cells_in_zone": 5017,
+     "zone_changes": 0,
+     "sum_abs_change_injection_m3s": 0.0002923300655015076,
+     "water_table_upper_sand_at_house_m": -2.8859856326674866,
+     "water_level_pit_centre_m": -18.73567774505078,
+     "leakage_through_silt_L_per_s": 15.403116224597223
+    },
+    {
+     "iter": 5,
+     "cells_in_zone": 5017,
+     "zone_changes": 0,
+     "sum_abs_change_injection_m3s": 3.1594602923428065e-08,
+     "water_table_upper_sand_at_house_m": -2.885959630674026,
+     "water_level_pit_centre_m": -18.73567763291559,
+     "leakage_through_silt_L_per_s": 15.403130724173348
+    },
+    {
+     "iter": 6,
+     "cells_in_zone": 5017,
+     "zone_changes": 0,
+     "sum_abs_change_injection_m3s": 3.919748114250064e-09,
+     "water_table_upper_sand_at_house_m": -2.885956075278688,
+     "water_level_pit_centre_m": -18.735690177712403,
+     "leakage_through_silt_L_per_s": 15.403138746911006
+    },
+    {
+     "iter": 7,
+     "cells_in_zone": 5017,
+     "zone_changes": 0,
+     "sum_abs_change_injection_m3s": 1.4442321115111689e-08,
+     "water_table_upper_sand_at_house_m": -2.8859679849192346,
+     "water_level_pit_centre_m": -18.73566987164131,
+     "leakage_through_silt_L_per_s": 15.403121752648554
+    },
+    {
+     "iter": 8,
+     "cells_in_zone": 5017,
+     "zone_changes": 0,
+     "sum_abs_change_injection_m3s": 5.7776038660373785e-08,
+     "water_table_upper_sand_at_house_m": -2.8860146623409637,
+     "water_level_pit_centre_m": -18.735713223055384,
+     "leakage_through_silt_L_per_s": 15.403117552018632
+    },
+    {
+     "iter": 9,
+     "cells_in_zone": 5017,
+     "zone_changes": 0,
+     "sum_abs_change_injection_m3s": 2.1442124930805605e-08,
+     "water_table_upper_sand_at_house_m": -2.8859989261420784,
+     "water_level_pit_centre_m": -18.73568981749419,
+     "leakage_through_silt_L_per_s": 15.403116430355661
+    },
+    {
+     "iter": 10,
+     "cells_in_zone": 5017,
+     "zone_changes": 0,
+     "sum_abs_change_injection_m3s": 7.351895415693504e-09,
+     "water_table_upper_sand_at_house_m": -2.886004442463787,
+     "water_level_pit_centre_m": -18.735667392124032,
+     "leakage_through_silt_L_per_s": 15.40310148472119
+    },
+    {
+     "iter": 11,
+     "cells_in_zone": 5017,
+     "zone_changes": 0,
+     "sum_abs_change_injection_m3s": 2.726526776636877e-08,
+     "water_table_upper_sand_at_house_m": -2.8859810084603232,
+     "water_level_pit_centre_m": -18.735685311378212,
+     "leakage_through_silt_L_per_s": 15.403121454327518
+    }
+   ],
+   "check": {
+    "chd_in_upper_sand_Lps": 23.375274027637996
+   }
+  }
+ },
+ "balance": {
+  "leakage_from_FLOW_JA_FACE_Lps": 23.3753211576581,
+  "net_inflow_across_upper_sand_edges_Lps": 23.375466385054786,
+  "pumped_Lps": 52.0,
+  "sum_of_all_fixed_head_inflow_Lps": 51.9995656817476,
+  "mf6_percent_discrepancy": -0.0
+ },
+ "open_choices": {
+  "silt_convertible": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.886024687211557,
+    "diff": -1.9016623298728774e-05,
+    "diff_over_tol": 0.0003803324659745755
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.73568139203931,
+    "diff": -1.4167030737866071e-05,
+    "diff_over_tol": 4.047723067961735e-05
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.3752982997118,
+    "diff": -2.2857946298415754e-05,
+    "diff_over_tol": 4.8893331014036474e-05
+   },
+   "max_diff_over_tol": 0.0003803324659745755,
+   "dry_outside_ring": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "WEL_instead_of_MAW": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.886007333043332,
+    "diff": -1.6624550736032973e-06,
+    "diff_over_tol": 3.3249101472065945e-05
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.73571874373369,
+    "diff": -5.151872511532929e-05,
+    "diff_over_tol": 0.0001471963574723694
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.375347251314302,
+    "diff": 2.6093656202874627e-05,
+    "diff_over_tol": 5.5814540529480514e-05
+   },
+   "max_diff_over_tol": 0.0001471963574723694,
+   "dry_outside_ring": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "model_in_days": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.885992909468158,
+    "diff": 1.2761120100179824e-05,
+    "diff_over_tol": 0.00025522240200359647
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.735692581732557,
+    "diff": -2.5356723984515384e-05,
+    "diff_over_tol": 7.24477828129011e-05
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.37535989538755,
+    "diff": 3.873772945084397e-05,
+    "diff_over_tol": 8.286031492267416e-05
+   },
+   "max_diff_over_tol": 0.00025522240200359647,
+   "dry_outside_ring": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "default_IMS_closure_seconds": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.8881280396747875,
+    "diff": -0.0021223690865292966,
+    "diff_over_tol": 0.04244738173058593
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.73365761519687,
+    "diff": 0.0020096098117043937,
+    "diff_over_tol": 0.005741742319155411
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.37093640243514,
+    "diff": -0.004384755222957892,
+    "diff_over_tol": 0.00937902669525758
+   },
+   "max_diff_over_tol": 0.04244738173058593,
+   "dry_outside_ring": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "default_IMS_closure_days": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.8881280380217347,
+    "diff": -0.002122367433476491,
+    "diff_over_tol": 0.042447348669529816
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.733657616863812,
+    "diff": 0.0020096081447604774,
+    "diff_over_tol": 0.005741737556458507
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.370936406231852,
+    "diff": -0.004384751426247391,
+    "diff_over_tol": 0.009379018574063274
+   },
+   "max_diff_over_tol": 0.042447348669529816,
+   "dry_outside_ring": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "VARIABLECV_DEWATERED": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.8918112650430934,
+    "diff": -0.0058055944548351945,
+    "diff_over_tol": 0.11611188909670389
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.65123505701363,
+    "diff": 0.0844321679949438,
+    "diff_over_tol": 0.24123476569983943
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.413545661963884,
+    "diff": 0.03822450430578428,
+    "diff_over_tol": 0.08176252220872988
+   },
+   "max_diff_over_tol": 0.24123476569983943,
+   "dry_outside_ring": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "VARIABLECV": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.8863561470699337,
+    "diff": -0.00035047648167552126,
+    "diff_over_tol": 0.007009529633510425
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.65336591070496,
+    "diff": 0.08230131430361354,
+    "diff_over_tol": 0.2351466122960387
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.380077904857774,
+    "diff": 0.004756747199675004,
+    "diff_over_tol": 0.010174720525960825
+   },
+   "max_diff_over_tol": 0.2351466122960387,
+   "dry_outside_ring": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "hydchr_1e-15": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.8860175589949386,
+    "diff": -1.188840668042701e-05,
+    "diff_over_tol": 0.0002377681336085402
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.735686032941093,
+    "diff": -1.880793251984869e-05,
+    "diff_over_tol": 5.373695005671055e-05
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.37530988284611,
+    "diff": -1.1274811988926103e-05,
+    "diff_over_tol": 2.4116913545019486e-05
+   },
+   "max_diff_over_tol": 0.0002377681336085402,
+   "dry_outside_ring": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "inside_block_inactive": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.8859890558890244,
+    "diff": 1.661469923375236e-05,
+    "diff_over_tol": 0.0003322939846750472
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.735715352400927,
+    "diff": -4.812739235404706e-05,
+    "diff_over_tol": 0.00013750683529727733
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.375373531593567,
+    "diff": 5.237393546764224e-05,
+    "diff_over_tol": 0.00011202826928964732
+   },
+   "max_diff_over_tol": 0.0003322939846750472,
+   "dry_outside_ring": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "strt_all_-1.5": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.885994346433977,
+    "diff": 1.1324154281400212e-05,
+    "diff_over_tol": 0.00022648308562800423
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.735707918757594,
+    "diff": -4.0693749021158965e-05,
+    "diff_over_tol": 0.00011626785434616848
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.375353940290378,
+    "diff": 3.278263227812772e-05,
+    "diff_over_tol": 7.012231416420059e-05
+   },
+   "max_diff_over_tol": 0.00022648308562800423,
+   "dry_outside_ring": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "strt_all_0": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.885984732129616,
+    "diff": 2.0938458642039137e-05,
+    "diff_over_tol": 0.00041876917284078274
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.735662997309596,
+    "diff": 4.22769897667763e-06,
+    "diff_over_tol": 1.2079139933364657e-05
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.375360103467234,
+    "diff": 3.89458091341055e-05,
+    "diff_over_tol": 8.330539903907648e-05
+   },
+   "max_diff_over_tol": 0.00041876917284078274,
+   "dry_outside_ring": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "strt_upper_-1.5_rest_-6.5": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.885999288724101,
+    "diff": 6.381864157134487e-06,
+    "diff_over_tol": 0.00012763728314268974
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.735697117393627,
+    "diff": -2.98923850543531e-05,
+    "diff_over_tol": 8.540681444100886e-05
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.375340647529846,
+    "diff": 1.9489871746714016e-05,
+    "diff_over_tol": 4.168899245332689e-05
+   },
+   "max_diff_over_tol": 0.00012763728314268974,
+   "dry_outside_ring": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "open_choices_max_diff_over_tol": 0.24123476569983943,
+ "solver_presets": {
+  "flopy_default_arguments": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.8881280396747875,
+    "diff": -0.0021223690865292966,
+    "diff_over_tol": 0.04244738173058593
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.73365761519687,
+    "diff": 0.0020096098117043937,
+    "diff_over_tol": 0.005741742319155411
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.37093640243514,
+    "diff": -0.004384755222957892,
+    "diff_over_tol": 0.00937902669525758
+   },
+   "max_diff_over_tol": 0.04244738173058593,
+   "budget_pct": -0.12
+  },
+  "SIMPLE_preset": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.8881280396747875,
+    "diff": -0.0021223690865292966,
+    "diff_over_tol": 0.04244738173058593
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.73365761519687,
+    "diff": 0.0020096098117043937,
+    "diff_over_tol": 0.005741742319155411
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.37093640243514,
+    "diff": -0.004384755222957892,
+    "diff_over_tol": 0.00937902669525758
+   },
+   "max_diff_over_tol": 0.04244738173058593,
+   "budget_pct": -0.12
+  },
+  "MODERATE_preset": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.884550875153843,
+    "diff": 0.0014547954344150682,
+    "diff_over_tol": 0.029095908688301364
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.713693594029444,
+    "diff": 0.02197363097912941,
+    "diff_over_tol": 0.06278180279751261
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.374979404166833,
+    "diff": -0.00034175349126641663,
+    "diff_over_tol": 0.0007310134670694207
+   },
+   "max_diff_over_tol": 0.06278180279751261,
+   "budget_pct": -0.4
+  },
+  "COMPLEX_preset": {
+   "water_table_upper_sand_at_house_m": {
+    "value": -2.908198791614847,
+    "diff": -0.02219312102658888,
+    "diff_over_tol": 0.4438624205317776
+   },
+   "water_level_pit_centre_m": {
+    "value": -18.577834968374894,
+    "diff": 0.15783225663367872,
+    "diff_over_tol": 0.45094930466765354
+   },
+   "leakage_through_silt_L_per_s": {
+    "value": 23.271011886045443,
+    "diff": -0.10430927161265657,
+    "diff_over_tol": 0.22311837109986254
+   },
+   "max_diff_over_tol": 0.45094930466765354,
+   "budget_pct": -3.77
+  }
+ },
+ "solver_presets_max_diff_over_tol": 0.45094930466765354,
+ "wall_s": 361.9283149242401
+}

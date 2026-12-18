@@ -1,0 +1,8 @@
+(a) MWE RATE 60                   : MAW head   7.193 m, temperature next to the well  59.96 C
+(a) MWE TEMPERATURE 60            : MAW head  15.633 m, temperature next to the well   0.01 C
+(b) VSC species TEMPERATURE       : MAW head   7.193 m, temperature next to the well  59.96 C
+(b) VSC species TEMP              : MAW head  11.711 m, temperature next to the well  59.97 C
+(b) no VSC                        : MAW head  11.711 m, temperature next to the well  59.97 C
+(c) BUY, MAW aux temperature 60   : MAW head   9.080 m, temperature next to the well  59.97 C
+(c) BUY, no MAW aux               : MAW head   7.184 m, temperature next to the well  59.97 C
+Result: (a) TEMPERATURE keyword -> 0 C injection; (b) species TEMP == no VSC; (c) the well-bore water level changes when BUY does not know the well-bore fluid temperature.

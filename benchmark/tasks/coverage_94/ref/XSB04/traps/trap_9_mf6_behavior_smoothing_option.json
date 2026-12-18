@@ -1,0 +1,29 @@
+{
+ "trap": "9_mf6_behavior_smoothing_option",
+ "description": "ELASTIC_INELASTIC_SMOOTHING switched on as a convergence aid",
+ "changed": {
+  "csub_extra": {
+   "elastic_inelastic_smoothing": true
+  }
+ },
+ "keys": {
+  "subsidence_design_mm": {
+   "reference": 84.62342466779822,
+   "trap": 52.286448278895605,
+   "shift_over_tol": 12.74
+  },
+  "years_to_limit_design": {
+   "reference": 8.958419346941191,
+   "trap": null,
+   "shift_over_tol": null
+  },
+  "drawdown_town_design_m": {
+   "reference": 5.2976047762407745,
+   "trap": 5.401369983451225,
+   "shift_over_tol": 0.65
+  }
+ },
+ "note": "shift_over_tol null = the limit is never reached within 30 years in the trap run",
+ "max_abs_budget_discrepancy_pct": 0.0,
+ "moves_a_key_beyond_tol": true
+}

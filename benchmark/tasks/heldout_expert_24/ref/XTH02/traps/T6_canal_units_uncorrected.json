@@ -1,0 +1,54 @@
+{
+ "trap": "T6_canal_units_uncorrected",
+ "trap_type": "data_issue",
+ "description": "canal TDS file used as labelled (0.37-0.56 'mg/L'; the values are g/L)",
+ "variant": {
+  "canal_g_per_L_uncorrected": true
+ },
+ "keys": {
+  "drain_tds_2045_mg_per_L": {
+   "value": 663.39256238446,
+   "shift": -1155.928435122067,
+   "shift_over_tol": 15.88406384451021
+  },
+  "drain_salt_2045_tonnes": {
+   "value": 302.10006655438997,
+   "shift": -526.3942904745904,
+   "shift_over_tol": 15.884063844510209
+  },
+  "salt_storage_gain_2026_2045_tonnes": {
+   "value": 617.8762077717371,
+   "shift": -9744.023165932795,
+   "shift_over_tol": 15.672839528919242
+  },
+  "mw3_tds_end2045_mg_per_L": {
+   "value": 2045.0852458535126,
+   "shift": -0.00401643045097444,
+   "shift_over_tol": 4.909847365890615e-05
+  }
+ },
+ "keys_beyond_tol": [
+  "drain_tds_2045_mg_per_L",
+  "drain_salt_2045_tonnes",
+  "salt_storage_gain_2026_2045_tonnes"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "drain_tds_2045_mg_per_L": [
+   "rel",
+   0.04
+  ],
+  "drain_salt_2045_tonnes": [
+   "rel",
+   0.04
+  ],
+  "salt_storage_gain_2026_2045_tonnes": [
+   "rel",
+   0.06
+  ],
+  "mw3_tds_end2045_mg_per_L": [
+   "rel",
+   0.04
+  ]
+ }
+}

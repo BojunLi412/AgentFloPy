@@ -1,0 +1,54 @@
+{
+ "variant": "storm_persists",
+ "trap": "no UZF PERIOD block after the storm -> MF6 keeps applying 150 mm/d",
+ "trap_type": "default_values",
+ "keys": {
+  "peak_lake_stage_m": {
+   "reference": 31.74995414188778,
+   "trap_value": 31.913097465143117,
+   "abs_shift": 0.16314332325533698,
+   "rel_shift": 0.005138379807613695,
+   "tol": [
+    "abs",
+    0.02
+   ],
+   "shift_over_tol": 8.157166162766849
+  },
+  "lake_stage_30d_m": {
+   "reference": 31.005736915041908,
+   "trap_value": 31.913050668799794,
+   "abs_shift": 0.9073137537578866,
+   "rel_shift": 0.029262770184885323,
+   "tol": [
+    "abs",
+    0.01
+   ],
+   "shift_over_tol": 90.73137537578866
+  },
+  "weir_outflow_30d_m3": {
+   "reference": 1244504.6453525042,
+   "trap_value": 19374187.123999707,
+   "abs_shift": 18129682.478647202,
+   "rel_shift": 14.567790121435822,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 485.59300404786075
+  }
+ },
+ "keys_outside_tol": [
+  "peak_lake_stage_m",
+  "lake_stage_30d_m",
+  "weir_outflow_30d_m3"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "t_peak_d": 28.5,
+  "stage_ss": 31.005408895153025,
+  "weir_ss_m3_per_d": 371.3998714313853,
+  "max_wt_above_land_ss": -1.3021332968107444,
+  "drn_seepage_total_m3": 1986334.707199101,
+  "drn_max_rate": 209641.08269255166
+ }
+}

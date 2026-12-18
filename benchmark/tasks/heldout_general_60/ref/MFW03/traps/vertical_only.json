@@ -1,0 +1,47 @@
+{
+ "variant": "vertical_only",
+ "trap": "lake connected only vertically (no HORIZONTAL connections to the aquifer cells beside the lake)",
+ "trap_type": "package_geometry",
+ "keys": {
+  "lake_stage_m": {
+   "reference": 35.22622005580682,
+   "trap_value": 35.220706254350205,
+   "abs_shift": -0.005513801456615397,
+   "rel_shift": -0.0001565254928822964,
+   "tol": [
+    "abs",
+    0.003
+   ],
+   "shift_over_tol": 1.8379338188717989
+  },
+  "outlet_discharge_L_per_s": {
+   "reference": 30.58611523784563,
+   "trap_value": 21.464769027862975,
+   "abs_shift": -9.121346209982654,
+   "rel_shift": -0.29821852625129674,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 9.940617541709893
+  },
+  "net_groundwater_inflow_to_lake_m3_per_d": {
+   "reference": 1352.9964969617158,
+   "trap_value": 564.9121850103501,
+   "abs_shift": -788.0843119513657,
+   "rel_shift": -0.5824732833537153,
+   "tol": [
+    "rel",
+    0.05
+   ],
+   "shift_over_tol": 11.649465667074304
+  }
+ },
+ "keys_outside_tol": [
+  "lake_stage_m",
+  "outlet_discharge_L_per_s",
+  "net_groundwater_inflow_to_lake_m3_per_d"
+ ],
+ "outside_tol": true,
+ "extra": {}
+}

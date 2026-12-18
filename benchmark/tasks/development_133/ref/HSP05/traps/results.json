@@ -1,0 +1,30 @@
+{
+ "parent_cells_under_child_left_active": {
+  "fw_conc_pumped_year15_ug_per_L": 134.28101307206276,
+  "time_pumped_exceeds_5ug_per_L_yr": 9.067455562987432
+ },
+ "no_gwt_gwt_exchange": {
+  "fw_conc_pumped_year15_ug_per_L": 0.0,
+  "time_pumped_exceeds_5ug_per_L_yr": Infinity
+ },
+ "bulk_density_kg_m3_with_kd_mL_g": {
+  "fw_conc_pumped_year15_ug_per_L": -2.70598437404984e-69,
+  "time_pumped_exceeds_5ug_per_L_yr": Infinity
+ },
+ "no_decay_of_sorbed_phase": {
+  "fw_conc_pumped_year15_ug_per_L": 677.2823487746722,
+  "time_pumped_exceeds_5ug_per_L_yr": 7.962636691064939
+ },
+ "ath2_defaults_to_ath1": {
+  "fw_conc_pumped_year15_ug_per_L": 166.18105018832225,
+  "time_pumped_exceeds_5ug_per_L_yr": 8.594091995105009
+ },
+ "layer1_cell_concentration_not_flow_weighted": {
+  "fw_conc_pumped_year15_ug_per_L": 421.98450105948257,
+  "time_pumped_exceeds_5ug_per_L_yr": 8.061235896441488
+ },
+ "reference": {
+  "fw_conc_pumped_year15_ug_per_L": 306.49536853380965,
+  "time_pumped_exceeds_5ug_per_L_yr": 8.20423346763276
+ }
+}

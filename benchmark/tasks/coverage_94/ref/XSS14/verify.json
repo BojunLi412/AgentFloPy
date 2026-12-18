@@ -1,0 +1,281 @@
+{
+ "A_time": {
+  "runs": {
+   "one_step_1e12yr": {
+    "age_mw3_yr": -6.249639250555106e-09,
+    "age_mw9_yr": -4.901599426343495e-08,
+    "age_mw10_yr": -2.9805657941750496e-10,
+    "mean_age_warm_springs_yr": -1.3726533243385575e-09,
+    "playa_et_m3_per_yr": 1.930011706008372e-12
+   },
+   "400_equal_steps_2e6yr": {
+    "age_mw3_yr": 5.369038547087257e-13,
+    "age_mw9_yr": -1.0307310560619953e-12,
+    "age_mw10_yr": -2.5845992013273644e-13,
+    "mean_age_warm_springs_yr": 1.6495693699880576e-12,
+    "playa_et_m3_per_yr": -6.821210263296962e-13
+   },
+   "20_steps_x2.5": {
+    "age_mw3_yr": -1.4491741140432168e-12,
+    "age_mw9_yr": -1.4033219031261979e-12,
+    "age_mw10_yr": -6.59472476627343e-14,
+    "mean_age_warm_springs_yr": -1.4671597270421444e-12,
+    "playa_et_m3_per_yr": 6.581402089977928e-13
+   },
+   "80_steps_x1.25_1e8yr": {
+    "age_mw3_yr": 1.4721557306529576e-13,
+    "age_mw9_yr": -1.5012435738981367e-12,
+    "age_mw10_yr": -3.2266411764680925e-12,
+    "mean_age_warm_springs_yr": 1.099120794378905e-12,
+    "playa_et_m3_per_yr": -4.574118861455645e-13
+   }
+  },
+  "worst_over_tol": 1.6338664754478316e-06,
+  "reference_last_step_rel_change": 3.3870684035264276e-12
+ },
+ "B_route_fmi": {
+  "rel": {
+   "age_mw3_yr": -4.883760063023601e-12,
+   "age_mw9_yr": 2.113420549676448e-12,
+   "age_mw10_yr": -7.210565478033004e-12,
+   "mean_age_warm_springs_yr": -4.863109914765573e-12,
+   "playa_et_m3_per_yr": 1.930011706008372e-12
+  },
+  "worst_over_tol": 2.4035218260110014e-10
+ },
+ "C_flow_closure": {
+  "runs": {
+   "dvclose_1e-3_rclose_100": {
+    "rel": {
+     "age_mw3_yr": -1.386373685752229e-05,
+     "age_mw9_yr": -1.0142646511224207e-05,
+     "age_mw10_yr": -1.763033128110436e-05,
+     "mean_age_warm_springs_yr": -2.2829941550894794e-05,
+     "playa_et_m3_per_yr": 1.1175152045739267e-05
+    },
+    "discrepancy_percent": -0.0
+   },
+   "dvclose_1e-2_rclose_1000": {
+    "rel": {
+     "age_mw3_yr": -0.0003358791702253727,
+     "age_mw9_yr": -0.00018945781670676176,
+     "age_mw10_yr": -0.0002328364991497356,
+     "mean_age_warm_springs_yr": -0.000401968348634818,
+     "playa_et_m3_per_yr": 0.00015796628369657562
+    },
+    "discrepancy_percent": -0.03
+   },
+   "mf6_complexity_moderate": {
+    "rel": {
+     "age_mw3_yr": -2.7950262058151765e-06,
+     "age_mw9_yr": -1.0944784345490177e-07,
+     "age_mw10_yr": -1.4327436042016473e-06,
+     "mean_age_warm_springs_yr": -1.3212531291273422e-06,
+     "playa_et_m3_per_yr": 3.093491969252682e-07
+    },
+    "discrepancy_percent": -0.0
+   }
+  },
+  "worst_over_tol": 0.013398944954493935
+ },
+ "D1_own_upstream_solver_no_dispersion": {
+  "mf6_no_dispersion": {
+   "age_mw3_yr": 11278.306479121813,
+   "age_mw9_yr": 103637.90042451682,
+   "age_mw10_yr": 8167.176531277068,
+   "mean_age_warm_springs_yr": 6842.520814839867
+  },
+  "own_solver": {
+   "age_mw3_yr": 11278.30667538959,
+   "age_mw9_yr": 103637.90034137547,
+   "age_mw10_yr": 8167.1765340958145,
+   "mean_age_warm_springs_yr": 6842.52079463142
+  },
+  "rel_diff": {
+   "age_mw3_yr": 1.740223831703247e-08,
+   "age_mw9_yr": -8.022291719811392e-10,
+   "age_mw10_yr": 3.4513103486233376e-10,
+   "mean_age_warm_springs_yr": -2.9533627765587767e-09
+  },
+  "max_rel_diff_all_cells": 1.328334555017463e-06,
+  "max_cell_flow_residual_m3_per_yr": 1.1368790637789061e-06,
+  "effect_of_dispersion_on_reference": {
+   "age_mw3_yr": -0.1031963371303265,
+   "age_mw9_yr": -0.2774937584875974,
+   "age_mw10_yr": -0.0899182697159675,
+   "mean_age_warm_springs_yr": 0.026924448708922855
+  }
+ },
+ "D2_age_balance": {
+  "pore_volume_m3": 64670727878.3624,
+  "inflow_m3_per_yr": 5157608.563275123,
+  "outflow_m3_per_yr": 12904108.56328566,
+  "sum_outlets_Q_age": 111089208891.97475,
+  "pore_volume_plus_inflow_age": 111089204947.8385,
+  "rel_error": 3.550422600362424e-08,
+  "mean_age_all_outlets_yr": 8608.82472796626,
+  "pore_volume_over_throughflow_yr": 5011.6385460644215
+ },
+ "D3_springs_from_transport_budget": {
+  "mean_age_yr": 7026.75191555876,
+  "rel_diff": 0.0
+ },
+ "D4_playa_et_from_heads": {
+  "et_m3_per_yr": 3713794.9038189375,
+  "rel_diff": -7.438494264988549e-15,
+  "total_in": 12904108.5633,
+  "total_out": 12904108.5633,
+  "in_minus_out": 0.0,
+  "budget": {
+   "recharge": 7746500.0000248775,
+   "underflow_in": 5157608.563275123,
+   "playa_et": 3713794.903818965,
+   "phreatophyte_et": 3131169.2791442946,
+   "warm_springs": 4389055.73898077,
+   "willow_seeps": 104516.85950994492,
+   "underflow_out": 1565571.7818316864
+  }
+ },
+ "E_open_choices": {
+  "runs": {
+   "ATV_20_instead_of_2": {
+    "age_mw3_yr": -0.002262188685409283,
+    "age_mw9_yr": -0.01176727483044182,
+    "age_mw10_yr": -0.0009660667234838716,
+    "mean_age_warm_springs_yr": 0.003900083193427495,
+    "playa_et_m3_per_yr": 0.0
+   },
+   "aux_age_9000_also_on_outflow_cells": {
+    "age_mw3_yr": 0.0,
+    "age_mw9_yr": 0.0,
+    "age_mw10_yr": 0.0,
+    "mean_age_warm_springs_yr": 0.0,
+    "playa_et_m3_per_yr": 0.0
+   },
+   "fmi_route_with_flow_imbalance_correction": {
+    "age_mw3_yr": -3.4122704661854186e-12,
+    "age_mw9_yr": -2.169819879327406e-12,
+    "age_mw10_yr": -9.140466161738914e-13,
+    "mean_age_warm_springs_yr": -1.9904078385479806e-12,
+    "playa_et_m3_per_yr": 1.930011706008372e-12
+   },
+   "transport_ims_mf6_defaults_bicgstab": {
+    "age_mw3_yr": -1.5987211554602254e-14,
+    "age_mw9_yr": -5.10702591327572e-15,
+    "age_mw10_yr": -1.0769163338864018e-14,
+    "mean_age_warm_springs_yr": -4.984901380566953e-14,
+    "playa_et_m3_per_yr": 0.0
+   },
+   "transport_ims_loose": {
+    "age_mw3_yr": -1.5987211554602254e-14,
+    "age_mw9_yr": -5.10702591327572e-15,
+    "age_mw10_yr": -1.0880185641326534e-14,
+    "mean_age_warm_springs_yr": -4.9960036108132044e-14,
+    "playa_et_m3_per_yr": 0.0
+   }
+  },
+  "worst_over_tol": 0.3922424943480607
+ },
+ "E_stated_choices_for_information": {
+  "xt3d_off (text asks for the default XT3D form)": {
+   "age_mw3_yr": 0.01105623751851037,
+   "age_mw9_yr": -0.04776888225149545,
+   "age_mw10_yr": -0.012655701962878685,
+   "mean_age_warm_springs_yr": -0.007378603331196998,
+   "playa_et_m3_per_yr": 0.0
+  },
+  "diffusion 0.03 m2/yr (text: no diffusion)": {
+   "age_mw3_yr": -0.0013601310713451387,
+   "age_mw9_yr": -0.02574150661478669,
+   "age_mw10_yr": -4.164052633992554e-05,
+   "mean_age_warm_springs_yr": 0.00032667414523879224,
+   "playa_et_m3_per_yr": 0.0
+  },
+  "ALV 20 (text: alpha_L 200 m for any flow direction)": {
+   "age_mw3_yr": 0.0012523298894417945,
+   "age_mw9_yr": 0.006560254485716177,
+   "age_mw10_yr": 6.737261853695387e-05,
+   "mean_age_warm_springs_yr": -0.0008514506510113318,
+   "playa_et_m3_per_yr": 0.0
+  }
+ },
+ "F_refined_grids_information": {
+  "delivered grid (plan x1, vertical x1)": {
+   "nodes": 2796,
+   "objects": {
+    "model_area_km2": 742.0,
+    "playa_area_km2": 60.0,
+    "meadow_area_km2": 46.0,
+    "recharge_m3_per_yr": 7746500.0,
+    "warm_springs_area_km2": 3.0,
+    "ghb_in_conductance_m2_per_yr": 268399.0,
+    "ghb_out_conductance_m2_per_yr": 169988.0,
+    "pumping_m3_per_yr": 3400000.0
+   }
+  },
+  "plan x1, vertical x2": {
+   "nodes": 4850,
+   "rel": {
+    "age_mw3_yr": -0.053048894759127885,
+    "age_mw9_yr": -0.08334449873769567,
+    "age_mw10_yr": -0.06943189026931651,
+    "mean_age_warm_springs_yr": -0.004441637708875512,
+    "playa_et_m3_per_yr": 0.018584699928681392
+   },
+   "wall_s": 6.5,
+   "objects": {
+    "model_area_km2": 742.0,
+    "playa_area_km2": 60.0,
+    "meadow_area_km2": 46.0,
+    "recharge_m3_per_yr": 7746500.0,
+    "warm_springs_area_km2": 3.0,
+    "ghb_in_conductance_m2_per_yr": 268404.0,
+    "ghb_out_conductance_m2_per_yr": 169990.0,
+    "pumping_m3_per_yr": 3400000.1000000006
+   }
+  },
+  "plan x2, vertical x1": {
+   "nodes": 11139,
+   "rel": {
+    "age_mw3_yr": -0.01757796866205774,
+    "age_mw9_yr": 0.02421885557245984,
+    "age_mw10_yr": 0.041316342981845056,
+    "mean_age_warm_springs_yr": 0.0019764213571424882,
+    "playa_et_m3_per_yr": 0.13958175677365015
+   },
+   "wall_s": 15.1,
+   "objects": {
+    "model_area_km2": 739.75,
+    "playa_area_km2": 64.0,
+    "meadow_area_km2": 40.75,
+    "recharge_m3_per_yr": 7682175.0,
+    "warm_springs_area_km2": 3.0,
+    "ghb_in_conductance_m2_per_yr": 262537.0,
+    "ghb_out_conductance_m2_per_yr": 165343.0,
+    "pumping_m3_per_yr": 3400000.0
+   }
+  },
+  "plan x2, vertical x2": {
+   "nodes": 19319,
+   "rel": {
+    "age_mw3_yr": -0.070676265561883,
+    "age_mw9_yr": -0.1507801999643319,
+    "age_mw10_yr": -0.012272346660559541,
+    "mean_age_warm_springs_yr": 0.005963019887000209,
+    "playa_et_m3_per_yr": 0.16228791077449078
+   },
+   "wall_s": 26.8,
+   "objects": {
+    "model_area_km2": 739.75,
+    "playa_area_km2": 64.0,
+    "meadow_area_km2": 40.75,
+    "recharge_m3_per_yr": 7682175.0,
+    "warm_springs_area_km2": 3.0,
+    "ghb_in_conductance_m2_per_yr": 262536.0,
+    "ghb_out_conductance_m2_per_yr": 165342.6,
+    "pumping_m3_per_yr": 3399999.9
+   }
+  }
+ },
+ "wall_s": 144.7
+}

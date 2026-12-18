@@ -1,0 +1,100 @@
+{
+ "trap": "T5_seafloor_conductance_area",
+ "trap_type": "package_geometry",
+ "description": "Sea-floor GHB conductance computed with a 25 m x 25 m plan area (as for a square map-view cell) instead of 25 m x 1 m for the 1-m wide section: the sea-floor leakance is 25 times too large.",
+ "options": {
+  "ghb_area": "dx2"
+ },
+ "answer": {
+  "toe_2024_m": 300.7,
+  "year_pumped_exceeds_250": 2016.03,
+  "chloride_pumped_2039_mgL": 4364.3,
+  "toe_2039_m": 351.2
+ },
+ "shifts": {
+  "toe_2024_m": {
+   "ref": 24.7,
+   "value": 300.7,
+   "shift": 276.0,
+   "shift_over_tol": 34.5,
+   "beyond_tol": true
+  },
+  "year_pumped_exceeds_250": {
+   "ref": 2035.91,
+   "value": 2016.03,
+   "shift": 19.88,
+   "shift_over_tol": 11.694,
+   "beyond_tol": true
+  },
+  "chloride_pumped_2039_mgL": {
+   "ref": 594.9,
+   "value": 4364.3,
+   "shift": 6.336191,
+   "shift_over_tol": 24.37,
+   "beyond_tol": true
+  },
+  "toe_2039_m": {
+   "ref": 164.6,
+   "value": 351.2,
+   "shift": 186.6,
+   "shift_over_tol": 18.66,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "cw_every_year": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   0.0,
+   0.5,
+   4.6,
+   25.3,
+   96.4,
+   241.5,
+   516.8,
+   823.4,
+   1113.6,
+   1386.3,
+   1663.5,
+   1934.5,
+   2197.4,
+   2383.6,
+   2602.4,
+   2783.7,
+   2961.5,
+   3126.8,
+   3281.4,
+   3414.5,
+   3539.1,
+   3664.0,
+   3779.7,
+   3882.2,
+   3978.3,
+   4069.4,
+   4152.8,
+   4227.9,
+   4296.2,
+   4364.3
+  ],
+  "toe_1990_from_ic": -291.9
+ }
+}

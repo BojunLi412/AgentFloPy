@@ -1,0 +1,10 @@
+Minimal evidence for mf6_behavior trap 2 of XSS13 (MF6 6.8.1): a stress-period block beyond NPER.
+
+A 1 x 1 x 10 strip with fixed heads at both ends and a well of -50 in the middle whose data are in 'BEGIN period 2'
+of the WEL file.
+  case A  TDIS with 2 periods: the well pumps in period 2.
+  case B  TDIS rewritten with 1 period, WEL file unchanged: normal termination, no error and no warning; the WEL term
+          of the budget is 0.
+
+case A: NPER = 2; normal termination; WEL out in the last budget = 50.0000; head at the well cell = 39.778; warnings or errors in the listing files: []
+case B: NPER = 1; normal termination; WEL out in the last budget = 0.0000; head at the well cell = 40.000; warnings or errors in the listing files: []

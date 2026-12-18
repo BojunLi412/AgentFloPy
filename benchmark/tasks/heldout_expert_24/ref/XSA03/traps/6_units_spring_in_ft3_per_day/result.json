@@ -1,0 +1,50 @@
+{
+ "trap": "6_units_spring_in_ft3_per_day",
+ "description": "Spring discharge compared with the cfs thresholds while still in ft3/d (no /86400), so no curtailment is ever triggered.",
+ "answer": {
+  "total_pumped_acft": 2835.100000214821,
+  "min_spring_cfs": 1.0875746969718063,
+  "spring_jul31_cfs": 1.7225429610303966,
+  "factor_week_aug04": 1.0,
+  "spring_dec31_cfs": 2.224318693085246
+ },
+ "shifts": {
+  "total_pumped_acft": {
+   "value": 2835.100000214821,
+   "reference": 2593.9824904233046,
+   "shift": 0.09295263583377901,
+   "shift_over_tol": 9.295263583377901
+  },
+  "min_spring_cfs": {
+   "value": 1.0875746969718063,
+   "reference": 1.514751498757137,
+   "shift": 0.28201114317155784,
+   "shift_over_tol": 14.100557158577892
+  },
+  "spring_jul31_cfs": {
+   "value": 1.7225429610303966,
+   "reference": 1.7938234260922332,
+   "shift": 0.03973661176736777,
+   "shift_over_tol": 1.5894644706947108
+  },
+  "factor_week_aug04": {
+   "value": 1.0,
+   "reference": 0.8429254337704171,
+   "shift": 0.15707456622958293,
+   "shift_over_tol": 5.235818874319431
+  },
+  "spring_dec31_cfs": {
+   "value": 2.224318693085246,
+   "reference": 2.376553245081838,
+   "shift": 0.06405686567790309,
+   "shift_over_tol": 2.135228855930103
+  }
+ },
+ "moved_beyond_tol": [
+  "total_pumped_acft",
+  "min_spring_cfs",
+  "spring_jul31_cfs",
+  "factor_week_aug04",
+  "spring_dec31_cfs"
+ ]
+}

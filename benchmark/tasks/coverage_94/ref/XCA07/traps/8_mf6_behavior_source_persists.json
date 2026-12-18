@@ -1,0 +1,38 @@
+{
+ "trap": "8_mf6_behavior_source_persists",
+ "type": "mf6_behavior",
+ "what": "No PERIOD block for the constant-concentration package in the last stress period: MF6 keeps the list of period 1 active, so the source is never removed (Normal termination, no message). Prediction step only; the calibration is not affected.",
+ "runs": {
+  "source_persists": {
+   "keys": {
+    "phi_min": {
+     "trap": 0.1637807688973302,
+     "reference": 0.1637807688973302,
+     "shift_over_tol": 0.0
+    },
+    "kd_L_per_kg": {
+     "trap": 0.24769180904426505,
+     "reference": 0.24769180904426505,
+     "shift_over_tol": 0.0
+    },
+    "half_life_yr": {
+     "trap": 3.1778399651812124,
+     "reference": 3.1778399651812124,
+     "shift_over_tol": 0.0
+    },
+    "mass_discharge_line_2024_g_per_d": {
+     "trap": 4.079595846159869,
+     "reference": 4.079595846159869,
+     "shift_over_tol": 0.0
+    },
+    "conc_mw2_2030_ug_per_L": {
+     "trap": 1055.903057,
+     "reference": 423.2737638,
+     "shift_over_tol": 24.91
+    }
+   },
+   "max_shift_over_tol": 24.91
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

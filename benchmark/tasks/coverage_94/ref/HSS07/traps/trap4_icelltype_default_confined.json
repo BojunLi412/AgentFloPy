@@ -1,0 +1,34 @@
+{
+ "task": "HSS07",
+ "trap": 4,
+ "name": "icelltype_default_confined",
+ "trap_type": "default_values",
+ "description": "ICELLTYPE left at its default 0: layer 1 is confined with its full thickness of 25 m (land surface to 20 m) instead of the saturated 10 to 14 m, which adds transmissivity and, above all, water volume.",
+ "keys": {
+  "mean_age_pumped_water_yr": {
+   "ref": 141.55766541783223,
+   "value": 178.49222065556683,
+   "shift": 36.9345552377346,
+   "tol_abs": 5.662306616713289,
+   "ratio": 6.5228815283008155
+  },
+  "median_travel_time_yr": {
+   "ref": 118.39925653391822,
+   "value": 157.64496065066467,
+   "shift": 39.24570411674645,
+   "tol_abs": 4.735970261356729,
+   "ratio": 8.28672942416315
+  },
+  "area_100yr_zone_ha": {
+   "ref": 128.5,
+   "value": 48.75,
+   "shift": -79.75,
+   "tol_abs": 7.71,
+   "ratio": 10.343709468223087
+  }
+ },
+ "max_shift_over_tol": 10.343709468223087,
+ "proven": true,
+ "comfortable": true,
+ "note": "water table range 30.00-33.08 m"
+}

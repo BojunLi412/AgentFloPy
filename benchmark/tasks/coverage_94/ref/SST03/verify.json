@@ -1,0 +1,43 @@
+{
+ "reference": {
+  "river_gain_m3_per_d": 1799.9999999959718,
+  "head_north_m": 28.300000000121084
+ },
+ "closed_form": {
+  "river_gain_m3_per_d": 1799.9999999999995,
+  "head_north_m": 28.29999999999999
+ },
+ "rel_diff_river_gain": 2.237654506132003e-12,
+ "abs_diff_head_m": 1.2109424574191507e-10,
+ "default_solver_settings": {
+  "river_gain_m3_per_d": 1799.9994306618478,
+  "head_north_m": 28.30010755186969
+ },
+ "convertible_cells": {
+  "river_gain_m3_per_d": 1799.9999999959718,
+  "head_north_m": 28.300000000121084
+ },
+ "stated_start_and_closure_1e-6_difference_over_tolerance": {
+  "MF6_DEFAULT": 1.028705192140933e-05,
+  "SIMPLE": 1.028705192140933e-05,
+  "MODERATE": 1.0071250500232054e-06,
+  "COMPLEX": 1.0233040433804147e-06
+ },
+ "preset_without_stated_closure": {
+  "COMPLEX_only_start_1_m": {
+   "river_gain_m3_per_d": 1823.0356948134772,
+   "head_north_m": 28.332034157644006,
+   "difference_over_tolerance": 1.067805250764072
+  },
+  "COMPLEX_only_start_2_m": {
+   "river_gain_m3_per_d": 1828.6202372304351,
+   "head_north_m": 28.33979874144427,
+   "difference_over_tolerance": 1.3266247107728428
+  },
+  "MODERATE_only_start_2_m": {
+   "river_gain_m3_per_d": 1806.2262359868137,
+   "head_north_m": 28.308882950085597,
+   "difference_over_tolerance": 0.2960983321504074
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "trap": "5_storage_setting_h0_offset",
+ "description": "starting head of the delay beds entered as 380 ft in H0 without SPECIFIED_INITIAL_DELAY_HEAD: H0 is an offset, the beds start 380 ft above the aquifer head",
+ "changed": {
+  "h0_delay": 380.0
+ },
+ "keys": {
+  "time_to_limit_days": {
+   "reference": 1910.244983737766,
+   "trap": 1520.7220219605674,
+   "shift_over_tol": 8.16
+  },
+  "subsidence_3yr_ft": {
+   "reference": 0.1125602963886258,
+   "trap": 0.1516609145750493,
+   "shift_over_tol": 13.89
+  },
+  "subsidence_25yr_ft": {
+   "reference": 0.4865633655300456,
+   "trap": 0.5353982165647518,
+   "shift_over_tol": 3.35
+  },
+  "drawdown_25yr_ft": {
+   "reference": 41.96094009658327,
+   "trap": 41.83310552890089,
+   "shift_over_tol": 0.1
+  }
+ },
+ "note": "",
+ "max_abs_budget_discrepancy_pct": 0.0,
+ "moves_a_key_beyond_tol": true
+}

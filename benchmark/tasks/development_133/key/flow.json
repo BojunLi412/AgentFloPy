@@ -1,0 +1,351 @@
+{
+ "EFL01": {
+  "answer": {
+   "x_divide_m": 222.54680694383856,
+   "q_canalB_m2_per_d": 1.0499615243667721,
+   "h_x750_m": 24.114195083190317
+  },
+  "reference_script": "ref/EFL01/model.py",
+  "verification": "Analytical Dupuit solution: x_divide = 222.65 m, q_B = 1.04988 m2/d, h(750) = 24.1147 m. Reference (dx = 1 m): 222.55 m, 1.04996 m2/d, 24.1142 m (diffs 0.10 m, 0.008 %, 0.0005 m; all < tol/2). Grid refinement dx = 10/5/2/1/0.5 m: x_divide 221.64/222.14/222.45/222.55/222.60, q_B 1.0507/1.0503/1.0500/1.0500/1.0499, h750 24.109/24.112/24.114/24.114/24.114 -> even the coarsest allowed grid (5 m) is within tol/2. Trap (icelltype=0, confined with T = K*40 m): x_divide 0 (no interior divide; shift 222.5 m = 22x tol), q_B 1.4228 (+35.5 % = 18x tol), h750 22.84 (-1.28 m = 43x tol)."
+ },
+ "EFL02": {
+  "answer": {
+   "s_obs_1d_m": 2.0433884319192055,
+   "s_obs_10d_m": 2.8131561390315687
+  },
+  "reference_script": "ref/EFL02/model.py",
+  "verification": "Theis analytical (T = 457.2 m2/d, S = 3e-4, Q = 1907.85 m3/d, r = 85 m): s(1 d) = 2.0461 m, s(10 d) = 2.8104 m. Reference MF6 (telescoping 2 m -> x1.12 grid to +-20 km, 60+120 log-spaced steps): 2.0434 / 2.8132 m (diffs -0.13 %, +0.10 %, < tol/2 = 1.5 %). Coarser (4 m, x1.2, 20/40 steps): 2.0459 / 2.8194; finer (1 m, x1.06, 120/240 steps): 2.0408 / 2.8097 -> grid/time converged within 0.3 %. Trap (Ss = S = 3e-4 1/m): 0.9826 / 1.7435 m (-51.9 % and -38.0 %, i.e. 17x and 13x the 3 % tolerance)."
+ },
+ "EFL03": {
+  "answer": {
+   "qx_m_per_d": 0.030999999993426175,
+   "qy_m_per_d": 0.015588457267049305
+  },
+  "reference_script": "ref/EFL03/model.py",
+  "verification": "Analytical q = -K.grad(h): Kxx = 15.5 m/d, Kxy = 7.794 m/d -> qx = 0.031000 m/d, qy = 0.0155885 m/d. Reference MF6 (41x41, 10 m, XT3D): 0.0310000 / 0.0155885 (exact to 1e-9). Grid check n = 21 and n = 81: identical to 1e-9. Trap (XT3D off): qx = 0.01231 m/d (-60 %, 30x tol), qy = 2.9e-12 (-100 %, 50x tol)."
+ },
+ "EFL04": {
+  "answer": {
+   "Q_m3_per_d": 239.3617594216657,
+   "h_x1180_m": 38.45744643928257,
+   "h_x1220_m": 36.01063853978037
+  },
+  "reference_script": "ref/EFL04/model.py",
+  "verification": "Analytical series resistance (1960 m / 12 m/d + 0.6 m / 0.004 m/d = 313.33 d): Q = 239.3617 m3/d, h(1180) = 38.45745 m, h(1220) = 36.01064 m. Reference MF6: identical to 1e-6. 10-row version: identical. Trap (HYDCHR = 0.004 instead of 0.00667): Q = 181.45 (-24.2 %, 24x tol), h1180 = 38.831 (+0.373 m, 7.5x tol), h1220 = 35.766 (-0.245 m, 4.9x tol)."
+ },
+ "EFL05": {
+  "answer": {
+   "rise_2d_m": 0.1702340397159272,
+   "rise_8d_m": 0.6430045609853536
+  },
+  "reference_script": "ref/EFL05/model.py",
+  "verification": "Analytical erfc solution (D = T/S = 1e5 m2/d): rise(2 d) = 0.17077 m, rise(8 d) = 0.64379 m. Reference MF6 (dx = 5 m, 100 + 200 steps): 0.17023 / 0.64300 (diffs -0.31 %, -0.12 %, < tol/2). Coarse (dx = 10 m, 40/60 steps): 0.16990 / 0.64151 (-0.51 %, -0.35 %); fine (dx = 2.5 m, 200/400 steps): 0.17028 / 0.64331. Trap (Ss = S = 5e-3 1/m): 7.9e-11 / 0.00065 m (-100 %, 33x tol)."
+ },
+ "EFL06": {
+  "answer": {
+   "h_center_m": 1.547141348944816,
+   "h_r600_m": 1.179864613346818
+  },
+  "reference_script": "ref/EFL06/model.py",
+  "verification": "Analytical Dupuit island solution (K = 15.0 m/d, R = 6.959e-4 m/d, base -10 m): h(0) = 1.5501 m, h(600) = 1.1827 m. Reference MF6 Voronoi DISV (128-gon coast, triangle max area 400 m2, 9185 cells, Newton): 1.5471 / 1.1799 (diffs -0.003 m, < tol/2 = 0.015). Finer (256-gon, max area 100 m2, 36224 cells): 1.5488 / 1.1815. Coarse (64-gon, 1600 m2, ~45 m cells, coarser than the stated guidance): 1.5938 / 1.2287 (+0.044 m: why the text requires <= 25 m cells). Trap (icelltype=0, T = K*30 m): 0.5565 / 0.4173 m (-0.99 m and -0.76 m, 33x and 25x tol)."
+ },
+ "MFL01": {
+  "answer": {
+   "h_obsW_m": 42.232623104997444,
+   "h_obsE_m": 36.06610421673324,
+   "q_river_m3_per_d": 4795.76191009546
+  },
+  "reference_script": "ref/MFL01/model_fixed.py",
+  "verification": "Grid is prescribed (50 m, 2 layers). Reference (Newton): h_W = 42.107 m, h_E = 36.165 m, q_river = 4929.7 m3/d. Alternative formulation (standard, non-Newton): 42.127 / 36.190 / 4906.2 (diffs 0.020 m, 0.026 m, -0.48 %; all < tol/2 = 0.05 m / 1.5 %). Staircase sensitivity (trace moved -25/-10/+10/+25 m): h_W 42.098-42.112, h_E 36.165-36.176, q_river 4927-4944 (max 0.011 m, 0.28 %). Trap runs (ref/MFL01/traps): (1) column faces only: dh_W = -0.80 m (8x tol), dh_E = +0.90 m (9x), dq = +780 (+15.8 %, 5.3x); (2) HYDCHR = K: dh_W = +0.37 (3.7x), dh_E = -0.43 (4.3x), dq = -389 (-7.9 %, 2.6x); (3) barrier also in alluvium: dh_W = +0.67 (6.7x), dh_E = -0.82 (8.2x), dq = -731 (-14.8 %, 4.9x).",
+  "alternative_answers": [
+   {
+    "answer": {
+     "h_obsW_m": 42.2326,
+     "h_obsE_m": 36.0661,
+     "q_river_m3_per_d": 4795.76
+    },
+    "what": "HFB hydraulic characteristic scaled by trace length / staircase length (closer to the straight fault)",
+    "applies_to_text_sha1": [
+     "c08d5615c6566c51241932d507199bef784213f6"
+    ],
+    "source": "adjudication register, class B2, decided 2026-10-14"
+   },
+   {
+    "answer": {
+     "h_obsW_m": 42.10684498703528,
+     "h_obsE_m": 36.16472365081598,
+     "q_river_m3_per_d": 4929.743692947823
+    },
+    "what": "the key until 2026-11-16 (runs on the request text before the text fix)",
+    "applies_to_text_sha1": [
+     "c08d5615c6566c51241932d507199bef784213f6"
+    ],
+    "source": "docs/reviews/textfix_2026-11-16/MFL01/"
+   }
+  ],
+  "correction": {
+   "date": "2026-11-10",
+   "class": "B2",
+   "register": "docs/reviews/adjudications.json",
+   "register_decided": "2026-10-14",
+   "evidence": "docs/reviews/adjudication_2026-10-14/",
+   "applies_to_text_sha1": [
+    "c08d5615c6566c51241932d507199bef784213f6"
+   ],
+   "text_fix_for_future_use": "State the length scaling (and key to the straight-fault value) or state 'no length correction'.",
+   "corrected_script": true,
+   "text_fixed": "2026-11-16",
+   "text_fix_record": "docs/reviews/textfix_2026-11-16/MFL01/"
+  },
+  "reference_script_original": "ref/MFL01/model.py",
+  "verification_fixed": {
+   "unit": "shift from answer_new in tolerances (0.1 m, 0.1 m, 3 % of answer_new); own runs: bench3_runs/_textfix_2026-11-16/MFL01/robust.py, robust.json",
+   "grid_16.7m_cells_split_3x3_edge_columns_kept_50m": {
+    "h_obsW_m": 0.216,
+    "h_obsE_m": 0.105,
+    "q_river_m3_per_d": 0.298
+   },
+   "grid_10m_cells_split_5x5_edge_columns_kept_50m": {
+    "h_obsW_m": 0.233,
+    "h_obsE_m": 0.133,
+    "q_river_m3_per_d": 0.332
+   },
+   "solver_closure_1e-11_instead_of_1e-8": {
+    "h_obsW_m": 0.0,
+    "h_obsE_m": 0.0,
+    "q_river_m3_per_d": 0.0
+   },
+   "newton_formulation_instead_of_standard": {
+    "h_obsW_m": 0.209,
+    "h_obsE_m": 0.229,
+    "q_river_m3_per_d": 0.168
+   },
+   "exact_per_face_factor_instead_of_the_global_factor": {
+    "h_obsW_m": 0.026,
+    "h_obsE_m": 0.028,
+    "q_river_m3_per_d": 0.001
+   },
+   "trace_moved_by_-25_-10_+10_+25_m_staircase_choice": [
+    {
+     "h_obsW_m": 0.043,
+     "h_obsE_m": 0.069,
+     "q_river_m3_per_d": 0.068
+    },
+    {
+     "h_obsW_m": 0.041,
+     "h_obsE_m": 0.011,
+     "q_river_m3_per_d": 0.02
+    },
+    {
+     "h_obsW_m": 0.051,
+     "h_obsE_m": 0.006,
+     "q_river_m3_per_d": 0.02
+    },
+    {
+     "h_obsW_m": 0.053,
+     "h_obsE_m": 0.042,
+     "q_river_m3_per_d": 0.023
+    }
+   ],
+   "adjudicator_band_refinement_quoted": "docs/reviews/adjudication_2026-10-14/REPORT.txt section 3 (mfl01_disv.json): global scaling, Newton, near-fault cells 50/25/12.5/6.25 m: h_W 42.212/42.204/42.206/42.208, h_E 36.043/36.052/36.054/36.053, q 4820/4841/4846/4848 = at most 0.08 / 0.11 / 0.19 tol",
+   "largest_tol": 0.332,
+   "below_half_tolerance": true,
+   "not_a_solver_freedom_but_note": "splitting ALL columns (so that the river column and the west fixed-head column also become 16.7 m wide) moves the answers by 1.7 / 5.1 / 1.3 tol: the request defines the river and the upland boundary as the 50 m edge columns, see NOTES.txt"
+  }
+ },
+ "MFL02": {
+  "answer": {
+   "capture_fraction": 0.40316716792961044,
+   "river_net_to_aquifer_pumping_m3_per_d": 1911.8236318906168
+  },
+  "reference_script": "ref/MFL02/model.py",
+  "verification": "Grid refinement on Voronoi grids (triangle max area background/refined zones, m2; a generator placed exactly at the well): 4000/300 (1180 cells): capture 0.4025, leakage 1883.8 m3/d; 2000/150: 0.4029 / 1896.9; 1000/80 (reference, 3421 cells): 0.4032 / 1911.8; 600/40: 0.4032 / 1911.8; 300/20 (10417 cells): 0.4033 / 1917.6. Max deviation from the reference 0.0007 (tol/2 = 0.01) and 1.5 % at the coarsest grid (tol/2 = 1.5 %; 0.3 % for all finer grids). Without pumping the river already loses 518 m3/d; with pumping 63 of 92 river cells are disconnected. Trap runs: (1) river as GHB: capture 0.531 (+0.128, 6.4x tol), leakage 2417.8 (+26 %, 8.8x); (2) capture = total leakage/Q: 0.553 (+0.150, 7.5x); (3) reach length = sqrt(cell area): capture 0.493 (+0.090, 4.5x), leakage 2324.9 (+22 %, 7.2x). An equal-split reach length was also tried and is harmless on this near-uniform river band (+0.002), so it is not listed."
+ },
+ "MFL03": {
+  "answer": {
+   "h_sand_3d_m": 21.135631615425964,
+   "dd_gravel_3d_m": 0.35906314560563235
+  },
+  "reference_script": "ref/MFL03/model.py",
+  "verification": "Reference (2 m -> x1.15 -> 100 m telescoping grid, 1 m thick fixed-head column at x = 0, steady SP1 + 40 geometric steps): h_sand = 21.1356 m, dd_gravel = 0.35906 m. Coarse (5 m, x1.3, 15 steps): 21.1354 / 0.36308 (+1.1 %); fine (1 m, x1.08, 80 steps): 21.1358 / 0.35785 (-0.34 %). River fixed-head column 50 m wide (centre at 25 m): 21.1135 (-0.022 m) / 0.35906. All < tol/2 (0.025 m, 1.5 %). Trap runs: (1) iconvert = 0 in the sand: h_sand 20.776 (-0.360 m, 7.2x tol), dd_gravel 0.593 (+65 %, 22x); (2) period 1 not flagged steady-state (MF6 STO default is transient, strt = river stage 20 m): h_sand 19.956 (-1.179 m, 24x tol), dd_gravel 0.352 (-1.8 %, inside tol; trap caught by h_sand)."
+ },
+ "MFL04": {
+  "answer": {
+   "h_well_cell_m": 49.546902702672554,
+   "h_obs_layer1_m": 49.79839496441708
+  },
+  "reference_script": "ref/MFL04/model.py",
+  "verification": "Reference DISU (1650 nodes, 2 layers, GNC): h_well_cell = 49.54690 m, h_obs_layer1 = 49.79839 m. Alternative formulation: the same nested grid written as DISV with the hanging child vertices inserted in the coarse-cell outlines (MF6 then computes CL12, HWVA and vertical areas itself) and the same GNC rows mapped to (layer, icpl): 49.54690 / 49.79839 (identical to 1e-9 m); without GNC the DISU and DISV builds agree to 1e-8 m (49.51710 / 49.79857). Grid is prescribed, so no refinement study applies. Trap runs: (1) CL12 = 40 m on both sides of coarse-fine faces: dh_well = -0.134 m (13x tol 0.01); (2) vertical HWVA = cell width: dh_well = -0.083 (8x), dh_L1 = +1.477 (148x); (3) GNC CELLIDN/CELLIDM swapped: dh_well = -0.167 (17x). For information: omitting GNC entirely shifts h_well by -0.030 (3x tol); HWVA = 80 m on coarse-fine faces shifts it by +0.265."
+ },
+ "MFL05": {
+  "answer": {
+   "dd_A_m": 3.6140004300228172,
+   "dd_B_m": 2.3088160854401263
+  },
+  "reference_script": "ref/MFL05/model.py",
+  "verification": "Reference (telescoping 5 m -> x1.08 -> 50 m DIS, XT3D, ANGLE1 = 70): dd_A = 3.6140 m, dd_B = 2.3088 m. Coarse (10 m, x1.15, 100 m): 3.6131 / 2.3058 (-0.02 %, -0.13 %); fine (2.5 m, x1.04, 25 m): 3.6132 / 2.3083 (-0.02 %, -0.02 %). Analytical check: in an infinite aquifer the drawdown difference sA - sB = Q/(2 pi B sqrt(K1 K2)) ln(rB'/rA') in transformed coordinates = 1.342 m vs model 1.305 m (2.8 % difference, explained by the finite square fixed-head boundary, which is not an ellipse in transformed space). Trap runs (relative shifts, tol 3 %): (1) no XT3D: A +6.7 % (2.2x), B +33.7 % (11x); (2) ANGLE1 = 20: A -27.1 % (9x), B +21.7 % (7x); (3) K22 = 0.2 m/d: A +178 % (59x), B +2.1 %."
+ },
+ "MFL06": {
+  "answer": {
+   "rise_center_30d_m": 3.236290455991215,
+   "rise_center_45d_m": 1.1592653390685506,
+   "rise_obs_45d_m": 0.756644401170238
+  },
+  "reference_script": "ref/MFL06/model.py",
+  "verification": "Reference (5 m cells over +-250 m growing x1.1 to 100 m, 30 + 30 geometric steps, Newton): rise_center_30d = 3.2363 m, rise_center_45d = 1.1593 m, rise_obs_45d = 0.7566 m. Coarse (10 m, x1.2, 10 + 10 steps): 3.2070 / 1.1683 / 0.7507 (-0.9 %, +0.8 %, -0.8 %); fine (2.5 m, x1.05, 60 + 60 steps): 3.2413 / 1.1588 / 0.7573 (+0.15 %, -0.04 %, +0.09 %). All within tol/2 = 2 %. Delivered rate 1.5 acre-ft/d = 1850.2 m3/d = 0.09251 m/d over 20 000 m2. Trap runs (relative shifts, tol 4 %): (1) icelltype = 0: -49 % / -62 % / -51 % (12-16x tol); (2) iconvert = 0: +116 % / -79 % / -68 % (17-29x)."
+ },
+ "MFL07": {
+  "answer": {
+   "range_w400_m": 1.0833708174539605,
+   "lag_w400_min": 96.89411874604617
+  },
+  "reference_script": "ref/MFL07/model.py",
+  "verification": "Reference (dx = 2.5 m, dt = 1 min, 10 tidal cycles, sinusoid fitted to the last 4 cycles): range_w400 = 1.08337 m, lag_w400 = 96.89 min. Refinement: dx 5/dt 5 min: 1.0785 m (-0.45 %), 97.84 min (+0.95); dx 5/dt 2: 1.0840, 96.95; dx 2.5/dt 2: 1.0815, 97.19; dx 2.5/dt 0.5: 1.0843, 96.74 -> converged within 0.5 % and 1 min (< tol/2 = 1.5 % and 3 min). Analytical limit: with the beach zone removed (K = 20 m/d everywhere) the model gives 0.9018 m / 117.80 min vs Ferris (1951) 0.8958 m / 116.89 min (0.7 %, 0.9 min). Trap runs: (1) Ss = 3e-4: range 0.1045 m (-90 %, 30x tol), lag 365.8 min (+269 min, 45x); (2) hourly steps: range 0.9795 (-9.6 %, 3.2x), lag 113.5 min (+16.6 min, 2.8x)."
+ },
+ "MFL08": {
+  "answer": {
+   "dd_wetland_m": 0.8934491419531447,
+   "window_down_flow_m3_per_d": 1358.7812819281728
+  },
+  "reference_script": "ref/MFL08/model.py",
+  "verification": "Reference (Voronoi DISV, 2001 cells/layer, generator at the well, window clay cells IDOMAIN = -1, Newton): dd_wetland = 0.8934 m, window_down_flow = 1358.8 m3/d (1335.0 without the well). Alternative formulations of the window: layer-2 window cells active with upper-sand K: 0.8982 / 1347.9 (+0.5 %, -0.8 %); with lower-sand K: 0.9026 / 1355.7 (+1.0 %, -0.2 %). Grid: finer (2822 cells) 0.8947 / 1358.7; coarser (1608 cells) 0.8917 / 1358.2 (< 0.2 %). All < tol/2 = 2 %. Trap runs (relative shifts, tol 4 %): (1) window IDOMAIN = 0: dd -33.1 % (8x), flow -100 % (25x); (2) Kv = 1/c: dd -6.9 % (1.7x), flow +35.0 % (8.7x)."
+ },
+ "HFL01": {
+  "answer": {
+   "K_m_per_d": 3.9951255634791627
+  },
+  "reference_script": "ref/HFL01/model.py",
+  "verification": "Reference: bisection on log K (Newton formulation, prescribed 25 m grid) gives K = 3.9951 m/d; forward run at that K gives h_obs = 33.1798 m (target 33.18). Response over the stated range is monotone: h_obs(K = 2.5/3/4/6/10/20/40/60) = 35.11/34.27/33.18/31.99/30.86/29.99/29.56/29.41 m, so the root is unique (sensitivity ~0.95 m per m/d at the root; 0.005 m of rounding in the observation = 0.13 % in K). Alternative formulation: re-calibrating with the standard (non-Newton) formulation gives K = 3.9905 m/d (-0.12 %, < tol/2 = 1.25 %). Trap runs (each re-calibrated): (1) icelltype = 0: K = 3.348 (-16.2 %, 6.5x tol 2.5 %); (2) river as GHB: K = 4.190 (+4.9 %, 2.0x tol); (3) extinction depth 6 m: no root in [2.5, 60]; the head at K = 2.5 is already 0.10 m below the observation (K would have to be < 2.5 m/d, i.e. <= -37 %, > 14x tol); (4) mountain-front rate per cell: no root in [2.5, 60] (head at K = 2.5 is 2.15 m too low; <= -37 %)."
+ },
+ "HFL02": {
+  "answer": {
+   "K_gouge_m_per_d": 0.004466674569781632
+  },
+  "reference_script": "ref/HFL02/model_fixed.py",
+  "verification": "Reference: log-bisection on the gouge K (prescribed 20 m grid, steady SP1 + 2-day transient SP2 with 30 steps x1.2): K_gouge = 0.0050115 m/d (HYDCHR = 0.016705 1/d); forward run at that K gives s_obsW = 0.72100 m (target 0.721). Monotone response: s_obsW(K = 1e-4/1e-3/3e-3/1e-2/3e-2/0.1/1) = 0.534/0.588/0.669/0.793/0.882/0.929/0.951 m (root unique; 1 mm of observation rounding = ~1 % in K). Time-step refinement: 100 steps -> 0.0050055 (-0.1 %); 10 steps -> 0.005293 (+5.6 %, which is why the text asks for converged steps). Trap runs (each re-calibrated; tol 4 %): (1) K used as HYDCHR: 0.016705 (+233 %, 58x); (2) barrier along whole column: 0.008311 (+66 %, 16x); (3) SP1 not steady-state (baseline = strt 50 m): 0.015848 (+216 %, 54x); (4) Ss = S: no root in [1e-4, 1] (max drawdown 0.065 m).",
+  "alternative_answers": [
+   {
+    "answer": {
+     "K_gouge_m_per_d": 0.004467
+    },
+    "what": "time-converged value: the drawdown converged to about 1 mm as the request asks (physically correct)",
+    "applies_to_text_sha1": [
+     "f40d14a089d0bef4d1c903579feab07fdf679ddc"
+    ],
+    "source": "adjudication register, class B2, decided 2026-10-14"
+   },
+   {
+    "answer": {
+     "K_gouge_m_per_d": 0.005011484952294922
+    },
+    "what": "the key until 2026-11-16 (runs on the request text before the text fix)",
+    "applies_to_text_sha1": [
+     "f40d14a089d0bef4d1c903579feab07fdf679ddc"
+    ],
+    "source": "docs/reviews/textfix_2026-11-16/HFL02/"
+   }
+  ],
+  "correction": {
+   "date": "2026-11-10",
+   "class": "B2",
+   "register": "docs/reviews/adjudications.json",
+   "register_decided": "2026-10-14",
+   "evidence": "docs/reviews/adjudication_2026-10-14_HFL02/",
+   "applies_to_text_sha1": [
+    "f40d14a089d0bef4d1c903579feab07fdf679ddc"
+   ],
+   "physics_preference": "the converged value 0.004467 m/d",
+   "text_fix_for_future_use": "Replace the example with one that meets the criterion (e.g. 200 equal steps of 0.01 d) and key to 0.004467.",
+   "corrected_script": true,
+   "text_fixed": "2026-11-16",
+   "text_fix_record": "docs/reviews/textfix_2026-11-16/HFL02/"
+  },
+  "reference_script_original": "ref/HFL02/model.py",
+  "verification_fixed": {
+   "unit": "shift of K from answer_new in tolerances (tol = 4 % of answer_new); own runs: bench3_runs/_textfix_2026-11-16/HFL02/robust.py, robust.json",
+   "finer_time_steps_richardson_1000_2000_instead_of_500_1000": {
+    "K_gouge_m_per_d": 0.0
+   },
+   "finer_time_steps_4000_equal_steps_no_extrapolation": {
+    "K_gouge_m_per_d": 0.007
+   },
+   "solver_closure_1e-12_instead_of_1e-10": {
+    "K_gouge_m_per_d": 0.0
+   },
+   "solver_closure_1e-8_instead_of_1e-10": {
+    "K_gouge_m_per_d": 0.0
+   },
+   "largest_tol": 0.007,
+   "below_half_tolerance": true,
+   "grid": "not varied: the request prescribes the grid ('please use exactly this grid')",
+   "what_a_solver_gets_with_coarser_steps": {
+    "200_equal_steps_the_new_example": {
+     "K": 0.004492756853532626,
+     "tol": 0.146,
+     "drawdown_error_mm": -0.61
+    },
+    "100_equal_steps": {
+     "K": 0.004519555613760676,
+     "tol": 0.296,
+     "drawdown_error_mm_adjudicator_table": -1.2
+    },
+    "30_equal_steps_not_converged": {
+     "K": 0.004654339458152527,
+     "tol": 1.05,
+     "drawdown_error_mm_adjudicator_table": -4.3
+    },
+    "30_steps_x_1.2_old_example": {
+     "K": 0.005011501282201259,
+     "tol": 3.049,
+     "drawdown_error_mm": -12.1
+    }
+   },
+   "adjudicator_quoted": "docs/reviews/adjudication_2026-10-14_HFL02/REPORT.txt section 2.4 (refinement_results.json): time-exact K 0.0044667; 10000 equal steps 0.0044672"
+  }
+ },
+ "HFL03": {
+  "answer": {
+   "Sy": 0.07487548828125
+  },
+  "reference_script": "ref/HFL03/model.py",
+  "verification": "Reference (6 layers x 5 m, 1 m -> x1.15 -> 200 m telescoping grid to +-3 km, 40 geometric steps over 0.5 d, Newton): Sy = 0.07488; forward run at that Sy gives s(P-1, 12 h) = 0.24207 m (target 0.242). Monotone response: s(Sy = 0.02/0.05/0.1/0.2/0.4) = 0.504/0.314/0.197/0.113/0.061 m (unique root; 1 mm of observation rounding = 0.3 % in Sy). Radial grid/time refinement: 0.5 m, x1.08, 80 steps -> 0.07478 (-0.1 %); 2 m, x1.3, 20 steps -> 0.07525 (+0.5 %); all < tol/2 = 3 %. (Information: halving the prescribed layer thickness to 12 x 2.5 m gives 0.07126, -4.9 %, which is why the layering is prescribed in the text.) Trap runs (each re-calibrated, tol 6 %): (1) iconvert = 0: no root in [0.02, 0.40] (drawdown 1.47 m independent of Sy); (2) well spread over all 6 layers: Sy = 0.1035 (+38 %, 6.4x); (3) K33 omitted (isotropic): Sy = 0.1586 (+112 %, 19x); (4) layer-averaged head at P-1: no root in [0.02, 0.40] (drawdown minus observation = +0.44 m at Sy = 0.02 and +0.11 m at Sy = 0.40, so the fit is impossible)."
+ },
+ "HFL04": {
+  "answer": {
+   "Q_max_L_per_s": 50.67291259765625
+  },
+  "reference_script": "ref/HFL04/model.py",
+  "verification": "Reference (50 m cells, Newton, steady SP1 + 180 d with 25 steps x1.15, GHB C = K b w/(2000 + d/2)): bisection on Q gives Q_max = 50.67 L/s; fen drawdown at Q_max = 0.25001 m, at 0.97 Q_max 0.2425 m, at 1.03 Q_max 0.2575 m (monotone, near-linear). Refinement: 25 m cells -> 50.83 L/s (+0.3 %); 100 m cells -> 50.66 (-0.02 %); 60 time steps -> 50.66 (-0.03 %). All < tol/2 = 1.5 %. Trap runs (each re-optimised, tol 3 %): (1) SP1 not steady-state (strt = 12 m): 143.5 L/s (+183 %, 61x); (2) iconvert = 0: 4.77 L/s (-91 %, 30x); (3) Kv = leakance: 8.44 L/s (-83 %, 28x); (4) regional head as CHD on the model edge: 76.6 L/s (+51 %, 17x)."
+ },
+ "HFL05": {
+  "answer": {
+   "Q_total_gpm": 674.1256713867188
+  },
+  "reference_script": "ref/HFL05/model.py",
+  "verification": "Reference (prescribed 10 m grid, Newton): minimum total rate Q* = 674.13 US gpm (3674.6 m3/d). Forward check: highest footprint head 5.5002 m at Q* and 5.5676 m at 0.99 Q* (target 5.5 m); the controlling cell is on the river-side edge at (775, 395) m, not the centre. Monotone scan Q = 0/200/400/600/700 gpm -> 10.28/9.03/7.80/6.22/5.24 m. Well cells stay wet at Q* (lowest well-cell head 2.41 m > base -4 m). Alternative formulations: solver closure 1e-8 -> 674.13 (identical); standard (non-Newton) formulation -> 671.20 (-0.43 %, < tol/2 = 1.5 %). Trap runs (each re-optimised, tol 3 %): (1) icelltype = 0: 1205.4 gpm (+79 %, 26x); (2) river as GHB: 727.7 (+7.9 %, 2.6x); (3) criterion checked only at the footprint centre: 601.4 (-10.8 %, 3.6x); (4) riverbed conductance 1.5 per cell instead of per metre: 568.9 (-15.6 %, 5.2x)."
+ },
+ "HFL06": {
+  "answer": {
+   "h_obs_m": 53.527757375311715,
+   "q_fault_m3_per_d": 3695.475100354734
+  },
+  "reference_script": "ref/HFL06/model.py",
+  "verification": "Reference (rotated DIS, model coordinates, ANGLE1 = 0): h_obs = 53.5278 m, q_fault = 3695.48 m3/d (44 barrier faces). Alternative formulation: the same grid as DISV with vertices in UTM map coordinates, K tensor rotated in map space (ANGLE1 = 35 deg, XT3D), wells/MW-3 located by point-in-cell and barrier faces selected geometrically on the trace: h_obs = 53.5278 m (diff 6e-6 m), q_fault = 3695.44 m3/d (diff 0.001 %). Mass balance: flow across the full section 1800 m down-valley (barrier + open gap) = 6056.07 m3/d = upstream CHD inflow + upstream wells + upstream recharge (6056.07). Trap runs: (1) ANGLE1 = 35: h +0.759 m (15x tol 0.05), q_fault -49.8 % (25x tol 2 %); (2) rotation 55 instead of 35: h -1.419 m (28x), q_fault -83.8 % (42x); (3) HYDCHR = K: h -0.171 m (3.4x), q_fault -28.4 % (14x); (4) FLOW-JA-FACE sign reversed: q_fault -3695 (-200 %, 100x)."
+ },
+ "HFL07": {
+  "answer": {
+   "t50_days": 316.01103217375606,
+   "q_spring_365d_m3_per_d": 997.4266136234219
+  },
+  "reference_script": "ref/HFL07/model.py",
+  "verification": "Reference (prescribed 25 m grid, Newton, steady SP1 + 730 daily steps): pre-pumping seep flow 2149.6 m3/d; t50 = 316.01 d; q_spring(365 d) = 997.43 m3/d. Time-step refinement: dt = 5 d: 318.02 d / 1000.78 (+0.64 %, +0.34 %); dt = 2 d: 316.51 / 998.27; dt = 0.5 d: 315.76 / 997.01 (-0.08 %, -0.04 %) -> converged within tol/2 = 1.5 % for any step <= 5 d. Trap runs (tol 3 %): (1) SP1 not steady-state: t50 = 0.94 d (-99.7 %), q365 = 770.9 (-22.7 %, 7.6x); (2) iconvert = 0: t50 = 4.5 d (-98.6 %), q365 = 534.7 (-46 %); (3) leakance used as cell conductance: pre-pumping flow 122 m3/d, t50 = 593.6 d (+88 %, 29x), q365 = 76.6 (-92 %); (4) monthly steps, first step below 50 %: t50 = 334.6 d (+5.9 %, 2.0x), q365 = 1021.4 (+2.4 %, inside tol; the trap is caught by t50)."
+ },
+ "HFL08": {
+  "answer": {
+   "t40_days": 296.5661293568278,
+   "depletion_fraction_180d": 0.30927528004978383
+  },
+  "reference_script": "ref/HFL08/model.py",
+  "verification": "Reference (Voronoi DISV, 1954 cells, a Voronoi generator exactly at the well, 365 daily steps, Newton, steady SP1 then no recharge; depletion = pumped minus unpumped run): t40 = 296.57 d, depletion fraction at 180 d = 0.3093. Refinement: coarse grid (1192 cells, 5-d steps) 294.40 d / 0.3099; reference grid with 730 steps 296.03 / 0.3097; reference grid with 5-d steps 300.84 / 0.3063; fine grid (3510 cells) 365 steps 292.39 / 0.3117, 730 steps 291.86 / 0.3121. Max deviation 4.7 d (1.6 %, < tol/2 = 2 %) and 0.003 (< tol/2 = 0.006). An earlier version without a generator at the well gave t40 differing by 15 % between grids (the well cell centre moved by up to 27 m), which is why the well sits on a cell centre. Trap runs: (1) iconvert = 0: t40 = 1.6 d (-99 %), dep180 = 0.471 (+0.16, 13x); (2) depletion from the pumped run alone: t40 = 75.4 d (-75 %, 19x), dep180 = 0.750 (+0.44, 37x); (3) reach length = sqrt(cell area): t40 = 270.6 d (-8.8 %, 2.2x tol 4 %), dep180 +0.015 (1.3x); (4) monthly steps: t40 = 327.5 d (+10.4 %, 2.6x), dep180 -0.021 (1.7x)."
+ }
+}

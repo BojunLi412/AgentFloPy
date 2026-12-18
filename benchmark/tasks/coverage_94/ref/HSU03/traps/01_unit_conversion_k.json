@@ -1,0 +1,35 @@
+{
+ "trap": "sand K 1e-2 cm/s converted to 0.36 (m/h) and used as m/d; gravel and silt likewise",
+ "trap_type": "unit_conversion",
+ "answer": {
+  "t250_d": null,
+  "c30_mgL": 42.0896480926,
+  "s_t250_ksand_d": null,
+  "s_t250_porosity_d": null,
+  "s_c30_atv_mgL": 0.9857587888583458,
+  "s_c30_leach_mgL": 7.073965856053586,
+  "sd_t250_d": null,
+  "sd_c30_mgL": 3.2011325102232475
+ },
+ "reference": {
+  "t250_d": 5345.750885345209,
+  "c30_mgL": 354.174146305,
+  "s_t250_ksand_d": -10995.095770449883,
+  "s_t250_porosity_d": 12444.680992616519,
+  "s_c30_atv_mgL": -107.99056875963382,
+  "s_c30_leach_mgL": 715.4981142641664,
+  "sd_t250_d": 1598.8552830497947,
+  "sd_c30_mgL": 100.29072680865072
+ },
+ "shift_over_tol": {
+  "t250_d": 1000000000.0,
+  "c30_mgL": 22.029028760871626,
+  "s_t250_ksand_d": 1000000000.0,
+  "s_t250_porosity_d": 1000000000.0,
+  "s_c30_atv_mgL": 6.727521288829859,
+  "s_c30_leach_mgL": 12.376415365131173,
+  "sd_t250_d": 1000000000.0,
+  "sd_c30_mgL": 12.101018382745043
+ },
+ "moves_a_key_beyond_tol": true
+}

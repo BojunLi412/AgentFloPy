@@ -1,0 +1,34 @@
+{
+ "task": "HSS04",
+ "trap": 2,
+ "name": "tvs_skipped_without_sto_period_block",
+ "trap_type": "mf6_behavior",
+ "description": "The STO file has PERIOD blocks only for the steady period and the first transient period (the usual way to write it): MF6 6.8.1 reads TVS data only in stress periods for which STO has its own PERIOD block, so every storage change of the caved zone is skipped without a message.",
+ "keys": {
+  "pumped_volume_ML": {
+   "ref": 5715.455853149781,
+   "value": 5722.40427712491,
+   "shift": 6.9484239751282075,
+   "tol_abs": 171.46367559449342,
+   "ratio": 0.04052417487865492
+  },
+  "inflow_after_lw1_caving_L_per_s": {
+   "ref": 244.83501902187402,
+   "value": 260.81178928358344,
+   "shift": 15.976770261709419,
+   "tol_abs": 12.241750951093701,
+   "ratio": 1.30510499074334
+  },
+  "drawdown_vw2_day7300_m": {
+   "ref": 116.72255992353595,
+   "value": 60.66109349189918,
+   "shift": -56.061466431636774,
+   "tol_abs": 3.5016767977060783,
+   "ratio": 16.009891737684704
+  }
+ },
+ "max_shift_over_tol": 16.009891737684704,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'tvs': 'skip'}; IMS set 0; TVS 'Setting' lines in the listing: 0; farm-bore drawdown max 0.537 m"
+}

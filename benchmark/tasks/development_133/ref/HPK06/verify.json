@@ -1,0 +1,86 @@
+{
+ "results": {
+  "base": {
+   "pond_stage_3yr_m": 108.88933332274173,
+   "pond_sulfate_3yr_mg_per_L": 655.876466075934,
+   "_lak_terms": {
+    "GWF": -456.8756339734013,
+    "RAINFALL": 73.52177672400511,
+    "EVAPORATION": -367.60888362002555,
+    "RUNOFF": 120.0,
+    "EXT-INFLOW": 0.0,
+    "WITHDRAWAL": 0.0,
+    "EXT-OUTFLOW": 0.0,
+    "STORAGE": -389.6324591305742,
+    "CONSTANT": 0.0,
+    "FROM-MVR": 1020.5952,
+    "TO-MVR": 0.0
+   },
+   "_well_conc_end": [
+    359.0810553144921,
+    353.01759522239126,
+    352.5246400511768
+   ]
+  },
+  "dt_half": {
+   "pond_stage_3yr_m": 108.91811738045065,
+   "pond_sulfate_3yr_mg_per_L": 655.5470411130004,
+   "_lak_terms": {
+    "GWF": -458.3550176500653,
+    "RAINFALL": 73.6078743173013,
+    "EVAPORATION": -368.03937158650655,
+    "RUNOFF": 120.0,
+    "EXT-INFLOW": 0.0,
+    "WITHDRAWAL": 0.0,
+    "EXT-OUTFLOW": 0.0,
+    "STORAGE": -387.8086850807698,
+    "CONSTANT": 0.0,
+    "FROM-MVR": 1020.5952,
+    "TO-MVR": 0.0
+   },
+   "_well_conc_end": [
+    358.70329422184585,
+    352.97112988135524,
+    352.5284702646291
+   ]
+  },
+  "grid_2x": {
+   "pond_stage_3yr_m": 108.88933332274173,
+   "pond_sulfate_3yr_mg_per_L": 655.6923814529304,
+   "_lak_terms": {
+    "GWF": -456.8756339734013,
+    "RAINFALL": 73.52177672400511,
+    "EVAPORATION": -367.60888362002555,
+    "RUNOFF": 120.0,
+    "EXT-INFLOW": 0.0,
+    "WITHDRAWAL": 0.0,
+    "EXT-OUTFLOW": 0.0,
+    "STORAGE": -389.6324591305742,
+    "CONSTANT": 0.0,
+    "FROM-MVR": 1020.5952,
+    "TO-MVR": 0.0
+   },
+   "_well_conc_end": [
+    359.81072400664345,
+    352.80277076182495,
+    352.42797769215105
+   ]
+  }
+ },
+ "changes": {
+  "base": {
+   "stage_abs": 0.0,
+   "conc_rel": 0.0
+  },
+  "dt_half": {
+   "stage_abs": 0.028784057708918453,
+   "conc_rel": -0.0005022667834150022
+  },
+  "grid_2x": {
+   "stage_abs": 0.0,
+   "conc_rel": -0.0002806696573594018
+  }
+ },
+ "pond_volume_from_budget_m3": 660321.3508934322,
+ "pond_volume_from_geometry_m3": 660319.6175184201
+}

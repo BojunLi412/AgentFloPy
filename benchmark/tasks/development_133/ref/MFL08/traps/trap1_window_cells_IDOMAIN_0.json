@@ -1,0 +1,18 @@
+{
+  "trap": "trap1_window_cells_IDOMAIN_0",
+  "kwargs": {
+    "window": "inactive"
+  },
+  "answer": {
+    "dd_wetland_m": 0.5974519773359077,
+    "window_down_flow_m3_per_d": 0.0
+  },
+  "reference": {
+    "dd_wetland_m": 0.8934491419531447,
+    "window_down_flow_m3_per_d": 1358.7812819281728
+  },
+  "rel_shift": {
+    "dd_wetland_m": -0.3312971614368174,
+    "window_down_flow_m3_per_d": -1.0
+  }
+}

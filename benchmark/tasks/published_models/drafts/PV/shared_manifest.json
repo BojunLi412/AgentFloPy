@@ -1,0 +1,266 @@
+[
+ {
+  "path": "paradox_valley_mf6/model/scene1/PVU_scene1.mwt",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/scene1/PVU_scene1.mwt",
+  "sha1": "598a7ae880eff242dde906e05c25f533580958bd"
+ },
+ {
+  "path": "paradox_valley_mf6/model/scene1/RunModel.Bat",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/scene1/RunModel.Bat",
+  "sha1": "3be67dada8e54875d318221ff8dc5437f65d52f3"
+ },
+ {
+  "path": "paradox_valley_mf6/model/scene1/heads.obs",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/scene1/heads.obs",
+  "sha1": "ffefd50e078e33404dd93e77d99bdd66d623bec7"
+ },
+ {
+  "path": "paradox_valley_mf6/model/scene1/maw_scene1.obs",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/scene1/maw_scene1.obs",
+  "sha1": "9d7708b154d5a1c39354a05f276e5db64174a190"
+ },
+ {
+  "path": "paradox_valley_mf6/model/scene1/mfsim.nam",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/scene1/mfsim.nam",
+  "sha1": "1ce3ba4277528dfd3dca800b5d03fd0da4981cc1"
+ },
+ {
+  "path": "paradox_valley_mf6/model/scene1/near_Bedrock_conc.obs",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/scene1/near_Bedrock_conc.obs",
+  "sha1": "fc4d625e2a2334744a3a5964378c19a1fe245a61"
+ },
+ {
+  "path": "paradox_valley_mf6/model/scene1/save_all.oc",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/scene1/save_all.oc",
+  "sha1": "df0c3e26c3fefd9df772781ac2899346f6125cde"
+ },
+ {
+  "path": "paradox_valley_mf6/model/scene1/scenario1.nam",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/scene1/scenario1.nam",
+  "sha1": "a0c77f5fbe504457550f8db1b6f734c7ff0fc2f9"
+ },
+ {
+  "path": "paradox_valley_mf6/model/scene1/scene1.sft",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/scene1/scene1.sft",
+  "sha1": "432a7b6ceb37ebafcf197ba4eb9417192d9c88ff"
+ },
+ {
+  "path": "paradox_valley_mf6/model/scene1/stage.obs",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/scene1/stage.obs",
+  "sha1": "79546acf78822d0a3e7f4191181384bb480b8c86"
+ },
+ {
+  "path": "paradox_valley_mf6/model/scene1/transient.sfr",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/scene1/transient.sfr",
+  "sha1": "a424931985e85ddadc416addff2b275855940536"
+ },
+ {
+  "path": "paradox_valley_mf6/model/scene1/transport.nam",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/scene1/transport.nam",
+  "sha1": "4d04330ceb6adf995bb3838ad29d135fbc19d1e9"
+ },
+ {
+  "path": "paradox_valley_mf6/model/scene1/transport.oc",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/scene1/transport.oc",
+  "sha1": "05de4bf0879219a495f58b173ad2236eed77b913"
+ },
+ {
+  "path": "paradox_valley_mf6/model/scene1/usgs.model.reference",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/scene1/usgs.model.reference",
+  "sha1": "4bb37c09dbb7eb9e47809a25e2eaf584c112d245"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/scenario.tdis",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/scenario.tdis",
+  "sha1": "289f836a0086a29ccb03d60adc0811786ef49c0a"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/Paradox.gwfgwt",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/Paradox.gwfgwt",
+  "sha1": "ba8ab5a0280b953aa97435ff8946cbcbb2755a27"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/revised.ims",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/revised.ims",
+  "sha1": "3a574759ff2947135123ebb54b2e35f18d36f966"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/transport.ims",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/transport.ims",
+  "sha1": "8ee263c13f6c75d51e389934838f0938ac2dcfcd"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/Bedrock_conc.ts",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/Bedrock_conc.ts",
+  "sha1": "50ae60988ab75057420e25712591da139e14958a"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/test.buy",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/test.buy",
+  "sha1": "d3b8da0cc0e56e9aaddd799690c7ffa54c92ee22"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/test.dis",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/test.dis",
+  "sha1": "0bb310a0e12791bde1088ac20e1de476b0f8267c"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/steady_head.ic",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/steady_head.ic",
+  "sha1": "359bb6dc1238a8d09c7a6037eeb4bced11eac5b5"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/start.bhd",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/start.bhd",
+  "sha1": "dd20230ebdc97fa6c3ecf3c24fee26b3ccc75e4c"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/X3.npf",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/X3.npf",
+  "sha1": "f3127a6e288a4a445dbdaab8edae81b0e27bd145"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/X.sto",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/X.sto",
+  "sha1": "0bde166879d80f631846b7058030a335b2b7f79b"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/PVU.maw",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/PVU.maw",
+  "sha1": "0212efad0f1ccd17b333e1235941e3558e6966a5"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/PVU.ts",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/PVU.ts",
+  "sha1": "c85462b79983e3a06e64f8e45108177beee15743"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/underflow.wel",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/underflow.wel",
+  "sha1": "e5588ba7b900cf26256ff1a11289c5d4eac1dd6a"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/brine-time.wel",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/brine-time.wel",
+  "sha1": "f442a53a3a27ff3ff4c3c241802622d516b1f98f"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/delay8mos.ts",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/delay8mos.ts",
+  "sha1": "f6b9c73d6d42b47ca61090dde110181de82ef1cf"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/precipitation.rch",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/precipitation.rch",
+  "sha1": "352c7096b9ad148c10299d4d492f7c2ae96bf971"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/paradox-prism.tas",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/paradox-prism.tas",
+  "sha1": "a2eda7ddf04688aa6cb5c3a11fae375994173364"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/testy.rch",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/testy.rch",
+  "sha1": "67617521190df246efc9a5c6de661db95446613c"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/time_window.evt",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/time_window.evt",
+  "sha1": "d182e75277140317082e30782ecd0f60cbf631de"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/bedrock_evap.tas",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/bedrock_evap.tas",
+  "sha1": "e64c650faa6436173ac0f983b8f97c3efaf99c0d"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/Dolores_Qnewer.ts",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/Dolores_Qnewer.ts",
+  "sha1": "4c8cdcbe9233c4bfbf503a1a70825d961a8ea422"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/Buckeye_base.ts",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/Buckeye_base.ts",
+  "sha1": "4495bf2be5655b4b4a8d08e7555a689d5983e29f"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/test_tran.dis",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/test_tran.dis",
+  "sha1": "0bb310a0e12791bde1088ac20e1de476b0f8267c"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/restart_conc.ic",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/restart_conc.ic",
+  "sha1": "83e8731a4d9edc1063b7eb99bb71b01e7e5a94fe"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/RESTART.ucn",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/RESTART.ucn",
+  "sha1": "a42b935c3c296d9e597064163d25d8d54655cfd0"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/tvd.adv",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/tvd.adv",
+  "sha1": "91c8b33adb72a4d4f74e5479386f04db113f3d71"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/poro25.mst",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/poro25.mst",
+  "sha1": "d8c6a396fed3c0dd14fbdec67b91903aa8f0272c"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/source.ssm",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/source.ssm",
+  "sha1": "e00181f7b51852ae5a59305d611f6a47c00c0676"
+ },
+ {
+  "path": "paradox_valley_mf6/model/externalfiles/Paradox.fmi",
+  "zip": "paradox/model_files.zip",
+  "member": "model_files/model/externalfiles/Paradox.fmi",
+  "sha1": "1a81a79c14890939250236e1ec064a3230380d69"
+ }
+]

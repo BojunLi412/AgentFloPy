@@ -1,0 +1,36 @@
+{
+ "what": "flow columns of plant_operation.csv used with their header unit (m3/s): planned flow 75 to 95 m3/s",
+ "keys": {
+  "lake_temp_present_C": {
+   "reference": 18.233,
+   "trap": 18.233,
+   "shift_in_tol": 0.0
+  },
+  "lake_temp_rise_C": {
+   "reference": 2.8457,
+   "trap": 13.7315,
+   "shift_in_tol": 108.86
+  },
+  "lake_stage_rise_m": {
+   "reference": 0.0108,
+   "trap": -0.015,
+   "shift_in_tol": -17.21
+  },
+  "outlet_flow_change_Ls": {
+   "reference": 19.5747,
+   "trap": -23.7573,
+   "shift_in_tol": -44.27
+  },
+  "well_temp_rise_C": {
+   "reference": 0.9238,
+   "trap": 6.3518,
+   "shift_in_tol": 108.56
+  },
+  "lake_heat_to_aquifer_change_GJ": {
+   "reference": 7503.5279,
+   "trap": -68314.7882,
+   "shift_in_tol": -202.09
+  }
+ },
+ "max_abs_shift_in_tol": 202.09
+}

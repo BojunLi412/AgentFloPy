@@ -1,0 +1,40 @@
+{
+ "reference": {
+  "tds_drain_outflow_25yr_mg_per_L": 886.7258103162636,
+  "tds_obs_well_25yr_mg_per_L": 1240.8502570137496,
+  "_unweighted_drain_mean": 1006.7168544281691,
+  "_unweighted_active_drains": 1006.7168544281691,
+  "_diag": {
+   "hmin": 97.00199692027024,
+   "hmax": 99.74128237838944,
+   "depth_min": 0.25871762161055756,
+   "Q_drn": 2385.7292085177833,
+   "Q_et": 1879.2525056281843,
+   "Q_rch": 1713.018480012,
+   "Q_canal": 2433.7456305094593,
+   "Q_chd": 118.21760364863879,
+   "ndrn_active": 99
+  }
+ },
+ "dt15": {
+  "tds_drain_outflow_25yr_mg_per_L": 887.3852925435804,
+  "tds_obs_well_25yr_mg_per_L": 1240.8748624717286,
+  "_unweighted_drain_mean": 1007.4818286331919,
+  "_unweighted_active_drains": 1007.4818286331919,
+  "_diag": {
+   "hmin": 97.00199692027024,
+   "hmax": 99.74128237838944,
+   "depth_min": 0.25871762161055756,
+   "Q_drn": 2385.7292085177833,
+   "Q_et": 1879.2525056282047,
+   "Q_rch": 1713.018480012,
+   "Q_canal": 2433.7456305094593,
+   "Q_chd": 118.21760364863879,
+   "ndrn_active": 99
+  }
+ },
+ "rel_diff_dt15": {
+  "tds_drain_outflow_25yr_mg_per_L": 0.0007437273389860888,
+  "tds_obs_well_25yr_mg_per_L": 1.9829514351199506e-05
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "task": "MSS02",
+ "trap": 31,
+ "name": "angles_and_k22_without_xt3d",
+ "trap_type": "mf6_behavior",
+ "description": "As trap 3 but K22 also given (= K11): MF6 then uses the directional 'effective' K for horizontal flow as well.",
+ "keys": {
+  "seepage_gpm_per_100ft": {
+   "ref": 30.923997633178022,
+   "value": 29.20145814388103,
+   "shift": -1.7225394892969916,
+   "tol_abs": 0.9277199289953406,
+   "ratio": 1.8567451614005837
+  },
+  "uplift_head_p1_ft": {
+   "ref": 520.8298952321663,
+   "value": 520.7499891425823,
+   "shift": -0.07990608958402845,
+   "tol_abs": 0.3,
+   "ratio": 0.26635363194676154
+  },
+  "uplift_force_kip_per_ft": {
+   "ref": 59.415741543878525,
+   "value": 58.9463160883844,
+   "shift": -0.4694254554941253,
+   "tol_abs": 1.4853935385969632,
+   "ratio": 0.31602766761562984
+  }
+ },
+ "max_shift_over_tol": 1.8567451614005837,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant of trap 3 | head range in the trap run 506.00 to 532.00 ft; MF6 budget discrepancy 0.0 %"
+}

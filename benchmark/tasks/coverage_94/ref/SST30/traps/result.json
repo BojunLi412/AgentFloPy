@@ -1,0 +1,21 @@
+{
+ "trap": "boundary_type",
+ "description": "canal as GHB (or as a river whose bed bottom is not above the water table): leakage C (stage - head) instead of C (stage - bed bottom), almost twice the flow",
+ "keys": {
+  "conc_mw_mg_per_L": {
+   "reference": 830.3291216085314,
+   "trap": 1480.4314658424514,
+   "shift": 650.10234423392,
+   "tolerance": 41.51645608042657,
+   "shift_over_tol": 15.65890746971581
+  },
+  "head_canal_cell_m": {
+   "reference": 12.580000004544052,
+   "trap": 14.06201550651009,
+   "shift": 1.4820155019660373,
+   "tolerance": 0.05,
+   "shift_over_tol": 29.640310039320745
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,26 @@
+{
+ "dx1": {
+  "time_centre_reaches_minus1m_d": 23.56037278035912,
+  "neighbour_drawdown_day60_m": 0.24704092683879697
+ },
+ "dt0.25": {
+  "time_centre_reaches_minus1m_d": 23.552662795814413,
+  "neighbour_drawdown_day60_m": 0.24673359427971864
+ },
+ "dx1_dt0.25": {
+  "time_centre_reaches_minus1m_d": 23.553546560654656,
+  "neighbour_drawdown_day60_m": 0.24680398798731318
+ },
+ "dt1": {
+  "time_centre_reaches_minus1m_d": 23.57356453070005,
+  "neighbour_drawdown_day60_m": 0.2474409692682853
+ },
+ "wells_in_outer_neighbour_cells": {
+  "time_centre_reaches_minus1m_d": 23.565840492823252,
+  "neighbour_drawdown_day60_m": 0.24698095270660225
+ },
+ "reference": {
+  "time_centre_reaches_minus1m_d": 23.559474109252363,
+  "neighbour_drawdown_day60_m": 0.24697054690439213
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "trap": "T7_top_screen_cell",
+ "trap_type": "output_extraction",
+ "description": "Pumped chloride read from the top screened cell instead of the flow-weighted average of the screened cells.",
+ "options": {
+  "wellconc": "top_cell"
+ },
+ "answer": {
+  "toe_2024_m": 24.7,
+  "year_pumped_exceeds_250": NaN,
+  "chloride_pumped_2039_mgL": 15.6,
+  "toe_2039_m": 164.6
+ },
+ "shifts": {
+  "toe_2024_m": {
+   "ref": 24.7,
+   "value": 24.7,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "year_pumped_exceeds_250": {
+   "ref": 2035.91,
+   "value": NaN,
+   "shift_over_tol": null,
+   "beyond_tol": true
+  },
+  "chloride_pumped_2039_mgL": {
+   "ref": 594.9,
+   "value": 15.6,
+   "shift": 0.973777,
+   "shift_over_tol": 3.745,
+   "beyond_tol": true
+  },
+  "toe_2039_m": {
+   "ref": 164.6,
+   "value": 164.6,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "cw_every_year": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   0.0,
+   -0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   0.0,
+   0.1,
+   0.2,
+   0.5,
+   1.1,
+   2.0,
+   3.2,
+   4.8,
+   6.9,
+   9.4,
+   12.4,
+   15.6
+  ],
+  "toe_1990_from_ic": -291.5
+ }
+}

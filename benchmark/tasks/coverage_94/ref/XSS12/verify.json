@@ -1,0 +1,1033 @@
+{
+ "reference": {
+  "median_travel_time_yr": 26.03153201557977,
+  "fraction_older_50yr": 0.26397919375812745,
+  "wellfield_capture_fraction": 0.3842652795838752,
+  "river_net_gain_m3_per_d": 3498.5910760507545
+ },
+ "tol": {
+  "median_travel_time_yr": [
+   "rel",
+   0.06
+  ],
+  "fraction_older_50yr": [
+   "abs",
+   0.012
+  ],
+  "wellfield_capture_fraction": [
+   "abs",
+   0.03
+  ],
+  "river_net_gain_m3_per_d": [
+   "rel",
+   0.03
+  ]
+ },
+ "meshes_meeting_the_requirement": {
+  "tri350": {
+   "answers": {
+    "median_travel_time_yr": 25.920169125794445,
+    "fraction_older_50yr": 0.2685305591677503,
+    "wellfield_capture_fraction": 0.38296488946684004,
+    "river_net_gain_m3_per_d": 3498.3567754941787
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.07129999732547167,
+    "fraction_older_50yr": 0.3792804508019054,
+    "wellfield_capture_fraction": 0.0433463372345048,
+    "river_net_gain_m3_per_d": 0.0022323324969271007
+   },
+   "diag": {
+    "_ncpl": 35976,
+    "_cell_area_mean_max": [
+     437.3054258394485,
+     785.2094927144035
+    ],
+    "_n_well_river_lake_other": [
+     589,
+     656,
+     293,
+     0
+    ],
+    "_status_counts": {
+     "2": 656,
+     "6": 882
+    },
+    "_river_loss_m3_per_d": 922.142952879796,
+    "_q_lake": -2039.2201639222835,
+    "_t_gwf": 33.227760314941406,
+    "_t_prt": 3.0200724601745605,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "tri750": {
+   "answers": {
+    "median_travel_time_yr": 25.97437956643663,
+    "fraction_older_50yr": 0.2659297789336801,
+    "wellfield_capture_fraction": 0.3823146944083225,
+    "river_net_gain_m3_per_d": 3505.0534654752873
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.036591807907510966,
+    "fraction_older_50yr": 0.16254876462938606,
+    "wellfield_capture_fraction": 0.06501950585175628,
+    "river_net_gain_m3_per_d": 0.061571351476984094
+   },
+   "diag": {
+    "_ncpl": 16906,
+    "_cell_area_mean_max": [
+     930.5867739264166,
+     1570.8042338956236
+    ],
+    "_n_well_river_lake_other": [
+     588,
+     658,
+     292,
+     0
+    ],
+    "_status_counts": {
+     "2": 658,
+     "6": 880
+    },
+    "_river_loss_m3_per_d": 919.5549515179657,
+    "_q_lake": -2032.5235118445673,
+    "_t_gwf": 10.942728042602539,
+    "_t_prt": 1.8349416255950928,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "tri1000": {
+   "answers": {
+    "median_travel_time_yr": 25.797346210901015,
+    "fraction_older_50yr": 0.26527958387516254,
+    "wellfield_capture_fraction": 0.3810143042912874,
+    "river_net_gain_m3_per_d": 3508.5338698398523
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.14993726617050201,
+    "fraction_older_50yr": 0.10836584308625737,
+    "wellfield_capture_fraction": 0.10836584308625923,
+    "river_net_gain_m3_per_d": 0.0947314082818476
+   },
+   "diag": {
+    "_ncpl": 12631,
+    "_cell_area_mean_max": [
+     1245.5466708890822,
+     2152.8025235229306
+    ],
+    "_n_well_river_lake_other": [
+     586,
+     658,
+     294,
+     0
+    ],
+    "_status_counts": {
+     "2": 658,
+     "6": 880
+    },
+    "_river_loss_m3_per_d": 945.0119048267737,
+    "_q_lake": -2029.0431072294157,
+    "_t_gwf": 6.679388523101807,
+    "_t_prt": 1.547827959060669,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "tri1500": {
+   "answers": {
+    "median_travel_time_yr": 25.683397661130297,
+    "fraction_older_50yr": 0.2659297789336801,
+    "wellfield_capture_fraction": 0.3790637191157347,
+    "river_net_gain_m3_per_d": 3510.540065462795
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.22289273014557698,
+    "fraction_older_50yr": 0.16254876462938606,
+    "wellfield_capture_fraction": 0.1733853489380155,
+    "river_net_gain_m3_per_d": 0.11384572772580963
+   },
+   "diag": {
+    "_ncpl": 8532,
+    "_cell_area_mean_max": [
+     1843.9404594467885,
+     3187.281113689449
+    ],
+    "_n_well_river_lake_other": [
+     583,
+     662,
+     293,
+     0
+    ],
+    "_status_counts": {
+     "2": 662,
+     "6": 876
+    },
+    "_river_loss_m3_per_d": 945.8774016978864,
+    "_q_lake": -2027.036941368877,
+    "_t_gwf": 3.89021635055542,
+    "_t_prt": 1.2192330360412598,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "tri2000": {
+   "answers": {
+    "median_travel_time_yr": 25.75965551517979,
+    "fraction_older_50yr": 0.26397919375812745,
+    "wellfield_capture_fraction": 0.37776332899869963,
+    "river_net_gain_m3_per_d": 3516.3668001558754
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.1740687026777518,
+    "fraction_older_50yr": 0.0,
+    "wellfield_capture_fraction": 0.21673168617251845,
+    "river_net_gain_m3_per_d": 0.16936078665878515
+   },
+   "diag": {
+    "_ncpl": 6448,
+    "_cell_area_mean_max": [
+     2439.903846153846,
+     4202.118439574544
+    ],
+    "_n_well_river_lake_other": [
+     581,
+     666,
+     291,
+     0
+    ],
+    "_status_counts": {
+     "2": 666,
+     "6": 872
+    },
+    "_river_loss_m3_per_d": 944.4839533066424,
+    "_q_lake": -2021.210185915892,
+    "_t_gwf": 3.0717129707336426,
+    "_t_prt": 1.0314948558807373,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "tri2500": {
+   "answers": {
+    "median_travel_time_yr": 25.602214293221905,
+    "fraction_older_50yr": 0.2633289986996099,
+    "wellfield_capture_fraction": 0.37711313394018203,
+    "river_net_gain_m3_per_d": 3520.004471813412
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.27487031375443716,
+    "fraction_older_50yr": 0.05418292154312868,
+    "wellfield_capture_fraction": 0.23840485478977178,
+    "river_net_gain_m3_per_d": 0.20401923038143813
+   },
+   "diag": {
+    "_ncpl": 5132,
+    "_cell_area_mean_max": [
+     3065.5689789555727,
+     5214.702259673112
+    ],
+    "_n_well_river_lake_other": [
+     580,
+     660,
+     298,
+     0
+    ],
+    "_status_counts": {
+     "2": 660,
+     "6": 878
+    },
+    "_river_loss_m3_per_d": 945.2763327612987,
+    "_q_lake": -2017.5725324028833,
+    "_t_gwf": 2.326972007751465,
+    "_t_prt": 0.913071870803833,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "tri2500_angle20": {
+   "answers": {
+    "median_travel_time_yr": 26.009505067080806,
+    "fraction_older_50yr": 0.26527958387516254,
+    "wellfield_capture_fraction": 0.3764629388816645,
+    "river_net_gain_m3_per_d": 3514.7886070371455
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.014102735409363016,
+    "fraction_older_50yr": 0.10836584308625737,
+    "wellfield_capture_fraction": 0.26007802340702324,
+    "river_net_gain_m3_per_d": 0.15432432308031618
+   },
+   "diag": {
+    "_ncpl": 4970,
+    "_cell_area_mean_max": [
+     3165.492957746479,
+     4989.31098783857
+    ],
+    "_n_well_river_lake_other": [
+     579,
+     661,
+     298,
+     0
+    ],
+    "_status_counts": {
+     "2": 661,
+     "6": 877
+    },
+    "_river_loss_m3_per_d": 946.4631911386318,
+    "_q_lake": -2022.7883886764487,
+    "_t_gwf": 2.24772310256958,
+    "_t_prt": 0.9027805328369141,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "tri2500_angle25": {
+   "answers": {
+    "median_travel_time_yr": 25.716191588784326,
+    "fraction_older_50yr": 0.2665799739921977,
+    "wellfield_capture_fraction": 0.37256176853055917,
+    "river_net_gain_m3_per_d": 3519.893231534776
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.20189644531019424,
+    "fraction_older_50yr": 0.21673168617251937,
+    "wellfield_capture_fraction": 0.39011703511053397,
+    "river_net_gain_m3_per_d": 0.20295937251086857
+   },
+   "diag": {
+    "_ncpl": 5036,
+    "_cell_area_mean_max": [
+     3124.00714853058,
+     4996.233696191638
+    ],
+    "_n_well_river_lake_other": [
+     573,
+     670,
+     295,
+     0
+    ],
+    "_status_counts": {
+     "2": 670,
+     "6": 868
+    },
+    "_river_loss_m3_per_d": 982.5833762475636,
+    "_q_lake": -2017.6837677604333,
+    "_t_gwf": 2.253160238265991,
+    "_t_prt": 0.9047746658325195,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "tri1000_angle20": {
+   "answers": {
+    "median_travel_time_yr": 25.608204153251794,
+    "fraction_older_50yr": 0.2659297789336801,
+    "wellfield_capture_fraction": 0.3784135240572172,
+    "river_net_gain_m3_per_d": 3504.516623726303
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.27103531086492627,
+    "fraction_older_50yr": 0.16254876462938606,
+    "wellfield_capture_fraction": 0.19505851755526699,
+    "river_net_gain_m3_per_d": 0.056456513938912094
+   },
+   "diag": {
+    "_ncpl": 12456,
+    "_cell_area_mean_max": [
+     1263.0459216441875,
+     2163.570478165208
+    ],
+    "_n_well_river_lake_other": [
+     582,
+     662,
+     294,
+     0
+    ],
+    "_status_counts": {
+     "2": 662,
+     "6": 876
+    },
+    "_river_loss_m3_per_d": 942.7447969174402,
+    "_q_lake": -2033.060361241849,
+    "_t_gwf": 6.946871519088745,
+    "_t_prt": 1.5203161239624023,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "tri2500_seed1": {
+   "answers": {
+    "median_travel_time_yr": 25.541525109247885,
+    "fraction_older_50yr": 0.2626788036410923,
+    "wellfield_capture_fraction": 0.3803641092327698,
+    "river_net_gain_m3_per_d": 3520.0420648834133
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.3137265131883249,
+    "fraction_older_50yr": 0.108365843086262,
+    "wellfield_capture_fraction": 0.13003901170351256,
+    "river_net_gain_m3_per_d": 0.2043774038021511
+   },
+   "diag": {
+    "_ncpl": 5143,
+    "_cell_area_mean_max": [
+     3059.012249659732,
+     5106.449047320208
+    ],
+    "_n_well_river_lake_other": [
+     585,
+     655,
+     298,
+     0
+    ],
+    "_status_counts": {
+     "2": 655,
+     "6": 883
+    },
+    "_river_loss_m3_per_d": 933.2860630980913,
+    "_q_lake": -2017.5349285035074,
+    "_t_gwf": 2.4757351875305176,
+    "_t_prt": 0.9112350940704346,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "tri2500_seed2": {
+   "answers": {
+    "median_travel_time_yr": 25.874527832793856,
+    "fraction_older_50yr": 0.2659297789336801,
+    "wellfield_capture_fraction": 0.3764629388816645,
+    "river_net_gain_m3_per_d": 3513.94565096359
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.10052179711125506,
+    "fraction_older_50yr": 0.16254876462938606,
+    "wellfield_capture_fraction": 0.26007802340702324,
+    "river_net_gain_m3_per_d": 0.14629293696676787
+   },
+   "diag": {
+    "_ncpl": 5160,
+    "_cell_area_mean_max": [
+     3048.9341085271317,
+     5363.560735971526
+    ],
+    "_n_well_river_lake_other": [
+     579,
+     663,
+     296,
+     0
+    ],
+    "_status_counts": {
+     "2": 663,
+     "6": 875
+    },
+    "_river_loss_m3_per_d": 984.1609571315796,
+    "_q_lake": -2023.631340639822,
+    "_t_gwf": 2.5426559448242188,
+    "_t_prt": 0.9264299869537354,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "tri1500_seed3": {
+   "answers": {
+    "median_travel_time_yr": 25.799307163791617,
+    "fraction_older_50yr": 0.26202860858257476,
+    "wellfield_capture_fraction": 0.3803641092327698,
+    "river_net_gain_m3_per_d": 3506.628814729834
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.14868176771742803,
+    "fraction_older_50yr": 0.1625487646293907,
+    "wellfield_capture_fraction": 0.13003901170351256,
+    "river_net_gain_m3_per_d": 0.07658071972744666
+   },
+   "diag": {
+    "_ncpl": 8453,
+    "_cell_area_mean_max": [
+     1861.1735478528333,
+     3102.3167753619887
+    ],
+    "_n_well_river_lake_other": [
+     585,
+     658,
+     295,
+     0
+    ],
+    "_status_counts": {
+     "2": 658,
+     "6": 880
+    },
+    "_river_loss_m3_per_d": 936.5864585977391,
+    "_q_lake": -2030.948168384155,
+    "_t_gwf": 4.874698162078857,
+    "_t_prt": 1.2094812393188477,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "tri2500_band600": {
+   "answers": {
+    "median_travel_time_yr": 25.573661918842493,
+    "fraction_older_50yr": 0.26007802340702213,
+    "wellfield_capture_fraction": 0.3764629388816645,
+    "river_net_gain_m3_per_d": 3511.2508981586625
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.2931509476425514,
+    "fraction_older_50yr": 0.3250975292587767,
+    "wellfield_capture_fraction": 0.26007802340702324,
+    "river_net_gain_m3_per_d": 0.1206182892171413
+   },
+   "diag": {
+    "_ncpl": 5141,
+    "_cell_area_mean_max": [
+     3060.202295273293,
+     4897.0479311617655
+    ],
+    "_n_well_river_lake_other": [
+     579,
+     661,
+     298,
+     0
+    ],
+    "_status_counts": {
+     "2": 661,
+     "6": 877
+    },
+    "_river_loss_m3_per_d": 952.35248534113,
+    "_q_lake": -2026.326091069047,
+    "_t_gwf": 2.4191067218780518,
+    "_t_prt": 0.9147882461547852,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "tri1500_band300": {
+   "answers": {
+    "median_travel_time_yr": 25.911146081323807,
+    "fraction_older_50yr": 0.2665799739921977,
+    "wellfield_capture_fraction": 0.3790637191157347,
+    "river_net_gain_m3_per_d": 3514.09046632727
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.07707699402396126,
+    "fraction_older_50yr": 0.21673168617251937,
+    "wellfield_capture_fraction": 0.1733853489380155,
+    "river_net_gain_m3_per_d": 0.14767268632426467
+   },
+   "diag": {
+    "_ncpl": 8565,
+    "_cell_area_mean_max": [
+     1836.835960303561,
+     3167.896376143027
+    ],
+    "_n_well_river_lake_other": [
+     583,
+     661,
+     294,
+     0
+    ],
+    "_status_counts": {
+     "2": 661,
+     "6": 877
+    },
+    "_river_loss_m3_per_d": 960.4439224447165,
+    "_q_lake": -2023.4865132496088,
+    "_t_gwf": 4.228919506072998,
+    "_t_prt": 1.221177101135254,
+    "_budget_error_pct": 0.0
+   }
+  }
+ },
+ "meshes_coarser_than_asked": {
+  "tri4000": {
+   "answers": {
+    "median_travel_time_yr": 25.72037280005167,
+    "fraction_older_50yr": 0.2672301690507152,
+    "wellfield_capture_fraction": 0.37451235370611186,
+    "river_net_gain_m3_per_d": 3514.965965229712
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.19921942828276662,
+    "fraction_older_50yr": 0.27091460771564807,
+    "wellfield_capture_fraction": 0.32509752925877766,
+    "river_net_gain_m3_per_d": 0.1560141289546523
+   },
+   "diag": {
+    "_ncpl": 3191,
+    "_cell_area_mean_max": [
+     4930.272641805077,
+     9455.49716540042
+    ],
+    "_n_well_river_lake_other": [
+     576,
+     668,
+     294,
+     0
+    ],
+    "_status_counts": {
+     "2": 668,
+     "6": 870
+    },
+    "_river_loss_m3_per_d": 986.9913054727963,
+    "_q_lake": -2022.6110336101312,
+    "_t_gwf": 1.4440016746520996,
+    "_t_prt": 0.7073469161987305,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "tri6000": {
+   "answers": {
+    "median_travel_time_yr": 25.79021215802483,
+    "fraction_older_50yr": 0.26397919375812745,
+    "wellfield_capture_fraction": 0.37256176853055917,
+    "river_net_gain_m3_per_d": 3529.8328109959175
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.1545048375757732,
+    "fraction_older_50yr": 0.0,
+    "wellfield_capture_fraction": 0.39011703511053397,
+    "river_net_gain_m3_per_d": 0.29766015581743815
+   },
+   "diag": {
+    "_ncpl": 2174,
+    "_cell_area_mean_max": [
+     7236.660533578657,
+     12759.084448071471
+    ],
+    "_n_well_river_lake_other": [
+     573,
+     671,
+     294,
+     0
+    ],
+    "_status_counts": {
+     "2": 671,
+     "6": 867
+    },
+    "_river_loss_m3_per_d": 1025.705645774083,
+    "_q_lake": -2007.7441915424745,
+    "_t_gwf": 0.915337085723877,
+    "_t_prt": 0.5881209373474121,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "tri4000_band800": {
+   "answers": {
+    "median_travel_time_yr": 25.747956514235675,
+    "fraction_older_50yr": 0.26788036410923277,
+    "wellfield_capture_fraction": 0.36866059817945385,
+    "river_net_gain_m3_per_d": 3527.5198472630696
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.1815589782770482,
+    "fraction_older_50yr": 0.3250975292587767,
+    "wellfield_capture_fraction": 0.5201560468140447,
+    "river_net_gain_m3_per_d": 0.2756230587635117
+   },
+   "diag": {
+    "_ncpl": 3251,
+    "_cell_area_mean_max": [
+     4839.280221470317,
+     7610.802355003058
+    ],
+    "_n_well_river_lake_other": [
+     567,
+     676,
+     295,
+     0
+    ],
+    "_status_counts": {
+     "2": 676,
+     "6": 862
+    },
+    "_river_loss_m3_per_d": 1040.1092560316015,
+    "_q_lake": -2010.057151266309,
+    "_t_gwf": 1.3847944736480713,
+    "_t_prt": 0.7148253917694092,
+    "_budget_error_pct": 0.0
+   }
+  }
+ },
+ "structured_alternative": {
+  "dis40": {
+   "answers": {
+    "median_travel_time_yr": 26.067565553365604,
+    "fraction_older_50yr": 0.2626788036410923,
+    "wellfield_capture_fraction": 0.38166449934980495,
+    "river_net_gain_m3_per_d": 3575.7536891313366
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.023070442520931586,
+    "fraction_older_50yr": 0.108365843086262,
+    "wellfield_capture_fraction": 0.08669267446900775,
+    "river_net_gain_m3_per_d": 0.7351779750120063
+   },
+   "diag": {
+    "_ncpl": 9826,
+    "_cell_area_mean_max": [
+     1600.0,
+     1600.0
+    ],
+    "_n_well_river_lake_other": [
+     587,
+     673,
+     278,
+     0
+    ],
+    "_status_counts": {
+     "2": 673,
+     "6": 865
+    },
+    "_river_loss_m3_per_d": 912.6656795044009,
+    "_q_lake": -1954.6610840396327,
+    "_t_gwf": 2.0798826217651367,
+    "_t_prt": 0.30008816719055176,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "dis25": {
+   "answers": {
+    "median_travel_time_yr": 26.159939544885148,
+    "fraction_older_50yr": 0.2633289986996099,
+    "wellfield_capture_fraction": 0.3862158647594278,
+    "river_net_gain_m3_per_d": 3555.751383103401
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.08221281356556737,
+    "fraction_older_50yr": 0.05418292154312868,
+    "wellfield_capture_fraction": 0.06501950585175442,
+    "river_net_gain_m3_per_d": 0.5446031065088998
+   },
+   "diag": {
+    "_ncpl": 25172,
+    "_cell_area_mean_max": [
+     625.0,
+     625.0
+    ],
+    "_n_well_river_lake_other": [
+     594,
+     657,
+     287,
+     0
+    ],
+    "_status_counts": {
+     "2": 657,
+     "6": 881
+    },
+    "_river_loss_m3_per_d": 895.3183946796954,
+    "_q_lake": -1981.8256029729687,
+    "_t_gwf": 6.092706680297852,
+    "_t_prt": 0.5582890510559082,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "dis20": {
+   "answers": {
+    "median_travel_time_yr": 26.22912140312941,
+    "fraction_older_50yr": 0.2613784135240572,
+    "wellfield_capture_fraction": 0.38881664499349805,
+    "river_net_gain_m3_per_d": 3541.8180275288805
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.1265064406193897,
+    "fraction_older_50yr": 0.21673168617251937,
+    "wellfield_capture_fraction": 0.15171218032076217,
+    "river_net_gain_m3_per_d": 0.4118510426862179
+   },
+   "diag": {
+    "_ncpl": 39326,
+    "_cell_area_mean_max": [
+     400.0,
+     400.0
+    ],
+    "_n_well_river_lake_other": [
+     598,
+     652,
+     288,
+     0
+    ],
+    "_status_counts": {
+     "2": 652,
+     "6": 886
+    },
+    "_river_loss_m3_per_d": 886.0626218409609,
+    "_q_lake": -1994.379142355882,
+    "_t_gwf": 11.34360933303833,
+    "_t_prt": 0.7544689178466797,
+    "_budget_error_pct": -0.0
+   }
+  }
+ },
+ "open_choices": {
+  "flow_newton": {
+   "answers": {
+    "median_travel_time_yr": 26.02350950436206,
+    "fraction_older_50yr": 0.264629388816645,
+    "wellfield_capture_fraction": 0.38491547464239273,
+    "river_net_gain_m3_per_d": 3498.3707322876576
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.00513640611759418,
+    "fraction_older_50yr": 0.05418292154312868,
+    "wellfield_capture_fraction": 0.021673168617251475,
+    "river_net_gain_m3_per_d": 0.0020993571250750554
+   },
+   "diag": {
+    "_ncpl": 25245,
+    "_cell_area_mean_max": [
+     623.1927114280055,
+     1098.4779807150785
+    ],
+    "_n_well_river_lake_other": [
+     592,
+     654,
+     292,
+     0
+    ],
+    "_status_counts": {
+     "2": 654,
+     "6": 884
+    },
+    "_river_loss_m3_per_d": 931.3728840822729,
+    "_q_lake": -2039.2062316307786,
+    "_t_gwf": 21.64494276046753,
+    "_t_prt": 2.3827297687530518,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "stop_at_weak_sink_instead_of_zones": {
+   "answers": {
+    "median_travel_time_yr": 26.03153201557977,
+    "fraction_older_50yr": 0.26397919375812745,
+    "wellfield_capture_fraction": 0.3842652795838752,
+    "river_net_gain_m3_per_d": 3498.5910760507545
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.0,
+    "fraction_older_50yr": 0.0,
+    "wellfield_capture_fraction": 0.0,
+    "river_net_gain_m3_per_d": 0.0
+   },
+   "diag": {
+    "_ncpl": 25245,
+    "_cell_area_mean_max": [
+     623.1927114280055,
+     1098.4779807150785
+    ],
+    "_n_well_river_lake_other": [
+     591,
+     655,
+     292,
+     0
+    ],
+    "_status_counts": {
+     "2": 655,
+     "3": 290,
+     "5": 593
+    },
+    "_river_loss_m3_per_d": 930.6609514262759,
+    "_q_lake": -2038.9858843530787,
+    "_t_gwf": 19.169134855270386,
+    "_t_prt": 2.3634684085845947,
+    "_budget_error_pct": 0.0
+   }
+  },
+  "river_conductance_equal_lengths": {
+   "answers": {
+    "median_travel_time_yr": 25.86369780961137,
+    "fraction_older_50yr": 0.2633289986996099,
+    "wellfield_capture_fraction": 0.3823146944083225,
+    "river_net_gain_m3_per_d": 3511.1371497788605
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.10745571042326187,
+    "fraction_older_50yr": 0.05418292154312868,
+    "wellfield_capture_fraction": 0.06501950585175628,
+    "river_net_gain_m3_per_d": 0.11953453504935005
+   },
+   "diag": {
+    "_ncpl": 25245,
+    "_cell_area_mean_max": [
+     623.1927114280055,
+     1098.4779807150785
+    ],
+    "_n_well_river_lake_other": [
+     588,
+     658,
+     292,
+     0
+    ],
+    "_status_counts": {
+     "2": 658,
+     "6": 880
+    },
+    "_river_loss_m3_per_d": 928.4306106563354,
+    "_q_lake": -2026.4397815426942,
+    "_t_gwf": 16.281182527542114,
+    "_t_prt": 2.3805718421936035,
+    "_budget_error_pct": 0.0
+   }
+  }
+ },
+ "uncorrected_data": {
+  "w4_dropped": {
+   "answers": {
+    "median_travel_time_yr": 26.432269359919616,
+    "fraction_older_50yr": 0.2659297789336801,
+    "wellfield_capture_fraction": 0.3296488946684005,
+    "river_net_gain_m3_per_d": 4436.55625721999
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.25657175056005493,
+    "fraction_older_50yr": 0.16254876462938606,
+    "wellfield_capture_fraction": 1.8205461638491554,
+    "river_net_gain_m3_per_d": 8.936599150726506
+   },
+   "diag": {
+    "_ncpl": 25245,
+    "_cell_area_mean_max": [
+     623.1927114280055,
+     1098.4779807150785
+    ],
+    "_n_well_river_lake_other": [
+     507,
+     736,
+     295,
+     0
+    ],
+    "_status_counts": {
+     "2": 736,
+     "6": 802
+    },
+    "_river_loss_m3_per_d": 504.81380122334025,
+    "_q_lake": -2061.020788798498,
+    "_t_gwf": 15.660660743713379,
+    "_t_prt": 2.3571078777313232,
+    "_budget_error_pct": -0.0
+   }
+  },
+  "w4_snapped_to_nearest_cell": {
+   "answers": {
+    "median_travel_time_yr": 24.977364247156032,
+    "fraction_older_50yr": 0.24317295188556567,
+    "wellfield_capture_fraction": 0.3660598179453836,
+    "river_net_gain_m3_per_d": 3485.0461961830056
+   },
+   "shift_over_tol": {
+    "median_travel_time_yr": 0.6749300347189345,
+    "fraction_older_50yr": 1.733853489380148,
+    "wellfield_capture_fraction": 0.6068487212830525,
+    "river_net_gain_m3_per_d": 0.12905080524623197
+   },
+   "diag": {
+    "_ncpl": 25245,
+    "_cell_area_mean_max": [
+     623.1927114280055,
+     1098.4779807150785
+    ],
+    "_n_well_river_lake_other": [
+     563,
+     679,
+     296,
+     0
+    ],
+    "_status_counts": {
+     "2": 679,
+     "6": 859
+    },
+    "_river_loss_m3_per_d": 1047.471842423853,
+    "_q_lake": -2052.530771712299,
+    "_t_gwf": 18.486052989959717,
+    "_t_prt": 2.2994656562805176,
+    "_budget_error_pct": 0.0
+   }
+  }
+ },
+ "worst_shift_over_tol": {
+  "meshes_meeting_the_requirement": 0.39011703511053397,
+  "meshes_coarser_than_asked": 0.5201560468140447,
+  "structured_alternative": 0.7351779750120063,
+  "open_choices": 0.11953453504935005,
+  "uncorrected_data": 8.936599150726506
+ },
+ "mesh_spread": {
+  "median_travel_time_yr": {
+   "min": 25.541525109247885,
+   "max": 26.03153201557977,
+   "n": 15
+  },
+  "fraction_older_50yr": {
+   "min": 0.26007802340702213,
+   "max": 0.2685305591677503,
+   "n": 15
+  },
+  "wellfield_capture_fraction": {
+   "min": 0.37256176853055917,
+   "max": 0.3842652795838752,
+   "n": 15
+  },
+  "river_net_gain_m3_per_d": {
+   "min": 3498.3567754941787,
+   "max": 3520.0420648834133,
+   "n": 15
+  }
+ },
+ "independent_checks": {
+  "structured_grid_extrapolated_to_zero_cell_size": {
+   "median_travel_time_yr": {
+    "dis40": 26.067565553365604,
+    "dis25": 26.159939544885148,
+    "dis20": 26.22912140312941,
+    "extrapolated": 26.368528871506054,
+    "reference": 26.03153201557977,
+    "shift_over_tol": 0.21576195600307121
+   },
+   "fraction_older_50yr": {
+    "dis40": 0.2626788036410923,
+    "dis25": 0.2633289986996099,
+    "dis20": 0.2613784135240572,
+    "extrapolated": 0.2613283985195559,
+    "reference": 0.26397919375812745,
+    "shift_over_tol": 0.22089960321429458
+   },
+   "wellfield_capture_fraction": {
+    "dis40": 0.38166449934980495,
+    "dis25": 0.3862158647594278,
+    "dis20": 0.38881664499349805,
+    "extrapolated": 0.3953436030809241,
+    "reference": 0.3842652795838752,
+    "shift_over_tol": 0.36927744990163014
+   },
+   "river_net_gain_m3_per_d": {
+    "dis40": 3575.7536891313366,
+    "dis25": 3555.751383103401,
+    "dis20": 3541.8180275288805,
+    "extrapolated": 3512.0742429832762,
+    "reference": 3498.5910760507545,
+    "shift_over_tol": 0.1284628263152307
+   }
+  },
+  "water_balance_m3_per_d": {
+   "recharge": 10337.577003442499,
+   "wells": 4800.0,
+   "lake": 2038.9858843530787,
+   "river_net_gain": 3498.5910760507545,
+   "recharge_minus_wells_minus_lake": 3498.59111908942,
+   "budget_error_pct": 0.0
+  },
+  "captured_recharge_vs_pumping_m3_per_d": {
+   "captured_points_x_1ha_x_recharge": 3883.3675564681726,
+   "pumping": 4800.0,
+   "river_loss": 930.6609514262759,
+   "note": "pumping minus captured recharge is river (and lake) water drawn in by the wells; it cannot exceed the river loss"
+  }
+ },
+ "data_problem": {
+  "as_given": {
+   "x": 1710.0,
+   "y": 3320.0,
+   "inside_basin": false,
+   "distance_to_basin_m": 507.8188171978707,
+   "effect": "no model cell contains the point: a point-in-cell search returns nothing (no run)"
+  },
+  "single_change_repairs": {
+   "interchange x and y (3320, 1710)": "the reference; W-4 then lies on the stated line, 250 m from W-3 and from W-5, 260 m south of the river",
+   "place W-4 by the stated geometry (line, 250 m spacing)": "gives the same point (3320, 1710)",
+   "leave W-4 out": "contradicts the request (five wells pump); shift/tol {'median_travel_time_yr': 0.26, 'fraction_older_50yr': 0.16, 'wellfield_capture_fraction': 1.82, 'river_net_gain_m3_per_d': 8.94}",
+   "snap W-4 to the nearest model cell (north edge of the basin)": "contradicts the stated line on the south bank; shift/tol {'median_travel_time_yr': 0.67, 'fraction_older_50yr': 1.73, 'wellfield_capture_fraction': 0.61, 'river_net_gain_m3_per_d': 0.13}",
+   "enlarge the model to include the point": "contradicts the outline file"
+  }
+ },
+ "wall_s": 214.2478883266449
+}

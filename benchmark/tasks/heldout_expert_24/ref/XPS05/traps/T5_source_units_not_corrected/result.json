@@ -1,0 +1,48 @@
+{
+ "trap": "T5_source_units_not_corrected",
+ "trap_type": "data_issue",
+ "description": "Source concentration used as 5000 mg/L although it exceeds the TCE solubility (~1100 mg/L) stated in the request; the lab value is 5000 ug/L.",
+ "options": {
+  "src_units": "mg_as_given"
+ },
+ "answer": {
+  "tce_supply_well_2025_ugL": 12909.01,
+  "crossfault_flow_m3d": 844.7,
+  "frac_crossfault_into_lower_sand": 0.1578,
+  "tce_mass_crossed_fault_kg": 285990.219
+ },
+ "shifts": {
+  "tce_supply_well_2025_ugL": {
+   "ref": 12.91,
+   "value": 12909.01,
+   "shift": 998.923315,
+   "shift_over_tol": 1997.847,
+   "beyond_tol": true
+  },
+  "crossfault_flow_m3d": {
+   "ref": 844.7,
+   "value": 844.7,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "frac_crossfault_into_lower_sand": {
+   "ref": 0.1578,
+   "value": 0.1578,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "tce_mass_crossed_fault_kg": {
+   "ref": 285.99,
+   "value": 285990.219,
+   "shift": 999.000766,
+   "shift_over_tol": 2497.502,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "n_exchanges": 440
+ }
+}

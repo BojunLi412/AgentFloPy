@@ -1,0 +1,18 @@
+{
+  "trap": "trap4_monthly_time_steps",
+  "kwargs": {
+    "nstp": 12
+  },
+  "answer": {
+    "t40_days": 327.51593942428855,
+    "depletion_fraction_180d": 0.28876560551450936
+  },
+  "reference": {
+    "t40_days": 296.5661293568278,
+    "depletion_fraction_180d": 0.30927528004978383
+  },
+  "shift": {
+    "t40_rel": 0.10436056920789505,
+    "dep180_abs": -0.02050967453527447
+  }
+}

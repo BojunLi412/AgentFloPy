@@ -1,0 +1,67 @@
+{
+ "T1_atv_not_ath2": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "vc_pw4_2030_ug_per_L",
+   "cdce_pw4_2030_ug_per_L",
+   "year_vc_pw4_first_exceeds_10_ug_per_L"
+  ],
+  "max_shift_over_tol": 2.23
+ },
+ "T2_decay_keyword_missing": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "vc_pw4_2030_ug_per_L",
+   "cdce_pw4_2030_ug_per_L",
+   "vc_pw4_peak_ug_per_L",
+   "year_vc_pw4_first_exceeds_10_ug_per_L"
+  ],
+  "max_shift_over_tol": 270.28
+ },
+ "T3_sorption_keyword_missing": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "vc_pw4_2030_ug_per_L",
+   "cdce_pw4_2030_ug_per_L",
+   "vc_pw4_peak_ug_per_L",
+   "year_vc_pw4_first_exceeds_10_ug_per_L"
+  ],
+  "max_shift_over_tol": 69.82
+ },
+ "T4_no_molar_yield": {
+  "type": "unit_conversion",
+  "keys_beyond_tol": [
+   "vc_pw4_2030_ug_per_L",
+   "cdce_pw4_2030_ug_per_L",
+   "vc_pw4_peak_ug_per_L",
+   "year_vc_pw4_first_exceeds_10_ug_per_L"
+  ],
+  "max_shift_over_tol": 33.07
+ },
+ "T5_dissolved_only_production": {
+  "type": "exchange_setup",
+  "keys_beyond_tol": [
+   "vc_pw4_2030_ug_per_L",
+   "cdce_pw4_2030_ug_per_L",
+   "vc_pw4_peak_ug_per_L"
+  ],
+  "max_shift_over_tol": 17.69
+ },
+ "T6_single_cell_for_pw4": {
+  "type": "cell_vs_wellbore",
+  "keys_beyond_tol": [
+   "vc_pw4_2030_ug_per_L",
+   "cdce_pw4_2030_ug_per_L",
+   "vc_pw4_peak_ug_per_L"
+  ],
+  "max_shift_over_tol": 12.52
+ },
+ "T7_lagged_coupling": {
+  "type": "api_timing",
+  "keys_beyond_tol": [
+   "vc_pw4_2030_ug_per_L",
+   "year_vc_pw4_first_exceeds_10_ug_per_L"
+  ],
+  "max_shift_over_tol": 2.25
+ }
+}

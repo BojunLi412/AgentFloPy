@@ -1,0 +1,14 @@
+# Cedar Flats wellfield model, regional + nested wellfield grid (feet, days)
+BEGIN options
+  TIME_UNITS  days
+END options
+
+BEGIN dimensions
+  NPER  2
+END dimensions
+
+BEGIN perioddata
+       1.00000000  1       1.00000000
+       1.00000000  1       1.00000000
+END perioddata
+

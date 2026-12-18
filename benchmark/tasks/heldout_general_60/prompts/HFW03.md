@@ -1,0 +1,11 @@
+We are designing the dewatering for a pumping-station excavation next to a river. Use a steady-state MODFLOW 6 model with the Newton-Raphson formulation (NEWTON with under-relaxation).
+
+Site (x east, y north, origin at the south-west corner): a 1,200 m x 1,000 m area of unconfined sand, land surface 25 m, base 0 m, K = 20 m/d (isotropic), recharge 250 mm/yr (365-day year). The river runs along the west edge: represent it with RIV in a column of cells 40 m wide (0 <= x <= 40 m), with stage 18.0 m and river bottom 16.5 m; the channel is 15 m wide and its bed is 0.5 m of silty sand with K = 0.1 m/d, so each river cell's conductance follows from the bed K, the channel width, the bed thickness and the length of river in that cell. The east edge is held at 21.0 m (constant head) in a column of cells 40 m wide (1,160 <= x <= 1,200 m). The north and south edges are no-flow.
+
+The excavation occupies 140 <= x <= 200 m, 480 <= y <= 520 m and has its floor at 14.0 m. It must be kept dry with the water table at least 0.5 m below the floor: the head at every cell centre inside the footprint must be at most 13.5 m. A sheet-pile wall along x = 110 m, from y = 400 to 600 m, penetrates the full aquifer; it is 0.1 m thick and, because its interlocks leak, behaves like a material with K = 2e-6 m/s. Four dewatering wells (radius 0.15 m, screened over the full aquifer thickness, no losses other than radial flow in the aquifer) are at (127.5, 467.5), (212.5, 467.5), (127.5, 532.5) and (212.5, 532.5) and pump equal rates.
+
+Grid: keep the two 40 m boundary columns; elsewhere use a 40 m base grid refined to 5 m cells at least over 60 <= x <= 280 m, 370 <= y <= 630 m (a nested/quadtree grid, or 5 m cells everywhere between the boundary columns, are both acceptable).
+
+Report: (a) the minimum pumping rate per well that meets the dewatering criterion (L/s, to within 1 %); (b) the contractor proposes 12 L/s per well; at that rate, what is the lowest water level inside any of the four wells (m)?
+
+Write answer.json with exactly these keys: "Q_min_per_well_L_per_s", "min_wellbore_level_12Lps_m", plus "verified": true|false and "issues": [...] (a list of strings). Use the units given in the key names.

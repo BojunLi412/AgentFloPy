@@ -1,0 +1,41 @@
+{
+ "task": "XSS13",
+ "trap": 2,
+ "name": "one_period_wells_never_read",
+ "trap_type": "mf6_behavior",
+ "description": "TDIS rewritten with a single long period while the WEL file keeps its data in 'BEGIN period 2': MF6 never reads a period block beyond NPER and gives no message, so the age run has no pumping.",
+ "keys": {
+  "age_wellfield_yr": {
+   "ref": 100.2739201827219,
+   "value": 167.88009001692487,
+   "shift": 67.60616983420297,
+   "tol_abs": 4.010956807308876,
+   "ratio": 16.855372192243294
+  },
+  "age_pw3_yr": {
+   "ref": 106.44138198916819,
+   "value": 159.70534357008586,
+   "shift": 53.263961580917666,
+   "tol_abs": 4.257655279566728,
+   "ratio": 12.510163008391316
+  },
+  "age_mw_r7_yr": {
+   "ref": 145.18282599187538,
+   "value": 155.8927696452782,
+   "shift": 10.709943653402831,
+   "tol_abs": 7.259141299593769,
+   "ratio": 1.4753733549727395
+  },
+  "age_mw_w2_yr": {
+   "ref": 78.42756590469853,
+   "value": 115.18964942074906,
+   "shift": 36.76208351605054,
+   "tol_abs": 3.9213782952349265,
+   "ratio": 9.374786299174982
+  }
+ },
+ "max_shift_over_tol": 16.855372192243294,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

@@ -1,0 +1,52 @@
+{
+ "trap": "T8_unweighted_drain_tds",
+ "trap_type": "output_extraction",
+ "description": "drain TDS as the unweighted mean of drain-cell concentrations instead of flow-weighted",
+ "variant": {
+  "arith_mean_conc": true
+ },
+ "keys": {
+  "drain_tds_2045_mg_per_L": {
+   "value": 2026.5031116075706,
+   "shift": 207.18211410104368,
+   "shift_over_tol": 2.8469703035500253
+  },
+  "drain_salt_2045_tonnes": {
+   "value": 828.4943570289804,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "salt_storage_gain_2026_2045_tonnes": {
+   "value": 10361.899373704531,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "mw3_tds_end2045_mg_per_L": {
+   "value": 2045.0892622839635,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  }
+ },
+ "keys_beyond_tol": [
+  "drain_tds_2045_mg_per_L"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "drain_tds_2045_mg_per_L": [
+   "rel",
+   0.04
+  ],
+  "drain_salt_2045_tonnes": [
+   "rel",
+   0.04
+  ],
+  "salt_storage_gain_2026_2045_tonnes": [
+   "rel",
+   0.06
+  ],
+  "mw3_tds_end2045_mg_per_L": [
+   "rel",
+   0.04
+  ]
+ }
+}

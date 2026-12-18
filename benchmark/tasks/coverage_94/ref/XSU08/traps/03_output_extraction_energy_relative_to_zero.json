@@ -1,0 +1,23 @@
+{
+ "trap": "recovered heat taken as flow x rho c x well temperature (the reference of the MF6 energy budget is 0 C) instead of the temperature above ambient",
+ "trap_type": "output_extraction",
+ "answer": {
+  "heat_recovered_mean_MWh": 1520.8874550513049,
+  "efficiency_p10": 1.1927901311018463,
+  "prob_efficiency_below_40pct": 0.0,
+  "cooling_delivered_mean_MWh": 216.46682451530145
+ },
+ "reference": {
+  "heat_recovered_mean_MWh": 601.287455051305,
+  "efficiency_p10": 0.34663628494800003,
+  "prob_efficiency_below_40pct": 0.20833333333333334,
+  "cooling_delivered_mean_MWh": 216.46682451530145
+ },
+ "shift_over_tol": {
+  "heat_recovered_mean_MWh": 25.48974959964684,
+  "efficiency_p10": 33.84615384615385,
+  "prob_efficiency_below_40pct": 4.166666666666667,
+  "cooling_delivered_mean_MWh": 0.0
+ },
+ "moves_a_key_beyond_tol": true
+}

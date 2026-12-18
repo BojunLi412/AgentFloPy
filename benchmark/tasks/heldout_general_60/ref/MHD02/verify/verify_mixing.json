@@ -1,0 +1,8 @@
+{
+  "q_reach14_to_15_m3d": 7663.868191686872,
+  "T_reach14": 9.107,
+  "aquifer_exchange_reach15_m3d": -50.2034277369269,
+  "mixing_estimate_T15": 13.629157961974714,
+  "simulated_T15": 13.627,
+  "note": "simulated T15 differs from pure mixing only by the small reach-15 aquifer exchange/conduction"
+}

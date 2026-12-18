@@ -1,0 +1,11 @@
+{
+ "answer": {
+  "river_fraction": 2.184238107167323e-12,
+  "min_travel_time_d": 87.01086597955059
+ },
+ "shift": {
+  "river_fraction": 0.4245612740203607,
+  "min_travel_time_d": 0.0
+ },
+ "rel_shift_time": 0.0
+}

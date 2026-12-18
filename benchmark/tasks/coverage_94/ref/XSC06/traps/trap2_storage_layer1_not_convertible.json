@@ -1,0 +1,36 @@
+{
+ "what": "storage package added with ICONVERT 0 everywhere (the default): the specific yield of layer 1 is not used",
+ "keys": {
+  "toe_base_m": {
+   "reference": 602.1629,
+   "trap": 601.8724,
+   "shift_in_tol": -0.02
+  },
+  "toe_advance_m": {
+   "reference": 148.6395,
+   "trap": 150.5583,
+   "shift_in_tol": 0.16
+  },
+  "drawdown_ow1_3months_m": {
+   "reference": 0.2572,
+   "trap": 0.3889,
+   "shift_in_tol": 5.124
+  },
+  "fw_head_mw3_m": {
+   "reference": 0.7878,
+   "trap": 0.7989,
+   "shift_in_tol": 0.37
+  },
+  "creek_salinity_change_kgm3": {
+   "reference": 0.2538,
+   "trap": 0.2566,
+   "shift_in_tol": 0.14
+  },
+  "sea_discharge_change_m3d": {
+   "reference": -601.2237,
+   "trap": -600.1817,
+   "shift_in_tol": 0.03
+  }
+ },
+ "max_abs_shift_in_tol": 5.124
+}

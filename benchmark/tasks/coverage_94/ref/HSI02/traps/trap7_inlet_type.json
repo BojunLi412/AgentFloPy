@@ -1,0 +1,38 @@
+{
+ "trap": "trap7_inlet_type",
+ "wrong_setup": "edge cells not held at their initial chloride: only the entering water is given the chloride of its layer (SSM); the edge cells at the interface then mix and their fixed heads no longer mean the initial pressure",
+ "answer": {
+  "days_to_250_seasonal": 446.4681738377271,
+  "cl_end_season2_mgL": 356.48,
+  "days_to_250_continuous": null
+ },
+ "reference": {
+  "days_to_250_seasonal": 412.0,
+  "cl_end_season2_mgL": 495.9,
+  "days_to_250_continuous": null
+ },
+ "shift_in_units_of_tol": {
+  "days_to_250_seasonal": 1.39,
+  "cl_end_season2_mgL": -1.87,
+  "days_to_250_continuous": "null as in the reference"
+ },
+ "normal_termination": true,
+ "diag_A": {
+  "mf6_seconds": 24.4,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_ft": -1.0896736248411227,
+  "head_max_ft": 2.0
+ },
+ "diag_B": {
+  "mf6_seconds": 21.7,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_ft": -1.2332655725542434,
+  "head_max_ft": 2.0
+ },
+ "season_end_A": [
+  140.65,
+  356.48,
+  463.18
+ ],
+ "max_chloride_continuous_mgL": 5.362943116286295
+}

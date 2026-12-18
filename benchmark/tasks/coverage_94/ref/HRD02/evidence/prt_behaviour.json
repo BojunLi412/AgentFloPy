@@ -1,0 +1,112 @@
+{
+ "A_10d_period_no_extend_tracking": {
+  "drain_flow": -1.3333333333333712,
+  "inflow_west": 10.666666666666735,
+  "particles": [
+   {
+    "name": "high",
+    "end_column": 2,
+    "status": 10,
+    "t_end_d": 10.0,
+    "x_end": 19.26666666666669,
+    "z_end": 9.0
+   },
+   {
+    "name": "low",
+    "end_column": 2,
+    "status": 10,
+    "t_end_d": 10.0,
+    "x_end": 19.26666666666669,
+    "z_end": 2.0
+   }
+  ]
+ },
+ "A_10d_period_extend_tracking": {
+  "drain_flow": -1.3333333333333712,
+  "inflow_west": 10.666666666666735,
+  "particles": [
+   {
+    "name": "high",
+    "end_column": 21,
+    "status": 5,
+    "t_end_d": 465.3273146885264,
+    "x_end": 200.0,
+    "z_end": 9.0
+   },
+   {
+    "name": "low",
+    "end_column": 21,
+    "status": 5,
+    "t_end_d": 465.3273146885264,
+    "x_end": 200.0,
+    "z_end": 2.0
+   }
+  ]
+ },
+ "B_default_distributed_sink": {
+  "drain_flow": -1.3333333333333712,
+  "inflow_west": 10.666666666666735,
+  "particles": [
+   {
+    "name": "high",
+    "end_column": 21,
+    "status": 5,
+    "t_end_d": 465.3273146885264,
+    "x_end": 200.0,
+    "z_end": 9.0
+   },
+   {
+    "name": "low",
+    "end_column": 21,
+    "status": 5,
+    "t_end_d": 465.3273146885264,
+    "x_end": 200.0,
+    "z_end": 2.0
+   }
+  ]
+ },
+ "B_stop_at_weak_sink": {
+  "drain_flow": -1.3333333333333712,
+  "inflow_west": 10.666666666666735,
+  "particles": [
+   {
+    "name": "high",
+    "end_column": 11,
+    "status": 3,
+    "t_end_d": 199.2187499999999,
+    "x_end": 100.0,
+    "z_end": 9.0
+   },
+   {
+    "name": "low",
+    "end_column": 11,
+    "status": 3,
+    "t_end_d": 199.2187499999999,
+    "x_end": 100.0,
+    "z_end": 2.0
+   }
+  ]
+ },
+ "B_iflowface_top": {
+  "drain_flow": -1.3333333333333712,
+  "inflow_west": 10.666666666666735,
+  "particles": [
+   {
+    "name": "high",
+    "end_column": 11,
+    "status": 2,
+    "t_end_d": 218.9738466858417,
+    "x_end": 107.9999999999997,
+    "z_end": 10.0
+   },
+   {
+    "name": "low",
+    "end_column": 21,
+    "status": 5,
+    "t_end_d": 465.3273146885264,
+    "x_end": 200.0,
+    "z_end": 2.285714285714295
+   }
+  ]
+ }
+}

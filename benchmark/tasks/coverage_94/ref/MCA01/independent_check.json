@@ -1,0 +1,8 @@
+{
+ "phi_at_reference_parameters": 13.064694941557942,
+ "phi_min_reference": 13.0647,
+ "head_b08_pred_m": 26.29467807066484,
+ "head_b08_reference": 26.2947,
+ "river_gain_pred_L_per_s": 23.385801315307617,
+ "river_gain_reference": 23.3857
+}

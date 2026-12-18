@@ -1,0 +1,206 @@
+{
+ "tolerances": {
+  "toe_year40_m": [
+   "rel",
+   0.05
+  ],
+  "toe_year50_m": [
+   "rel",
+   0.05
+  ],
+  "cl_mw_year50_mgL": [
+   "rel",
+   0.1
+  ]
+ },
+ "reference": {
+  "answer": {
+   "toe_year40_m": 131.52755937513484,
+   "toe_year50_m": 176.80871247717414,
+   "cl_mw_year50_mgL": 12271.284477792256
+  },
+  "diag": {
+   "mf6_seconds": 17.5,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_m": -0.01957150169004633,
+   "head_max_m": 0.916749480838653,
+   "conc_min": 2.0461935556737198e-33,
+   "conc_max": 18979.98300016086
+  }
+ },
+ "dt_half (20 steps/yr)": {
+  "answer": {
+   "toe_year40_m": 131.5416295260028,
+   "toe_year50_m": 176.8793691903304,
+   "cl_mw_year50_mgL": 12275.801680355984
+  },
+  "shift_in_tol": {
+   "toe_year40_m": 0.002,
+   "toe_year50_m": 0.008,
+   "cl_mw_year50_mgL": 0.004
+  },
+  "diag": {
+   "mf6_seconds": 33.3,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_m": -0.019558347870182693,
+   "head_max_m": 0.9167513667554427,
+   "conc_min": 2.069061836494211e-33,
+   "conc_max": 18979.97453095142
+  }
+ },
+ "grid_fine (160 x 48, 20 steps/yr)": {
+  "answer": {
+   "toe_year40_m": 133.1865214976093,
+   "toe_year50_m": 178.50498056320987,
+   "cl_mw_year50_mgL": 12457.75085227151
+  },
+  "shift_in_tol": {
+   "toe_year40_m": 0.252,
+   "toe_year50_m": 0.192,
+   "cl_mw_year50_mgL": 0.152
+  },
+  "diag": {
+   "mf6_seconds": 179.4,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_m": -0.020168408764621032,
+   "head_max_m": 0.9183736282132015,
+   "conc_min": 5.668048463620512e-41,
+   "conc_max": 18987.8539431358
+  }
+ },
+ "alt_ghb_density_from_conc_aux": {
+  "answer": {
+   "toe_year40_m": 131.52764364720713,
+   "toe_year50_m": 176.80864156300152,
+   "cl_mw_year50_mgL": 12271.285638977537
+  },
+  "shift_in_tol": {
+   "toe_year40_m": 0.0,
+   "toe_year50_m": -0.0,
+   "cl_mw_year50_mgL": 0.0
+  },
+  "diag": {
+   "mf6_seconds": 17.5,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_m": -0.019571276770502945,
+   "head_max_m": 0.9167505263081498,
+   "conc_min": 2.0462047725983367e-33,
+   "conc_max": 18979.982962767688
+  }
+ },
+ "alt_ghb_equivalent_freshwater_head": {
+  "answer": {
+   "toe_year40_m": 131.52755937544327,
+   "toe_year50_m": 176.8080816579445,
+   "cl_mw_year50_mgL": 12271.289952354415
+  },
+  "shift_in_tol": {
+   "toe_year40_m": 0.0,
+   "toe_year50_m": -0.0,
+   "cl_mw_year50_mgL": 0.0
+  },
+  "diag": {
+   "mf6_seconds": 17.6,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_m": -0.01957156988808437,
+   "head_max_m": 0.9167492982938737,
+   "conc_min": 2.0461917158683588e-33,
+   "conc_max": 18979.98295733525
+  }
+ },
+ "tighter_solver (flow 1e-9/1e-10, transport 1e-6/1e-7)": {
+  "answer": {
+   "toe_year40_m": 131.52762050685885,
+   "toe_year50_m": 176.80873880952038,
+   "cl_mw_year50_mgL": 12271.285405184579
+  },
+  "shift_in_tol": {
+   "toe_year40_m": 0.0,
+   "toe_year50_m": 0.0,
+   "cl_mw_year50_mgL": 0.0
+  },
+  "diag": {
+   "mf6_seconds": 46.7,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_m": -0.019571466400762193,
+   "head_max_m": 0.9167502155748485,
+   "conc_min": 2.046265198805903e-33,
+   "conc_max": 18979.98300209994
+  }
+ },
+ "strip_100m_wide_instead_of_1m": {
+  "answer": {
+   "toe_year40_m": 131.52762184936296,
+   "toe_year50_m": 176.8087348335273,
+   "cl_mw_year50_mgL": 12271.284620170998
+  },
+  "shift_in_tol": {
+   "toe_year40_m": 0.0,
+   "toe_year50_m": 0.0,
+   "cl_mw_year50_mgL": 0.0
+  },
+  "diag": {
+   "mf6_seconds": 14.6,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_m": -0.019571483018927242,
+   "head_max_m": 0.9167500054335593,
+   "conc_min": 2.046266921407983e-33,
+   "conc_max": 18979.98300143669
+  }
+ },
+ "stated_in_text_upstream_instead_of_TVD": {
+  "answer": {
+   "toe_year40_m": 127.03382624441963,
+   "toe_year50_m": 171.24034468274976,
+   "cl_mw_year50_mgL": 11663.897772095628
+  },
+  "shift_in_tol": {
+   "toe_year40_m": -0.683,
+   "toe_year50_m": -0.63,
+   "cl_mw_year50_mgL": -0.495
+  },
+  "diag": {
+   "mf6_seconds": 13.4,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_m": -0.01505495272395046,
+   "head_max_m": 0.9167508530854179,
+   "conc_min": 3.3720178584408814e-29,
+   "conc_max": 18933.995309846177
+  }
+ },
+ "analytical_limit": {
+  "sharp_interface_toe_m (K*delta*B^2/(2q))": 300.0,
+  "model_toe_m_isotropic_aL2_aT0.2": 135.46057521854993,
+  "model_toe_m_isotropic_aL1_aT0.1": 142.0676254368026,
+  "diag": [
+   {
+    "mf6_seconds": 219.9,
+    "flow_max_pct_discrepancy": 0.0,
+    "head_min_m": -0.04645578727289272,
+    "head_max_m": 0.9183826190358783,
+    "conc_min": -11.698090418771743,
+    "conc_max": 18999.990862903745
+   },
+   {
+    "mf6_seconds": 307.7,
+    "flow_max_pct_discrepancy": 0.0,
+    "head_min_m": -0.056379549994083795,
+    "head_max_m": 0.9183818210675816,
+    "conc_min": -10.667709559995549,
+    "conc_max": 18999.999987593066
+   }
+  ]
+ },
+ "not_listed_xt3d_off (the request now names the full dispersion tensor)": {
+  "answer": {
+   "toe_year40_m": 128.07801631073028,
+   "toe_year50_m": 173.9860641218587,
+   "cl_mw_year50_mgL": 12110.773315024437
+  },
+  "shift_in_tol": {
+   "toe_year40_m": -0.525,
+   "toe_year50_m": -0.319,
+   "cl_mw_year50_mgL": -0.131
+  }
+ }
+}

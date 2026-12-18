@@ -1,0 +1,31 @@
+{
+ "trap": "MWE RATE (injection temperature 18 degC) not set for the injection period",
+ "kwargs": {
+  "mwe_rate": false
+ },
+ "keys": {
+  "produced_temp_end_C": {
+   "value": 7.0259660245460855,
+   "ref": 13.528930797421753,
+   "shift": -6.502964772875667,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 21.67654924291889
+  },
+  "recovered_energy_MWh": {
+   "value": -798.7487797700272,
+   "ref": 508.29470522530585,
+   "shift": -1307.043484995333,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "tol_abs": 20.331788209012235,
+   "shift_over_tol": 64.28571218423252
+  }
+ },
+ "any_key_outside_tol": true
+}

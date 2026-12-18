@@ -1,0 +1,48 @@
+{
+ "task": "XSS15",
+ "trap": 2,
+ "name": "uzt_infiltration_persists",
+ "trap_type": "mf6_behavior",
+ "description": "The UZT INFILTRATION concentration is set for the two tracer irrigations and never set back: the setting stays in force for the cell, so all later rain and irrigation carry 120 mg/L.",
+ "keys": {
+  "recharge_plot_mm": {
+   "ref": 809.1710036470287,
+   "value": 809.1710036470287,
+   "shift": 0.0,
+   "tol_abs": 24.27513010941086,
+   "ratio": 0.0
+  },
+  "head_ow1_m": {
+   "ref": 4.966688764099746,
+   "value": 4.966688764099746,
+   "shift": 0.0,
+   "tol_abs": 0.02,
+   "ratio": 0.0
+  },
+  "bromide_cup_mg_per_L": {
+   "ref": 29.931573624096263,
+   "value": 342.81392024501645,
+   "shift": 312.8823466209202,
+   "tol_abs": 1.1972629449638506,
+   "ratio": 261.33135409980235
+  },
+  "bromide_ow1_mg_per_L": {
+   "ref": 6.668066287951361,
+   "value": 143.7950823891738,
+   "shift": 137.12701610122247,
+   "tol_abs": 0.3334033143975681,
+   "ratio": 411.294699781253
+  },
+  "t_exceed_d": {
+   "ref": 307.92830927928384,
+   "value": 248.80160248787485,
+   "shift": -59.12670679140899,
+   "tol_abs": 10.0,
+   "ratio": 5.912670679140899
+  }
+ },
+ "max_shift_over_tol": 411.294699781253,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

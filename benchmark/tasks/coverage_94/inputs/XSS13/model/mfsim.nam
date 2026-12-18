@@ -1,0 +1,21 @@
+# Cedar Flats wellfield model, regional + nested wellfield grid (feet, days)
+BEGIN options
+END options
+
+BEGIN timing
+  TDIS6  cedarflats.tdis
+END timing
+
+BEGIN models
+  gwf6  regional.nam  regional
+  gwf6  wellfield.nam  wellfield
+END models
+
+BEGIN exchanges
+  GWF6-GWF6  nested.gwfgwf  regional  wellfield
+END exchanges
+
+BEGIN solutiongroup  1
+  ims6  flow.ims  regional  wellfield
+END solutiongroup  1
+

@@ -1,0 +1,38 @@
+{
+ "trap": "6_output_extraction_mass_discharge",
+ "type": "output_extraction",
+ "what": "Mass discharge across the property line read at the faces with zero-based column indices 70 and 71, i.e. one column too far east (the calibration is not affected).",
+ "runs": {
+  "line_off_by_one": {
+   "keys": {
+    "phi_min": {
+     "trap": 0.1637807688973302,
+     "reference": 0.1637807688973302,
+     "shift_over_tol": 0.0
+    },
+    "kd_L_per_kg": {
+     "trap": 0.24769180904426505,
+     "reference": 0.24769180904426505,
+     "shift_over_tol": 0.0
+    },
+    "half_life_yr": {
+     "trap": 3.1778399651812124,
+     "reference": 3.1778399651812124,
+     "shift_over_tol": 0.0
+    },
+    "mass_discharge_line_2024_g_per_d": {
+     "trap": 3.8438569801691345,
+     "reference": 4.079595846159869,
+     "shift_over_tol": 1.93
+    },
+    "conc_mw2_2030_ug_per_L": {
+     "trap": 423.2737638,
+     "reference": 423.2737638,
+     "shift_over_tol": 0.0
+    }
+   },
+   "max_shift_over_tol": 1.93
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

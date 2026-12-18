@@ -1,0 +1,31 @@
+{
+ "trap": "regional CHD inflow not listed in SSM (enters at 0 degC)",
+ "kwargs": {
+  "chd_in_ssm": false
+ },
+ "keys": {
+  "produced_temp_10yr_C": {
+   "value": -10.762619300987346,
+   "ref": 9.842391761859606,
+   "shift": -20.605011062846952,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 68.68337020948984
+  },
+  "time_below_11p5C_d": {
+   "value": 169.20931998671423,
+   "ref": 169.20931998671315,
+   "shift": 1.0800249583553523e-12,
+   "tol": [
+    "rel",
+    0.1
+   ],
+   "tol_abs": 16.920931998671318,
+   "shift_over_tol": 6.382774651184457e-14
+  }
+ },
+ "any_key_outside_tol": true
+}

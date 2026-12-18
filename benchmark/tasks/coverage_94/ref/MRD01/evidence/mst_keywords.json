@@ -1,0 +1,19 @@
+{
+ "with_keywords": {
+  "success": true,
+  "normal_termination": true,
+  "conc_after_one_half_life": 50.11971313177111,
+  "warnings": []
+ },
+ "arrays_without_keywords": {
+  "success": true,
+  "normal_termination": true,
+  "conc_after_one_half_life": 100.0,
+  "warnings": [
+   "WARNING.  Sorption is not active but BULK_DENSITY was specified.  BULK_DENSITY will have no affect on simulation results.",
+   "WARNING.  Sorption is not active but distribution coefficient was specified.  DISTCOEF will have no affect on simulation results.",
+   "WARNING.  First- or zero-order decay is not active but decay was specified.  DECAY will have no affect on simulation results.",
+   "WARNING.  First- or zero-order decay is not active but DECAY_SORBED was specified.  DECAY_SORBED will have no affect on simulation results."
+  ]
+ }
+}

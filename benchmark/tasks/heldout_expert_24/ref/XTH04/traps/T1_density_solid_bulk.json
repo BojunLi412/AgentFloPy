@@ -1,0 +1,71 @@
+{
+ "trap": "T1_density_solid_bulk",
+ "trap_type": "mf6_behavior",
+ "description": "dry bulk density entered as EST DENSITY_SOLID: MF6 multiplies DENSITY_SOLID by (1 - porosity), so it must be the grain density (in SEAWAT/MT3D heat-as-sorption the bulk density is used)",
+ "variant": {
+  "density_solid_is_bulk": true
+ },
+ "keys": {
+  "warm_extraction_temp_winter5_C": {
+   "value": 15.670950837343899,
+   "shift": -0.006712887305400983,
+   "shift_over_tol": 0.033564436527004915
+  },
+  "warm_recovery_efficiency_cycle5": {
+   "value": 0.8031331270725026,
+   "shift": -0.0012925930761398252,
+   "shift_over_tol": 0.06462965380699126
+  },
+  "cold_extraction_temp_summer5_C": {
+   "value": 8.195879310458393,
+   "shift": 0.004187585890946366,
+   "shift_over_tol": 0.02093792945473183
+  },
+  "warm_bubble_radius_14C_east_m": {
+   "value": 77.9848094564179,
+   "shift": 6.834110116188185,
+   "shift_over_tol": 1.9526028903394814
+  },
+  "clay_temp_m38p5_above_W_end_sep2029_C": {
+   "value": 15.55322809008751,
+   "shift": 0.11895983580988911,
+   "shift_over_tol": 0.5947991790494456
+  },
+  "clay_temp_m33_above_W_end_sep2029_C": {
+   "value": 13.73444190075651,
+   "shift": 0.21523393031232985,
+   "shift_over_tol": 2.1523393031232985
+  }
+ },
+ "keys_beyond_tol": [
+  "warm_bubble_radius_14C_east_m",
+  "clay_temp_m33_above_W_end_sep2029_C"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "warm_extraction_temp_winter5_C": [
+   "abs",
+   0.2
+  ],
+  "warm_recovery_efficiency_cycle5": [
+   "abs",
+   0.02
+  ],
+  "cold_extraction_temp_summer5_C": [
+   "abs",
+   0.2
+  ],
+  "warm_bubble_radius_14C_east_m": [
+   "abs",
+   3.5
+  ],
+  "clay_temp_m38p5_above_W_end_sep2029_C": [
+   "abs",
+   0.2
+  ],
+  "clay_temp_m33_above_W_end_sep2029_C": [
+   "abs",
+   0.1
+  ]
+ }
+}

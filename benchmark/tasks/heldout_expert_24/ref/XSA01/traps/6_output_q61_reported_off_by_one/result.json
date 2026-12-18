@@ -1,0 +1,46 @@
+{
+ "trap": "6_output_q61_reported_off_by_one",
+ "description": "Rate reported for day 61 is the value the rule computed after the day-61 solve (i.e. the day-62 rate) instead of the rate pumped during day 61.",
+ "answer": {
+  "total_pumped_mgal": 380.346328437333,
+  "q_day61_gpm": 2633.2654107680078,
+  "q_day120_gpm": 2734.4474775739636,
+  "max_h_pz1_days31_60_ft": 83.69665690655094,
+  "pond_seepage_day120_gpm": 258.79026696627955
+ },
+ "shifts": {
+  "total_pumped_mgal": {
+   "value": 380.346328437333,
+   "reference": 380.346328437333,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "q_day61_gpm": {
+   "value": 2633.2654107680078,
+   "reference": 2379.3589291571943,
+   "shift": 0.10671213934954783,
+   "shift_over_tol": 5.335606967477392
+  },
+  "q_day120_gpm": {
+   "value": 2734.4474775739636,
+   "reference": 2734.4474775739636,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "max_h_pz1_days31_60_ft": {
+   "value": 83.69665690655094,
+   "reference": 83.69665690655094,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "pond_seepage_day120_gpm": {
+   "value": 258.79026696627955,
+   "reference": 258.79026696627955,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  }
+ },
+ "moved_beyond_tol": [
+  "q_day61_gpm"
+ ]
+}

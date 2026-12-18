@@ -1,0 +1,18 @@
+{
+  "analytical": {
+    "reservoir_stage_m": 103.37366614401984,
+    "weir_outflow_L_per_s": 59.59267433599953
+  },
+  "reference": {
+    "reservoir_stage_m": 103.37366614401984,
+    "weir_outflow_L_per_s": 59.59267433600043
+  },
+  "cell20": {
+    "reservoir_stage_m": 103.37366614401984,
+    "weir_outflow_L_per_s": 59.59267433600043
+  },
+  "trap_no_time_conversion": {
+    "reservoir_stage_m": 442.6097573281481,
+    "weir_outflow_L_per_s": 59.59267433599955
+  }
+}

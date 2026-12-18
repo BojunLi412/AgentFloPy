@@ -1,0 +1,34 @@
+{
+ "task": "HSS07",
+ "trap": 2,
+ "name": "weak_sink_pass_through",
+ "trap_type": "weak_sink",
+ "description": "No stop option: the well cells of layers 4 and 5 pass a little water down to the next well cell, so they are weak sinks; particles drift through them for years and end only in the layer-6 well cell.",
+ "keys": {
+  "mean_age_pumped_water_yr": {
+   "ref": 141.55766541783223,
+   "value": 141.55766541783223,
+   "shift": 0.0,
+   "tol_abs": 5.662306616713289,
+   "ratio": 0.0
+  },
+  "median_travel_time_yr": {
+   "ref": 118.39925653391822,
+   "value": 131.32601965511648,
+   "shift": 12.926763121198263,
+   "tol_abs": 4.735970261356729,
+   "ratio": 2.729485703631739
+  },
+  "area_100yr_zone_ha": {
+   "ref": 128.5,
+   "value": 84.75,
+   "shift": -43.75,
+   "tol_abs": 7.71,
+   "ratio": 5.674448767833982
+  }
+ },
+ "max_shift_over_tol": 5.674448767833982,
+ "proven": true,
+ "comfortable": true,
+ "note": "status counts {5: 6144}"
+}

@@ -1,0 +1,26 @@
+{
+ "warm_extraction_temp_winter5_C": [
+  "abs",
+  0.2
+ ],
+ "warm_recovery_efficiency_cycle5": [
+  "abs",
+  0.02
+ ],
+ "cold_extraction_temp_summer5_C": [
+  "abs",
+  0.2
+ ],
+ "warm_bubble_radius_14C_east_m": [
+  "abs",
+  3.5
+ ],
+ "clay_temp_m38p5_above_W_end_sep2029_C": [
+  "abs",
+  0.2
+ ],
+ "clay_temp_m33_above_W_end_sep2029_C": [
+  "abs",
+  0.1
+ ]
+}

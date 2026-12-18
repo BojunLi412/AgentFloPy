@@ -1,0 +1,15 @@
+{
+  "trap": "trap2_barrier_along_whole_column_line",
+  "kwargs": {
+    "full_length": true
+  },
+  "answer": {
+    "K_gouge_m_per_d": 0.008311175931597489
+  },
+  "reference": {
+    "K_gouge_m_per_d": 0.005011484952294922
+  },
+  "shift": {
+    "K_rel": 0.6584257980843644
+  }
+}

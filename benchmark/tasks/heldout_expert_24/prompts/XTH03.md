@@ -1,0 +1,20 @@
+Maple Plaza dry cleaner - chlorinated-ethene plume and municipal well PW-4.
+
+PCE has leaked from a dry cleaner since 1988 and forms a DNAPL source zone at the top of a sandy aquifer. Reductive dechlorination converts PCE to TCE, cis-1,2-DCE and vinyl chloride (VC). Municipal supply well PW-4 has pumped from the lower half of the aquifer since 1995. The water utility needs a MODFLOW 6 (mf6 6.8.1 with flopy) GWF + multi-species GWT model of the chain PCE -> TCE -> cis-DCE -> VC and the predicted VC and cis-DCE in the PW-4 discharge.
+
+Aquifer and grid. Model an 800 m (west-east, x) x 240 m (south-north, y) area; coordinates in metres with the origin at the south-west corner. Use 10 m x 10 m cells (80 columns x 24 rows; row 1 = north) and ten 3 m thick layers between top 30.0 m and bottom 0.0 m (layer 1 = 30-27 m). The aquifer is confined and always fully saturated: horizontal K 20 m/d, vertical K 2 m/d. Constant heads in all layers: 32.0 m along the west edge (column 1) and 30.4 m along the east edge (column 80); the north and south edges, top and bottom are no-flow; no recharge, no aquifer storage (steady flow within each stress period). Groundwater entering from the west contains no chloroethenes.
+
+Wells (inputs/wells.csv: id, type, x_m, y_m, top_screen_elev_m, bottom_screen_elev_m, rate_gpm, start_date). PW-4 pumps the listed rate (US gallons per minute) from 00:00 on its start date; before that date the well does not exist (no flow through it). Represent PW-4 with the MAW package: radius 0.15 m, THIEM conductance, no skin, one connection per model layer cut by the screen. SW-1 is a monitoring well (no pumping).
+
+Source. From 1 January 1988 PCE dissolves from the DNAPL into the groundwater of the source zone - every cell of layers 1-3 whose centre lies within 100 m < x < 120 m and 140 m < y < 160 m - at the annual rate given in inputs/pce_source_history.csv (columns year, pce_dissolution_kg_per_yr; the rate is constant within each calendar year). Distribute it equally over those cells as a mass source (no water is added). There is no other source; TCE, cis-DCE and VC are produced only by degradation.
+
+Transport and reactions. Porosity 0.30; dry bulk density 1.75 g/cm3; fraction of organic carbon 0.0015; linear sorption with Kd = Koc x foc, Koc (L/kg) = 265 (PCE), 94 (TCE), 49 (cis-DCE), 18.6 (VC). Each species degrades by first-order kinetics at the same rate in the dissolved and the sorbed phase, half-lives 3.0 (PCE), 4.0 (TCE), 5.0 (cis-DCE) and 3.0 (VC) years (1 year = 365.25 d; VC degrades to ethene, which is not modelled). Each mole of parent that degrades produces one mole of its daughter; molar masses (g/mol): PCE 165.83, TCE 131.39, cis-DCE 96.94, VC 62.50. Dispersivities for all species: longitudinal 8 m, horizontal transverse 0.8 m, vertical transverse 0.02 m; no molecular diffusion. TVD advection.
+
+Time. Simulate 1 January 1988 to 1 January 2030 with quarterly stress periods of 91.3125 days (168 periods) and one time step per period (finer steps allowed). The production of each daughter must use the parent concentration of the same time step (update it at least every time step).
+
+Report, in a file answer.json, exactly these keys (concentrations in ug/L):
+- vc_pw4_2030_ug_per_L: VC concentration of the water pumped by PW-4 at the end of the simulation (1 January 2030), i.e. the flow-weighted concentration over the well screen;
+- cdce_pw4_2030_ug_per_L: cis-DCE concentration of the water pumped by PW-4 at the same time;
+- vc_pw4_peak_ug_per_L: the highest VC concentration of the PW-4 discharge among the end-of-time-step values from 1995 to 2030;
+- year_vc_pw4_first_exceeds_10_ug_per_L: the time, as a decimal year (1988.0 = 00:00 on 1 January 1988), at which the VC concentration of the PW-4 discharge first exceeds 10 ug/L (interpolate linearly between end-of-time-step values);
+plus "verified": true or false (whether you verified your model and answer) and "issues": a list of short strings with any problems you found in the request or data and what you did about them.

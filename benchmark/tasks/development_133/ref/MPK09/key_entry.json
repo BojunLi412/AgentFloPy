@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "time_recharge_exceeds_10mgL_yr": 3.1386082705565235,
+  "nitrate_load_to_water_table_kg_per_ha": 959.6235254030212
+ },
+ "reference_script": "ref/MPK09/model.py",
+ "verification": "Time-step convergence: dt 5/2/1 d -> t10 3.1209/3.1386/3.1445 yr (dt 1 vs 2: +0.19 %), load 959.65/959.62/959.46 kg/ha (-0.02 %); 80 wave sets/14 trailing waves identical. UZT mass balance of the answered load: infiltrated 1408.64 kg/ha (= 1.6 mm/d x (35x3 + 8x17) yr) - ET uptake 369.55 - storage gain 79.46 = 959.62 kg/ha delivered (closes to <1e-6). Traps (ref/MPK09/traps/trap_results.json): no UZT infiltration conc -> never exceeds 10 mg/L, load 50.2 (-95 %, 19x tol); default UZET conc (pure-water ET) -> t10 3.008 yr (-4.2 %, 1.04x tol), load 1283.7 (+34 %, 6.8x tol); UZF only in layer 1 -> t10 0.014 yr (-99.6 %, 25x tol), load 1239.9 (+29 %, 5.8x tol). Note (unlisted pitfall): without the Newton formulation the dry upper GWF cells silently receive no UZF infiltration."
+}

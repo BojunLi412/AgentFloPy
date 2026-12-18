@@ -1,0 +1,8 @@
+id,type,x_ft,y_ft,layer,rate_gpm
+PW-1,pumping well,6062.5,6437.5,2,250.0
+PW-2,pumping well,6437.5,6437.5,2,250.0
+PW-3,pumping well,6062.5,6062.5,2,250.0
+PW-4,pumping well,6437.5,6062.5,2,250.0
+PZ-1S,observation,7062.5,6187.5,1,
+PZ-1D,observation,7062.5,6187.5,2,
+DW-7,observation,9250.0,6250.0,2,

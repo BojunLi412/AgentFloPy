@@ -1,0 +1,48 @@
+{
+ "trap": "T3_connect_by_unit",
+ "trap_type": "exchange_setup",
+ "description": "Fault-adjacent cells connected layer-by-layer by unit (A-A, B-B, C1-C1, ...) instead of by geometric overlap: ignores the 18-m throw, the west lower sand no longer meets the east upper sand.",
+ "options": {
+  "connect": "by_unit"
+ },
+ "answer": {
+  "tce_supply_well_2025_ugL": 0.0,
+  "crossfault_flow_m3d": 291.0,
+  "frac_crossfault_into_lower_sand": 0.0,
+  "tce_mass_crossed_fault_kg": 0.032
+ },
+ "shifts": {
+  "tce_supply_well_2025_ugL": {
+   "ref": 12.91,
+   "value": 0.0,
+   "shift": 1.0,
+   "shift_over_tol": 2.0,
+   "beyond_tol": true
+  },
+  "crossfault_flow_m3d": {
+   "ref": 844.7,
+   "value": 291.0,
+   "shift": 0.655499,
+   "shift_over_tol": 5.042,
+   "beyond_tol": true
+  },
+  "frac_crossfault_into_lower_sand": {
+   "ref": 0.1578,
+   "value": 0.0,
+   "shift": 0.1578,
+   "shift_over_tol": 3.156,
+   "beyond_tol": true
+  },
+  "tce_mass_crossed_fault_kg": {
+   "ref": 285.99,
+   "value": 0.032,
+   "shift": 0.999888,
+   "shift_over_tol": 2.5,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "n_exchanges": 280
+ }
+}

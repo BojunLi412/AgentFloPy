@@ -1,0 +1,21 @@
+{
+ "trap": "unit_conversion",
+ "description": "pumping rate 50 m3/h entered as 50 m3/d (not multiplied by 24)",
+ "keys": {
+  "drawdown_river_side_m": {
+   "reference": 1.0554033146055772,
+   "trap": 0.04397513810896925,
+   "shift": -1.011428176496608,
+   "tolerance": 0.031662099438167314,
+   "shift_over_tol": 31.944444444431703
+  },
+  "drawdown_land_side_m": {
+   "reference": 1.7778660294661464,
+   "trap": 0.07407775123033744,
+   "shift": -1.703788278235809,
+   "tolerance": 0.05333598088398439,
+   "shift_over_tol": 31.944444444396048
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

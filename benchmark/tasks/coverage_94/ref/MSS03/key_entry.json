@@ -1,0 +1,10 @@
+{
+ "answer": {
+  "median_travel_time_well_yr": 42.611980477241154,
+  "median_travel_time_brook_yr": 50.6343954783618,
+  "travel_time_site_a_yr": 49.52505325221026
+ },
+ "verification": "Reference: GWF (DIS 3 x 32 x 48, 50 m cells, top layer convertible) and PRT in one simulation; recharge with IFLOWFACE = -1, PRP with LOCAL_Z (z = 1, the water table) and EXTEND_TRACKING; tight closure; MF6 budget discrepancy 0.00 %. Answers: well 42.612 yr, brook 50.634 yr, site A 49.525 yr (ends in the well). State: all 1,504 particles end with status 5 (cell without exit face) in the well cell (563) or a brook cell (941); water table 50.0 to 57.1 m (model top 60 m), at least 10 m of saturated sand; recharge 2628.3 m3/d = well 960 + brook 1613.6 + 54.8 m3/d of recharge on the 32 fixed-head cells that MF6 does not count. Independent check of all three keys: Pollock tracking written in Python (pollock_check.py) on the cell-by-cell flows of the GWF run: 42.617 / 50.655 / 49.525 yr, same destination for all 1,504 points, 99.7 % of the single travel times within 1 %. Analytical limit: evidence/prt_strip.py (strip with uniform recharge; PRT reproduces the exact travel time 10,797 d and arrival depth when the recharge has IFLOWFACE = -1). Refinement (grid and layers are prescribed): 16.7 m cells -1.1 / -1.5 / -1.1 %; 9 layers +1.2 / +1.1 / +1.1 %; both +0.2 / -0.4 / +0.1 % (at most 0.37 tol). Open choices (9 runs, see verify.json): at most 0.09 tol. IMS presets as a solver might leave them (flopy default arguments, SIMPLE, MODERATE, COMPLEX): at most 0.34 tol. Traps (traps/): recharge without IFLOWFACE 489 tol (876 / 292 / 935 yr); no EXTEND_TRACKING with a 1-day step: no key can be evaluated, with a 50-year period 15.8 tol; well rate not converted: no particle reaches the well and site A shifts by 11 tol.",
+ "runtime_s": 3,
+ "reference_script": "ref/MSS03/model.py"
+}

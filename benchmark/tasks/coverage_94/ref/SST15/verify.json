@@ -1,0 +1,17 @@
+{
+ "reference": {
+  "head_300m_m": 11.392932112656675,
+  "head_600m_m": 10.8716493159498
+ },
+ "closed_form": {
+  "head_300m_m": 11.397070716606677,
+  "head_600m_m": 10.877156052162
+ },
+ "max_abs_diff_closed_form_m": 0.005506736212200991,
+ "max_abs_diff_150_steps_m": 0.0011452683882726689,
+ "max_abs_diff_30_steps_multiplier_1.2_m": 0.018725129780193583,
+ "max_abs_diff_grid_x3_m": 1.928666631378917e-05,
+ "max_abs_diff_default_solver_m": 5.329070518200751e-15,
+ "max_abs_diff_convertible_cells_m": 2.3092638912203256e-14,
+ "head_at_far_end_m": "unchanged (erfc(5000 m) = 0)"
+}

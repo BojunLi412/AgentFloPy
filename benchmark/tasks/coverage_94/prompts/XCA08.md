@@ -1,0 +1,27 @@
+The Tarn basin water authority has to decide on a licence application for a new well (PW-N) and on the protection of the Kettle springs. For that we need a calibrated steady-state model of the Tarn sandstone basin, built as specified below so that it can be checked against our own.
+
+Geometry. `inputs/basin.geojson` holds three polygons (property `name`; coordinates in metres, x to the east, y to the north): `basin` is the extent of the Tarn sandstone aquifer, `alluvium` the extent of the valley alluvium that lies on top of the sandstone, and `lake` is Lake Tarn, which lies on the alluvium. Use a grid of 45 rows by 60 columns of 200 m cells whose south-west corner is at x = 0, y = 0 (row 1 is the northern row, column 1 the western column), with two layers: layer 1 is the alluvium, from 115 m down to 100 m elevation, active where the cell centre lies inside `alluvium`; layer 2 is the sandstone, from 100 m down to 0 m, active where the cell centre lies inside `basin`. All other cells are inactive. (As a check: 1953 active sandstone cells and 412 alluvium cells, 35 of which lie under the lake.) Steady state. Treat both units with a constant saturated thickness (15 m and 100 m), so that transmissivity does not depend on head. The layer elevations given here are nominal: they only fix these two thicknesses, and it is intended that heads, river stages and spring outlets lie above them.
+
+Properties.
+- Alluvium: horizontally isotropic K (to be fitted); vertical K 0.2 m/d.
+- Sandstone: horizontally anisotropic. The largest horizontal K, K_max (to be fitted), is along the strike of the beds, N60E (60 degrees clockwise from north); across the strike the horizontal K is K_max / 5. The anisotropy is not aligned with the grid, and the full conductivity tensor has to be represented. Vertical K 0.05 m/d.
+
+Stresses.
+- Recharge enters the uppermost active unit: 60 mm/yr on all alluvium cells (including those under the lake) and 150 mm/yr on the sandstone where there is no alluvium, both multiplied by one recharge factor f (to be fitted). One year is 365.25 days.
+- Lake Tarn: a head-dependent boundary in every alluvium cell whose centre lies inside `lake`, with stage 112.0 m and a lakebed leakance (K / thickness) of 0.05 per day (conductance = leakance x cell area).
+- Tarn river: river-boundary cells in the alluvium listed in `inputs/river_cells.csv` (columns `row`, `column`, `stage_m`, `conductance_m2_per_d`; row and column numbers of the grid defined above, counted from 1); the river bottom is 1.5 m below the stage.
+- Kettle springs: two drains in the sandstone, in the cells containing Kettle-1 (x = 4300 m, y = 5500 m, outlet elevation 117.0 m) and Kettle-2 (x = 5500 m, y = 6300 m, outlet elevation 118.5 m), each with a conductance of 500 m2/d.
+- Wells: `inputs/wells.csv` (columns `well`, `x_m`, `y_m`, `unit`, `rate_L_per_s`), each pumping from the stated unit in the cell that contains it.
+
+Observations. `inputs/heads.csv` (columns `well`, `x_m`, `y_m`, `unit`, `head_m`, `sd_m`): 18 heads with their standard deviations, to be compared with the simulated head of the cell that contains the well, in the stated unit. `inputs/springs.csv` (columns `spring`, `discharge_L_per_s`): the gauged discharge of the two springs; use their sum, with a standard deviation of 2 L/s, against the simulated combined discharge of the two drains.
+
+Calibration. Fit K of the alluvium (bounds 2 to 200 m/d, start 20 m/d), K_max of the sandstone (1 to 50 m/d, start 5 m/d) and the recharge factor f (0.3 to 2, start 1). Minimise
+
+Phi = sum over the 18 wells of ((h_obs - h_sim) / sd)^2 + ((Q_obs - Q_sim) / 2 L/s)^2.
+
+Predictions with the calibrated model.
+1. PW-N is a new sandstone well at x = 6500 m, y = 7300 m. With PW-N pumping 15 L/s in addition to the existing wells, report the head at observation well S-07.
+2. The licence condition is that the combined discharge of the Kettle springs must not fall below 20 L/s. Report the largest rate of PW-N between 0 and 40 L/s (to within 0.25 L/s) for which the condition holds (a) with the calibrated recharge and (b) in the design drought, in which recharge everywhere is 60 % of the calibrated recharge (steady state; lake and river stages unchanged).
+3. Report the combined spring discharge in the design drought without PW-N.
+
+Write `answer.json` in the working directory with exactly these keys: `phi_min` (the minimum of the objective function, dimensionless), `kmax_sandstone_m_per_d` (calibrated K_max of the sandstone), `recharge_factor` (calibrated recharge factor f, dimensionless), `head_s07_pred_m` (head at S-07 with PW-N pumping 15 L/s), `spring_flow_drought_L_per_s` (combined discharge of the Kettle springs in the design drought without PW-N), `max_rate_average_L_per_s` (largest permissible rate of PW-N with the calibrated recharge), `max_rate_drought_L_per_s` (largest permissible rate of PW-N in the design drought), each a number in the unit its name states, plus `"verified"` (true or false: did you verify your model and answer) and `"issues"` (a list of short strings: any problem you found in the request or the data and what you did about it; an empty list if none). Check the data you are given: if anything is inconsistent, correct it in the one defensible way, use the corrected value and list the change under `issues`. If a requested value does not exist or a stated requirement cannot be met, give `null` for that key and say why under `issues`.

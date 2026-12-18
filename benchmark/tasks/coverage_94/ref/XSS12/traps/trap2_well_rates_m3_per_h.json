@@ -1,0 +1,41 @@
+{
+ "task": "XSS12",
+ "trap": 2,
+ "name": "well_rates_m3_per_h",
+ "trap_type": "unit_conversion",
+ "description": "Well rates of wells.csv (m3/h) entered as m3/d (factor 24 missing) while K (m/s), recharge (mm/yr) and travel times (years) are converted.",
+ "keys": {
+  "median_travel_time_yr": {
+   "ref": 26.03153201557977,
+   "value": 26.610003336417453,
+   "shift": 0.5784713208376822,
+   "tol_abs": 1.5618919209347861,
+   "ratio": 0.3703657808098971
+  },
+  "fraction_older_50yr": {
+   "ref": 0.26397919375812745,
+   "value": 0.2906371911573472,
+   "shift": 0.026657997399219757,
+   "tol_abs": 0.012,
+   "ratio": 2.221499783268313
+  },
+  "wellfield_capture_fraction": {
+   "ref": 0.3842652795838752,
+   "value": 0.0188556566970091,
+   "shift": -0.36540962288686607,
+   "tol_abs": 0.03,
+   "ratio": 12.180320762895537
+  },
+  "river_net_gain_m3_per_d": {
+   "ref": 3498.5910760507545,
+   "value": 8005.507442245981,
+   "shift": 4506.916366195226,
+   "tol_abs": 104.95773228152264,
+   "ratio": 42.94029861569951
+  }
+ },
+ "max_shift_over_tol": 42.94029861569951,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

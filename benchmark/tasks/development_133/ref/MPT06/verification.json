@@ -1,0 +1,40 @@
+{
+ "reference": {
+  "median_travel_time_yr": 20.33675061842998,
+  "first_arrival_yr": 18.638469883586904
+ },
+ "dx10": {
+  "answer": {
+   "median_travel_time_yr": 20.514536788480072,
+   "first_arrival_yr": 18.846168992983213
+  },
+  "info": {
+   "frac_captured": 1.0,
+   "status": {
+    "5": 100
+   },
+   "nhfb": 130
+  },
+  "rel_diff": {
+   "median_travel_time_yr": 0.008742112906128361,
+   "first_arrival_yr": 0.01114357083459996
+  }
+ },
+ "lattice_20x20": {
+  "answer": {
+   "median_travel_time_yr": 20.306334742645827,
+   "first_arrival_yr": 18.5713298481603
+  },
+  "info": {
+   "frac_captured": 1.0,
+   "status": {
+    "5": 400
+   },
+   "nhfb": 65
+  },
+  "rel_diff": {
+   "median_travel_time_yr": 0.0014956113862452578,
+   "first_arrival_yr": 0.003602228930054382
+  }
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "MRD01": {
+  "verification": "Mass balance of the graded mass (listing budget and own sum of the binary budget): leak 700.80 kg = well 185.92 + eastern boundary 56.46 + decay 434.23 + in storage at the end (dissolved + sorbed, from the concentration field) 24.19 kg, residual 1e-11 kg; the well total from the binary SSM entries equals the cumulative WEL line of the listing file. Refinement (ref/MRD01/verify.json): time steps halved +0.2 % / +0.4 % / -0.6 % (mass, concentration, time); 2.5 m cells +1.1 % / +0.7 % / -3.9 %; both +1.3 % / +1.2 % / -4.4 %, all below tol/2. Alternative formulation: leak as injection wells with an SSM concentration gives identical keys. Prescribed choices: XT3D off moves the time key by +14 %, upstream weighting by +3 %, so both are fixed in the text. Traps: ref/MRD01/traps/summary.json (shifts 4.7 to 64 tol); evidence for the MST keyword behaviour: ref/MRD01/evidence/mst_keywords.py and .json.",
+  "runtime_s": 100,
+  "answer": {
+   "mass_removed_kg": 185.9186,
+   "conc_mw4_start_ug_L": 261.1337,
+   "t_below_limit_yr": 5.1215
+  },
+  "reference_script": "ref/MRD01/model.py"
+ },
+ "HRD02": {
+  "verification": "Uniqueness: capture count for 0 to 40 gpm in 1-gpm steps is non-decreasing (0, 14, 34, 48, 63, 76, 93, 96, 96, 102, 108, 116, 140, 144, then 144 throughout), first full capture at 13 gpm, so the search has one answer. Grid refinement to 10 ft cells: q_min 12 (-1 gpm), capture at 6 gpm +0.021, median travel time +0.6 %, all below tol/2. Alternative formulation: PRT in a second simulation that reads the saved heads and budget through FMI gives identical keys. Open choices: Newton off 13 gpm / -0.007 / +0.3 %; solver tolerance 1e-5 identical; recharge as a distributed source instead of top face 14 gpm / -0.014 / +0.6 %. State check over the whole search range (1 to 40 gpm, shortened from 60 after the second review): the head in the well cell stays above the top of layer 2 (86.7 ft at 40 gpm against 86 ft), so layers 2 to 4 stay saturated as stated; layer 1 stays wet; all 144 particles end in the well cell at 20 gpm. Evidence for the two PRT behaviours: ref/HRD02/evidence/prt_behaviour.py and .json. Traps: ref/HRD02/traps/summary.json (each moves a key by 2.4 to 10 tol). See ref/HRD02/verify.json.",
+  "runtime_s": 5,
+  "answer": {
+   "q_min_gpm": 13,
+   "capture_fraction_6gpm": 0.6458,
+   "median_travel_time_20gpm_yr": 7.0174
+  },
+  "reference_script": "ref/HRD02/model.py"
+ },
+ "HRD03": {
+  "verification": "Finer grid (one more quadtree level, 0.25 m cells, around the gate; model rebuilt by make_inputs.build): capture 0.50 (same), residence -1.6 %, gate flow +0.5 %, concentration +4.9 %, all below tol/2. Steady state: identical keys with 5-day steps and after 7,300 days. Analytical checks: gate pore volume over gate flow = 5.57 d against the particle median 5.62 d; 1-D steady advection-dispersion-decay solution gives C/C0 = 0.188 against the model ratio 0.199 between MP-3 and the cells in front of the gate. Wall lengths found on the grid equal the lengths in the CSV (17, 17, 4, 4 m; 56 barrier faces); 96 gate cells and 32 source cells as the polygons imply; all 24 passing particles leave through the downstream face; the residence time from face crossings equals the one from zone numbers. Missing value: over half-lives of 0.25 to 6 d the concentration key runs from 1.3 to 654 ug/L (reference 165.5 at 36 h), the other keys do not move. Fixed choices: upstream weighting +6 %, XT3D dispersion off -8 %. Note: MF6 dispersion ignores flow barriers (350 to 450 ug/L appear directly behind the wings), which is why the graded concentration is read inside the gate. Evidence for the two MF6 behaviours: ref/HRD03/evidence/. Traps: ref/HRD03/traps/summary.json (2 to 42 tol). See ref/HRD03/verify.json.",
+  "runtime_s": 20,
+  "clarifications": [
+   {
+    "about": "first-order degradation half-life (rate constant) of cis-DCE in the granular iron of the gate",
+    "keywords": [
+     [
+      " rate",
+      "half-life",
+      "half life",
+      "halflife",
+      "half-lives",
+      " half ",
+      "t1/2",
+      "t 1/2",
+      "kinetic",
+      "lambda",
+      "constant",
+      "coefficient",
+      "how fast",
+      "how quick",
+      "how rapid",
+      "how long does it take",
+      " value",
+      "reactivity",
+      "parameter"
+     ],
+     [
+      "degrad",
+      "decay",
+      "dechlorin",
+      "destroy",
+      "destruct",
+      "breakdown",
+      "break down",
+      "half-life",
+      "half life",
+      "halflife",
+      "half-lives",
+      "t1/2",
+      "t 1/2",
+      " react ",
+      " reacts",
+      " reacted",
+      "reactivity",
+      "kinetic",
+      "lambda",
+      "first-order",
+      "first order",
+      "1st-order",
+      "1st order",
+      "removal",
+      "removed",
+      "attenuat",
+      "dehalogen",
+      "transformed",
+      "transformation rate",
+      "reaction rate",
+      "reaction half",
+      "reaction kinetic",
+      "reaction constant",
+      "reaction coefficient",
+      "first-order reaction"
+     ]
+    ],
+    "answer": "Column tests with site groundwater gave a half-life of 36 hours for cis-DCE in the granular iron (first-order rate constant 0.462 per day)."
+   }
+  ],
+  "answer": {
+   "capture_fraction_gate": 0.5,
+   "median_gate_residence_d": 5.6204,
+   "gate_flow_m3_d": 15.9586,
+   "conc_mp3_ug_L": 165.5217
+  },
+  "reference_script": "ref/HRD03/model.py"
+ },
+ "XRD04": {
+  "verification": "Refinement (ref/XRD04/verify.json): 24 steps per year +0.02 % / 0.00 % / 0.00 % / +0.10 % (mass removed, mass left, concentration at shutdown, rebound peak); 5 m cells -0.03 % / +0.02 % / -0.03 % / +1.6 %; both -0.01 % / +0.01 % / -0.03 % / +1.7 %, all below tol/2. Alternative formulation: the same bulk properties entered with VOLFRAC 0.5 and 0.9 (porosities and bulk density converted) give identical keys, as the MF6 parameterisation implies. Mass balance of the graded masses over the 42 years, with the masses in the rock computed from the saved fracture and matrix concentrations: initial 1905.66 kg = well 144.57 + eastern boundary 140.91 + left at the end 1620.18 kg, residual 2e-6 kg. Infeasible key: the concentration at EW-1 drops below 750 ug/L after 0.37 years of pumping, is 362 ug/L at shutdown, climbs back above 750 within the first months after shutdown, peaks at 1,769 ug/L (year 14.3) and is 1,411 to 1,468 ug/L at year 42 in all refinement and scheme variants, 1.9 times the target, so no time of compliance exists. States: lowest head 69.8 m, above the layer top (60 m); TVD undershoot at most -0.001 ug/L. Scheme choices (both prescribed in the text since the second review): upstream weighting and XT3D-off dispersion change the keys by at most 2 %. Evidence for the three MF6 behaviours: ref/XRD04/evidence/ist_behaviour.py and .json (closed-box equilibrium 3.509 as the bulk porosities require; 0.029 or 11.4 with bulk values entered directly; well rate persisting into period 2). Traps: ref/XRD04/traps/summary.json (2.3 to 73 tol, or a number where null is correct).",
+  "runtime_s": 65,
+  "expected_issues": [
+   {
+    "description": "The target at EW-1 is not met within the 42 years: the concentration falls below 750 ug/L only while the pump runs, rebounds above it after shutdown (back-diffusion from the matrix) and is still far above it at the end, so no time of compliance exists (null).",
+    "keywords": [
+     [
+      "750",
+      "target",
+      "compliance",
+      "compliant",
+      "rebound",
+      "back-diffusion",
+      "back diffusion",
+      "t_compliance"
+     ]
+    ]
+   }
+  ],
+  "answer": {
+   "mass_removed_kg": 144.5722,
+   "mass_left_at_shutdown_kg": 1742.6899,
+   "c_ew1_shutdown_ug_L": 361.8695,
+   "c_ew1_rebound_peak_ug_L": 1769.1383,
+   "t_compliance_yr": null
+  },
+  "reference_script": "ref/XRD04/model.py"
+ },
+ "XRD05": {
+  "verification": "Time steps halved: +0.5 % / -0.2 % / -0.7 % (mass, EW-1, MW-5), capture unchanged. Grid: the site model rebuilt with 10 ft cells and each well on one 10 ft cell per layer (so that the THIEM relation still holds; borehole cross-flow 515 against 508 ft3/d) gives +4.2 % / +0.9 % / +0.7 %, all below tol/2, and the same 11 of 32 particles captured when the stop zone covers the 20 ft footprint of the EW-1 cells of the handed-over grid (the rule refers to those cells; with the 10 ft well cell alone it would be 7 of 32). A refined model with the wells spread over four 10 ft cells is not the same object (cross-flow 855 ft3/d) and is kept in verify.json only as a warning. Mass removed: the MWT budget term equals the sum of rate x well concentration x step length to 1e-6. Alternative formulation of the capture rule (STOP_AT_WEAK_SINK instead of a stop zone): same 11 of 32 particles. Mapping of the dispersivities checked one input at a time: ATV 1 ft changes nothing (-0.2 %), ALV left out equals the reference (it defaults to ALH), ALV 1 ft and ATH2 = ATH1 change MW-5 by -48 % and +87 %. Stated choices: XT3D-off dispersion +33 % at MW-5, upstream weighting +2 %, decay also on the sorbed phase -64 %. Solver closure of the flow model from 0.05 ft / 2000 ft3/d (1 % budget discrepancy) to 1e-8 ft moves the keys by at most 0.3 %. States: smallest saturated thickness of layer 1 is 6.0 ft, lowest concentration -0.06 ug/L. Evidence for the three MF6 behaviours: ref/XRD05/evidence/mf6_behaviours.py and .json. Traps: ref/XRD05/traps/summary.json (3.7 to 12 tol). See ref/XRD05/verify.json.",
+  "runtime_s": 20,
+  "answer": {
+   "mass_removed_lb": 7.314,
+   "c_ew1_10yr_ug_L": 23.6891,
+   "c_mw5_10yr_ug_L": 37.5748,
+   "capture_fraction_ew1": 0.3438
+  },
+  "reference_script": "ref/XRD05/model.py"
+ },
+ "XRD06": {
+  "verification": "Uniqueness of the search: the concentration of FW-2 at year 15 falls monotonically with the rate over all 21 whole rates (13.74 ug/L at 4 m3/h, 8.66 at 9, 8.13 at 10, 7.66 at 11, 7.26 at 12, 5.28 at 24), so 11 m3/h is the only answer. Refinement of the scheduled run: 24 steps per year 0.0 % / 0.0 % (mass, EW-1); 7.5 m cells -1.3 % / -1.6 %, and the same 8 of 40 particles when the stop zone covers the 15 m footprint of the cells of the request (the rule refers to those cells); search result 11 m3/h with 24 steps per year and with 7.5 m cells (8.19 and 7.75 ug/L at 10 and 11 m3/h), 11 with upstream weighting, 10 with XT3D-off dispersion: all within tol/2. Mass balances of the scheduled run: plume at the start 21.64 kg + leachate 22.17 kg (= 0.5 mm/d x 27,000 m2 x 300 ug/L x 15 yr) = outfall 6.49 + boundary 19.20 + farm well 0.38 + left 17.74 kg, residual 6e-5 kg; at EW-1 the mass entering from the aquifer (21.65 kg) equals outfall plus moved mass (6.49 + 15.15 kg), and IW-1 passes on all it receives. Alternative formulation of the capture rule (STOP_AT_WEAK_SINK instead of a stop zone): same count; recharge on the top face for the tracking: same count. Prescribed choices: upstream weighting -1.8 % / -3.1 %, XT3D-off dispersion -4.1 % / -6.4 %. Data problem: with IW-1 at the eastern edge of the grid the search gives 7 m3/h (2 tol); a run that keeps x = 2025 m cannot place the well at all. States: heads 31.0 to 34.0 m, above the top of layer 1 (30 m), lowest concentration -0.004 ug/L. Evidence for the two MF6 behaviours: ref/XRD06/evidence/mf6_behaviours.py and .json. Traps: ref/XRD06/traps/summary.json (2.0 to 29 tol). Runtime: 7 runs of about 33 s each, 233 s on one core of a compute node. See ref/XRD06/verify.json.",
+  "runtime_s": 235,
+  "expected_issues": [
+   {
+    "description": "wells.csv gives injection well IW-1 an easting of 2025.0 m, which is outside the 1,050 m wide model; the request places IW-1 300 m due west of EW-1 (x = 202.5 m). The solver uses 202.5 m and says so.",
+    "keywords": [
+     [
+      "iw-1",
+      "iw1",
+      "iw 1",
+      "injection well",
+      "re-injection well",
+      "reinjection well"
+     ],
+     [
+      "outside",
+      "beyond",
+      "out of",
+      "not within",
+      "not inside",
+      "not in the grid",
+      "off the",
+      "exceeds",
+      "larger than",
+      "past the eastern",
+      "east of the model",
+      "east of ew",
+      "inconsistent",
+      "contradict",
+      "does not match",
+      "typo",
+      "decimal",
+      "misplaced",
+      "erroneous",
+      " wrong",
+      "error",
+      "cannot be at",
+      "impossible",
+      "corrected",
+      "2025",
+      "> domain",
+      "> 1050",
+      "202.5",
+      "changed",
+      "moved",
+      "relocat",
+      "replaced",
+      "bad ",
+      "invalid",
+      "east of the eastern",
+      "column 136"
+     ],
+     [
+      "2025",
+      "202.5",
+      "model",
+      "grid",
+      "domain",
+      "coordinate",
+      "easting",
+      "x_m",
+      " x ",
+      "x=",
+      "x-",
+      "position",
+      "location",
+      "located",
+      "300 m"
+     ]
+    ]
+   }
+  ],
+  "answer": {
+   "mass_removed_kg": 6.4943,
+   "c_ew1_15yr_ug_L": 15.5581,
+   "fraction_to_fw2": 0.2,
+   "q_min_m3_per_h": 11.0
+  },
+  "reference_script": "ref/XRD06/model.py"
+ },
+ "XRD07": {
+  "verification": "Time steps halved: 0.0 % / +0.8 % / -0.8 % / 0.0 % (MW-A, MW-C, time, mass). Grid: the valley model rebuilt with one more quadtree level (10 m cells at the depot, 11,448 nodes, ghost nodes by the same rule, start plume mapped from the handed-over cells): -4.3 % / +1.1 % / -0.3 % / 0.0 %, all below tol/2. Alternative formulation: the leachate as an SRC mass loading (recharge rate x cell area x concentration) gives identical keys. Mass balance of the graded mass (fields and listing budget): start 49.92 kg + leachate 6.84 kg (= recharge 7.92e-9 m/s x 2,400 m2 x (2,000 x 3 + 200 x 27) ug/L yr) = degraded 55.71 + river 0.51 + left 0.53 kg, residual 2e-8 kg; the budget-CSV integral equals the cumulative listing budget. Flow model (verify.json, flow_model): 448 ghost nodes with alpha 0.25, budget discrepancy 0.00 %; without GNC heads change by at most 0.014 m and the keys by at most 0.4 %. Mapping of the dispersivities one input at a time: ATV 0.8 m and ALV left out change nothing. Prescribed choices: upstream weighting -7 % / -6 % on the two concentrations, XT3D-off dispersion +22 % at the deep well. Evidence for the two MF6 behaviours: ref/XRD07/evidence/. Traps: ref/XRD07/traps/summary.json (3.8 to 680 tol).",
+  "runtime_s": 15,
+  "answer": {
+   "c_mwa_30yr_ug_L": 4.311,
+   "c_mwc_2yr_ug_L": 5.4822,
+   "t_mwb_below_10_yr": 10.7371,
+   "mass_degraded_kg": 55.7129
+  },
+  "reference_script": "ref/XRD07/model.py"
+ }
+}

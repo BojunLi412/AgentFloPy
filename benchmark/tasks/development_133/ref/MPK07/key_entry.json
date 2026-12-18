@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "gauge_flow_L_per_s": 67.29727174948906,
+  "well_water_level_m": 21.12869857109529
+ },
+ "reference_script": "ref/MPK07/model.py",
+ "verification": "Reference dx=10 m, 30 steps x1.1: 67.30 L/s, 21.129 m. Refinement: dx=25 67.27 L/s, 21.180 m; dx=5 67.31 L/s, 21.101 m; 90 steps x1.03 67.20 L/s, 21.125 m - max change 0.14 % and 0.05 m (< tol/2 = 1.5 %, 0.075 m). SFR balance at day 60: inflow 40.0 + net groundwater gain 2.30 + MVR 25.0 = 67.30 L/s = gauge flow. Traps: cell_head: gauge +0.00 L/s (0.0x tol), level +1.559 m (10.4x tol); iconvert0: gauge -12.81 L/s (6.3x tol), level -0.405 m (2.7x tol). Dropped trap: omitting SFR TIME_CONVERSION makes the steady period fail to converge here (not silent)."
+}

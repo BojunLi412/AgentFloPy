@@ -1,0 +1,95 @@
+{
+ "type": "FeatureCollection",
+ "name": "mill_creek_site",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "local plant grid, US survey feet, origin SW corner"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "creek_centreline",
+    "id": "Mill Creek"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      0.0,
+      1625.0
+     ],
+     [
+      4000.0,
+      1625.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "infiltration_basin",
+    "id": "HVF basin 2"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1950.0,
+       1100.0
+      ],
+      [
+       2150.0,
+       1100.0
+      ],
+      [
+       2150.0,
+       1250.0
+      ],
+      [
+       1950.0,
+       1250.0
+      ],
+      [
+       1950.0,
+       1100.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "monitoring_well",
+    "id": "BW-2",
+    "screen_mid_elev_ft": 510.0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2075.0,
+     1525.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "stream_gage",
+    "id": "Mill Ck at property line"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4000.0,
+     1625.0
+    ]
+   }
+  }
+ ]
+}

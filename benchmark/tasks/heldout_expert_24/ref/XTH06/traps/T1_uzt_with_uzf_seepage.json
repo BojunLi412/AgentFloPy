@@ -1,0 +1,54 @@
+{
+ "trap": "T1_uzt_with_uzf_seepage",
+ "trap_type": "mf6_behavior",
+ "description": "UZF transported with UZT: MF6 6.8.1 UZT has no term for UZF groundwater seepage (GWD) and SSM skips a UZF package that has an advanced transport package, so seepage removes water but no nitrate; seepage-cell concentrations build up and loads computed from them are wrong",
+ "variant": {
+  "use_uzt": true
+ },
+ "keys": {
+  "seepage_nitrate_fw_mgN_per_L": {
+   "value": 28.46870564592958,
+   "shift": 18.0490852140733,
+   "shift_over_tol": 43.30552473603353
+  },
+  "creek_inflow_nitrate_fw_mgN_per_L": {
+   "value": 13.649524252093943,
+   "shift": 7.9762503747492035,
+   "shift_over_tol": 28.118686131480487
+  },
+  "pw1_nitrate_mgN_per_L": {
+   "value": 13.65345846364411,
+   "shift": 3.4496849821152864e-12,
+   "shift_over_tol": 5.053203173835908e-12
+  },
+  "denitrification_kgN_per_yr": {
+   "value": 3724.852653773134,
+   "shift": 376.201653298167,
+   "shift_over_tol": 2.2468848097028156
+  }
+ },
+ "keys_beyond_tol": [
+  "seepage_nitrate_fw_mgN_per_L",
+  "creek_inflow_nitrate_fw_mgN_per_L",
+  "denitrification_kgN_per_yr"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "seepage_nitrate_fw_mgN_per_L": [
+   "rel",
+   0.04
+  ],
+  "creek_inflow_nitrate_fw_mgN_per_L": [
+   "rel",
+   0.05
+  ],
+  "pw1_nitrate_mgN_per_L": [
+   "rel",
+   0.05
+  ],
+  "denitrification_kgN_per_yr": [
+   "rel",
+   0.05
+  ]
+ }
+}

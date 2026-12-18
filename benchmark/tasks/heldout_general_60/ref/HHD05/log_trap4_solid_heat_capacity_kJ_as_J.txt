@@ -1,0 +1,12 @@
+srun: job 13826949 queued and waiting for resources
+srun: job 13826949 has been allocated resources
+---------------------------------------
+Begin Slurm Prolog: Oct-03-2026 11:48:26
+Job ID:    13826949
+User ID:   user
+Account:   SLURM_ACCOUNT
+Job name:  bash
+Partition: cpu-small
+QOS:       embers
+---------------------------------------
+trap4_solid_heat_capacity_kJ_as_J {'pond_temp_3yr_C': 24.21404827989947, 'well_temp_3yr_C': 21.51623590560691, 'evap_heat_loss_MW': 15.334375, 'lakebed_conduction_MW': 0.0029253072707811564, 'seepage_advective_energy_MW': 6.077241471400306, 'stage_m': 101.92899633085506, 'seepage_m3d': 5182.760682228475, 'weir_outflow_m3d': 28837.23931777252, 'npond_cells': 192}

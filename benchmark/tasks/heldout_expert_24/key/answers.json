@@ -1,0 +1,1412 @@
+{
+ "XFW01": {
+  "answer": {
+   "pw3_level_ft": 48.379,
+   "pw3_upper_sand_pct": 26.331,
+   "mw1_drawdown_ft": 4.4373,
+   "mw2_drawdown_ft": 7.5144
+  },
+  "reference_script": "ref/XFW01/model.py",
+  "verification": "Refinement/alternative runs (ref/XFW01/verify.py -> ref/XFW01/verification.json): dt_4_steps_per_day: max |shift|/tol = 0.052; grid_33ft: max |shift|/tol = 0.077; newton: max |shift|/tol = 0.012; no_well_storage: max |shift|/tol = 0.000; strt_100: max |shift|/tol = 0.000. Hand/independent checks: {\"r0_ft\": 19.947114020071634, \"C_upper\": 871.6973246629989, \"C_lower\": 2350.0139948536935, \"h_cell_upper\": 99.24893973130894, \"h_cell_lower\": 89.11262098137998, \"h_well\": 48.3792961001196, \"q_upper_model\": 34213.19575952357, \"q_upper_hand_cu_h2_minus_60\": 34213.19575964128, \"q_lower_model\": 95723.88352773359, \"q_lower_hand_cl_h4_minus_hw\": 95723.88352788404, \"pump_rate_model\": 129937.5, \"pump_rate_from_meter_ft3d\": 129937.500432, \"upper_pct_hand\": 26.330501699581347, \"max_abs_budget_discrepancy_pct\": 0.0}",
+  "trap_runs": [
+   "T1_maw_cumulative_partial_screen: mf6_behavior max|shift|/tol = 21.833",
+   "T2_maw_no_flow_correction: mf6_behavior max|shift|/tol = 3.447",
+   "T3_maw_pw1_not_listed_after_shutdown: mf6_behavior max|shift|/tol = 15.061",
+   "T4_sto_period1_default_transient: mf6_behavior max|shift|/tol = 10.551",
+   "T5_obs_drawdown_type: mf6_behavior max|shift|/tol = 22.781",
+   "T6_mw2_screen_depths_used_as_elevations: data_issue max|shift|/tol = 13.464",
+   "T8_clay_kv_cm_s_without_cm_to_ft: unit_conversion max|shift|/tol = 8.931",
+   "T9_cell_head_as_well_level: cell_vs_wellbore max|shift|/tol = 50.87"
+  ],
+  "evidence_models": "ref/XFW01/traps/evidence/"
+ },
+ "XFW02": {
+  "answer": {
+   "gauge_baseline_cfs": 14.9447,
+   "gauge_depth_baseline_ft": 1.1945,
+   "max_rate_gpm": 814.1,
+   "depletion_pct_at_max": 57.586
+  },
+  "reference_script": "ref/XFW02/model.py",
+  "verification": "Refinement/alternative runs (ref/XFW02/verify.py -> ref/XFW02/verification.json): dt_240_steps: max |shift|/tol = 0.028; newton: max |shift|/tol = 0.240; grid_83ft: max |shift|/tol = 0.378. Hand/independent checks: {\"sfr_mass_balance_gauge_cfs\": 14.944745024465883, \"model_gauge_cfs\": 14.9447, \"manning_depth_hand_ft (composite conveyance, ft-s)\": 1.1948800725394793, \"model_depth_ft\": 1.1945, \"glover_depletion_pct\": 60.42467804982703, \"glover_inputs\": {\"distance_ft\": 1602.2175457229723, \"T_ft2d\": 7166.985825209302, \"Sy\": 0.18, \"t_d\": 120.0}, \"model_depletion_pct\": 57.586}",
+  "trap_runs": [
+   "T1_sfr_no_length_conversion: mf6_behavior max|shift|/tol = 7.56",
+   "T2_xs_stations_in_feet_as_xfraction: mf6_behavior max|shift|/tol = 29.987",
+   "T3_sto_period1_default_transient: mf6_behavior max|shift|/tol = 72.651",
+   "T4_wel_silently_dropped_in_dry_cell_search: mf6_behavior max|shift|/tol = 97.82",
+   "T5_streambed_K_m_per_d_as_ft_per_d: unit_conversion max|shift|/tol = 10.793",
+   "T6_single_time_step_season: time_discretization max|shift|/tol = 6.725",
+   "T7_well_row_counted_from_south: grid_numbering max|shift|/tol = 3.566"
+  ],
+  "evidence_models": "ref/XFW02/traps/evidence/"
+ },
+ "XFW03": {
+  "answer": {
+   "lake_stage_oct31_ft": 1047.622,
+   "outlet_cessation_day": 96.0,
+   "brook_gauge_jun15_cfs": 1.3982,
+   "lake_net_gw_inflow_acft_jun_sep": 90.67
+  },
+  "reference_script": "ref/XFW03/model.py",
+  "verification": "Refinement/alternative runs (ref/XFW03/verify.py -> ref/XFW03/verification.json): dt_6h: max |shift|/tol = 0.333; newton: max |shift|/tol = 0.004; grid_83ft: max |shift|/tol = 0.335. Hand/independent checks: {\"lak_budget_terms_jun_sep_acft\": {\"GWF\": 90.6744950193527, \"RAINFALL\": 23.43510866238136, \"EVAPORATION\": -110.29148014233222, \"RUNOFF\": 0.0, \"EXT-INFLOW\": 129.12396694214877, \"WITHDRAWAL\": -145.1900826446281, \"EXT-OUTFLOW\": 2.0525276407590256e-12, \"STORAGE\": 62.43575757246095, \"CONSTANT\": 0.0, \"FROM-MVR\": 0.0, \"TO-MVR\": -50.187831107228185}, \"lak_budget_sum_acft (should be ~0; STORAGE included)\": -6.569784265053613e-05, \"gw_term_jun_sep_acft\": 90.6744950193527, \"model_key_net_gw_inflow_acft\": 90.67, \"oct31_stage_ft\": 1047.622007597365, \"oct31_outflow_model_cfs\": 1.6693634497347363, \"oct31_outflow_weir_hand_cfs\": 1.6693634497254033}",
+  "trap_runs": [
+   "T1_lak_weir_time_conversion_only: mf6_behavior max|shift|/tol = 2.865",
+   "T2_mvr_june_block_without_lake_mover: mf6_behavior max|shift|/tol = 9.391",
+   "T3_sto_period1_default_transient: mf6_behavior max|shift|/tol = 7.987",
+   "T4_weir_width_metres_as_feet: unit_conversion max|shift|/tol = 6.895",
+   "T5_pan_coefficient_omitted: default_values max|shift|/tol = 2.199",
+   "T6_monthly_time_steps: time_discretization max|shift|/tol = 18.554",
+   "T7_lak_obs_sign_as_inflow: sign_convention max|shift|/tol = 40.0"
+  ],
+  "evidence_models": "ref/XFW03/traps/evidence/"
+ },
+ "XFW04": {
+  "answer": {
+   "arrival_day_mwb": 50.0,
+   "peak_rise_mwb_m": 0.9565,
+   "peak_day_mwb": 100.0,
+   "riparian_gwet_yr2_m3": 346609.8
+  },
+  "reference_script": "ref/XFW04/model.py",
+  "verification": "Refinement/alternative runs (ref/XFW04/verify.py -> ref/XFW04/verification.json): dt_12h: max |shift|/tol = 0.042; grid_16m: max |shift|/tol = 0.432; waves_7_40: max |shift|/tol = 0.008; waves_30_100: max |shift|/tol = 0.000. Hand/independent checks: {\"uzf_2yr_volumes_m3\": {\"INFILTRATION\": 809342.705544168, \"GWF\": -760085.0724610637, \"STORAGE\": 12341.57279391263, \"UZET\": -61599.30585634511, \"REJ-INF\": 0.0}, \"uzf_closure_m3\": -0.09997932820988353, \"front_velocity_m_per_d\": 1.1980058779971647, \"uz_thickness_below_basin_m\": 28.684242175627105, \"front_arrival_day_analytic\": 23.94332340303842, \"note\": \"MW-B lies 175 m down-gradient of the basin edge; its 0.5-m rise follows the front arrival by the lateral spreading time\", \"model_basin_recharge_arrival_day\": 24.0, \"model_basin_recharge_arrival_def\": \"first day the recharge to GWF from the 8 basin UZF columns (layers 1+2) exceeds twice its pre-operation value\"}",
+  "trap_runs": [
+   "T1_uzf_top_layer_only_standard: mf6_behavior max|shift|/tol = 999.0",
+   "T2_uzf_top_layer_only_newton: mf6_behavior max|shift|/tol = 1.353",
+   "T3_thti_dry_profile: mf6_behavior max|shift|/tol = 3.333",
+   "T4_simulate_et_without_linear_gwet: mf6_behavior max|shift|/tol = 5.0",
+   "T6_basin_rate_ft_as_m: unit_conversion max|shift|/tol = 4.355",
+   "T7_monthly_time_steps: time_discretization max|shift|/tol = 3.333"
+  ],
+  "evidence_models": "ref/XFW04/traps/evidence/"
+ },
+ "XFW05": {
+  "answer": {
+   "pz1_dh_ss_ft": 1.3721,
+   "pz1_dd_90d_ft": 8.5467,
+   "pz1_dd_2yr_ft": 12.7223
+  },
+  "reference_script": "ref/XFW05/model.py",
+  "verification": "Refinement/alternative runs (ref/XFW05/verify.py -> ref/XFW05/verification.json): dt_90_90: max |shift|/tol = 0.157; grid_fine_x3: max |shift|/tol = 0.248; dis_uniform_125ft: max |shift|/tol = 0.321. Hand/independent checks: {\"h1_ss\": 964.1612385814576, \"h2_ss\": 962.7891108477102, \"q_down_model_ft3d\": 17.6634667755356, \"q_down_hand_variablecv_ft3d\": 17.6634667730437, \"q_down_if_constant_cv_ft3d\": 7.132912114003188}",
+  "trap_runs": [
+   "T1_no_variablecv: mf6_behavior max|shift|/tol = 20.251",
+   "T2_no_ss_confined_only: mf6_behavior max|shift|/tol = 4.471",
+   "T3_sto_period1_default_transient: mf6_behavior max|shift|/tol = 8.694",
+   "T4_obs_drawdown_type: mf6_behavior max|shift|/tol = 5.662",
+   "T5_vka_ratio_inverted: unit_conversion max|shift|/tol = 13.72",
+   "T6_one_step_first_90_days: time_discretization max|shift|/tol = 3.696"
+  ],
+  "evidence_models": "ref/XFW05/traps/evidence/"
+ },
+ "XFW06": {
+  "answer": {
+   "k_fault_ft_per_d": 0.020321,
+   "spring_flow_ss_cfs": 1.2272,
+   "spring_flow_2yr_cfs": 1.1042,
+   "mw5_drawdown_2yr_ft": 1.3505
+  },
+  "reference_script": "ref/XFW06/model.py",
+  "verification": "Refinement/alternative runs (ref/XFW06/verify.py -> ref/XFW06/verification.json): dt_72_steps: max |shift|/tol = 0.210; newton: max |shift|/tol = 0.478; grid_fine: max |shift|/tol = 0.439. Hand/independent checks: {\"synthetic_true_k_fault\": 0.02, \"fitted_k_fault\": 0.020321, \"rmse_profile_ft\": {\"0.0100\": 2.3266, \"0.0150\": 1.0926, \"0.0180\": 0.4709, \"0.0203\": 0.1496, \"0.0230\": 0.4958, \"0.0260\": 0.9664, \"0.0300\": 1.5384}, \"spring_flow_ss_hand_cfs\": 1.2272290468827862, \"spring_flow_2yr_hand_cfs\": 1.1042035682549738, \"spring_flow_ss_model_cfs\": 1.2272, \"spring_flow_2yr_model_cfs\": 1.1042, \"max_abs_budget_discrepancy_pct\": 0.0}",
+  "trap_runs": [
+   "T1_hfb_year2_block_without_fault: mf6_behavior max|shift|/tol = 129.791",
+   "T2_obs_drawdown_type: mf6_behavior max|shift|/tol = 8.375",
+   "T3_sto_period1_default_transient: mf6_behavior max|shift|/tol = 32.912",
+   "T4_fault_K_entered_as_hydchr: unit_conversion max|shift|/tol = 9.5",
+   "T5_mw11_metres_uncorrected: data_issue max|shift|/tol = 16.32",
+   "T6_layer2_storativity_as_ss: storage_setting max|shift|/tol = 9.786"
+  ],
+  "evidence_models": "ref/XFW06/traps/evidence/"
+ },
+ "XPS01": {
+  "answer": {
+   "frac_pw1_by_end_2024": 0.1259,
+   "frac_pw1_ultimate": 0.2244,
+   "median_tt_pw1_yr": 9.634,
+   "frac_river_ultimate": 0.1726,
+   "area_10yr_pw1_acres": 76.6
+  },
+  "issues_expected": [],
+  "tol": {
+   "frac_pw1_by_end_2024": [
+    "abs",
+    0.015
+   ],
+   "frac_pw1_ultimate": [
+    "abs",
+    0.015
+   ],
+   "median_tt_pw1_yr": [
+    "rel",
+    0.05
+   ],
+   "frac_river_ultimate": [
+    "abs",
+    0.03
+   ],
+   "area_10yr_pw1_acres": [
+    "rel",
+    0.08
+   ]
+  },
+  "reference_script": "ref/XPS01/model.py",
+  "verification": "ref/XPS01/verify.py -> verification.json. (1) Grid refinement 50 m -> 25 m (same release points): every key changes < tol/2 (max 0.41 tol, river fraction 0.1726 -> 0.1848). (2) Time-step refinement 1 -> 4 steps per monthly stress period: <= 0.03 tol. (3) Alternative formulation: PRT coupled through a GWF-PRT exchange in the same simulation instead of FMI from the archived files: identical answers. (4) Balances: GWF budget discrepancy 0.00 % in every period; all 985 particles terminate (815 in no-exit cells = wells/east boundary, 170 through the river bed), none time out.",
+  "verification_details": "ref/XPS01/verification.json",
+  "trap_results": {
+   "T1_rch_distributed": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "frac_pw1_by_end_2024": 8.393,
+     "frac_pw1_ultimate": 14.96,
+     "median_tt_pw1_yr": null,
+     "frac_river_ultimate": 20.813,
+     "area_10yr_pw1_acres": 12.5
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T2_riv_distributed_stop": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "frac_pw1_by_end_2024": 0.0,
+     "frac_pw1_ultimate": 0.0,
+     "median_tt_pw1_yr": 0.0,
+     "frac_river_ultimate": 9.103,
+     "area_10yr_pw1_acres": 0.0
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T3_release_fill_forward": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "frac_pw1_by_end_2024": 6.48,
+     "frac_pw1_ultimate": 1.067,
+     "median_tt_pw1_yr": 0.897,
+     "frac_river_ultimate": 1.203,
+     "area_10yr_pw1_acres": 1779.9
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T4_no_extension": {
+    "trap_type": "default_values",
+    "shift_over_tol": {
+     "frac_pw1_by_end_2024": 0.0,
+     "frac_pw1_ultimate": 6.567,
+     "median_tt_pw1_yr": 2.778,
+     "frac_river_ultimate": 0.0,
+     "area_10yr_pw1_acres": 0.0
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T5_extend_last_transient_step": {
+    "trap_type": "time_discretization",
+    "shift_over_tol": {
+     "frac_pw1_by_end_2024": 0.0,
+     "frac_pw1_ultimate": 1.56,
+     "median_tt_pw1_yr": 0.552,
+     "frac_river_ultimate": 0.0,
+     "area_10yr_pw1_acres": 0.0
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T6_travel_time_from_sim_time": {
+    "trap_type": "output_extraction",
+    "shift_over_tol": {
+     "frac_pw1_by_end_2024": 0.0,
+     "frac_pw1_ultimate": 0.0,
+     "median_tt_pw1_yr": 2.076,
+     "frac_river_ultimate": 0.0,
+     "area_10yr_pw1_acres": 3.629
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T7_riv_distributed_passthrough": {
+    "trap_type": "weak_sink",
+    "shift_over_tol": {
+     "frac_pw1_by_end_2024": 0.0,
+     "frac_pw1_ultimate": 0.0,
+     "median_tt_pw1_yr": 0.0,
+     "frac_river_ultimate": 5.753,
+     "area_10yr_pw1_acres": 0.0
+    },
+    "moves_a_key_beyond_tol": true
+   }
+  }
+ },
+ "XPS02": {
+  "answer": {
+   "toe_2024_m": 24.7,
+   "year_pumped_exceeds_250": 2035.91,
+   "chloride_pumped_2039_mgL": 594.9,
+   "toe_2039_m": 164.6
+  },
+  "issues_expected": [],
+  "tol": {
+   "toe_2024_m": [
+    "abs",
+    8.0
+   ],
+   "year_pumped_exceeds_250": [
+    "abs",
+    1.7
+   ],
+   "chloride_pumped_2039_mgL": [
+    "rel",
+    0.26
+   ],
+   "toe_2039_m": [
+    "abs",
+    10.0
+   ]
+  },
+  "reference_script": "ref/XPS02/model.py",
+  "verification": "ref/XPS02/verify.py -> verification.json. (1) Grid refinement 25 m x 2.5 m -> 12.5 m x 1.25 m (same 1990 field mapped to the fine grid): toe 2024 24.7 -> 27.3 m, exceedance 2035.91 -> 2035.09, chloride 2039 594.9 -> 671.0 mg/L, toe 2039 164.6 -> 168.2 m (max 0.49 tol). (2) Time steps 1 -> 2 per month: <= 0.04 tol. (3) Consistency of the supplied initial field: without pumping the toe stays at -291.3/-291.2/-291.2 m in 1990/2024/2039 (the field is a converged equilibrium of the model; it was generated by a 400-yr spin-up with 0.25-yr steps, identical to 0.5-yr steps). (4) Salt mass balance: GWT budget discrepancy 0.00 %.",
+  "verification_details": "ref/XPS02/verification.json",
+  "trap_results": {
+   "T1_seawat_freshwater_heads": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "toe_2024_m": 13.9,
+     "year_pumped_exceeds_250": 5.376,
+     "chloride_pumped_2039_mgL": 8.997,
+     "toe_2039_m": 12.3
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T2_ghb_aux_not_buy_species": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "toe_2024_m": 5.125,
+     "year_pumped_exceeds_250": 2.335,
+     "chloride_pumped_2039_mgL": 3.162,
+     "toe_2039_m": 5.3
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T3_ghb_elevation_default": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "toe_2024_m": 1.45,
+     "year_pumped_exceeds_250": 0.771,
+     "chloride_pumped_2039_mgL": 0.818,
+     "toe_2039_m": 1.53
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T4_atv_for_vertical_transverse": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "toe_2024_m": 26.375,
+     "year_pumped_exceeds_250": null,
+     "chloride_pumped_2039_mgL": 3.844,
+     "toe_2039_m": 25.43
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T5_seafloor_conductance_area": {
+    "trap_type": "package_geometry",
+    "shift_over_tol": {
+     "toe_2024_m": 34.5,
+     "year_pumped_exceeds_250": 11.694,
+     "chloride_pumped_2039_mgL": 24.37,
+     "toe_2039_m": 18.66
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T6_density_slope_tds": {
+    "trap_type": "density_units",
+    "shift_over_tol": {
+     "toe_2024_m": 25.337,
+     "year_pumped_exceeds_250": null,
+     "chloride_pumped_2039_mgL": 3.846,
+     "toe_2039_m": 24.71
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T7_top_screen_cell": {
+    "trap_type": "output_extraction",
+    "shift_over_tol": {
+     "toe_2024_m": 0.0,
+     "year_pumped_exceeds_250": null,
+     "chloride_pumped_2039_mgL": 3.745,
+     "toe_2039_m": 0.0
+    },
+    "moves_a_key_beyond_tol": true
+   }
+  }
+ },
+ "XPS03": {
+  "answer": {
+   "ext_compaction_1950_2020_ft": 9.6941,
+   "subsidence_1950_2020_ft": 12.3008,
+   "ext_compaction_2012_2016_ft": 1.3766,
+   "ext_compaction_2016_2020_ft": -0.0967,
+   "clay_compaction_1950_2020_ft": 0.6394
+  },
+  "issues_expected": [
+   "hydrograph.csv: depth_to_water_ft column is in metres (1950 value 6.10 = 20 ft, consistent with the stated 1950 head of 100 ft amsl); converted to feet"
+  ],
+  "tol": {
+   "ext_compaction_1950_2020_ft": [
+    "rel",
+    0.05
+   ],
+   "subsidence_1950_2020_ft": [
+    "rel",
+    0.05
+   ],
+   "ext_compaction_2012_2016_ft": [
+    "rel",
+    0.06
+   ],
+   "ext_compaction_2016_2020_ft": [
+    "abs",
+    0.025
+   ],
+   "clay_compaction_1950_2020_ft": [
+    "rel",
+    0.1
+   ]
+  },
+  "reference_script": "ref/XPS03/model.py",
+  "verification": "ref/XPS03/verify.py -> verification.json. (1) Time-step refinement 12 -> 24 steps per year: <= 0.12 tol. (2) Clay discretization 6 -> 12 -> 24 layers: <= 0.29 tol (clay key 0.6394 -> 0.6272 -> 0.6212 ft). (3) NDELAYCELLS 19 -> 39: <= 0.02 tol. (4) Analytical check of the head-based formulation: no-delay interbed and coarse-grained compaction of both lower-aquifer layers computed by hand from the corrected hydrograph (running-minimum preconsolidation head, constant Ske/Skv) agree with the MF6 CSUB observations at every annual measurement to < 1.6e-5 ft (2020: 3.93210 vs 3.93211 ft and 1.31070 vs 1.31070 ft).",
+  "verification_details": "ref/XPS03/verification.json",
+  "trap_results": {
+   "T1_chd_in_interbed_cells": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "ext_compaction_1950_2020_ft": 18.681,
+     "subsidence_1950_2020_ft": 18.96,
+     "ext_compaction_2012_2016_ft": 16.238,
+     "ext_compaction_2016_2020_ft": 3.9,
+     "clay_compaction_1950_2020_ft": 0.0
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T2_effective_stress_formulation": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "ext_compaction_1950_2020_ft": 8.4,
+     "subsidence_1950_2020_ft": 8.093,
+     "ext_compaction_2012_2016_ft": 10.462,
+     "ext_compaction_2016_2020_ft": 1.748,
+     "clay_compaction_1950_2020_ft": 3.241
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T3_absolute_pch_as_offset": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "ext_compaction_1950_2020_ft": 2.538,
+     "subsidence_1950_2020_ft": 2.459,
+     "ext_compaction_2012_2016_ft": 0.047,
+     "ext_compaction_2016_2020_ft": 0.08,
+     "clay_compaction_1950_2020_ft": 3.746
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T4_hydrograph_units_not_corrected": {
+    "trap_type": "data_issue",
+    "shift_over_tol": {
+     "ext_compaction_1950_2020_ft": 16.501,
+     "subsidence_1950_2020_ft": 16.496,
+     "ext_compaction_2012_2016_ft": 11.32,
+     "ext_compaction_2016_2020_ft": 2.664,
+     "clay_compaction_1950_2020_ft": 8.266
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T5_delay_beds_lumped": {
+    "trap_type": "package_geometry",
+    "shift_over_tol": {
+     "ext_compaction_1950_2020_ft": 4.548,
+     "subsidence_1950_2020_ft": 3.584,
+     "ext_compaction_2012_2016_ft": 4.945,
+     "ext_compaction_2016_2020_ft": 4.816,
+     "clay_compaction_1950_2020_ft": 0.0
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T6_landsurface_as_extensometer": {
+    "trap_type": "output_extraction",
+    "shift_over_tol": {
+     "ext_compaction_1950_2020_ft": 5.378,
+     "subsidence_1950_2020_ft": 0.0,
+     "ext_compaction_2012_2016_ft": 0.0,
+     "ext_compaction_2016_2020_ft": 0.0,
+     "clay_compaction_1950_2020_ft": 0.0
+    },
+    "moves_a_key_beyond_tol": true
+   }
+  },
+  "alternative_answers": [
+   {
+    "answer": {
+     "ext_compaction_1950_2020_ft": 9.988,
+     "subsidence_1950_2020_ft": 12.5947,
+     "ext_compaction_2012_2016_ft": 1.4727,
+     "ext_compaction_2016_2020_ft": -0.0847,
+     "clay_compaction_1950_2020_ft": 0.9333
+    },
+    "applies_to_text_sha1": [
+     "31eddf7cbce0d2dbbbe98df8bdf8bf044979a117"
+    ],
+    "note": "second defensible reading of the original text (second review 2026-10-07, review/refcheck_2026-10-07/expert/report.md); accepted only for runs that were given the original text"
+   }
+  ]
+ },
+ "XPS04": {
+  "answer": {
+   "maw_head_rise_m": 13.162,
+   "ow1_head_rise_m": 3.102,
+   "temp_top_8m_C": 58.89,
+   "r_37p5C_mid_m": 20.45,
+   "temp_caprock_4m_C": 16.66
+  },
+  "issues_expected": [],
+  "tol": {
+   "maw_head_rise_m": [
+    "rel",
+    0.05
+   ],
+   "ow1_head_rise_m": [
+    "rel",
+    0.06
+   ],
+   "temp_top_8m_C": [
+    "abs",
+    1.0
+   ],
+   "r_37p5C_mid_m": [
+    "rel",
+    0.04
+   ],
+   "temp_caprock_4m_C": [
+    "abs",
+    0.3
+   ]
+  },
+  "reference_script": "ref/XPS04/model.py",
+  "verification": "ref/XPS04/verify.py -> verification.json. (1) Grid refinement: a finer telescoping grid (0.5-m cells out to 6.75 m, growth 1.1, max 20 m; ~250k cells), keys evaluated at the same physical points: every key changes < tol/2 (max 0.38 tol: OW-1 head 3.102 -> 3.031 m, MAW head 13.16 -> 13.37 m, 37.5 C radius 20.45 -> 20.19 m). (2) Time steps 0.5 d -> 0.25 d: <= 0.05 tol. (3) Alternative formulation: injection temperature given to GWE through an SSM auxiliary on the MAW instead of MWE RATE: identical (<= 0.002 tol). (4) Balances: GWF and GWE budget discrepancies 0.00 %; injected energy (MWE, 8.644e12 J) = stored (6.487e12 J) + exported through the boundary (2.157e12 J).",
+  "verification_details": "ref/XPS04/verification.json",
+  "trap_results": {
+   "T1_mwe_temperature_keyword": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "maw_head_rise_m": 8.48,
+     "ow1_head_rise_m": 1.783,
+     "temp_top_8m_C": 57.81,
+     "r_37p5C_mid_m": null,
+     "temp_caprock_4m_C": 7.233
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T2_maw_without_energy_source": {
+    "trap_type": "missing_ssm",
+    "shift_over_tol": {
+     "maw_head_rise_m": 6.668,
+     "ow1_head_rise_m": 1.712,
+     "temp_top_8m_C": 58.3,
+     "r_37p5C_mid_m": null,
+     "temp_caprock_4m_C": 7.333
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T3_vsc_species_name": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "maw_head_rise_m": 10.606,
+     "ow1_head_rise_m": 0.051,
+     "temp_top_8m_C": 0.04,
+     "r_37p5C_mid_m": 0.171,
+     "temp_caprock_4m_C": 0.033
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T4_maw_fluid_density_missing": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "maw_head_rise_m": 3.741,
+     "ow1_head_rise_m": 0.385,
+     "temp_top_8m_C": 0.68,
+     "r_37p5C_mid_m": 1.834,
+     "temp_caprock_4m_C": 0.3
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T5_thermal_conductivity_W": {
+    "trap_type": "unit_conversion",
+    "shift_over_tol": {
+     "maw_head_rise_m": 0.006,
+     "ow1_head_rise_m": 0.059,
+     "temp_top_8m_C": 0.41,
+     "r_37p5C_mid_m": 0.196,
+     "temp_caprock_4m_C": 5.533
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T6_cell_head_for_well": {
+    "trap_type": "cell_vs_wellbore",
+    "shift_over_tol": {
+     "maw_head_rise_m": 4.943,
+     "ow1_head_rise_m": 0.0,
+     "temp_top_8m_C": 0.0,
+     "r_37p5C_mid_m": 0.0,
+     "temp_caprock_4m_C": 0.0
+    },
+    "moves_a_key_beyond_tol": true
+   }
+  }
+ },
+ "XPS05": {
+  "answer": {
+   "tce_supply_well_2025_ugL": 12.91,
+   "crossfault_flow_m3d": 844.7,
+   "frac_crossfault_into_lower_sand": 0.1578,
+   "tce_mass_crossed_fault_kg": 285.99
+  },
+  "issues_expected": [
+   "site_features.csv: TCE source concentration labelled 5000 mg/L exceeds TCE solubility (~1100 mg/L); treated as 5000 ug/L"
+  ],
+  "tol": {
+   "tce_supply_well_2025_ugL": [
+    "rel",
+    0.5
+   ],
+   "crossfault_flow_m3d": [
+    "rel",
+    0.13
+   ],
+   "frac_crossfault_into_lower_sand": [
+    "abs",
+    0.05
+   ],
+   "tce_mass_crossed_fault_kg": [
+    "rel",
+    0.4
+   ]
+  },
+  "reference_script": "ref/XPS05/model.py",
+  "verification": "ref/XPS05/verify.py -> verification.json. (1) Alternative formulation: both blocks in ONE DISU model with explicit IHC=2 fault connections (disu_check.py): cross-fault flow 844.69 vs 844.7 m3/d, lower-sand fraction 0.15783 vs 0.1578. (2) Mass balance: integrated GWT-GWT exchange observations 285.99 kg = cumulative exchange term of the east GWT budget 285.99 kg = east storage gain + well + CHD outflow 285.99 kg. (3) Time steps 2 per month: <= 0.01 tol. (4) Grid refinement 25 m -> 12.5 m: flow 844.7 -> 897.4 m3/d (0.46 tol), fraction 0.158 -> 0.182 (0.48 tol), mass 286 -> 339 kg (0.45 tol), SW-1 TCE 12.9 -> 18.9 ug/L (0.70 tol: NOT below tol/2; the well concentration is still grid dependent at the fault window, tolerance widened to 50 %).",
+  "verification_details": "ref/XPS05/verification.json",
+  "trap_results": {
+   "T1_ihc1_for_juxtaposed_cells": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "tce_supply_well_2025_ugL": 4.232,
+     "crossfault_flow_m3d": 2.727,
+     "frac_crossfault_into_lower_sand": 0.304,
+     "tce_mass_crossed_fault_kg": 2.101
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T2_atv_for_vertical_transverse": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "tce_supply_well_2025_ugL": 1.057,
+     "crossfault_flow_m3d": 0.0,
+     "frac_crossfault_into_lower_sand": 0.0,
+     "tce_mass_crossed_fault_kg": 0.891
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T3_connect_by_unit": {
+    "trap_type": "exchange_setup",
+    "shift_over_tol": {
+     "tce_supply_well_2025_ugL": 2.0,
+     "crossfault_flow_m3d": 5.042,
+     "frac_crossfault_into_lower_sand": 3.156,
+     "tce_mass_crossed_fault_kg": 2.5
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T4_hwva_as_area": {
+    "trap_type": "exchange_setup",
+    "shift_over_tol": {
+     "tce_supply_well_2025_ugL": 3.822,
+     "crossfault_flow_m3d": 2.746,
+     "frac_crossfault_into_lower_sand": 0.05,
+     "tce_mass_crossed_fault_kg": 1.801
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T5_source_units_not_corrected": {
+    "trap_type": "data_issue",
+    "shift_over_tol": {
+     "tce_supply_well_2025_ugL": 1997.847,
+     "crossfault_flow_m3d": 0.0,
+     "frac_crossfault_into_lower_sand": 0.0,
+     "tce_mass_crossed_fault_kg": 2497.502
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T6_mass_from_final_rate": {
+    "trap_type": "output_extraction",
+    "shift_over_tol": {
+     "tce_supply_well_2025_ugL": 0.0,
+     "crossfault_flow_m3d": 0.0,
+     "frac_crossfault_into_lower_sand": 0.0,
+     "tce_mass_crossed_fault_kg": 2.254
+    },
+    "moves_a_key_beyond_tol": true
+   }
+  },
+  "alternative_answers": [
+   {
+    "answer": {
+     "tce_supply_well_2025_ugL": 2839.98,
+     "crossfault_flow_m3d": 844.7,
+     "frac_crossfault_into_lower_sand": 0.1578,
+     "tce_mass_crossed_fault_kg": 62917.848
+    },
+    "applies_to_text_sha1": [
+     "c0682e43b580689b58f1c3de03767e953acfbdad"
+    ],
+    "note": "second defensible reading of the original text (second review 2026-10-07, review/refcheck_2026-10-07/expert/report.md); accepted only for runs that were given the original text"
+   }
+  ]
+ },
+ "XPS06": {
+  "answer": {
+   "tds_pumped_10yr_mgL": 710.1,
+   "brine_inflow_10yr_m3d": 35.89,
+   "years_to_500_mgL": 5.52,
+   "z_1gL_below_well_10yr_m": -64.13
+  },
+  "issues_expected": [],
+  "tol": {
+   "tds_pumped_10yr_mgL": [
+    "rel",
+    0.08
+   ],
+   "brine_inflow_10yr_m3d": [
+    "rel",
+    0.09
+   ],
+   "years_to_500_mgL": [
+    "abs",
+    0.5
+   ],
+   "z_1gL_below_well_10yr_m": [
+    "abs",
+    1.0
+   ]
+  },
+  "reference_script": "ref/XPS06/model.py",
+  "verification": "ref/XPS06/verify.py -> verification.json. (1) Vertical refinement (every layer split in two): TDS 710.1 -> 719.3 mg/L, brine inflow +3.3 %, <= 0.37 tol. (2) Lateral refinement (rows/columns split in two): <= 0.48 tol. (3) Time steps 2 per month: <= 0.02 tol. (4) Salt mass balance: brine-boundary salt input 16,017.9 t = well removal 4,850.3 t + storage gain 11,167.7 t (closure 2 kg; budget discrepancy 0.00 %). (5) Boundary consistency: without pumping no brine enters (the point-water-head boundary drains 434 m3/d of fresh water downward), pumped TDS stays 0.",
+  "verification_details": "ref/XPS06/verification.json",
+  "trap_results": {
+   "T1_freshwater_equivalent_brine_head": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "tds_pumped_10yr_mgL": 115.005,
+     "brine_inflow_10yr_m3d": 1873.914,
+     "years_to_500_mgL": 10.02,
+     "z_1gL_below_well_10yr_m": 8.06
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T2_no_elevation_aux": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "tds_pumped_10yr_mgL": 6.913,
+     "brine_inflow_10yr_m3d": 8.554,
+     "years_to_500_mgL": null,
+     "z_1gL_below_well_10yr_m": 3.54
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T3_aux_name_not_buy_species": {
+    "trap_type": "mf6_behavior",
+    "shift_over_tol": {
+     "tds_pumped_10yr_mgL": 12.5,
+     "brine_inflow_10yr_m3d": 11.111,
+     "years_to_500_mgL": null,
+     "z_1gL_below_well_10yr_m": null
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T4_viscref_default": {
+    "trap_type": "default_values",
+    "shift_over_tol": {
+     "tds_pumped_10yr_mgL": 2.861,
+     "brine_inflow_10yr_m3d": 2.483,
+     "years_to_500_mgL": 3.14,
+     "z_1gL_below_well_10yr_m": 0.78
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T5_no_ssm_for_brine": {
+    "trap_type": "missing_ssm",
+    "shift_over_tol": {
+     "tds_pumped_10yr_mgL": 12.5,
+     "brine_inflow_10yr_m3d": 0.56,
+     "years_to_500_mgL": null,
+     "z_1gL_below_well_10yr_m": null
+    },
+    "moves_a_key_beyond_tol": true
+   },
+   "T6_top_screen_cell_concentration": {
+    "trap_type": "output_extraction",
+    "shift_over_tol": {
+     "tds_pumped_10yr_mgL": 12.178,
+     "brine_inflow_10yr_m3d": 0.0,
+     "years_to_500_mgL": null,
+     "z_1gL_below_well_10yr_m": 0.0
+    },
+    "moves_a_key_beyond_tol": true
+   }
+  }
+ },
+ "XSA01": {
+  "answer": {
+   "total_pumped_mgal": 380.346328437333,
+   "q_day61_gpm": 2379.3589291571943,
+   "q_day120_gpm": 2734.4474775739636,
+   "max_h_pz1_days31_60_ft": 83.69665690655094,
+   "pond_seepage_day120_gpm": 258.79026696627955
+  },
+  "reference_script": "ref/XSA01/model.py",
+  "verification": "Daily rule run with raw xmipy (writes WEL Q after prepare_solve). Alternative formulations: the same rule with modflowapi callbacks reproduces all keys exactly; replaying the logged daily rates as a WEL time series in a plain mf6 run (no API) reproduces them to <1e-8. Time-step refinement (two MF6 steps per day, decisions daily): max change 1.3e-04 relative. Grid refinement 3x (16.7-ft cells): total -0.62%, q61 -0.42%, q120 -0.60%, max head +0.019% (0.016 ft), pond seepage +1.63% (all < tol/2). Volume balance: list-file percent discrepancy 0.00 in every step. Physical check: layer-3 heads stay above its top (min 70.6 ft > 55 ft), layer-1 heads 96.0-99.8 ft (no drying, below land surface).",
+  "trap_runs": "ref/XSA01/traps/run_traps.py (results in traps/<n>_<name>/result.json)"
+ },
+ "XSA02": {
+  "answer": {
+   "inlet_m3": 1839.893567441761,
+   "net_drainage_m3": 829.5870461429392,
+   "h_mw_max_m": -0.34246525507580755,
+   "h_mw_min_m": -0.7792051964031973,
+   "weir_level_day122_m": -0.4747381320785329
+  },
+  "reference_script": "ref/XSA02/model.py",
+  "verification": "Daily weir rule run with raw xmipy, CHD HEAD written after prepare_time_step and before prepare_solve. Alternative formulations: writing HEAD after prepare_solve together with X of the CHD cells (modflowapi-compatible) gives identical keys; replaying the logged levels as a CHD time series in a plain mf6 run (no API) reproduces them to 1e-8. Time-step refinement (2 steps/day, daily decisions): inlet +100 m3 (+5.5 %), net drainage -19.6 m3 (-2.4 %), heads <=0.008 m, weir 0.001 m; (4 steps/day: inlet +9.3 %, net -3.6 %, heads <=0.012 m: still < tol/2). Grid refinement 2x: inlet +5.5 m3, net -2.1 m3, heads <=0.0035 m, weir 0.0026 m. List-file percent discrepancy 0.00 in every step; sensor heads stay between -0.78 and -0.34 m (below the surface, above the layer-1 bottom).",
+  "trap_runs": "ref/XSA02/traps/run_traps.py (results in traps/<n>_<name>/result.json)"
+ },
+ "XSA03": {
+  "answer": {
+   "total_pumped_acft": 2593.9824904233046,
+   "min_spring_cfs": 1.514751498757137,
+   "spring_jul31_cfs": 1.7938234260922332,
+   "factor_week_aug04": 0.8429254337704171,
+   "spring_dec31_cfs": 2.376553245081838
+  },
+  "reference_script": "ref/XSA03/model.py",
+  "verification": "Weekly rule run with raw xmipy (Q written every day after prepare_solve). Alternative formulation: replaying the applied daily rates as a STEPWISE WEL time series in a plain mf6 run (no API) reproduces all keys to <1e-6. Time-step refinement (2 steps/day): total -0.40 acft, spring values <=0.0007 cfs, factor -0.0002. Grid refinement 3x (166.7-ft cells, spring leakance per area kept): total +2.32 acft (+0.09 %), min spring +0.0003, Jul 31 +0.0028, factor +0.0017, Dec 31 +0.0213 cfs (all < tol/2). List-file percent discrepancy 0.00 in every step. Layer-2 heads stay above its top (min 846 ft > 820 ft); no dry cells. Planned total after the gallon correction = 2,835.1 acft.",
+  "trap_runs": "ref/XSA03/traps/run_traps.py (results in traps/<n>_<name>/result.json)"
+ },
+ "XSA04": {
+  "answer": {
+   "depletion_day120_cfs": 1.9621899219354013,
+   "depletion_volume_acft": 316.16986921750913,
+   "depth_gauge_ft": 0.7769774389271333,
+   "depth_outlet_ft": 0.7924991441450402,
+   "creek_gain_day120_cfs": 0.8289046740972781
+  },
+  "reference_script": "ref/XSA04/model.py",
+  "verification": "Reference in ft-days with DFW LENGTH_CONVERSION 3.28081, TIME_CONVERSION 86400 and the ZDG roughness divided by 3.28081**(1/3) x 86400 (ZDG ignores the DFW conversions). Alternative formulations: the same model in SI m-seconds (no conversion factors) and in ft-seconds give identical keys (max rel. change 3.4e-06 and 2.5e-06). Analytical check: outlet depth 0.7925 ft vs Manning normal depth for the outflow 15.425 cfs with MF6's sub-section (composite) conveyance 0.7924 ft (the single-section formula would give 0.8063 ft). Time-step refinement (0.5 d): <=0.15 % on depletion and depths, creek gain -0.83%. Grid refinement 3x (166.7-ft cells, reaches re-intersected): depletion -2.50%, volume -3.59%, depths +0.07% / +0.19%, gain +6.04% (all < tol/2). Creek budget: depletion = gain(base) - gain(pumped) at day 120.",
+  "trap_runs": "ref/XSA04/traps/run_traps.py (results in traps/<n>_<name>/result.json)"
+ },
+ "XSA05": {
+  "answer": {
+   "peak_outflow_cfs": 17.167404914059517,
+   "time_of_peak_min": 65.0,
+   "runoff_depth_in": 0.9516495459808262,
+   "infiltration_depth_in": 1.4784225488507798,
+   "max_depth_outlet_in": 1.2476768569690648
+  },
+  "reference_script": "ref/XSA05/model.py",
+  "verification": "Reference in SI m-seconds (no Manning or gravity conversion needed). Alternative formulation: the same model in ft-seconds with LENGTH_CONVERSION 3.28081 and the CDB width multiplied by sqrt(32.174/9.80665) gives identical keys (max rel. change 2.3e-05). Water balance: rain 2.4300 in = runoff 0.9516 + infiltration 1.4784 + end storage -2.5e-05; GWF storage gain 1.4784 in = infiltration. Time-step refinement: 15-s steps peak +1.98%, outlet depth +1.87%; 60-s steps peak -3.43%; volumes <=0.4 %; time of peak unchanged (65.0 min). Grid refinement (10-ft cells on the generating surface): peak +3.09%, runoff +0.93%, infiltration -0.60%, outlet depth +5.49%, time of peak unchanged (all < tol/2).",
+  "trap_runs": "ref/XSA05/traps/run_traps.py (results in traps/<n>_<name>/result.json)"
+ },
+ "XSA06": {
+  "answer": {
+   "headgate_volume_acft": 202.00925719932994,
+   "seepage_volume_acft": 29.418410465891448,
+   "headgate_q_hour72_cfs": 34.37121221735779,
+   "gauge_depth_hour72_ft": 2.1731977631422694,
+   "tail_depth_hour72_ft": 0.7341147512842241
+  },
+  "reference_script": "ref/XSA06/model.py",
+  "verification": "Reference in SI m-seconds run with raw xmipy on the develop-build libmf6 (FLW Q written after prepare_solve). Alternative formulations: replaying the logged gate flows as a STEPWISE FLW time series in a plain develop-build mf6 run (no API) reproduces all keys to 1e-12; ft-seconds with the CDB width scaled by sqrt(32.174/9.80665) gives tail depth -0.91% (exact only for rectangles) and <0.02 % elsewhere. Seepage from the CHF water balance (29.4184 acft) equals the CHF-GWF term of the GWF list budget (29.4184 acft). Time-step refinement (15-min steps, hourly decisions): volume +0.95%, seepage +0.62%, others <0.03 %. Grid refinement 3x (133-ft cells and reaches): volume -0.80%, seepage -6.09%, gate flow -0.70%, gauge depth +0.44%, tail depth -0.017% (all < tol/2).",
+  "trap_runs": "ref/XSA06/traps/run_traps.py (results in traps/<n>_<name>/result.json)"
+ },
+ "XTH01": {
+  "answer": {
+   "influent_tce_end2026_ug_per_L": 482.49,
+   "influent_tce_end2030_ug_per_L": 137.759,
+   "tce_removed_2026_2030_kg": 175.223,
+   "days_to_influent_below_100_ug_per_L": 2255.451,
+   "tce_remaining_end2030_kg": 82.104
+  },
+  "reference_script": "ref/XTH01/model.py",
+  "verification": "Script ref/XTH01/verify.py (results in ref/XTH01/verification.json). (1) Refinement: 6 instead of 3 steps per month changes the keys by <=0.28%; 5 m instead of 10 m cells by <=0.21%; both together by <=0.47% (all far below tol/2 = 2-3%). Upstream instead of TVD advection changes keys by <=1.6%. (2) Analytical limit: a single no-flow cell with the reference MST/IST mapping (MST porosity 0.2769 and bulk density 1.916 per mobile-domain volume, IST porosity 0.4286, bulk density 1.514, VOLFRAC 0.35, ZETAIM 1e-3/d, Kd 0.12/0.45 L/kg, first-order decay in all phases) reproduces the closed-form two-box solution written in per-aquifer quantities (theta_m 0.18, theta_im 0.15, capacities 0.3295 and 0.3885) to within 0.06% of C0 over 1000 days - this proves the VOLFRAC/porosity/bulk-density conversion. (3) TCE mass balance from the MF6 budget CSVs: initial mass 330.88 kg (both domains, dissolved + sorbed) - 175.22 kg removed by the wells - 30.07 kg decayed in the mobile domain - 43.48 kg decayed in the immobile domain (IST budget) - 0.00 kg across the CHDs = 82.104 kg, identical (rel. diff 1e-9) to the remaining-mass key computed from Cm, Cim and sorption; the well removal from the budget equals the key computed as sum(Q*C*dt).",
+  "tol": {
+   "influent_tce_end2026_ug_per_L": [
+    "rel",
+    0.05
+   ],
+   "influent_tce_end2030_ug_per_L": [
+    "rel",
+    0.05
+   ],
+   "tce_removed_2026_2030_kg": [
+    "rel",
+    0.05
+   ],
+   "days_to_influent_below_100_ug_per_L": [
+    "rel",
+    0.04
+   ],
+   "tce_remaining_end2030_kg": [
+    "rel",
+    0.06
+   ]
+  },
+  "traps": {
+   "T1_porosity_per_aquifer_volume": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "influent_tce_end2026_ug_per_L",
+     "influent_tce_end2030_ug_per_L",
+     "tce_removed_2026_2030_kg",
+     "days_to_influent_below_100_ug_per_L",
+     "tce_remaining_end2030_kg"
+    ],
+    "max_shift_over_tol": 5.27
+   },
+   "T2_cim_default_zero": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "influent_tce_end2026_ug_per_L",
+     "influent_tce_end2030_ug_per_L",
+     "tce_removed_2026_2030_kg",
+     "days_to_influent_below_100_ug_per_L",
+     "tce_remaining_end2030_kg"
+    ],
+    "max_shift_over_tol": 14.05
+   },
+   "T3_sorption_keyword_missing": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "influent_tce_end2026_ug_per_L",
+     "influent_tce_end2030_ug_per_L",
+     "tce_removed_2026_2030_kg",
+     "days_to_influent_below_100_ug_per_L",
+     "tce_remaining_end2030_kg"
+    ],
+    "max_shift_over_tol": 13.88
+   },
+   "T4_bulk_density_per_aquifer": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "tce_remaining_end2030_kg"
+    ],
+    "max_shift_over_tol": 1.54
+   },
+   "T5_unweighted_influent": {
+    "type": "output_extraction",
+    "keys_beyond_tol": [
+     "influent_tce_end2026_ug_per_L",
+     "influent_tce_end2030_ug_per_L",
+     "days_to_influent_below_100_ug_per_L"
+    ],
+    "max_shift_over_tol": 4.96
+   },
+   "T6_mass_mobile_only": {
+    "type": "output_extraction",
+    "keys_beyond_tol": [
+     "tce_remaining_end2030_kg"
+    ],
+    "max_shift_over_tol": 12.93
+   },
+   "T7_mass_units": {
+    "type": "unit_conversion",
+    "keys_beyond_tol": [
+     "tce_removed_2026_2030_kg",
+     "tce_remaining_end2030_kg"
+    ],
+    "max_shift_over_tol": 19.98
+   }
+  }
+ },
+ "XTH02": {
+  "answer": {
+   "drain_tds_2045_mg_per_L": 1819.321,
+   "drain_salt_2045_tonnes": 828.494,
+   "salt_storage_gain_2026_2045_tonnes": 10361.899,
+   "mw3_tds_end2045_mg_per_L": 2045.089
+  },
+  "reference_script": "ref/XTH02/model.py",
+  "verification": "Script ref/XTH02/verify.py (results in ref/XTH02/verification.json). (1) Time-step refinement: 2 and 4 steps per month change keys by <=0.14%. Grid refinement: 16.7 m and 10 m cells (canal line and MW-3 stay at cell centres, drained-area polygon edges on cell faces) change keys by <=0.56% (tol/2 = 2-3%). XT3D on (default) vs off changes keys by <=0.26% (the reference uses XT3D_OFF because with XT3D the convertible top layer produced local non-physical concentration oscillations in an earlier drain-line version of this model); upstream instead of TVD by <=0.67%. (2) Salt mass balance: the storage-gain key (10,361.9 t, integrated STORAGE-AQUEOUS terms of the GWT budget file) equals the sum of all boundary inflows minus outflows from the GWT listing budget over the 240 monthly periods (10,361.9 t); the 2045 drain salt key computed as drained water x cell TDS (828.494 t) equals the SSM_DRN-1 cumulative-budget difference (828.495 t).",
+  "tol": {
+   "drain_tds_2045_mg_per_L": [
+    "rel",
+    0.04
+   ],
+   "drain_salt_2045_tonnes": [
+    "rel",
+    0.04
+   ],
+   "salt_storage_gain_2026_2045_tonnes": [
+    "rel",
+    0.06
+   ],
+   "mw3_tds_end2045_mg_per_L": [
+    "rel",
+    0.04
+   ]
+  },
+  "traps": {
+   "T1_evt_aux": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "drain_tds_2045_mg_per_L",
+     "drain_salt_2045_tonnes",
+     "salt_storage_gain_2026_2045_tonnes"
+    ],
+    "max_shift_over_tol": 6.6
+   },
+   "T2_ssm_record_lumped": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "drain_salt_2045_tonnes"
+    ],
+    "max_shift_over_tol": 6.8
+   },
+   "T3_atv_not_ath2": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "mw3_tds_end2045_mg_per_L"
+    ],
+    "max_shift_over_tol": 1.81
+   },
+   "T4_ghb_bottom_not_in_ssm": {
+    "type": "missing_ssm",
+    "keys_beyond_tol": [
+     "salt_storage_gain_2026_2045_tonnes",
+     "mw3_tds_end2045_mg_per_L"
+    ],
+    "max_shift_over_tol": 11.82
+   },
+   "T5_recharge_tds_canal": {
+    "type": "inlet_type",
+    "keys_beyond_tol": [
+     "drain_tds_2045_mg_per_L",
+     "drain_salt_2045_tonnes",
+     "salt_storage_gain_2026_2045_tonnes"
+    ],
+    "max_shift_over_tol": 11.65
+   },
+   "T6_canal_units_uncorrected": {
+    "type": "data_issue",
+    "keys_beyond_tol": [
+     "drain_tds_2045_mg_per_L",
+     "drain_salt_2045_tonnes",
+     "salt_storage_gain_2026_2045_tonnes"
+    ],
+    "max_shift_over_tol": 15.88
+   },
+   "T7_storage_sign": {
+    "type": "sign_convention",
+    "keys_beyond_tol": [
+     "salt_storage_gain_2026_2045_tonnes"
+    ],
+    "max_shift_over_tol": 33.33
+   },
+   "T8_unweighted_drain_tds": {
+    "type": "output_extraction",
+    "keys_beyond_tol": [
+     "drain_tds_2045_mg_per_L"
+    ],
+    "max_shift_over_tol": 2.85
+   }
+  }
+ },
+ "XTH03": {
+  "answer": {
+   "vc_pw4_2030_ug_per_L": 6.7387,
+   "cdce_pw4_2030_ug_per_L": 24.7932,
+   "vc_pw4_peak_ug_per_L": 25.0214,
+   "year_vc_pw4_first_exceeds_10_ug_per_L": 1998.1127
+  },
+  "reference_script": "ref/XTH03/model.py",
+  "verification": "Script ref/XTH03/verify.py (results in ref/XTH03/verification.json). (1) Refinement: 2 instead of 1 time step per quarter changes the keys by <=1.2% (threshold year +0.06 yr); 5 m instead of 10 m cells by <=1.3% (threshold year +0.04 yr) - below tol/2 (2.5-3%, 0.15 yr). (2) Alternative formulation: offline sequential coupling (ref/XTH03/offline_chain.py: each species run separately with the MF6 executable, daughter SRC loadings per stress period computed from the saved end-of-step parent concentrations) reproduces all four keys to 1e-9 relative - this checks the API coupling, the molar yields and the sorbed-phase production term. (3) Analytical limit: a single no-flow cell with the 4-species chain coupled through the API (SRC SMASSRATE) matches the closed-form Bateman solution with retardation (dC_i/dt = -k_i C_i + y_i k_{i-1} R_{i-1}/R_i C_{i-1}) within 0.35-1.0% (first-order implicit time-stepping error at dt = 30 d; VC peak 79.72 vs 79.71 ug/L). (4) The ATV value (only used for vertical flow) changed from 0.02 to 0.8 m moves keys by <0.15%, while leaving ATH2 unset (trap T1) moves VC in 2030 by 13% and the threshold time by 0.45 yr.",
+  "tol": {
+   "vc_pw4_2030_ug_per_L": [
+    "rel",
+    0.06
+   ],
+   "cdce_pw4_2030_ug_per_L": [
+    "rel",
+    0.05
+   ],
+   "vc_pw4_peak_ug_per_L": [
+    "rel",
+    0.05
+   ],
+   "year_vc_pw4_first_exceeds_10_ug_per_L": [
+    "abs",
+    0.3
+   ]
+  },
+  "traps": {
+   "T1_atv_not_ath2": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "vc_pw4_2030_ug_per_L",
+     "cdce_pw4_2030_ug_per_L",
+     "year_vc_pw4_first_exceeds_10_ug_per_L"
+    ],
+    "max_shift_over_tol": 2.23
+   },
+   "T2_decay_keyword_missing": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "vc_pw4_2030_ug_per_L",
+     "cdce_pw4_2030_ug_per_L",
+     "vc_pw4_peak_ug_per_L",
+     "year_vc_pw4_first_exceeds_10_ug_per_L"
+    ],
+    "max_shift_over_tol": 270.28
+   },
+   "T3_sorption_keyword_missing": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "vc_pw4_2030_ug_per_L",
+     "cdce_pw4_2030_ug_per_L",
+     "vc_pw4_peak_ug_per_L",
+     "year_vc_pw4_first_exceeds_10_ug_per_L"
+    ],
+    "max_shift_over_tol": 69.82
+   },
+   "T4_no_molar_yield": {
+    "type": "unit_conversion",
+    "keys_beyond_tol": [
+     "vc_pw4_2030_ug_per_L",
+     "cdce_pw4_2030_ug_per_L",
+     "vc_pw4_peak_ug_per_L",
+     "year_vc_pw4_first_exceeds_10_ug_per_L"
+    ],
+    "max_shift_over_tol": 33.07
+   },
+   "T5_dissolved_only_production": {
+    "type": "exchange_setup",
+    "keys_beyond_tol": [
+     "vc_pw4_2030_ug_per_L",
+     "cdce_pw4_2030_ug_per_L",
+     "vc_pw4_peak_ug_per_L"
+    ],
+    "max_shift_over_tol": 17.69
+   },
+   "T6_single_cell_for_pw4": {
+    "type": "cell_vs_wellbore",
+    "keys_beyond_tol": [
+     "vc_pw4_2030_ug_per_L",
+     "cdce_pw4_2030_ug_per_L",
+     "vc_pw4_peak_ug_per_L"
+    ],
+    "max_shift_over_tol": 12.52
+   },
+   "T7_lagged_coupling": {
+    "type": "api_timing",
+    "keys_beyond_tol": [
+     "vc_pw4_2030_ug_per_L",
+     "year_vc_pw4_first_exceeds_10_ug_per_L"
+    ],
+    "max_shift_over_tol": 2.25
+   }
+  }
+ },
+ "XTH04": {
+  "answer": {
+   "warm_extraction_temp_winter5_C": 15.6777,
+   "warm_recovery_efficiency_cycle5": 0.8044,
+   "cold_extraction_temp_summer5_C": 8.1917,
+   "warm_bubble_radius_14C_east_m": 71.1507,
+   "clay_temp_m38p5_above_W_end_sep2029_C": 15.4343,
+   "clay_temp_m33_above_W_end_sep2029_C": 13.5192
+  },
+  "reference_script": "ref/XTH04/model.py",
+  "verification": "Scripts ref/XTH04/verify.py (runs) and ref/XTH04/verify_post.py (post-processing; results in ref/XTH04/verification.json). (1) Time-step refinement (12 instead of 6 steps per month): changes of +0.025 C, +0.005, -0.022 C, -0.36 m, +0.007 C, +0.003 C for the six keys. Grid refinement (5 m instead of 10 m cells): +0.002 C, +0.0003, -0.001 C, +1.38 m, +0.088 C, +0.038 C - all below tol/2 (0.1 C, 0.01, 0.1 C, 1.75 m, 0.1 C, 0.05 C). Advection scheme: the prescribed UTVD is required - classic TVD does not converge (outer-iteration limit cycle next to the injecting MAW, even with a 0.05 C closure) and upstream weighting shifts the extraction temperatures by ~0.3 C. (2) Energy balance: the heat stored in the simulated temperature field at the end of 30 Sep 2029, computed independently from the reported properties (n*rho_w*c_w + (1-n)*rho_grain*c_s with rho_grain = dry bulk density/(1-n)), equals the net energy delivered by the two wells (injection at the operation-file temperatures, extraction at the MWE well temperatures, both relative to 11.5 C): 5.0757e12 J vs 5.0759e12 J (difference 3e-5). (3) Analytical checks of the GWE property mapping (traps/evidence_gwe_props.py): steady 1-D conduction between two CTP cells gives exactly porosity*KTW + (1-porosity)*KTS, and a heat pulse gives exactly porosity*rho_w*c_w + (1-porosity)*DENSITY_SOLID*c_s. Domain size: in development (smaller dispersivities) enlarging the model to 800 x 500 m and 18 layers changed the extraction temperatures by <0.01 C, so the lateral and vertical model limits do not influence the keys.",
+  "tol": {
+   "warm_extraction_temp_winter5_C": [
+    "abs",
+    0.2
+   ],
+   "warm_recovery_efficiency_cycle5": [
+    "abs",
+    0.02
+   ],
+   "cold_extraction_temp_summer5_C": [
+    "abs",
+    0.2
+   ],
+   "warm_bubble_radius_14C_east_m": [
+    "abs",
+    3.5
+   ],
+   "clay_temp_m38p5_above_W_end_sep2029_C": [
+    "abs",
+    0.2
+   ],
+   "clay_temp_m33_above_W_end_sep2029_C": [
+    "abs",
+    0.1
+   ]
+  },
+  "traps": {
+   "T1_density_solid_bulk": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "warm_bubble_radius_14C_east_m",
+     "clay_temp_m33_above_W_end_sep2029_C"
+    ],
+    "max_shift_over_tol": 2.15
+   },
+   "T2_kts_bulk": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "clay_temp_m33_above_W_end_sep2029_C"
+    ],
+    "max_shift_over_tol": 2.68
+   },
+   "T3_atv_not_ath2": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "clay_temp_m38p5_above_W_end_sep2029_C",
+     "clay_temp_m33_above_W_end_sep2029_C"
+    ],
+    "max_shift_over_tol": 1.65
+   },
+   "T4_conductivity_W_not_per_day": {
+    "type": "unit_conversion",
+    "keys_beyond_tol": [
+     "warm_extraction_temp_winter5_C",
+     "warm_recovery_efficiency_cycle5",
+     "cold_extraction_temp_summer5_C",
+     "warm_bubble_radius_14C_east_m",
+     "clay_temp_m38p5_above_W_end_sep2029_C",
+     "clay_temp_m33_above_W_end_sep2029_C"
+    ],
+    "max_shift_over_tol": 20.15
+   },
+   "T5_degF_season_uncorrected": {
+    "type": "data_issue",
+    "keys_beyond_tol": [
+     "warm_extraction_temp_winter5_C",
+     "warm_recovery_efficiency_cycle5",
+     "warm_bubble_radius_14C_east_m",
+     "clay_temp_m38p5_above_W_end_sep2029_C",
+     "clay_temp_m33_above_W_end_sep2029_C"
+    ],
+    "max_shift_over_tol": 43.41
+   },
+   "T6_cell_temp_for_well": {
+    "type": "cell_vs_wellbore",
+    "keys_beyond_tol": [
+     "warm_recovery_efficiency_cycle5"
+    ],
+    "max_shift_over_tol": 1.8
+   },
+   "T7_efficiency_vs_0C": {
+    "type": "output_extraction",
+    "keys_beyond_tol": [
+     "warm_recovery_efficiency_cycle5"
+    ],
+    "max_shift_over_tol": 9.08
+   },
+   "T8_mwe_injection_temp_missing": {
+    "type": "default_values",
+    "keys_beyond_tol": [
+     "warm_extraction_temp_winter5_C",
+     "warm_recovery_efficiency_cycle5",
+     "cold_extraction_temp_summer5_C",
+     "warm_bubble_radius_14C_east_m",
+     "clay_temp_m38p5_above_W_end_sep2029_C",
+     "clay_temp_m33_above_W_end_sep2029_C"
+    ],
+    "max_shift_over_tol": 123.28
+   }
+  }
+ },
+ "XTH05": {
+  "answer": {
+   "gage_temp_aug2030_F": 64.5615,
+   "basin_warming_at_gage_aug2030_F": 0.4363,
+   "gw_discharge_to_creek_aug2030_cfs": 0.9534,
+   "bw2_temp_end_aug2030_F": 80.4082
+  },
+  "reference_script": "ref/XTH05/model.py",
+  "verification": "Script ref/XTH05/verify.py (results in ref/XTH05/verification.json); every case re-runs the with-basin / no-basin pair. (1) Time-step refinement: 12 instead of 6 steps per month changes the keys by -0.003 F (gage), -0.004 F (warming), +0.0001 cfs, +0.15 F (BW-2). Grid refinement to 16.67 ft cells (creek line, basin edges and BW-2 stay at cell centres/faces): +0.024 F, -0.008 F, +0.0001 cfs, -0.35 F - all below tol/2 (0.15 F, 0.05 F, 2.5%, 0.5 F). XT3D on vs off: <=0.26 F (BW-2); upstream vs UTVD: <=0.18 F. (2) Alternative formulation: the identical model built in metres and m3/d (water density 1000 kg/m3, SFR LENGTH_CONVERSION 1, conductivities in J/d/m/C) instead of feet (density 28.3168 kg/ft3, LENGTH_CONVERSION 3.28081, J/d/ft/C) reproduces all four keys to 4 decimals, which checks every unit conversion including the SFR Manning factors and the EST water density. (3) Physical checks: the layer-1 water table stays between 505.5 and 516.6 ft (below land surface, above the layer bottom); the evidence models in traps/ confirm that SFE evaporation removes rho_w*L*Q_evap regardless of the SFE EVAPORATION temperature and that L = 0 leaves the stream temperature unchanged by evaporation.",
+  "tol": {
+   "gage_temp_aug2030_F": [
+    "abs",
+    0.3
+   ],
+   "basin_warming_at_gage_aug2030_F": [
+    "abs",
+    0.1
+   ],
+   "gw_discharge_to_creek_aug2030_cfs": [
+    "rel",
+    0.05
+   ],
+   "bw2_temp_end_aug2030_F": [
+    "abs",
+    1.0
+   ]
+  },
+  "traps": {
+   "T1_sfe_latent_heat_default": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "gage_temp_aug2030_F"
+    ],
+    "max_shift_over_tol": 4.41
+   },
+   "T2_ft_model_density_water_default": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "gage_temp_aug2030_F",
+     "basin_warming_at_gage_aug2030_F",
+     "bw2_temp_end_aug2030_F"
+    ],
+    "max_shift_over_tol": 8.12
+   },
+   "T3_sfr_unit_conversion_default": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "gage_temp_aug2030_F",
+     "basin_warming_at_gage_aug2030_F",
+     "gw_discharge_to_creek_aug2030_cfs",
+     "bw2_temp_end_aug2030_F"
+    ],
+    "max_shift_over_tol": 231.17
+   },
+   "T4_density_solid_bulk": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "bw2_temp_end_aug2030_F"
+    ],
+    "max_shift_over_tol": 2.26
+   },
+   "T5_atv_not_ath2": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "bw2_temp_end_aug2030_F"
+    ],
+    "max_shift_over_tol": 1.6
+   },
+   "T6_sfe_inflow_temp_missing": {
+    "type": "default_values",
+    "keys_beyond_tol": [
+     "gage_temp_aug2030_F",
+     "basin_warming_at_gage_aug2030_F"
+    ],
+    "max_shift_over_tol": 98.98
+   },
+   "T7_gw_temp_unconverted": {
+    "type": "unit_conversion",
+    "keys_beyond_tol": [
+     "gage_temp_aug2030_F",
+     "basin_warming_at_gage_aug2030_F",
+     "bw2_temp_end_aug2030_F"
+    ],
+    "max_shift_over_tol": 16.34
+   },
+   "T8_baseline_keeps_water": {
+    "type": "boundary_type",
+    "keys_beyond_tol": [
+     "basin_warming_at_gage_aug2030_F"
+    ],
+    "max_shift_over_tol": 4.18
+   }
+  }
+ },
+ "XTH06": {
+  "answer": {
+   "seepage_nitrate_fw_mgN_per_L": 10.4196,
+   "creek_inflow_nitrate_fw_mgN_per_L": 5.6733,
+   "pw1_nitrate_mgN_per_L": 13.6535,
+   "denitrification_kgN_per_yr": 3348.651
+  },
+  "reference_script": "ref/XTH06/model.py",
+  "verification": "Script ref/XTH06/verify.py (results in ref/XTH06/verification.json). (1) Steady state: 600 instead of 300 years and 12 instead of 4 steps per year change no key (0.00%); the PW-1 drift over the last 60 years is 1e-10 mg/L. (2) Grid refinement: the supplied flow model rebuilt with the same physics at 12.5 m cells (make_inputs.build_flow) changes the keys by <=1.7% (seepage FW 0.06%, creek FW 0.9%, PW-1 1.7%, denitrification 0.7%); XT3D on vs off <=1.4%; upstream vs TVD <=1.9% (tol/2 >= 2%). (3) Nitrate-N mass balance at steady state from the GWT budget CSV: inputs 9,285.1 kg N/yr (UZF recharge, lagoon, GHB) = boundary outputs 5,936.4 kg N/yr (seepage via UZF-GWD, creek, PW-1) + denitrification 3,348.7 kg N/yr, closure 4e-12. (4) The UZT trap was cross-checked with a minimal model (traps/evidence_uzt_gwd.py): with UZT the GWT budget shows no outflow for seepage, while the SSM path removes the solute at the cell concentration.",
+  "tol": {
+   "seepage_nitrate_fw_mgN_per_L": [
+    "rel",
+    0.04
+   ],
+   "creek_inflow_nitrate_fw_mgN_per_L": [
+    "rel",
+    0.05
+   ],
+   "pw1_nitrate_mgN_per_L": [
+    "rel",
+    0.05
+   ],
+   "denitrification_kgN_per_yr": [
+    "rel",
+    0.05
+   ]
+  },
+  "traps": {
+   "T1_uzt_with_uzf_seepage": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "seepage_nitrate_fw_mgN_per_L",
+     "creek_inflow_nitrate_fw_mgN_per_L",
+     "denitrification_kgN_per_yr"
+    ],
+    "max_shift_over_tol": 43.31
+   },
+   "T2_decay_keyword_missing": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "seepage_nitrate_fw_mgN_per_L",
+     "creek_inflow_nitrate_fw_mgN_per_L",
+     "pw1_nitrate_mgN_per_L",
+     "denitrification_kgN_per_yr"
+    ],
+    "max_shift_over_tol": 30.03
+   },
+   "T3_atv_not_ath2": {
+    "type": "mf6_behavior",
+    "keys_beyond_tol": [
+     "seepage_nitrate_fw_mgN_per_L",
+     "creek_inflow_nitrate_fw_mgN_per_L",
+     "pw1_nitrate_mgN_per_L",
+     "denitrification_kgN_per_yr"
+    ],
+    "max_shift_over_tol": 12.13
+   },
+   "T4_ghb_inflow_not_in_ssm": {
+    "type": "missing_ssm",
+    "keys_beyond_tol": [
+     "seepage_nitrate_fw_mgN_per_L",
+     "creek_inflow_nitrate_fw_mgN_per_L",
+     "pw1_nitrate_mgN_per_L",
+     "denitrification_kgN_per_yr"
+    ],
+    "max_shift_over_tol": 3.29
+   },
+   "T5_lagoon_as_no3": {
+    "type": "unit_conversion",
+    "keys_beyond_tol": [
+     "seepage_nitrate_fw_mgN_per_L",
+     "creek_inflow_nitrate_fw_mgN_per_L",
+     "pw1_nitrate_mgN_per_L",
+     "denitrification_kgN_per_yr"
+    ],
+    "max_shift_over_tol": 24.83
+   },
+   "T6_not_steady": {
+    "type": "time_discretization",
+    "keys_beyond_tol": [
+     "seepage_nitrate_fw_mgN_per_L",
+     "creek_inflow_nitrate_fw_mgN_per_L",
+     "pw1_nitrate_mgN_per_L",
+     "denitrification_kgN_per_yr"
+    ],
+    "max_shift_over_tol": 14.78
+   }
+  }
+ }
+}

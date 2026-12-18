@@ -1,0 +1,28 @@
+{
+ "reference": {
+  "river_gain_m3_per_d": 1090.0701563996645,
+  "head_obs_m": 20.21281981376286
+ },
+ "no_well_model": {
+  "river_gain_m3_per_d": 2203.130059340596,
+  "head_obs_m": 20.738262277381807,
+  "_hmin": 20.131138694006967
+ },
+ "no_well_closed_form": {
+  "river_gain_m3_per_d": 2203.130059363195,
+  "head_obs_m": 20.73826227738802
+ },
+ "with_well_closed_form_river_gain_m3_per_d": 1090.0701565029683,
+ "rel_diff_gain_closed_form": 9.476808227049105e-11,
+ "refined_x3": {
+  "river_gain_m3_per_d": 1090.0701554422658,
+  "head_obs_m": 20.21539962663059,
+  "_hmin": 18.964339885503076
+ },
+ "rel_diff_gain_refined_x3": 8.78290884465116e-10,
+ "abs_diff_head_refined_x3_m": 0.0025798128677294585,
+ "rel_diff_gain_default_solver": 5.26698643581458e-05,
+ "abs_diff_head_default_solver_m": 3.837759289027076e-05,
+ "abs_diff_head_convertible_cells_m": 0.0,
+ "min_head_m": 19.47010923569996
+}

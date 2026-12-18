@@ -1,0 +1,14 @@
+{
+ "trap": "unit_conversion",
+ "description": "drain flow left in m3/d (the MF6 budget unit) instead of converted to L/s (1 m3/d = 1000/86400 L/s)",
+ "keys": {
+  "pit_inflow_L_per_s": {
+   "reference": 15.510337328252948,
+   "trap": 1340.0931451610547,
+   "shift": 1324.5828078328018,
+   "tolerance": 0.4653101198475884,
+   "shift_over_tol": 2846.666666666667
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

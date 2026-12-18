@@ -1,0 +1,55 @@
+{
+ "trap": "T4_ghb_inflow_not_in_ssm",
+ "trap_type": "missing_ssm",
+ "description": "regional GHB inflow not given a concentration in SSM: MF6 silently uses 0 mg/L",
+ "variant": {
+  "ghb_not_in_ssm": true
+ },
+ "keys": {
+  "seepage_nitrate_fw_mgN_per_L": {
+   "value": 9.899124299042635,
+   "shift": -0.5204961328136442,
+   "shift_over_tol": 1.2488365968262929
+  },
+  "creek_inflow_nitrate_fw_mgN_per_L": {
+   "value": 5.361591516097448,
+   "shift": -0.3116823612472919,
+   "shift_over_tol": 1.0987742456500917
+  },
+  "pw1_nitrate_mgN_per_L": {
+   "value": 12.95734415195645,
+   "shift": -0.6961143116842106,
+   "shift_over_tol": 1.0196893534894065
+  },
+  "denitrification_kgN_per_yr": {
+   "value": 2797.475035364087,
+   "shift": -551.17596511088,
+   "shift_over_tol": 3.2919283916580264
+  }
+ },
+ "keys_beyond_tol": [
+  "seepage_nitrate_fw_mgN_per_L",
+  "creek_inflow_nitrate_fw_mgN_per_L",
+  "pw1_nitrate_mgN_per_L",
+  "denitrification_kgN_per_yr"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "seepage_nitrate_fw_mgN_per_L": [
+   "rel",
+   0.04
+  ],
+  "creek_inflow_nitrate_fw_mgN_per_L": [
+   "rel",
+   0.05
+  ],
+  "pw1_nitrate_mgN_per_L": [
+   "rel",
+   0.05
+  ],
+  "denitrification_kgN_per_yr": [
+   "rel",
+   0.05
+  ]
+ }
+}

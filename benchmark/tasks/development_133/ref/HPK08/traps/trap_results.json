@@ -1,0 +1,58 @@
+{
+ "uzf_ssm": {
+  "description": "no UZT: nitrate attached to UZF infiltration (auxiliary + SSM), so it reaches the water table with the kinematic-wave water front instead of travelling with the vadose-zone pore water",
+  "normal_termination": true,
+  "pumped_no3n_20yr_mg_per_L": {
+   "answer": 3.200974119309348,
+   "shift": 0.31343568967598706,
+   "shift_over_tol": 5.223928161266452
+  },
+  "time_exceed_3mgL_yr": {
+   "answer": 16.59301543013515,
+   "shift": -11.20118456986485,
+   "shift_over_tol": 14.9349127598198
+  }
+ },
+ "no3_not_n": {
+  "description": "leachate entered as 155 mg/L (as NO3) instead of 35.0 mg/L NO3-N",
+  "normal_termination": true,
+  "pumped_no3n_20yr_mg_per_L": {
+   "answer": 10.788624138728556,
+   "shift": 3.4268286646951527,
+   "shift_over_tol": 57.113811078252546
+  },
+  "time_exceed_3mgL_yr": {
+   "answer": 11.456754576215822,
+   "shift": -16.337445423784178,
+   "shift_over_tol": 21.78326056504557
+  }
+ },
+ "steady_flow": {
+  "description": "flow run as steady state during the 40-yr irrigation/pumping period (stresses are constant), which disables UZF vadose routing and storage",
+  "normal_termination": true,
+  "pumped_no3n_20yr_mg_per_L": {
+   "answer": 2.62437090990302,
+   "shift": 0.07684170116245533,
+   "shift_over_tol": 1.2806950193742555
+  },
+  "time_exceed_3mgL_yr": {
+   "answer": 24.947739400684288,
+   "shift": -2.846460599315712,
+   "shift_over_tol": 3.795280799087616
+  }
+ },
+ "cell_conc": {
+  "description": "concentration of the layer-3 well cell reported instead of the flow-weighted pumped (MWT) concentration",
+  "normal_termination": true,
+  "pumped_no3n_20yr_mg_per_L": {
+   "answer": 0.8513380261033203,
+   "shift": -0.6506757924979195,
+   "shift_over_tol": 10.844596541631992
+  },
+  "time_exceed_3mgL_yr": {
+   "answer": NaN,
+   "shift": NaN,
+   "shift_over_tol": NaN
+  }
+ }
+}

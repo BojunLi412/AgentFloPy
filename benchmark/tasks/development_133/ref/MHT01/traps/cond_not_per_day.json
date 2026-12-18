@@ -1,0 +1,31 @@
+{
+ "trap": "W/m/K conductivities entered without x86400",
+ "kwargs": {
+  "wpk": 1.0
+ },
+ "keys": {
+  "temp_mw1_2yr_C": {
+   "value": 23.37427609232531,
+   "ref": 22.18604202555201,
+   "shift": 1.1882340667733011,
+   "tol": [
+    "abs",
+    0.5
+   ],
+   "tol_abs": 0.5,
+   "shift_over_tol": 2.3764681335466022
+  },
+  "temp_mw2_2yr_C": {
+   "value": 11.294166002862303,
+   "ref": 11.905975894038365,
+   "shift": -0.6118098911760619,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 2.0393663039202066
+  }
+ },
+ "any_key_outside_tol": true
+}

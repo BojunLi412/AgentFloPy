@@ -1,0 +1,28 @@
+{
+ "what": "DECAY, DECAY_SORBED, BULK_DENSITY and DISTCOEF are given in the MST GRIDDATA block but the options FIRST_ORDER_DECAY and SORPTION are missing: MF6 prints warnings in the listing file, ignores the arrays and ends with Normal termination (no degradation, no retardation).",
+ "options": {
+  "mst_keywords": false
+ },
+ "answer": {
+  "mass_removed_kg": 437.8542564376258,
+  "conc_mw4_start_ug_L": 793.8370797769131,
+  "t_below_limit_yr": 4.8920182835182295
+ },
+ "reference": {
+  "mass_removed_kg": 185.9186,
+  "conc_mw4_start_ug_L": 261.1337,
+  "t_below_limit_yr": 5.1215
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 27.1,
+  "conc_mw4_start_ug_L": 40.8,
+  "t_below_limit_yr": 0.45
+ },
+ "fails": true,
+ "listing_warnings": [
+  "WARNING.  Sorption is not active but BULK_DENSITY was specified.  BULK_DENSITY will have no affect on simulation results.",
+  "WARNING.  Sorption is not active but distribution coefficient was specified.  DISTCOEF will have no affect on simulation results.",
+  "WARNING.  First- or zero-order decay is not active but decay was specified.  DECAY will have no affect on simulation results.",
+  "WARNING.  First- or zero-order decay is not active but DECAY_SORBED was specified.  DECAY_SORBED will have no affect on simulation results."
+ ]
+}

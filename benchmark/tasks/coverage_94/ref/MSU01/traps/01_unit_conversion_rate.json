@@ -1,0 +1,29 @@
+{
+ "trap": "pumping rate 35 L/s converted with 3.6 (m3/h) instead of 86.4 (m3/d)",
+ "trap_type": "unit_conversion",
+ "answer": {
+  "drawdown_ow7_m": 0.041303459679930654,
+  "depletion_Ls": 0.30706997520197815,
+  "css_drawdown_kchannel_m": -0.010530412475873163,
+  "css_drawdown_kvaquitard_m": -0.02470536031609072,
+  "css_depletion_sy_Ls": -0.22610536040735818,
+  "css_depletion_criv_Ls": 0.16769605692885658
+ },
+ "reference": {
+  "drawdown_ow7_m": 0.9913576477821806,
+  "depletion_Ls": 7.358665293142781,
+  "css_drawdown_kchannel_m": -0.25278787458589136,
+  "css_drawdown_kvaquitard_m": -0.5928344231755034,
+  "css_depletion_sy_Ls": -5.411256361399985,
+  "css_depletion_criv_Ls": 4.012264040938884
+ },
+ "shift_over_tol": {
+  "drawdown_ow7_m": 31.944548980470273,
+  "depletion_Ls": 19.16541937166751,
+  "css_drawdown_kchannel_m": 15.972381488291733,
+  "css_drawdown_kvaquitard_m": 15.972111848033467,
+  "css_depletion_sy_Ls": 15.970262278891365,
+  "css_depletion_criv_Ls": 11.977551654073048
+ },
+ "moves_a_key_beyond_tol": true
+}

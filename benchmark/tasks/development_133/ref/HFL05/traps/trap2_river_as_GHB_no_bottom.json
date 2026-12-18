@@ -1,0 +1,15 @@
+{
+  "trap": "trap2_river_as_GHB_no_bottom",
+  "kwargs": {
+    "riv_as_ghb": true
+  },
+  "answer": {
+    "Q_total_gpm": 727.6840209960938
+  },
+  "reference": {
+    "Q_total_gpm": 674.1256713867188
+  },
+  "shift": {
+    "Q_rel": 0.07944861304451156
+  }
+}

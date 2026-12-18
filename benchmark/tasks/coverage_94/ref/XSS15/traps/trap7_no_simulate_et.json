@@ -1,0 +1,48 @@
+{
+ "task": "XSS15",
+ "trap": 7,
+ "name": "no_simulate_et",
+ "trap_type": "default_values",
+ "description": "UZF without SIMULATE_ET: the PET column is read but silently not used (no evapotranspiration).",
+ "keys": {
+  "recharge_plot_mm": {
+   "ref": 809.1710036470287,
+   "value": 2462.5571051144957,
+   "shift": 1653.3861014674671,
+   "tol_abs": 24.27513010941086,
+   "ratio": 68.11028793730299
+  },
+  "head_ow1_m": {
+   "ref": 4.966688764099746,
+   "value": 5.471440509607629,
+   "shift": 0.5047517455078836,
+   "tol_abs": 0.02,
+   "ratio": 25.23758727539418
+  },
+  "bromide_cup_mg_per_L": {
+   "ref": 29.931573624096263,
+   "value": 0.5103615919312562,
+   "shift": -29.421212032165005,
+   "tol_abs": 1.1972629449638506,
+   "ratio": 24.57372639479236
+  },
+  "bromide_ow1_mg_per_L": {
+   "ref": 6.668066287951361,
+   "value": 1.1976898304605343,
+   "shift": -5.4703764574908265,
+   "tol_abs": 0.3334033143975681,
+   "ratio": 16.407684690763617
+  },
+  "t_exceed_d": {
+   "ref": 307.92830927928384,
+   "value": 191.02251535503524,
+   "shift": -116.9057939242486,
+   "tol_abs": 10.0,
+   "ratio": 11.69057939242486
+  }
+ },
+ "max_shift_over_tol": 68.11028793730299,
+ "proven": 1.0,
+ "comfortable": 1.0,
+ "note": ""
+}

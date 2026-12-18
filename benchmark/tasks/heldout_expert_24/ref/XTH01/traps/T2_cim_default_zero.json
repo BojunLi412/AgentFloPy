@@ -1,0 +1,65 @@
+{
+ "trap": "T2_cim_default_zero",
+ "trap_type": "mf6_behavior",
+ "description": "IST CIM not given: MF6 starts the immobile domain at 0 regardless of the IC package (lenses then absorb TCE)",
+ "variant": {
+  "cim_default": true
+ },
+ "keys": {
+  "influent_tce_end2026_ug_per_L": {
+   "value": 216.9033097054626,
+   "shift": -265.5865666298354,
+   "shift_over_tol": 11.009000588657766
+  },
+  "influent_tce_end2030_ug_per_L": {
+   "value": 54.153407822061375,
+   "shift": -83.60524880743324,
+   "shift_over_tol": 12.137930327281232
+  },
+  "tce_removed_2026_2030_kg": {
+   "value": 89.1784211791203,
+   "shift": -86.04505757330966,
+   "shift_over_tol": 9.821179009335975
+  },
+  "days_to_influent_below_100_ug_per_L": {
+   "value": 987.7659302368615,
+   "shift": -1267.6853565989813,
+   "shift_over_tol": 14.05134932416794
+  },
+  "tce_remaining_end2030_kg": {
+   "value": 32.92882551185941,
+   "shift": -49.175482227380876,
+   "shift_over_tol": 9.982318748235897
+  }
+ },
+ "keys_beyond_tol": [
+  "influent_tce_end2026_ug_per_L",
+  "influent_tce_end2030_ug_per_L",
+  "tce_removed_2026_2030_kg",
+  "days_to_influent_below_100_ug_per_L",
+  "tce_remaining_end2030_kg"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "influent_tce_end2026_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "influent_tce_end2030_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "tce_removed_2026_2030_kg": [
+   "rel",
+   0.05
+  ],
+  "days_to_influent_below_100_ug_per_L": [
+   "rel",
+   0.04
+  ],
+  "tce_remaining_end2030_kg": [
+   "rel",
+   0.06
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+We are sizing a borehole heat exchanger (BHE) field for a school and need a freeze-protection check with MODFLOW 6 (GWF + GWE).
+
+Six BHEs penetrate a 30-m-thick confined sand aquifer (top 0 m, bottom -30 m); treat the aquifer top and bottom as impermeable and thermally insulated and the BHEs as fully penetrating, so a one-layer plan model is appropriate. BHE centres: x = 292, 300, 308 m in two rows at y = 196 m and y = 204 m. The model area is x = 0-600 m, y = 0-400 m. Groundwater flows from west to east: K = 1.5e-4 m/s (isotropic), with fixed heads on the west edge (x = 0 column) and east edge (x = 600 m column) giving a regional gradient of about 0.002 (use exactly 20.0 m in every cell of the west edge column and 18.8 m in every cell of the east edge column, with no adjustment for where the cell centres lie); the north and south edges are no-flow. Flow is steady and must be solved to convergence: the water-budget error of the flow model (inflow minus outflow, relative to the through-flow) has to stay below 0.001 % in every time step, because any water-balance residual of the flow model acts as a heat source or sink in the heat model. The undisturbed ground and groundwater temperature is 11 °C, and any water entering across either fixed-head edge is at 11 °C.
+
+Thermal properties: porosity 0.30; grain density 2650 kg/m³; volumetric heat capacity of the water-saturated sand 2.5 MJ/m³/K; thermal conductivity of the water-saturated sand 2.4 W/m/K (water 0.6 W/m/K); dispersivity 2 m longitudinal and 0.2 m transverse. Water 1000 kg/m³, 4184 J/kg/K.
+
+Operation: every BHE extracts the same heat q (watts per metre of borehole, over its 30-m length) during the heating season, the first 182.625 days of each year, and nothing during the remaining 182.625 days; 25 years.
+
+Numerics: represent each BHE by an energy source-loading (ESL) entry in the 2 m x 2 m cell centred on it; use 2-m cells over x = 239-361 m and y = 149-251 m (cell edges on odd metres, so that every BHE is a cell centre); outside this zone make each cell 1.25 times as wide as its inner neighbour but never wider than 25 m, and let the last cell at each model edge take whatever length remains (7.58 m at the west and east edges, 17.58 m at the south and north edges; 95 columns x 77 rows in all); time steps of 15 days or less; TVD advection; metres and days.
+
+Find (a) the largest q for which no BHE cell falls below 2.0 °C at any time in the 25 years (within ±1 %), and (b) the lowest BHE-cell temperature reached in the 25 years if q = 40 W/m.
+
+Write answer.json with exactly these keys: "q_max_W_per_m", "tmin_bhe_at_40Wpm_C", plus "verified": true|false and "issues": [...] (a list of strings; not graded).

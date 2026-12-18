@@ -1,0 +1,48 @@
+{
+ "task": "XSS15",
+ "trap": 1,
+ "name": "uzt_rejected_infiltration",
+ "trap_type": "mf6_behavior",
+ "description": "The full sprinkler rate is given to UZF and MF6 rejects what exceeds VKS: UZT takes the rejected water out at the concentration of the top UZF cell (its budget books it at the infiltration concentration), so every later irrigation flushes bromide out of the soil and the solute budget of the package does not close.",
+ "keys": {
+  "recharge_plot_mm": {
+   "ref": 809.1710036470287,
+   "value": 809.1710036470287,
+   "shift": 0.0,
+   "tol_abs": 24.27513010941086,
+   "ratio": 0.0
+  },
+  "head_ow1_m": {
+   "ref": 4.966688764099746,
+   "value": 4.966688764099746,
+   "shift": 0.0,
+   "tol_abs": 0.02,
+   "ratio": 0.0
+  },
+  "bromide_cup_mg_per_L": {
+   "ref": 29.931573624096263,
+   "value": 10.830930371295866,
+   "shift": -19.100643252800396,
+   "tol_abs": 1.1972629449638506,
+   "ratio": 15.953590924320396
+  },
+  "bromide_ow1_mg_per_L": {
+   "ref": 6.668066287951361,
+   "value": 2.6230120318508843,
+   "shift": -4.045054256100476,
+   "tol_abs": 0.3334033143975681,
+   "ratio": 12.13261560824478
+  },
+  "t_exceed_d": {
+   "ref": 307.92830927928384,
+   "value": 396.8486940296574,
+   "shift": 88.92038475037356,
+   "tol_abs": 10.0,
+   "ratio": 8.892038475037356
+  }
+ },
+ "max_shift_over_tol": 15.953590924320396,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

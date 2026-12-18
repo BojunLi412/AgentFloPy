@@ -1,0 +1,34 @@
+{
+ "task": "HSS04",
+ "trap": 5,
+ "name": "drain_conductance_not_converted",
+ "trap_type": "unit_conversion",
+ "description": "The drain conductance of 2 L/s per metre is entered as 2 m2/d instead of 172.8 m2/d.",
+ "keys": {
+  "pumped_volume_ML": {
+   "ref": 5715.455853149781,
+   "value": 4522.155766421787,
+   "shift": -1193.3000867279943,
+   "tol_abs": 171.46367559449342,
+   "ratio": 6.95949204745916
+  },
+  "inflow_after_lw1_caving_L_per_s": {
+   "ref": 244.83501902187402,
+   "value": 22.708869704343133,
+   "shift": -222.1261493175309,
+   "tol_abs": 12.241750951093701,
+   "ratio": 18.14496555312504
+  },
+  "drawdown_vw2_day7300_m": {
+   "ref": 116.72255992353595,
+   "value": 115.1553503427965,
+   "shift": -1.5672095807394584,
+   "tol_abs": 3.5016767977060783,
+   "ratio": 0.44755974673794147
+  }
+ },
+ "max_shift_over_tol": 18.14496555312504,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'drain_unit_factor': 1.0}; IMS set 0; TVS 'Setting' lines in the listing: 3600; farm-bore drawdown max 0.572 m"
+}

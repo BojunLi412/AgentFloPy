@@ -1,0 +1,25 @@
+{
+ "what": "plant flow of the table (m3/h) used as m3/d",
+ "keys": {
+  "temp_bw_present_C": {
+   "reference": 13.3275,
+   "trap": 11.1097,
+   "shift_in_tol": -7.39
+  },
+  "temp_rise_bw_C": {
+   "reference": 0.7039,
+   "trap": 0.043,
+   "shift_in_tol": -11.74
+  },
+  "heat_stored_east_change_MWh": {
+   "reference": 2523.8436,
+   "trap": 104.2971,
+   "shift_in_tol": -19.17
+  }
+ },
+ "max_abs_shift_in_tol": 19.17,
+ "temperature_range_C": [
+  11.0,
+  16.14
+ ]
+}

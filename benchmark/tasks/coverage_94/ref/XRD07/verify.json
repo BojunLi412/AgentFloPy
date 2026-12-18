@@ -1,0 +1,264 @@
+{
+ "reference": {
+  "c_mwa_30yr_ug_L": 4.311046419887816,
+  "c_mwc_2yr_ug_L": 5.482185811687833,
+  "t_mwb_below_10_yr": 10.737123014329056,
+  "mass_degraded_kg": 55.712934089696645,
+  "_c_mwa_10yr": 5.962379743524051,
+  "_c_mwc_series": [
+   6.227,
+   6.269,
+   5.482,
+   3.706,
+   1.279,
+   0.082,
+   0.062
+  ],
+  "_c_mwc_max": 6.269562893690319,
+  "_t_mwc_max_yr": 0.9166666666666666,
+  "_c_mwa_series": [
+   431.94,
+   268.09,
+   97.38,
+   5.96,
+   4.33,
+   4.31,
+   4.31
+  ],
+  "_c_mwb_series": [
+   51.97,
+   52.11,
+   51.51,
+   14.21,
+   1.13,
+   0.53,
+   0.52
+  ],
+  "_mwb_crossings": 1,
+  "_mass_degraded_aqueous_only_kg": 23.607175461735864,
+  "_mass_degraded_last_rate_times_T_kg": 3.6970670849252802,
+  "_mass_start_kg": 49.918776318156354,
+  "_mass_end_kg": 0.533370197004921,
+  "_leachate_in_kg": 6.8399999970000005,
+  "_cnc_net_in_kg": 0.0,
+  "_river_out_kg": 0.5124720133999999,
+  "_chd_out_kg": 0.0,
+  "_nodes_mwa_mwb_mwc_1based": [
+   754,
+   790,
+   2494
+  ],
+  "_runtime_s": 9.187730312347412,
+  "_c_min": -0.0002288043299864252,
+  "_head_at_mwa": 45.55980003213874,
+  "_balance_residual_kg": 1.5054787083634835e-08
+ },
+ "time_steps_24_per_year": {
+  "keys": {
+   "c_mwa_30yr_ug_L": 4.311046366700284,
+   "c_mwc_2yr_ug_L": 5.526792936501259,
+   "t_mwb_below_10_yr": 10.648145202661107,
+   "mass_degraded_kg": 55.71362580480829
+  },
+  "rel_change": {
+   "c_mwa_30yr_ug_L": -1.2337499395750504e-08,
+   "c_mwc_2yr_ug_L": 0.008136740771960969,
+   "t_mwb_below_10_yr": -0.008286932314103582,
+   "mass_degraded_kg": 1.2415700643748523e-05
+  },
+  "balance_residual_kg": 2.7707939831422834e-08,
+  "runtime_s": 15.591835021972656
+ },
+ "grid_one_more_quadtree_level": {
+  "keys": {
+   "c_mwa_30yr_ug_L": 4.127568614253631,
+   "c_mwc_2yr_ug_L": 5.542884221342213,
+   "t_mwb_below_10_yr": 10.706251171114053,
+   "mass_degraded_kg": 55.725596497718634
+  },
+  "rel_change": {
+   "c_mwa_30yr_ug_L": -0.04255992345333168,
+   "c_mwc_2yr_ug_L": 0.011071935855397893,
+   "t_mwb_below_10_yr": -0.002875243505527831,
+   "mass_degraded_kg": 0.0002272795039227724
+  },
+  "balance_residual_kg": -3.428024042406719e-08,
+  "runtime_s": 32.321579456329346,
+  "note": "11448 nodes, 10 m cells around the depot; start plume mapped from the handed-over cells; ghost nodes rebuilt with the same rule"
+ },
+ "alt_source_as_mass_loading_SRC": {
+  "keys": {
+   "c_mwa_30yr_ug_L": 4.311046419887816,
+   "c_mwc_2yr_ug_L": 5.482185811687833,
+   "t_mwb_below_10_yr": 10.737123014329056,
+   "mass_degraded_kg": 55.712934089696645
+  },
+  "rel_change": {
+   "c_mwa_30yr_ug_L": 0.0,
+   "c_mwc_2yr_ug_L": 0.0,
+   "t_mwb_below_10_yr": 0.0,
+   "mass_degraded_kg": 0.0
+  },
+  "balance_residual_kg": 1.5054787083634835e-08,
+  "runtime_s": 9.143306016921997,
+  "note": "recharge without concentration, the same mass per time entered with the SRC package"
+ },
+ "open_gnc_removed": {
+  "keys": {
+   "c_mwa_30yr_ug_L": 4.316364363107336,
+   "c_mwc_2yr_ug_L": 5.4843405382179204,
+   "t_mwb_below_10_yr": 10.779546448506663,
+   "mass_degraded_kg": 55.70655379476297
+  },
+  "rel_change": {
+   "c_mwa_30yr_ug_L": 0.00123356204075818,
+   "c_mwc_2yr_ug_L": 0.0003930414991578419,
+   "t_mwb_below_10_yr": 0.003951098829825416,
+   "mass_degraded_kg": -0.00011452089246287752
+  },
+  "balance_residual_kg": -2.8507387783704985e-08,
+  "runtime_s": 9.438696146011353,
+  "note": "the model without its ghost-node correction"
+ },
+ "fixed_adv_upstream": {
+  "keys": {
+   "c_mwa_30yr_ug_L": 4.011730979701814,
+   "c_mwc_2yr_ug_L": 5.169225692579831,
+   "t_mwb_below_10_yr": 10.521846893775349,
+   "mass_degraded_kg": 55.61034425187067
+  },
+  "rel_change": {
+   "c_mwa_30yr_ug_L": -0.06942988106209982,
+   "c_mwc_2yr_ug_L": -0.05708674055534232,
+   "t_mwb_below_10_yr": -0.020049702351962767,
+   "mass_degraded_kg": -0.0018414007357933529
+  },
+  "balance_residual_kg": -2.5729692787468394e-07,
+  "runtime_s": 5.656729221343994
+ },
+ "fixed_dsp_xt3d_off": {
+  "keys": {
+   "c_mwa_30yr_ug_L": 4.23841518567368,
+   "c_mwc_2yr_ug_L": 6.676948922215196,
+   "t_mwb_below_10_yr": 10.648548299836529,
+   "mass_degraded_kg": 55.7158224073614
+  },
+  "rel_change": {
+   "c_mwa_30yr_ug_L": -0.01684770404676516,
+   "c_mwc_2yr_ug_L": 0.21793553731436266,
+   "t_mwb_below_10_yr": -0.008249389931951127,
+   "mass_degraded_kg": 5.184285681499489e-05
+  },
+  "balance_residual_kg": 1.480383249319317e-08,
+  "runtime_s": 4.088171005249023
+ },
+ "mapping_atv_0.8": {
+  "keys": {
+   "c_mwa_30yr_ug_L": 4.310796258415708,
+   "c_mwc_2yr_ug_L": 5.485887000825755,
+   "t_mwb_below_10_yr": 10.736873473742783,
+   "mass_degraded_kg": 55.71271821857324
+  },
+  "rel_change": {
+   "c_mwa_30yr_ug_L": -5.80280163428396e-05,
+   "c_mwc_2yr_ug_L": 0.0006751301880413835,
+   "t_mwb_below_10_yr": -2.324091713765226e-05,
+   "mass_degraded_kg": -3.874703907377583e-06
+  },
+  "balance_residual_kg": 1.5028594924082483e-08,
+  "runtime_s": 9.283009767532349,
+  "note": "ATV = transverse horizontal value"
+ },
+ "mapping_alv_default": {
+  "keys": {
+   "c_mwa_30yr_ug_L": 4.311046419887816,
+   "c_mwc_2yr_ug_L": 5.482185811687833,
+   "t_mwb_below_10_yr": 10.737123014329056,
+   "mass_degraded_kg": 55.712934089696645
+  },
+  "rel_change": {
+   "c_mwa_30yr_ug_L": 0.0,
+   "c_mwc_2yr_ug_L": 0.0,
+   "t_mwb_below_10_yr": 0.0,
+   "mass_degraded_kg": 0.0
+  },
+  "balance_residual_kg": 1.5054787083634835e-08,
+  "runtime_s": 9.156921625137329
+ },
+ "open_transport_solver_rclose_1e-11": {
+  "keys": {
+   "c_mwa_30yr_ug_L": 4.311046419888037,
+   "c_mwc_2yr_ug_L": 5.4821857842296655,
+   "t_mwb_below_10_yr": 10.737123008531437,
+   "mass_degraded_kg": 55.71293408210435
+  },
+  "rel_change": {
+   "c_mwa_30yr_ug_L": 5.129994088792164e-14,
+   "c_mwc_2yr_ug_L": -5.008616679298905e-09,
+   "t_mwb_below_10_yr": -5.399601343521348e-10,
+   "mass_degraded_kg": -1.362753276168823e-10
+  },
+  "balance_residual_kg": 1.4990192975794514e-08,
+  "runtime_s": 73.48988389968872
+ },
+ "open_node_numbers_taken_from_0": {
+  "keys": {
+   "c_mwa_30yr_ug_L": 4.311046426498441,
+   "c_mwc_2yr_ug_L": 3.207354358668025,
+   "t_mwb_below_10_yr": 10.177145762796137,
+   "mass_degraded_kg": 55.70151200142647
+  },
+  "rel_change": {
+   "c_mwa_30yr_ug_L": 1.5334153921068021e-09,
+   "c_mwc_2yr_ug_L": -0.41494971734995645,
+   "t_mwb_below_10_yr": -0.052153379521274947,
+   "mass_degraded_kg": -0.0002050168144399588
+  },
+  "balance_residual_kg": 1.4507286594245272e-08,
+  "runtime_s": 8.933804273605347,
+  "note": "start plume shifted by one node (file numbers used as 0-based indices): below tolerance on three keys, 5 % on the time key; listed only as part of the numbering trap"
+ },
+ "mass_balance_reference_kg": {
+  "_mass_start_kg": 49.918776318156354,
+  "_leachate_in_kg": 6.8399999970000005,
+  "_river_out_kg": 0.5124720133999999,
+  "_chd_out_kg": 0.0,
+  "mass_degraded_kg": 55.712934089696645,
+  "_mass_end_kg": 0.533370197004921,
+  "_balance_residual_kg": 1.5054787083634835e-08
+ },
+ "expected_leachate_kg": 6.839999999999999,
+ "flow_model": {
+  "nodes": 3480,
+  "cells_by_size_m": {
+   "20": 1920,
+   "40": 640,
+   "80": 920
+  },
+  "ghost_nodes": 448,
+  "alpha_values": [
+   0.25
+  ],
+  "with_gnc": {
+   "river_m3_s": -0.06377807299336802,
+   "chd_m3_s": 0.034371568854454214,
+   "recharge_m3_s": 0.03042056430146779,
+   "budget_discrepancy_pct": 0.0,
+   "head_min_max_m": [
+    43.17391979776287,
+    47.0
+   ]
+  },
+  "without_gnc": {
+   "river_m3_s": -0.06399685686326806,
+   "max_head_change_m": 0.013986519953100185
+  },
+  "uniform_20m_grid": {
+   "nodes": 19200,
+   "river_m3_s": -0.06139318479235095,
+   "head_difference_in_fine_box_layer1_rms_m": 0.08317456438251296,
+   "head_difference_in_fine_box_layer1_max_m": 0.11637242306537132,
+   "note": "the difference comes from the 80 m and 40 m cells outside the depot area (K sampled at their centres, river cells 80 m long), not from the ghost nodes"
+  }
+ }
+}

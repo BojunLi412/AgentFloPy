@@ -1,0 +1,34 @@
+{
+ "task": "MSS02",
+ "trap": 11,
+ "name": "seepage_reported_in_ft3_per_d_per_ft",
+ "trap_type": "unit_conversion",
+ "description": "Seepage left in ft3/d per ft of dam instead of gpm per 100 ft.",
+ "keys": {
+  "seepage_gpm_per_100ft": {
+   "ref": 30.923997633178022,
+   "value": 59.52869130993079,
+   "shift": 28.60469367675277,
+   "tol_abs": 0.9277199289953406,
+   "ratio": 30.83332887731512
+  },
+  "uplift_head_p1_ft": {
+   "ref": 520.8298952321663,
+   "value": 520.8298952321663,
+   "shift": 0.0,
+   "tol_abs": 0.3,
+   "ratio": 0.0
+  },
+  "uplift_force_kip_per_ft": {
+   "ref": 59.415741543878525,
+   "value": 59.415741543878525,
+   "shift": 0.0,
+   "tol_abs": 1.4853935385969632,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 30.83332887731512,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant of trap 1"
+}

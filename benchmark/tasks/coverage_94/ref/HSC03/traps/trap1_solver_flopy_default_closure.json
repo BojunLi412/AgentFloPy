@@ -1,0 +1,27 @@
+{
+ "what": "flow solution with the flopy default IMS closure (OUTER_DVCLOSE 1e-3 m, INNER_RCLOSE 0.1 m3/d) in a 1 m wide section",
+ "keys": {
+  "toe_2025_m": {
+   "reference": 222.5382,
+   "trap": 222.72,
+   "shift_in_tol": 0.02
+  },
+  "toe_shift_2100_m": {
+   "reference": 59.659,
+   "trap": 121.8754,
+   "shift_in_tol": 12.44
+  },
+  "canal_flow_change_m3d": {
+   "reference": 0.309,
+   "trap": 0.2937,
+   "shift_in_tol": -0.99
+  },
+  "salt_mass_increase_t": {
+   "reference": 7.8375,
+   "trap": 18.9959,
+   "shift_in_tol": 23.73
+  }
+ },
+ "max_abs_shift_in_tol": 23.73,
+ "max_flow_budget_discrepancy_pct": 10.15
+}

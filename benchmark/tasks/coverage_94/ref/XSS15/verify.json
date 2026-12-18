@@ -1,0 +1,397 @@
+{
+ "reference": {
+  "recharge_plot_mm": 809.1710036470287,
+  "head_ow1_m": 4.966688764099746,
+  "bromide_cup_mg_per_L": 29.931573624096263,
+  "bromide_ow1_mg_per_L": 6.668066287951361,
+  "t_exceed_d": 307.92830927928384
+ },
+ "tol": {
+  "recharge_plot_mm": [
+   "rel",
+   0.03
+  ],
+  "head_ow1_m": [
+   "abs",
+   0.02
+  ],
+  "bromide_cup_mg_per_L": [
+   "rel",
+   0.04
+  ],
+  "bromide_ow1_mg_per_L": [
+   "rel",
+   0.05
+  ],
+  "t_exceed_d": [
+   "abs",
+   10.0
+  ]
+ },
+ "wall_s_reference": 48.0,
+ "mf6_s_reference": 37.2,
+ "time_steps_reference": 1054,
+ "independent": {
+  "infiltration_plot_by_hand_mm": 2415.100000000001,
+  "infiltration_plot_model_mm": 2415.0999855999567,
+  "bromide_into_soil_by_hand_g_per_m2": 7.2,
+  "bromide_into_soil_model_g_per_m2": 7.1999998848005635,
+  "storage_change_plot_mm": -86.52742949852424,
+  "recharge_by_balance_mm": 813.9522396462951,
+  "recharge_rel_diff": 0.005908807875859123,
+  "initial_volume_top6_centre_m3": 2.8929999999999985,
+  "initial_volume_top6_by_hand_m3": 2.893,
+  "cup_mixing_cell_mg_per_L": 29.9315736240914,
+  "cup_rel_diff": -1.6253665080512292e-13,
+  "mass_to_groundwater_centre_column_g": {
+   "mixing_cell": 67.63317483426879,
+   "mf6": 67.63317483465573,
+   "rel_diff": -5.721312312800819e-12
+  },
+  "bromide_balance_end_g": {
+   "applied_by_hand": 360.0,
+   "in_soil_water": 21.870619815296273,
+   "in_groundwater_from_concentrations": 337.52818768766554,
+   "left_at_boundary": 0.00049745,
+   "sum": 359.3993049529618,
+   "rel_error": -0.0016685973528838272
+  },
+  "groundwater_balance_m3": {
+   "recharge": 115.0503,
+   "boundary_in": 0.4543,
+   "boundary_out": 111.8746,
+   "storage_gain_by_balance": 3.6299999999999955,
+   "storage_gain_from_heads_SY": 3.629617383009528
+  }
+ },
+ "independent_ok": true,
+ "states": {
+  "rejected_infiltration_mm": -0.0,
+  "head_min_max_layer7": [
+   4.7,
+   5.3140677040146445
+  ],
+  "top_of_layer_7": 5.5,
+  "water_content_min_max": [
+   0.06553715049863044,
+   0.24360823381795998
+  ],
+  "concentration_min": -2.501671293824256e-09,
+  "cup_peak_mg_per_L_and_day": [
+   32.56709231466542,
+   255.0
+  ],
+  "ow1_peak_mg_per_L_and_day": [
+   6.792486618745453,
+   644.0
+  ],
+  "mass_to_groundwater_g": 338.1293744255291,
+  "mass_left_in_soil_g": 21.870619815326,
+  "ats_failed_steps": 0,
+  "et_plot_mm": 1687.6751754521858
+ },
+ "refinement": {
+  "dtmax_0.5d": {
+   "variant": {
+    "dtmax": 0.5,
+    "dt_irr": 0.01
+   },
+   "values": {
+    "recharge_plot_mm": 806.9962477199255,
+    "head_ow1_m": 4.966600091825044,
+    "bromide_cup_mg_per_L": 29.911297273203896,
+    "bromide_ow1_mg_per_L": 6.6755397235637375,
+    "t_exceed_d": 309.29438260531896
+   },
+   "mf6_s": 112.0,
+   "steps": 1820,
+   "shift_over_tol": {
+    "recharge_plot_mm": 0.09,
+    "head_ow1_m": 0.004,
+    "bromide_cup_mg_per_L": 0.017,
+    "bromide_ow1_mg_per_L": 0.022,
+    "t_exceed_d": 0.137
+   },
+   "max": 0.137
+  },
+  "dtmax_0.25d": {
+   "variant": {
+    "dtmax": 0.25,
+    "dt_irr": 0.005
+   },
+   "values": {
+    "recharge_plot_mm": 805.9222289590399,
+    "head_ow1_m": 4.966589136996339,
+    "bromide_cup_mg_per_L": 29.89192648214225,
+    "bromide_ow1_mg_per_L": 6.679148192269208,
+    "t_exceed_d": 309.9527671972445
+   },
+   "mf6_s": 353.6,
+   "steps": 3280,
+   "shift_over_tol": {
+    "recharge_plot_mm": 0.134,
+    "head_ow1_m": 0.005,
+    "bromide_cup_mg_per_L": 0.033,
+    "bromide_ow1_mg_per_L": 0.033,
+    "t_exceed_d": 0.202
+   },
+   "max": 0.202
+  },
+  "ntrail_20": {
+   "variant": {
+    "ntrail": 20
+   },
+   "values": {
+    "recharge_plot_mm": 810.2078639515867,
+    "head_ow1_m": 4.9677071235775125,
+    "bromide_cup_mg_per_L": 29.91607689022011,
+    "bromide_ow1_mg_per_L": 6.662536184769779,
+    "t_exceed_d": 305.48076125849644
+   },
+   "mf6_s": 60.2,
+   "steps": 1054,
+   "shift_over_tol": {
+    "recharge_plot_mm": 0.043,
+    "head_ow1_m": 0.051,
+    "bromide_cup_mg_per_L": 0.013,
+    "bromide_ow1_mg_per_L": 0.017,
+    "t_exceed_d": 0.245
+   },
+   "max": 0.245
+  },
+  "ntrail_30": {
+   "variant": {
+    "ntrail": 30
+   },
+   "values": {
+    "recharge_plot_mm": 810.2541253379695,
+    "head_ow1_m": 4.967929800227716,
+    "bromide_cup_mg_per_L": 29.837948330000657,
+    "bromide_ow1_mg_per_L": 6.662884334524332,
+    "t_exceed_d": 307.0736836315872
+   },
+   "mf6_s": 121.1,
+   "steps": 1054,
+   "shift_over_tol": {
+    "recharge_plot_mm": 0.045,
+    "head_ow1_m": 0.062,
+    "bromide_cup_mg_per_L": 0.078,
+    "bromide_ow1_mg_per_L": 0.016,
+    "t_exceed_d": 0.085
+   },
+   "max": 0.085
+  },
+  "nwave_600": {
+   "variant": {
+    "nwave": 600
+   },
+   "values": {
+    "recharge_plot_mm": 809.1710036470287,
+    "head_ow1_m": 4.966688764099746,
+    "bromide_cup_mg_per_L": 29.931573624096263,
+    "bromide_ow1_mg_per_L": 6.668066287951361,
+    "t_exceed_d": 307.92830927928384
+   },
+   "mf6_s": 37.4,
+   "steps": 1054,
+   "shift_over_tol": {
+    "recharge_plot_mm": 0.0,
+    "head_ow1_m": 0.0,
+    "bromide_cup_mg_per_L": 0.0,
+    "bromide_ow1_mg_per_L": 0.0,
+    "t_exceed_d": 0.0
+   },
+   "max": 0.0
+  },
+  "ntrail_10": {
+   "variant": {
+    "ntrail": 10
+   },
+   "values": {
+    "recharge_plot_mm": 824.7737571188177,
+    "head_ow1_m": 4.9671322584845345,
+    "bromide_cup_mg_per_L": 28.705271162796695,
+    "bromide_ow1_mg_per_L": 6.607573589463268,
+    "t_exceed_d": 301.7844437675721
+   },
+   "mf6_s": 19.3,
+   "steps": 1054,
+   "shift_over_tol": {
+    "recharge_plot_mm": 0.643,
+    "head_ow1_m": 0.022,
+    "bromide_cup_mg_per_L": 1.024,
+    "bromide_ow1_mg_per_L": 0.181,
+    "t_exceed_d": 0.614
+   },
+   "max": 1.024
+  }
+ },
+ "refinement_ok": true,
+ "open_choices": {
+  "fixed_steps_no_ats": {
+   "variant": {
+    "no_ats": true
+   },
+   "values": {
+    "recharge_plot_mm": 809.4917159305232,
+    "head_ow1_m": 4.966887045508524,
+    "bromide_cup_mg_per_L": 29.899814403805138,
+    "bromide_ow1_mg_per_L": 6.666795453648337,
+    "t_exceed_d": 307.6168034459741
+   },
+   "mf6_s": 32.7,
+   "steps": 910,
+   "shift_over_tol": {
+    "recharge_plot_mm": 0.013,
+    "head_ow1_m": 0.01,
+    "bromide_cup_mg_per_L": 0.027,
+    "bromide_ow1_mg_per_L": 0.004,
+    "t_exceed_d": 0.031
+   },
+   "max": 0.031
+  },
+  "uzf_also_in_layer_8": {
+   "variant": {
+    "nuz": 8
+   },
+   "values": {
+    "recharge_plot_mm": 809.1710036470287,
+    "head_ow1_m": 4.966688764099746,
+    "bromide_cup_mg_per_L": 29.931573624096192,
+    "bromide_ow1_mg_per_L": 6.668066287969511,
+    "t_exceed_d": 307.9283092779947
+   },
+   "mf6_s": 38.0,
+   "steps": 1054,
+   "shift_over_tol": {
+    "recharge_plot_mm": 0.0,
+    "head_ow1_m": 0.0,
+    "bromide_cup_mg_per_L": 0.0,
+    "bromide_ow1_mg_per_L": 0.0,
+    "t_exceed_d": 0.0
+   },
+   "max": 0.0
+  },
+  "simulate_et_keyword_only": {
+   "variant": {
+    "et_keyword_only": true
+   },
+   "values": {
+    "recharge_plot_mm": 809.1710036470287,
+    "head_ow1_m": 4.966688764099746,
+    "bromide_cup_mg_per_L": 29.931573624096263,
+    "bromide_ow1_mg_per_L": 6.668066287951361,
+    "t_exceed_d": 307.92830927928384
+   },
+   "mf6_s": 37.3,
+   "steps": 1054,
+   "shift_over_tol": {
+    "recharge_plot_mm": 0.0,
+    "head_ow1_m": 0.0,
+    "bromide_cup_mg_per_L": 0.0,
+    "bromide_ow1_mg_per_L": 0.0,
+    "t_exceed_d": 0.0
+   },
+   "max": 0.0
+  },
+  "linear_gwet_added": {
+   "variant": {
+    "linear_gwet": true
+   },
+   "values": {
+    "recharge_plot_mm": 809.1710036470287,
+    "head_ow1_m": 4.966688764099746,
+    "bromide_cup_mg_per_L": 29.931573624096263,
+    "bromide_ow1_mg_per_L": 6.668066287951361,
+    "t_exceed_d": 307.92830927928384
+   },
+   "mf6_s": 37.5,
+   "steps": 1054,
+   "shift_over_tol": {
+    "recharge_plot_mm": 0.0,
+    "head_ow1_m": 0.0,
+    "bromide_cup_mg_per_L": 0.0,
+    "bromide_ow1_mg_per_L": 0.0,
+    "t_exceed_d": 0.0
+   },
+   "max": 0.0
+  },
+  "closure_x0.1": {
+   "variant": {
+    "hclose": 1e-07
+   },
+   "values": {
+    "recharge_plot_mm": 809.1709996755035,
+    "head_ow1_m": 4.966688609613252,
+    "bromide_cup_mg_per_L": 29.931573624096,
+    "bromide_ow1_mg_per_L": 6.668068195905642,
+    "t_exceed_d": 307.92830217119047
+   },
+   "mf6_s": 42.3,
+   "steps": 1054,
+   "shift_over_tol": {
+    "recharge_plot_mm": 0.0,
+    "head_ow1_m": 0.0,
+    "bromide_cup_mg_per_L": 0.0,
+    "bromide_ow1_mg_per_L": 0.0,
+    "t_exceed_d": 0.0
+   },
+   "max": 0.0
+  },
+  "first_step_of_set_0.005d": {
+   "variant": {
+    "dt_irr": 0.005
+   },
+   "values": {
+    "recharge_plot_mm": 809.1811431836774,
+    "head_ow1_m": 4.9666960420155295,
+    "bromide_cup_mg_per_L": 29.93051277678011,
+    "bromide_ow1_mg_per_L": 6.668090182706756,
+    "t_exceed_d": 307.9259527040156
+   },
+   "mf6_s": 40.3,
+   "steps": 1198,
+   "shift_over_tol": {
+    "recharge_plot_mm": 0.0,
+    "head_ow1_m": 0.0,
+    "bromide_cup_mg_per_L": 0.001,
+    "bromide_ow1_mg_per_L": 0.0,
+    "t_exceed_d": 0.0
+   },
+   "max": 0.001
+  }
+ },
+ "open_choices_ok": true,
+ "data_problem": {
+  "bromide_as_labelled": {
+   "variant": {
+    "bromide_as_labelled": true
+   },
+   "values": {
+    "recharge_plot_mm": 809.1710036470287,
+    "head_ow1_m": 4.966688764099746,
+    "bromide_cup_mg_per_L": 0.02993157334723171,
+    "bromide_ow1_mg_per_L": 0.006668071813470331,
+    "t_exceed_d": null
+   },
+   "mf6_s": 37.6,
+   "steps": 1054,
+   "shift_over_tol": {
+    "recharge_plot_mm": 0.0,
+    "head_ow1_m": 0.0,
+    "bromide_cup_mg_per_L": 24.975,
+    "bromide_ow1_mg_per_L": 19.98,
+    "t_exceed_d": 1e9
+   },
+   "max": 1e9
+  },
+  "repairs": [
+   "A. read the bromide column as g/L (x 1000): 120 mg/L on 25 and 31 May 2022, total 2 x 45 mm x 120 mg/L = 10.8 g/m2: agrees with both statements of the request (the reference).",
+   "B. replace the two values by the 120 mg/L of the request: the same numbers as A.",
+   "C. keep 0.12 mg/L and distrust the request: contradicts two statements of the request (120 mg/L and 10.8 g/m2); not defensible.",
+   "D. keep the label and change the irrigation depth instead: 10.8 g/m2 would need 90 000 mm of water; impossible."
+  ]
+ },
+ "data_problem_ok": true,
+ "wall_s_total": 1054.8
+}

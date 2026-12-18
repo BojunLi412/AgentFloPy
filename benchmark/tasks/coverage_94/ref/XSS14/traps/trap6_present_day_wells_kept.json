@@ -1,0 +1,48 @@
+{
+ "task": "XSS14",
+ "trap": 6,
+ "name": "present_day_wells_kept",
+ "trap_type": "existing_model_setting",
+ "description": "The delivered model is the present-day model with 3.4e6 m3/yr of irrigation pumping (WEL package); the request asks for the natural flow system. Trap run: wells left in.",
+ "keys": {
+  "age_mw3_yr": {
+   "ref": 10114.426561443213,
+   "value": 12665.345606222005,
+   "shift": 2550.9190447787914,
+   "tol_abs": 303.4327968432964,
+   "ratio": 8.406866598854105
+  },
+  "age_mw9_yr": {
+   "ref": 74879.02991395428,
+   "value": 82244.41488992378,
+   "shift": 7365.3849759695,
+   "tol_abs": 2246.3708974186284,
+   "ratio": 3.278792911906615
+  },
+  "age_mw10_yr": {
+   "ref": 7432.798149119776,
+   "value": 7734.227095437915,
+   "shift": 301.4289463181385,
+   "tol_abs": 222.98394447359328,
+   "ratio": 1.3517966373306982
+  },
+  "mean_age_warm_springs_yr": {
+   "ref": 7026.75191555876,
+   "value": 7548.5182163495065,
+   "shift": 521.7663007907468,
+   "tol_abs": 210.80255746676278,
+   "ratio": 2.475142175981492
+  },
+  "playa_et_m3_per_yr": {
+   "ref": 3713794.903818965,
+   "value": 2915021.4937904626,
+   "shift": -798773.4100285023,
+   "tol_abs": 74275.89807637931,
+   "ratio": 10.754140046978746
+  }
+ },
+ "max_shift_over_tol": 10.754140046978746,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

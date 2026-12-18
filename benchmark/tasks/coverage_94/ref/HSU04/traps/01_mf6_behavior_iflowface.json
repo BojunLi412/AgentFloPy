@@ -1,0 +1,32 @@
+{
+ "trap": "recharge left as a distributed internal source (no IFLOWFACE) and particles released exactly at the water table: zero vertical velocity at the release point, the particles slide along the water table and pass over the well",
+ "trap_type": "mf6_behavior",
+ "answer": {
+  "capture_mean": 0.17057864710676446,
+  "capture_p10": 0.0,
+  "capture_p90": 0.7946210268948656,
+  "prob_capture_over_70pct": 0.16666666666666666,
+  "drawdown_n2_mean_m": 0.3884801991006679,
+  "drawdown_n2_p95_m": 0.6312867287937751
+ },
+ "reference": {
+  "capture_mean": 0.6256723716381418,
+  "capture_p10": 0.4078239608801956,
+  "capture_p90": 0.882640586797066,
+  "prob_capture_over_70pct": 0.3,
+  "drawdown_n2_mean_m": 0.3884801991006679,
+  "drawdown_n2_p95_m": 0.6312867287937751
+ },
+ "shift_over_tol": {
+  "capture_mean": 15.16979081771258,
+  "capture_p10": 13.594132029339855,
+  "capture_p90": 2.9339853300733485,
+  "prob_capture_over_70pct": 3.333333333333333,
+  "drawdown_n2_mean_m": 0.0,
+  "drawdown_n2_p95_m": 0.0
+ },
+ "moves_a_key_beyond_tol": true,
+ "status_counts_set1": {
+  "5": 409
+ }
+}

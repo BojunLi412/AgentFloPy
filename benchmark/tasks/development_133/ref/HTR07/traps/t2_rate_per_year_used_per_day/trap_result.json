@@ -1,0 +1,16 @@
+{
+  "wellfield_nitrate_25yr_mg_per_L_as_NO3": {
+    "value": 10.5137703447216,
+    "shift": -1.9548381933941599,
+    "rel_shift": -0.15678078170618168,
+    "shift_over_tol": 3.135615634123633,
+    "outside_tol": true
+  },
+  "denitrification_year25_kgN_per_yr": {
+    "value": 2432.4336327185542,
+    "shift": 791.2764585525092,
+    "rel_shift": 0.48214544652287605,
+    "shift_over_tol": 9.642908930457521,
+    "outside_tol": true
+  }
+}

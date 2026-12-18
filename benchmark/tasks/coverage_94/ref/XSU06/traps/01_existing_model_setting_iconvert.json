@@ -1,0 +1,30 @@
+{
+ "trap": "STO of the delivered steady-state model has ICONVERT 0 in all layers; made transient without setting layer 1 convertible, the specific yield from the parameter file is ignored",
+ "trap_type": "existing_model_setting",
+ "answer": {
+  "gauge_mean_Ls": 0.021327262741924383,
+  "gauge_p5_Ls": 0.0,
+  "prob_below_min": 1.0,
+  "drawdown_hollins_p95_m": 11.68222207572919,
+  "lake_outflow_mean_Ls": 129.6502101915057,
+  "max_wellfield_rate_Ls": null
+ },
+ "reference": {
+  "gauge_mean_Ls": 105.28139885922454,
+  "gauge_p5_Ls": 64.10889938939815,
+  "prob_below_min": 0.6333333333333333,
+  "drawdown_hollins_p95_m": 1.1883783513080544,
+  "lake_outflow_mean_Ls": 294.84332041036345,
+  "max_wellfield_rate_Ls": null
+ },
+ "shift_over_tol": {
+  "gauge_mean_Ls": 24.994935652695297,
+  "gauge_p5_Ls": 20.0,
+  "prob_below_min": 9.166666666666668,
+  "drawdown_hollins_p95_m": 176.60779015152042,
+  "lake_outflow_mean_Ls": 18.675807203742618,
+  "max_wellfield_rate_Ls": 0.0
+ },
+ "moves_a_key_beyond_tol": true,
+ "prob_below_min_without_wellfield": 1.0
+}

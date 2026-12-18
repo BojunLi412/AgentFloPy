@@ -1,0 +1,31 @@
+{
+ "reference_disu": {
+  "Q_min_per_well_L_per_s": 13.050644206433109,
+  "min_wellbore_level_12Lps_m": 11.062676471397161,
+  "pit_max_head_12Lps_m": 14.018017049765168,
+  "pit_max_head_at_Qmin": 13.499727516044283,
+  "min_wellbore_at_Qmin": 10.133330802656975,
+  "n_hfb": 40,
+  "n_pit_cells": 96,
+  "ncell": 3747
+ },
+ "dis_5m": {
+  "Q_min_per_well_L_per_s": 13.130468358939906,
+  "min_wellbore_level_12Lps_m": 11.134251672520788,
+  "pit_max_head_12Lps_m": 14.068182849891347,
+  "pit_max_head_at_Qmin": 13.499864797775793,
+  "min_wellbore_at_Qmin": 10.119076360291533,
+  "n_hfb": 40,
+  "n_pit_cells": 96,
+  "ncell": 45200
+ },
+ "dis_1p67m": {
+  "Q_min_per_well_L_per_s": 13.123437500000001,
+  "Q_bracket_L_per_s": [
+   13.115625,
+   13.131250000000001
+  ],
+  "min_wellbore_level_12Lps_m": 11.075908649580814,
+  "pit_max_head_12Lps_m": 14.06889083947798
+ }
+}

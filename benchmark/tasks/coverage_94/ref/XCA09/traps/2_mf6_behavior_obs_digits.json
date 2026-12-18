@@ -1,0 +1,43 @@
+{
+ "trap": "2_mf6_behavior_obs_digits",
+ "type": "mf6_behavior",
+ "what": "The delivered OBS file has DIGITS 4: simulated heads are written with 4 significant digits (1 cm steps), coarser than the 1 cm data error and too coarse for difference quotients.",
+ "runs": {
+  "obs_digits4": {
+   "keys": {
+    "phi_min": {
+     "trap": 730.765555555552,
+     "reference": 387.3283785281098,
+     "shift_over_tol": 22.17
+    },
+    "riverbed_leakance_per_d": {
+     "trap": 0.1123110091732307,
+     "reference": 0.12032463899163563,
+     "shift_over_tol": 2.22
+    },
+    "specific_storage_per_m": {
+     "trap": 6.360444868397539e-05,
+     "reference": 7.881949168579885e-05,
+     "shift_over_tol": 4.83
+    },
+    "peak_head_pz3_design_m": {
+     "trap": 30.02,
+     "reference": 30.02026356308102,
+     "shift_over_tol": 0.03
+    },
+    "max_river_inflow_volume_design_m3": {
+     "trap": 15684.860128159127,
+     "reference": 15988.822327793627,
+     "shift_over_tol": 0.95
+    },
+    "peak_ditch_flow_design_L_per_s": {
+     "trap": 21.71773450662987,
+     "reference": 22.02453607238324,
+     "shift_over_tol": 0.46
+    }
+   },
+   "max_shift_over_tol": 22.17
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,59 @@
+{
+ "answer": {
+  "age_wellfield_yr": 100.2739201827219,
+  "age_pw3_yr": 106.44138198916819,
+  "age_mw_r7_yr": 145.18282599187538,
+  "age_mw_w2_yr": 78.42756590469853
+ },
+ "verification": "Reference: delivered flow simulation with the flow solver tightened (budget error 0.00 %), two GWT models, GWT-GWT exchange, one time step of 1e7 years in period 2, porosity 0.22. Run length: 1e6 years in one step, 1e8 years in one step and 2,000 years in 100 steps all agree within 0.002 tol. Grid refinement of the flow simulation and the age models: plan x 3 0.367 tol, layers x 3 0.423 tol, both 0.451 tol. Independent checks: (a) flow-weighted mean age of all discharge 76.075 yr against water volume in storage / total discharge 76.075 yr (volume from grids, heads and porosity); (b) the same site on one 166.7 ft, 13-layer grid without GWF-GWF, GNC or GWT-GWT: 0.401 tol (shifts {'age_wellfield_yr': 1.2, 'age_pw3_yr': 0.28, 'age_mw_r7_yr': -2.0, 'age_mw_w2_yr': -0.6} %). Open choices (max shift/tol): xt3d_off 0.269, atv_equal_ath1 0.088, exchange_defaults 0.0, transport_closure 0.0, one_period_with_wells 0.0, flow_ims_0.001_10 0.057. Missing value: porosity 0.15 to 0.35 moves every key by -32 % to +59 % (0.20: 2.273 tol, 0.25: 3.409 tol, 0.30: 9.091 tol). States: ages 9.4 to 232 yr, no negative values, all four budgets 0.00 %, no inflow from river or GHB, water table at least 6 ft below land surface and 12 ft above the bottom of layer 1. Traps (max shift/tol): ath2_left_at_default 3.2, one_period_wells_never_read 16.9, no_transport_exchange 22.8, rows_counted_from_south 6.1, delivered_flow_solver_settings 2.7, age_run_200_years 2.4, mw_w2_parent_layer_number 2.4.",
+ "runtime_s": 5,
+ "clarifications": [
+  {
+   "about": "effective porosity of the aquifer (the simulated ages are proportional to it; no flow file contains it)",
+   "keywords": [
+    [
+     "porosit",
+     "pore volume",
+     "pore space",
+     "pore fraction",
+     "pore-space",
+     "pore-volume",
+     " pores",
+     " pore ",
+     " void ratio",
+     " void space",
+     " void fraction",
+     " voids ",
+     " voids?",
+     " voids,",
+     " voids.",
+     " n_e ",
+     " n_e?",
+     " n_e,",
+     " n_e.",
+     " n_e)",
+     "(n_e",
+     " n_e=",
+     " n_eff",
+     "mobile water content",
+     "mobile water fraction",
+     "mobile fraction",
+     "volumetric water content",
+     "water-filled fraction",
+     "saturated water content",
+     "specific yield",
+     "drainable fraction",
+     "theta_s",
+     "seepage velocity from",
+     "darcy flux into velocity",
+     "darcy flux to velocity",
+     "darcy velocity into",
+     "flux to velocity",
+     "flux into velocity"
+    ]
+   ],
+   "answer": "Use an effective porosity of 0.22 for all three units (upper sand, silty fine sand, lower sand and gravel), in both grids."
+  }
+ ],
+ "reference_script": "ref/XSS13/model.py"
+}

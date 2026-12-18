@@ -1,0 +1,83 @@
+{
+ "base": {
+  "influent_tce_end2026_ug_per_L": 482.48987633529794,
+  "influent_tce_end2030_ug_per_L": 137.75865662949462,
+  "tce_removed_2026_2030_kg": 175.22347875242997,
+  "days_to_influent_below_100_ug_per_L": 2255.451286835843,
+  "tce_remaining_end2030_kg": 82.10430773924028
+ },
+ "nstp6": {
+  "influent_tce_end2026_ug_per_L": 481.2160842662404,
+  "influent_tce_end2030_ug_per_L": 137.37142367733134,
+  "tce_removed_2026_2030_kg": 175.37176215714794,
+  "days_to_influent_below_100_ug_per_L": 2250.9386252491886,
+  "tce_remaining_end2030_kg": 81.89706994371538,
+  "_rel_change": {
+   "influent_tce_end2026_ug_per_L": 0.0026400389552885656,
+   "influent_tce_end2030_ug_per_L": 0.0028109518605771585,
+   "tce_removed_2026_2030_kg": 0.0008462530579448151,
+   "days_to_influent_below_100_ug_per_L": 0.002000779894025149,
+   "tce_remaining_end2030_kg": 0.002524079445174571
+  }
+ },
+ "refine2": {
+  "influent_tce_end2026_ug_per_L": 481.5006541812909,
+  "influent_tce_end2030_ug_per_L": 137.89173336494886,
+  "tce_removed_2026_2030_kg": 175.09673219422538,
+  "days_to_influent_below_100_ug_per_L": 2259.479499815711,
+  "tce_remaining_end2030_kg": 82.2038146360257,
+  "_rel_change": {
+   "influent_tce_end2026_ug_per_L": 0.002050244373043818,
+   "influent_tce_end2030_ug_per_L": 0.0009660135973316874,
+   "tce_removed_2026_2030_kg": 0.000723342323226359,
+   "days_to_influent_below_100_ug_per_L": 0.001785989794316987,
+   "tce_remaining_end2030_kg": 0.0012119570766182376
+  }
+ },
+ "refine2_nstp6": {
+  "influent_tce_end2026_ug_per_L": 480.21217869514453,
+  "influent_tce_end2030_ug_per_L": 137.509480327157,
+  "tce_removed_2026_2030_kg": 175.24348744658343,
+  "days_to_influent_below_100_ug_per_L": 2255.019158449703,
+  "tce_remaining_end2030_kg": 81.99768873157859,
+  "_rel_change": {
+   "influent_tce_end2026_ug_per_L": 0.004720715919375186,
+   "influent_tce_end2030_ug_per_L": 0.0018087887065259536,
+   "tce_removed_2026_2030_kg": 0.00011418957262987943,
+   "days_to_influent_below_100_ug_per_L": 0.00019159287042116673,
+   "tce_remaining_end2030_kg": 0.0012985799478428014
+  }
+ },
+ "upstream": {
+  "influent_tce_end2026_ug_per_L": 478.5766145444052,
+  "influent_tce_end2030_ug_per_L": 136.29856355876151,
+  "tce_removed_2026_2030_kg": 173.4366357198974,
+  "days_to_influent_below_100_ug_per_L": 2244.1960495780604,
+  "tce_remaining_end2030_kg": 83.43421257788835,
+  "_rel_change": {
+   "influent_tce_end2026_ug_per_L": 0.0081105573045709,
+   "influent_tce_end2030_ug_per_L": 0.010598920651934534,
+   "tce_removed_2026_2030_kg": 0.010197509176593685,
+   "days_to_influent_below_100_ug_per_L": 0.004990237352265044,
+   "tce_remaining_end2030_kg": 0.01619774741748974
+  }
+ },
+ "analytical_batch": {
+  "max_abs_err_mobile_over_c0": 0.0005826331572039862,
+  "max_abs_err_immobile_over_c0": 0.0004901649763890532,
+  "capacity_mobile": 0.32946000000000003,
+  "capacity_immobile": 0.38849999999999996,
+  "dt_days": 1.0
+ },
+ "mass_balance": {
+  "initial_mass_kg": 330.878184048,
+  "removed_by_wells_kg_budget": 175.2234787524299,
+  "removed_by_wells_kg_key": 175.22347875242997,
+  "chd_net_out_kg": 3.6110286809350566e-07,
+  "decayed_mobile_kg": 30.065752225727085,
+  "decayed_immobile_kg": 43.484645735448304,
+  "remaining_from_budget_kg": 82.10430697329181,
+  "remaining_key_kg": 82.10430773924028,
+  "closure_rel": 9.328968137746192e-09
+ }
+}

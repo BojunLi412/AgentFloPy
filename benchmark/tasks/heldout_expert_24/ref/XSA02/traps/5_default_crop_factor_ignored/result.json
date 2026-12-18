@@ -1,0 +1,46 @@
+{
+ "trap": "5_default_crop_factor_ignored",
+ "description": "Net recharge computed as P - ET_Makkink (crop factor 0.9 not applied).",
+ "answer": {
+  "inlet_m3": 2026.1993704967513,
+  "net_drainage_m3": 487.89618200632094,
+  "h_mw_max_m": -0.34266697892523673,
+  "h_mw_min_m": -0.7801076763348664,
+  "weir_level_day122_m": -0.4703042295149977
+ },
+ "shifts": {
+  "inlet_m3": {
+   "value": 2026.1993704967513,
+   "reference": 1839.893567441761,
+   "shift": 0.10125901103835862,
+   "shift_over_tol": 0.5062950551917931
+  },
+  "net_drainage_m3": {
+   "value": 487.89618200632094,
+   "reference": 829.5870461429392,
+   "shift": 0.4118806648744903,
+   "shift_over_tol": 5.491742198326538
+  },
+  "h_mw_max_m": {
+   "value": -0.34266697892523673,
+   "reference": -0.34246525507580755,
+   "shift": 0.00020172384942918065,
+   "shift_over_tol": 0.0067241283143060215
+  },
+  "h_mw_min_m": {
+   "value": -0.7801076763348664,
+   "reference": -0.7792051964031973,
+   "shift": 0.0009024799316691423,
+   "shift_over_tol": 0.030082664388971413
+  },
+  "weir_level_day122_m": {
+   "value": -0.4703042295149977,
+   "reference": -0.4747381320785329,
+   "shift": 0.004433902563535208,
+   "shift_over_tol": 0.4433902563535208
+  }
+ },
+ "moved_beyond_tol": [
+  "net_drainage_m3"
+ ]
+}

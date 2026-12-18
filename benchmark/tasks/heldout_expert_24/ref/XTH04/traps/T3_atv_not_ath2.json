@@ -1,0 +1,71 @@
+{
+ "trap": "T3_atv_not_ath2",
+ "trap_type": "mf6_behavior",
+ "description": "vertical transverse thermal dispersivity entered as ATV only: for horizontal flow MF6 uses ATH2 (defaults to ATH1)",
+ "variant": {
+  "atv_only": true
+ },
+ "keys": {
+  "warm_extraction_temp_winter5_C": {
+   "value": 15.663575195679602,
+   "shift": -0.014088528969697478,
+   "shift_over_tol": 0.07044264484848739
+  },
+  "warm_recovery_efficiency_cycle5": {
+   "value": 0.8017129180158584,
+   "shift": -0.00271280213278402,
+   "shift_over_tol": 0.135640106639201
+  },
+  "cold_extraction_temp_summer5_C": {
+   "value": 8.20420155923595,
+   "shift": 0.012509834668502862,
+   "shift_over_tol": 0.06254917334251431
+  },
+  "warm_bubble_radius_14C_east_m": {
+   "value": 70.18497787872059,
+   "shift": -0.9657214615091334,
+   "shift_over_tol": 0.2759204175740381
+  },
+  "clay_temp_m38p5_above_W_end_sep2029_C": {
+   "value": 15.6724624583187,
+   "shift": 0.23819420404107916,
+   "shift_over_tol": 1.1909710202053958
+  },
+  "clay_temp_m33_above_W_end_sep2029_C": {
+   "value": 13.68384943716598,
+   "shift": 0.16464146672180036,
+   "shift_over_tol": 1.6464146672180036
+  }
+ },
+ "keys_beyond_tol": [
+  "clay_temp_m38p5_above_W_end_sep2029_C",
+  "clay_temp_m33_above_W_end_sep2029_C"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "warm_extraction_temp_winter5_C": [
+   "abs",
+   0.2
+  ],
+  "warm_recovery_efficiency_cycle5": [
+   "abs",
+   0.02
+  ],
+  "cold_extraction_temp_summer5_C": [
+   "abs",
+   0.2
+  ],
+  "warm_bubble_radius_14C_east_m": [
+   "abs",
+   3.5
+  ],
+  "clay_temp_m38p5_above_W_end_sep2029_C": [
+   "abs",
+   0.2
+  ],
+  "clay_temp_m33_above_W_end_sep2029_C": [
+   "abs",
+   0.1
+  ]
+ }
+}

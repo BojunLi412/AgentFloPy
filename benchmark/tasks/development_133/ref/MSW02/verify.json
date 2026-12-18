@@ -1,0 +1,18 @@
+{
+  "ref": {
+    "peak_outflow_L_per_s": 266.7519915207173,
+    "infiltration_volume_0_3h_m3": 455.7619
+  },
+  "rain_volume_m3": 1000.0,
+  "runoff_volume_m3": 544.2480051959411,
+  "infiltration_m3": 455.7619,
+  "balance_residual_m3": -0.00990519594114403,
+  "dt5s": {
+    "peak_outflow_L_per_s": 267.24726148566094,
+    "infiltration_volume_0_3h_m3": 455.4102
+  },
+  "dx5m": {
+    "peak_outflow_L_per_s": 270.8028631647519,
+    "infiltration_volume_0_3h_m3": 451.2993
+  }
+}

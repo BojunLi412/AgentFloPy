@@ -1,0 +1,61 @@
+{
+ "trap": "T6_mass_mobile_only",
+ "trap_type": "output_extraction",
+ "description": "TCE remaining counted as mobile dissolved mass only (immobile domain and sorbed mass omitted)",
+ "variant": {
+  "mass_mobile_dissolved_only": true
+ },
+ "keys": {
+  "influent_tce_end2026_ug_per_L": {
+   "value": 482.48987633529794,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "influent_tce_end2030_ug_per_L": {
+   "value": 137.75865662949462,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "tce_removed_2026_2030_kg": {
+   "value": 175.22347875242997,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "days_to_influent_below_100_ug_per_L": {
+   "value": 2255.451286835843,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "tce_remaining_end2030_kg": {
+   "value": 18.405895116995403,
+   "shift": -63.69841262224488,
+   "shift_over_tol": 12.930383795969284
+  }
+ },
+ "keys_beyond_tol": [
+  "tce_remaining_end2030_kg"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "influent_tce_end2026_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "influent_tce_end2030_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "tce_removed_2026_2030_kg": [
+   "rel",
+   0.05
+  ],
+  "days_to_influent_below_100_ug_per_L": [
+   "rel",
+   0.04
+  ],
+  "tce_remaining_end2030_kg": [
+   "rel",
+   0.06
+  ]
+ }
+}

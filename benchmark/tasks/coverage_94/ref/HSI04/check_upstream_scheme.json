@@ -1,0 +1,77 @@
+{
+ "trap": "check_upstream_scheme",
+ "wrong_setup": "ADV left at its default scheme (UPSTREAM) although TVD is asked for",
+ "options": {
+  "scheme": "UPSTREAM"
+ },
+ "answer": {
+  "toe_1996_m": 132.067,
+  "toe_2020_m": 65.012,
+  "years_to_half_brine_mw": 4.005
+ },
+ "reference": {
+  "toe_1996_m": 137.782,
+  "toe_2020_m": 67.663,
+  "years_to_half_brine_mw": 4.685
+ },
+ "shift_in_units_of_tol": {
+  "toe_1996_m": -0.83,
+  "toe_2020_m": -0.49,
+  "years_to_half_brine_mw": -0.68
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 14.7,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": -419.9987545408831,
+  "head_max_m": -405.4,
+  "inland_inflow_1996_m3d": 1.3136188738490915,
+  "toe_5yr_before_1996_m": 132.06652854846652,
+  "mw_tds_1996_gL": 186.754284906,
+  "mw_tds_2020_gL": 0.150283532625,
+  "toe_every_4yr_from_1996": [
+   132.07,
+   115.05,
+   98.67,
+   90.49,
+   78.58,
+   69.99,
+   65.01
+  ],
+  "years_to_half_at_x": {
+   "75.0": 18.11058017622246,
+   "85.0": 13.71270788056172,
+   "95.0": 8.844125405256607,
+   "105.0": 6.2351297036177975,
+   "115.0": 4.0054358910493475,
+   "125.0": 2.5304968844852005
+  },
+  "mw_tds_each_year_gL": [
+   186.75,
+   187.47,
+   178.77,
+   165.02,
+   150.14,
+   130.42,
+   119.88,
+   103.7,
+   83.4,
+   62.81,
+   43.86,
+   29.34,
+   22.77,
+   15.2,
+   4.41,
+   1.89,
+   1.62,
+   0.98,
+   0.57,
+   0.5,
+   0.39,
+   0.27,
+   0.19,
+   0.17,
+   0.15
+  ]
+ }
+}

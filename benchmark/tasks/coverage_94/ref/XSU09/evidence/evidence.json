@@ -1,0 +1,23 @@
+{
+ "A_default_pass_through": {
+  "istatus": 5,
+  "column_of_termination": 20
+ },
+ "A_stop_at_weak_sink": {
+  "istatus": 3,
+  "column_of_termination": 11
+ },
+ "A_well_cell_column": 11,
+ "B_budget_records_with_text_RIV": [
+  [
+   "RIV",
+   "RIVER"
+  ],
+  [
+   "RIV",
+   "CREEK"
+  ]
+ ],
+ "B_flow_of_first_RIV_record_m3d": -456.5868263472803,
+ "B_flow_of_package_RIVER_m3d": -456.5868263472803
+}

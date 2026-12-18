@@ -1,0 +1,10 @@
+{
+ "phi_min": 101.09,
+ "k_gravel_m_per_d": 59.8845,
+ "streambed_k_m_per_d": 0.603053,
+ "drawdown_n1_90d_m": 0.688525,
+ "depletion_90d_L_per_s": 21.5421,
+ "sens_depletion_to_streambed_k_L_per_s": 3.4302,
+ "verified": true,
+ "issues": []
+}

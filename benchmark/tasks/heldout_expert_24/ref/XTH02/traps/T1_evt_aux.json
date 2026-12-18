@@ -1,0 +1,54 @@
+{
+ "trap": "T1_evt_aux",
+ "trap_type": "mf6_behavior",
+ "description": "EVT listed in SSM as AUX with TDS=0: MF6 applies AUX concentrations to inflows only, so ET outflow leaves at the cell concentration and removes salt (AUXMIXED is needed); unlisted EVT behaves the same",
+ "variant": {
+  "evt_mode": "AUX"
+ },
+ "keys": {
+  "drain_tds_2045_mg_per_L": {
+   "value": 1338.6706123922643,
+   "shift": -480.6503851142627,
+   "shift_over_tol": 6.604804564079385
+  },
+  "drain_salt_2045_tonnes": {
+   "value": 609.6126246042195,
+   "shift": -218.8817324247609,
+   "shift_over_tol": 6.604804564079381
+  },
+  "salt_storage_gain_2026_2045_tonnes": {
+   "value": 6447.0029031773565,
+   "shift": -3914.8964705271746,
+   "shift_over_tol": 6.296941531237726
+  },
+  "mw3_tds_end2045_mg_per_L": {
+   "value": 2045.0875359585923,
+   "shift": -0.0017263253712371807,
+   "shift_over_tol": 2.110330100346346e-05
+  }
+ },
+ "keys_beyond_tol": [
+  "drain_tds_2045_mg_per_L",
+  "drain_salt_2045_tonnes",
+  "salt_storage_gain_2026_2045_tonnes"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "drain_tds_2045_mg_per_L": [
+   "rel",
+   0.04
+  ],
+  "drain_salt_2045_tonnes": [
+   "rel",
+   0.04
+  ],
+  "salt_storage_gain_2026_2045_tonnes": [
+   "rel",
+   0.06
+  ],
+  "mw3_tds_end2045_mg_per_L": [
+   "rel",
+   0.04
+  ]
+ }
+}

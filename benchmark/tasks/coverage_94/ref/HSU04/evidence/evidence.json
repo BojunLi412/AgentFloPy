@@ -1,0 +1,24 @@
+{
+ "A_distributed_recharge_extend": {
+  "istatus": 5,
+  "layer": 2,
+  "x_m": 999.9999999999934,
+  "z_m": 10.0,
+  "t_years": 135.05342070987507
+ },
+ "A_top_face_recharge_extend": {
+  "istatus": 5,
+  "layer": 2,
+  "x_m": 950.0,
+  "z_m": 3.322546117046107,
+  "t_years": 16.710096528710476
+ },
+ "B_top_face_no_extend_10yr_period": {
+  "istatus": 10,
+  "layer": 2,
+  "x_m": 421.401497071793,
+  "z_m": 7.917808135347477,
+  "t_years": 10.0
+ },
+ "reading": "A: without IFLOWFACE the particle released at the water table has no downward velocity; it stays at the top of the flow system and needs 135 years to the outlet instead of 17 (top-face recharge), arriving at the very top of layer 2. B: without EXTEND_TRACKING the same particle is stopped at the end of the 10-year period with istatus 10."
+}

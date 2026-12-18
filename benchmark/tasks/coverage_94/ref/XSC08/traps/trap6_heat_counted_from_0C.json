@@ -1,0 +1,11 @@
+{
+ "what": "delivered heat taken as the MF6 energy terms (counted from 0 C) instead of above 11 C",
+ "keys": {
+  "heat_delivered_change_MWh": {
+   "reference": -2692.0437,
+   "trap": -3755.9652,
+   "shift_in_tol": -13.17
+  }
+ },
+ "max_abs_shift_in_tol": 13.17
+}

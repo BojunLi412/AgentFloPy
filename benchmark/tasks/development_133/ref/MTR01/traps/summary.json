@@ -1,0 +1,50 @@
+{
+  "t1_kf_not_converted_for_kg_per_m3": {
+    "mcpp_mw3_20yr_ug_per_L": {
+      "value": -2.3040268841024952e-05,
+      "shift": -228.4952079383891,
+      "rel_shift": -1.0000001008348112,
+      "shift_over_tol": 10.00000100834811,
+      "outside_tol": true
+    },
+    "time_mw3_exceeds_100ug_yr": {
+      "value": NaN,
+      "shift": NaN,
+      "rel_shift": NaN,
+      "shift_over_tol": NaN,
+      "outside_tol": true
+    }
+  },
+  "t2_kf_not_rescaled_for_ug_per_L": {
+    "mcpp_mw3_20yr_ug_per_L": {
+      "value": 229.84698072326327,
+      "shift": 1.3517958251430287,
+      "rel_shift": 0.005916080138606674,
+      "shift_over_tol": 0.05916080138606673,
+      "outside_tol": false
+    },
+    "time_mw3_exceeds_100ug_yr": {
+      "value": 2.569780968560335,
+      "shift": -6.979143286749229,
+      "rel_shift": -0.7308826732884136,
+      "shift_over_tol": 9.13603341610517,
+      "outside_tol": true
+    }
+  },
+  "t3_ath2_defaults_to_ath1": {
+    "mcpp_mw3_20yr_ug_per_L": {
+      "value": 110.93426327523707,
+      "shift": -117.56092162288317,
+      "rel_shift": -0.5145006520610068,
+      "shift_over_tol": 5.1450065206100675,
+      "outside_tol": true
+    },
+    "time_mw3_exceeds_100ug_yr": {
+      "value": 14.805295769336963,
+      "shift": 5.256371514027398,
+      "rel_shift": 0.5504674006713013,
+      "shift_over_tol": 6.880842508391266,
+      "outside_tol": true
+    }
+  }
+}

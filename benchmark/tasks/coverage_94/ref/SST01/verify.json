@@ -1,0 +1,17 @@
+{
+ "reference": {
+  "head_col11_m": 16.421875,
+  "head_col31_m": 14.921875000000002
+ },
+ "closed_form": {
+  "head_col11_m": 16.421875,
+  "head_col31_m": 14.921875
+ },
+ "max_abs_diff_closed_form_m": 1.7763568394002505e-15,
+ "default_solver_settings": {
+  "head_col11_m": 16.421875,
+  "head_col31_m": 14.921875000000002
+ },
+ "max_abs_diff_default_solver_m": 0.0,
+ "max_abs_diff_convertible_cells_m": 0.0
+}

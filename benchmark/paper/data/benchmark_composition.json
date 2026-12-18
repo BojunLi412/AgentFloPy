@@ -1,0 +1,205 @@
+{
+ "n": 328,
+ "parts": [
+  "Held-out: expert",
+  "Held-out: general",
+  "Held-out: coverage",
+  "Development",
+  "Published models"
+ ],
+ "classes": [
+  "Groundwater flow",
+  "Wells, streams, lakes, unsaturated zone",
+  "Land subsidence",
+  "Solute transport",
+  "Particle tracking",
+  "Density-dependent flow",
+  "Heat transport",
+  "Surface-water flow"
+ ],
+ "class_part": {
+  "Groundwater flow": {
+   "Held-out": 45,
+   "Development": 40,
+   "Published models": 3
+  },
+  "Wells, streams, lakes, unsaturated zone": {
+   "Held-out": 20,
+   "Development": 19,
+   "Published models": 8
+  },
+  "Land subsidence": {
+   "Held-out": 10,
+   "Development": 5
+  },
+  "Solute transport": {
+   "Held-out": 36,
+   "Development": 33
+  },
+  "Particle tracking": {
+   "Held-out": 16,
+   "Development": 17,
+   "Published models": 2
+  },
+  "Density-dependent flow": {
+   "Held-out": 13,
+   "Development": 5,
+   "Published models": 4
+  },
+  "Heat transport": {
+   "Held-out": 18,
+   "Development": 18
+  },
+  "Surface-water flow": {
+   "Held-out": 6,
+   "Development": 10
+  }
+ },
+ "part_tier": {
+  "Held-out: expert": {
+   "X": 24
+  },
+  "Held-out: general": {
+   "E": 20,
+   "H": 20,
+   "M": 20
+  },
+  "Held-out: coverage": {
+   "M": 3,
+   "H": 21,
+   "X": 32,
+   "S": 24
+  },
+  "Development": {
+   "M": 56,
+   "S": 6,
+   "E": 38,
+   "H": 47
+  },
+  "Published models": {
+   "P": 17
+  }
+ },
+ "model_type": {
+  "GWF": 316,
+  "PRT": 35,
+  "GWT": 96,
+  "GWE": 36,
+  "CHF": 9,
+  "OLF": 7
+ },
+ "packages": {
+  "CHD": 236,
+  "NPF": 221,
+  "DIS": 172,
+  "WEL": 168,
+  "OC": 155,
+  "IC": 145,
+  "STO": 132,
+  "RCH": 129,
+  "SSM": 127,
+  "ADV": 125,
+  "MST": 96,
+  "DSP": 87,
+  "OBS": 61,
+  "GHB": 59,
+  "RIV": 58,
+  "SFR": 45,
+  "MAW": 44,
+  "IMS": 43,
+  "EST": 36,
+  "CND": 36,
+  "PRP": 35,
+  "MIP": 35,
+  "TS": 35,
+  "DRN": 32,
+  "BUY": 24,
+  "TDIS": 22,
+  "MVR": 21,
+  "RCHA": 18,
+  "LAK": 17,
+  "CNC": 17,
+  "EVT": 17,
+  "UZF": 16,
+  "HFB": 16,
+  "DFW": 16,
+  "MWT": 16,
+  "CSUB": 15,
+  "FMI": 12,
+  "TVK": 11,
+  "DISV": 9,
+  "FLW": 9,
+  "DISV1D": 9,
+  "SRC": 9,
+  "TAS": 9,
+  "SFT": 9,
+  "MWE": 8,
+  "ZDG": 8,
+  "VSC": 7,
+  "CXS": 7,
+  "PCP": 7,
+  "SFE": 7,
+  "GNC": 7,
+  "DIS2D": 6,
+  "IST": 6,
+  "ESL": 6,
+  "CTP": 5,
+  "LKT": 5,
+  "MVT": 5,
+  "DISU": 4,
+  "CDB": 4,
+  "LKE": 4,
+  "ATS": 4,
+  "UZT": 4,
+  "TVS": 3,
+  "MVE": 3,
+  "UZE": 3,
+  "EMS": 2,
+  "SPC": 2,
+  "EVTA": 1,
+  "DISV2D": 1
+ },
+ "exchanges": {
+  "GWF-GWF": 10,
+  "GWTGWT": 4,
+  "CHFGWF": 2,
+  "OLFGWF": 1,
+  "GWEGWE": 1,
+  "GWF-GWT": 4
+ },
+ "trap_types": {
+  "unit_conversion": 195,
+  "default_values": 115,
+  "mf6_behavior": 97,
+  "output_extraction": 75,
+  "storage_setting": 61,
+  "package_geometry": 61,
+  "time_discretization": 51,
+  "missing_ssm": 45,
+  "exchange_setup": 26,
+  "cell_vs_wellbore": 24,
+  "boundary_type": 24,
+  "data_issue": 20,
+  "sign_convention": 20,
+  "existing_model_setting": 20,
+  "grid_numbering": 16,
+  "density_units": 16,
+  "objective_definition": 15,
+  "weak_sink": 13,
+  "solver_convergence": 13,
+  "inlet_type": 12,
+  "api_timing": 10
+ },
+ "tasks_with_traps": 301,
+ "traps_total": 1122,
+ "n_keys": {
+  "1": 39,
+  "2": 157,
+  "3": 40,
+  "4": 36,
+  "5": 33,
+  "6": 16,
+  "7": 4,
+  "8": 3
+ }
+}

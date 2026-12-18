@@ -1,0 +1,23 @@
+{
+ "ncpl": 697,
+ "land_cells": 300,
+ "sea_cells": 397,
+ "edge_cells": 57,
+ "island_area_cells_m2": 401991.27465463284,
+ "recharge_total_m3d": 782.9743978224833,
+ "gallery_cells_1based": [
+  270,
+  272,
+  274,
+  277,
+  294,
+  296,
+  301,
+  370
+ ],
+ "channel_cells": 19,
+ "channel_land_cells": 10,
+ "min_distance_centre_to_channel_edge_m": 5.053410884864775,
+ "channel_cell_area_m2": 19303.740648350697,
+ "drought_factor_mean": 0.30041666666666667
+}

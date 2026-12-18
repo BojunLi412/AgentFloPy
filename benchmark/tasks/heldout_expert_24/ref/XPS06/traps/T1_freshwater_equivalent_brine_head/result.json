@@ -1,0 +1,60 @@
+{
+ "trap": "T1_freshwater_equivalent_brine_head",
+ "trap_type": "mf6_behavior",
+ "description": "Brine boundary head computed SEAWAT-style as an equivalent freshwater head (z + p/(rho_f g) = +1.95 m) instead of the point-water head of the brine (z + p/(rho_b g) = -5.18 m) that BUY expects for a boundary whose fluid density is given: the sandstone is over-pressured by ~7 m.",
+ "options": {
+  "brine_head": "freshwater"
+ },
+ "answer": {
+  "tds_pumped_10yr_mgL": 7243.3,
+  "brine_inflow_10yr_m3d": 6088.82,
+  "years_to_500_mgL": 0.51,
+  "z_1gL_below_well_10yr_m": -56.07
+ },
+ "shifts": {
+  "tds_pumped_10yr_mgL": {
+   "ref": 710.1,
+   "value": 7243.3,
+   "shift": 9.200394,
+   "shift_over_tol": 115.005,
+   "beyond_tol": true
+  },
+  "brine_inflow_10yr_m3d": {
+   "ref": 35.89,
+   "value": 6088.82,
+   "shift": 168.652271,
+   "shift_over_tol": 1873.914,
+   "beyond_tol": true
+  },
+  "years_to_500_mgL": {
+   "ref": 5.52,
+   "value": 0.51,
+   "shift": 5.01,
+   "shift_over_tol": 10.02,
+   "beyond_tol": true
+  },
+  "z_1gL_below_well_10yr_m": {
+   "ref": -64.13,
+   "value": -56.07,
+   "shift": 8.06,
+   "shift_over_tol": 8.06,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "net_ghb_m3d": 6088.8217784240815,
+  "cw_yearly": [
+   974.7,
+   1827.8,
+   2602.1,
+   3332.0,
+   4030.8,
+   4705.8,
+   5361.5,
+   6001.8,
+   6628.9,
+   7243.3
+  ]
+ }
+}

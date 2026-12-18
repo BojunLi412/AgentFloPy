@@ -1,0 +1,23 @@
+{
+ "trap": "ADV scheme left at the default (upstream) instead of TVD",
+ "trap_type": "not listed (moves no key beyond tolerance)",
+ "answer": {
+  "c_mean_mgL": 4.6404415420871725,
+  "c_p50_mgL": 3.969994459333593,
+  "c_p90_mgL": 10.9091073898986,
+  "prob_exceed": 0.85
+ },
+ "reference": {
+  "c_mean_mgL": 4.543628558339809,
+  "c_p50_mgL": 3.644612919548968,
+  "c_p90_mgL": 11.125008068046954,
+  "prob_exceed": 0.85
+ },
+ "shift_over_tol": {
+  "c_mean_mgL": 0.4261483195833149,
+  "c_p50_mgL": 0.8927739295422683,
+  "c_p90_mgL": 0.4851697114010658,
+  "prob_exceed": 0.0
+ },
+ "moves_a_key_beyond_tol": false
+}

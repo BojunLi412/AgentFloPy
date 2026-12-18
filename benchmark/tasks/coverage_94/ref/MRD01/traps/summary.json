@@ -1,0 +1,95 @@
+{
+ "trap1_inlet_type_lagoon_as_constant_concentration": {
+  "what": "The lagoon cells are held at 20 mg/L (CNC) instead of receiving 12 m3/d of leakage at 20 mg/L.",
+  "options": {
+   "source": "cnc"
+  },
+  "answer": {
+   "mass_removed_kg": 588.2441772363167,
+   "conc_mw4_start_ug_L": 1099.9234179130974,
+   "t_below_limit_yr": 7.500748041786447
+  },
+  "reference": {
+   "mass_removed_kg": 185.9186,
+   "conc_mw4_start_ug_L": 261.1337,
+   "t_below_limit_yr": 5.1215
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 43.28,
+   "conc_mw4_start_ug_L": 64.24,
+   "t_below_limit_yr": 4.65
+  },
+  "fails": true
+ },
+ "trap2_unit_conversion_kd_L_per_kg_with_density_kg_per_m3": {
+  "what": "Kd = 0.10 (L/kg) entered unchanged next to a bulk density of 1700 kg/m3, so R = 681 instead of 1.68.",
+  "options": {
+   "kd": 0.1
+  },
+  "answer": {
+   "mass_removed_kg": 1.9677816249540907e-48,
+   "conc_mw4_start_ug_L": 1.0482079782090109e-141,
+   "t_below_limit_yr": null
+  },
+  "reference": {
+   "mass_removed_kg": 185.9186,
+   "conc_mw4_start_ug_L": 261.1337,
+   "t_below_limit_yr": 5.1215
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 20.0,
+   "conc_mw4_start_ug_L": 20.0,
+   "t_below_limit_yr": "no value (never below the limit / not defined): fails"
+  },
+  "fails": true
+ },
+ "trap3_output_extraction_last_rate_times_duration": {
+  "what": "Correct model, but the mass removed is taken as the mass rate of the last time step times 3650 d (also shown: all sinks of the model instead of the well alone).",
+  "options": {},
+  "answer": {
+   "mass_removed_kg": 66.31323490996223,
+   "conc_mw4_start_ug_L": 261.1337203657335,
+   "t_below_limit_yr": 5.121546177554255
+  },
+  "reference": {
+   "mass_removed_kg": 185.9186,
+   "conc_mw4_start_ug_L": 261.1337,
+   "t_below_limit_yr": 5.1215
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 12.87,
+   "conc_mw4_start_ug_L": 0.0,
+   "t_below_limit_yr": 0.0
+  },
+  "fails": true,
+  "also_all_sinks_kg": 242.3772446874
+ },
+ "trap4_mf6_behavior_mst_arrays_without_option_keywords": {
+  "what": "DECAY, DECAY_SORBED, BULK_DENSITY and DISTCOEF are given in the MST GRIDDATA block but the options FIRST_ORDER_DECAY and SORPTION are missing: MF6 prints warnings in the listing file, ignores the arrays and ends with Normal termination (no degradation, no retardation).",
+  "options": {
+   "mst_keywords": false
+  },
+  "answer": {
+   "mass_removed_kg": 437.8542564376258,
+   "conc_mw4_start_ug_L": 793.8370797769131,
+   "t_below_limit_yr": 4.8920182835182295
+  },
+  "reference": {
+   "mass_removed_kg": 185.9186,
+   "conc_mw4_start_ug_L": 261.1337,
+   "t_below_limit_yr": 5.1215
+  },
+  "shift_in_units_of_tol": {
+   "mass_removed_kg": 27.1,
+   "conc_mw4_start_ug_L": 40.8,
+   "t_below_limit_yr": 0.45
+  },
+  "fails": true,
+  "listing_warnings": [
+   "WARNING.  Sorption is not active but BULK_DENSITY was specified.  BULK_DENSITY will have no affect on simulation results.",
+   "WARNING.  Sorption is not active but distribution coefficient was specified.  DISTCOEF will have no affect on simulation results.",
+   "WARNING.  First- or zero-order decay is not active but decay was specified.  DECAY will have no affect on simulation results.",
+   "WARNING.  First- or zero-order decay is not active but DECAY_SORBED was specified.  DECAY_SORBED will have no affect on simulation results."
+  ]
+ }
+}

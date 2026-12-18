@@ -1,0 +1,31 @@
+{
+ "trap": "W/m/K conductivities entered without x86400",
+ "kwargs": {
+  "wpk": 1.0
+ },
+ "keys": {
+  "produced_temp_end_C": {
+   "value": 14.099097959504785,
+   "ref": 13.528930797421753,
+   "shift": 0.5701671620830329,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 1.9005572069434429
+  },
+  "recovered_energy_MWh": {
+   "value": 589.8685986023041,
+   "ref": 508.29470522530585,
+   "shift": 81.57389337699829,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "tol_abs": 20.331788209012235,
+   "shift_over_tol": 4.0121357028911
+  }
+ },
+ "any_key_outside_tol": true
+}

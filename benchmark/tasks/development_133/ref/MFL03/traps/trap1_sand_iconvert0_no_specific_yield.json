@@ -1,0 +1,18 @@
+{
+  "trap": "trap1_sand_iconvert0_no_specific_yield",
+  "kwargs": {
+    "iconvert1": 0
+  },
+  "answer": {
+    "h_sand_3d_m": 20.776057017532345,
+    "dd_gravel_3d_m": 0.5928730492745475
+  },
+  "reference": {
+    "h_sand_3d_m": 21.135631615425964,
+    "dd_gravel_3d_m": 0.35906314560563235
+  },
+  "shift": {
+    "h_sand_3d_m": -0.35957459789361934,
+    "dd_gravel_3d_m": 0.2338099036689152
+  }
+}

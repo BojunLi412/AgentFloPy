@@ -1,0 +1,31 @@
+{
+ "trap": "streambed conduction thickness 25 cm entered as 25 m",
+ "kwargs": {
+  "rbthcnd": 25.0
+ },
+ "keys": {
+  "stream_temp_1km_20d_C": {
+   "value": 18.86618602174525,
+   "ref": 17.235206543749065,
+   "shift": 1.6309794779961848,
+   "tol": [
+    "abs",
+    0.5
+   ],
+   "tol_abs": 0.5,
+   "shift_over_tol": 3.2619589559923696
+  },
+  "stream_temp_outlet_20d_C": {
+   "value": 15.844250028315846,
+   "ref": 14.045049648227902,
+   "shift": 1.7992003800879441,
+   "tol": [
+    "abs",
+    0.5
+   ],
+   "tol_abs": 0.5,
+   "shift_over_tol": 3.5984007601758883
+  }
+ },
+ "any_key_outside_tol": true
+}

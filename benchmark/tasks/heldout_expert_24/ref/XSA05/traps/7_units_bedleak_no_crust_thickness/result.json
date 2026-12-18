@@ -1,0 +1,49 @@
+{
+ "trap": "7_units_bedleak_no_crust_thickness",
+ "description": "BEDLEAK entered as Ks per unit time without dividing by the 0.5-ft surface-layer thickness.",
+ "answer": {
+  "peak_outflow_cfs": 10.108211685390703,
+  "time_of_peak_min": 65.0,
+  "runoff_depth_in": 0.5103793186867286,
+  "infiltration_depth_in": 1.9196836999814217,
+  "max_depth_outlet_in": 0.8976448257535594
+ },
+ "shifts": {
+  "peak_outflow_cfs": {
+   "value": 10.108211685390703,
+   "reference": 17.167404914059517,
+   "shift": 0.4111974561098385,
+   "shift_over_tol": 5.874249372997692
+  },
+  "time_of_peak_min": {
+   "value": 65.0,
+   "reference": 65.0,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "runoff_depth_in": {
+   "value": 0.5103793186867286,
+   "reference": 0.9516495459808262,
+   "shift": 0.4636898416625613,
+   "shift_over_tol": 15.45632805541871
+  },
+  "infiltration_depth_in": {
+   "value": 1.9196836999814217,
+   "reference": 1.4784225488507798,
+   "shift": 0.2984675466926873,
+   "shift_over_tol": 14.923377334634367
+  },
+  "max_depth_outlet_in": {
+   "value": 0.8976448257535594,
+   "reference": 1.2476768569690648,
+   "shift": 0.2805470256664256,
+   "shift_over_tol": 2.3378918805535465
+  }
+ },
+ "moved_beyond_tol": [
+  "peak_outflow_cfs",
+  "runoff_depth_in",
+  "infiltration_depth_in",
+  "max_depth_outlet_in"
+ ]
+}

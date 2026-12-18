@@ -1,0 +1,15 @@
+{
+ "A_k33overk": {
+  "flow_k33_0.005_without_option_m3d": 0.062073246430788466,
+  "flow_k33_0.005_with_K33OVERK_m3d": 0.003124892581817286,
+  "flow_k33_ratio_0.1_with_K33OVERK_m3d": 0.06245706077071966,
+  "reading": "with K33OVERK the entry 0.005 means Kv = 0.005 x Kh = 0.00025 m/d; the intended Kv = 0.005 m/d needs the ratio 0.1"
+ },
+ "B_period_blocks": {
+  "wel_total_period1_m3d": -100.0,
+  "wel_total_period2_m3d": -30.0,
+  "sfr_inflow_period1_m3d": 500.0,
+  "sfr_inflow_period2_m3d": 500.0,
+  "reading": "WEL: the period-2 block with only well B leaves -30, well A (-100) is off. SFR: the period-2 block that touches only reach 3 leaves the inflow of reach 1 unchanged."
+ }
+}

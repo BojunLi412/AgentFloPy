@@ -1,0 +1,28 @@
+{
+ "reference_disv20": {
+  "drawdown_PW_upper_m": 0.6266339501239176,
+  "drawdown_PE_upper_m": 2.595698267357564,
+  "drawdown_PW_lower_m": 0.49849888190123665,
+  "ncpl": 90208,
+  "nhfb": 694,
+  "well_cell_v": 290.00000000000017
+ },
+ "dis20_corrected": {
+  "drawdown_PW_upper_m": 0.6295522583569599,
+  "drawdown_PE_upper_m": 2.5999531813615424,
+  "drawdown_PW_lower_m": 0.49924869549270134,
+  "nhfb": 944,
+  "well_cell": [
+   157,
+   142
+  ]
+ },
+ "disv6p67": {
+  "drawdown_PW_upper_m": 0.6275302808079203,
+  "drawdown_PE_upper_m": 2.595408288684604,
+  "drawdown_PW_lower_m": 0.4992622924352236,
+  "ncpl": 810621,
+  "nhfb": 2078,
+  "well_cell_v": 290.00000000000017
+ }
+}

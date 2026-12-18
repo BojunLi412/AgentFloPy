@@ -1,0 +1,36 @@
+{
+ "what": "planned plant flow entered at the outfall (SFR) but the lake withdrawal (LAK) left at the present flow",
+ "keys": {
+  "lake_temp_present_C": {
+   "reference": 18.233,
+   "trap": 18.233,
+   "shift_in_tol": 0.0
+  },
+  "lake_temp_rise_C": {
+   "reference": 2.8457,
+   "trap": 2.8462,
+   "shift_in_tol": 0.01
+  },
+  "lake_stage_rise_m": {
+   "reference": 0.0108,
+   "trap": 0.0264,
+   "shift_in_tol": 10.34
+  },
+  "outlet_flow_change_Ls": {
+   "reference": 19.5747,
+   "trap": 49.149,
+   "shift_in_tol": 30.22
+  },
+  "well_temp_rise_C": {
+   "reference": 0.9238,
+   "trap": 0.9441,
+   "shift_in_tol": 0.41
+  },
+  "lake_heat_to_aquifer_change_GJ": {
+   "reference": 7503.5279,
+   "trap": 7931.8889,
+   "shift_in_tol": 1.14
+  }
+ },
+ "max_abs_shift_in_tol": 30.22
+}

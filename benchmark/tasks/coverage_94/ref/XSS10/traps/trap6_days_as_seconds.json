@@ -1,0 +1,46 @@
+{
+ "task": "XSS10",
+ "trap": 6,
+ "name": "days_as_seconds",
+ "trap_type": "unit_conversion",
+ "description": "The delivered model runs in seconds: period lengths, panel days and the reservoir record entered in days without conversion make the whole schedule last 60 s; storage then hides the effect of the curtain and of the flood.",
+ "keys": {
+  "pza_head_before_m": {
+   "ref": 285.799972384,
+   "value": 285.799972384,
+   "shift": 0.0,
+   "tol_abs": 0.1,
+   "ratio": 0.0
+  },
+  "pza_head_day45_m": {
+   "ref": 282.198757862,
+   "value": 285.766251484,
+   "shift": 3.567493622000029,
+   "tol_abs": 0.1,
+   "ratio": 35.67493622000029
+  },
+  "gallery_inflow_day50_L_per_min": {
+   "ref": 154.46333210533058,
+   "value": 178.9942580118131,
+   "shift": 24.53092590648251,
+   "tol_abs": 3.0892666421066117,
+   "ratio": 7.940695559304181
+  },
+  "pzb_peak_flood_m": {
+   "ref": 280.617616723,
+   "value": 281.010308102,
+   "shift": 0.3926913789999844,
+   "tol_abs": 0.1,
+   "ratio": 3.926913789999844
+  },
+  "day_pza_below_280_m": {
+   "ref": null,
+   "value": null,
+   "ratio": null
+  }
+ },
+ "max_shift_over_tol": 35.67493622000029,
+ "proven": true,
+ "comfortable": true,
+ "note": "1_Lugeon_taken_as_1e-7_m_per_s: pza_head_before_m 285.800 (0.0 tol), pza_head_day45_m 281.608 (5.9 tol), gallery_inflow_day50_L_per_min 149.180 (1.7 tol), pzb_peak_flood_m 280.222 (4.0 tol), day_pza_below_280_m null (- tol)"
+}

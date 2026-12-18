@@ -1,0 +1,35 @@
+{
+ "trap": "thermal conductivities in W/m/K typed in without the factor 86,400 in a model that runs in days",
+ "trap_type": "unit_conversion",
+ "answer": {
+  "dT_well_K": -0.951325651874,
+  "t_half_kelvin_d": 808.1032693076831,
+  "energy_deficit_GJ": 192.55536041650635,
+  "css_dT_hk_K": 1.0086619520999984,
+  "css_dT_lambda_K": -3.417699999674895e-05,
+  "css_thalf_heatcap_d": 952.4392970119152,
+  "css_dT_porosity_K": 0.0,
+  "css_energy_hk_GJ": -221.39822725856106
+ },
+ "reference": {
+  "dT_well_K": -0.920117609773,
+  "t_half_kelvin_d": 793.8452357691874,
+  "energy_deficit_GJ": 194.41904681973813,
+  "css_dT_hk_K": 0.7452288803999951,
+  "css_dT_lambda_K": 0.22736370429999875,
+  "css_thalf_heatcap_d": 994.0189682452569,
+  "css_dT_porosity_K": 0.0,
+  "css_energy_hk_GJ": -226.23778824609246
+ },
+ "shift_over_tol": {
+  "dT_well_K": 0.6783489799461461,
+  "t_half_kelvin_d": 0.35921443868540887,
+  "energy_deficit_GJ": 0.19171850018992825,
+  "css_dT_hk_K": 4.4186604717769375,
+  "css_dT_lambda_K": 10.001503186276015,
+  "css_thalf_heatcap_d": 0.5228732116996518,
+  "css_dT_porosity_K": 0.0,
+  "css_energy_hk_GJ": 0.26739349254218736
+ },
+ "moves_a_key_beyond_tol": true
+}

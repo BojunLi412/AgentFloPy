@@ -1,0 +1,5 @@
+{
+  "eff_cycle2": 0.812326709329458,
+  "tprod_end_cycle2": 53.67787322633233,
+  "note": "top aquifer cell of the well column used instead of the MWE well temperature (post-processing of the reference run)"
+}

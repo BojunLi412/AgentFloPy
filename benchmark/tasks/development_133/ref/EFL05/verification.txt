@@ -1,0 +1,1 @@
+Analytical erfc solution (D = T/S = 1e5 m2/d): rise(2 d) = 0.17077 m, rise(8 d) = 0.64379 m. Reference MF6 (dx = 5 m, 100 + 200 steps): 0.17023 / 0.64300 (diffs -0.31 %, -0.12 %, < tol/2). Coarse (dx = 10 m, 40/60 steps): 0.16990 / 0.64151 (-0.51 %, -0.35 %); fine (dx = 2.5 m, 200/400 steps): 0.17028 / 0.64331. Trap (Ss = S = 5e-3 1/m): 7.9e-11 / 0.00065 m (-100 %, 33x tol).

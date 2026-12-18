@@ -1,0 +1,48 @@
+{
+ "task": "XSS09",
+ "trap": 2,
+ "name": "tvk_k_without_k33",
+ "trap_type": "mf6_behavior",
+ "description": "TVK lists only K for the mined-out cells: K33 never follows K in MF6 6.8.1, so the void keeps the vertical conductivity of rock; after pumping stops the water that seeps into the upper benches cannot drop into the deep part of the pit and the lake level at the gauge lags.",
+ "keys": {
+  "sump_volume_ML": {
+   "ref": 3721.9391745474773,
+   "value": 3716.551006476868,
+   "shift": -5.3881680706090265,
+   "tol_abs": 111.65817523642431,
+   "ratio": 0.04825592088711958
+  },
+  "creek_flow_gauge_end_of_pumping_ML_per_d": {
+   "ref": 4.697765675998678,
+   "value": 4.697748626582946,
+   "shift": -1.704941573166252e-05,
+   "tol_abs": 0.09395531351997356,
+   "ratio": 0.00018146302846446313
+  },
+  "creek_flow_gauge_2046_ML_per_d": {
+   "ref": 3.16010002721252,
+   "value": 3.158970977587324,
+   "shift": -0.0011290496251961102,
+   "tol_abs": 0.0632020005442504,
+   "ratio": 0.01786414378458819
+  },
+  "drawdown_mb3_end_of_pumping_m": {
+   "ref": 22.59612364502246,
+   "value": 22.575494481175724,
+   "shift": -0.020629163846734855,
+   "tol_abs": 0.6778837093506738,
+   "ratio": 0.03043171500093278
+  },
+  "pit_lake_days_to_165m": {
+   "ref": 1202.0801712711232,
+   "value": 1856.4507532721104,
+   "shift": 654.3705820009873,
+   "tol_abs": 60.104008563556164,
+   "ratio": 10.887303486738858
+  }
+ },
+ "max_shift_over_tol": 10.887303486738858,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'tvk_k33': False}; non-converged steps 0; TVS 'Setting' lines 730; largest step discrepancy 0.00 %"
+}

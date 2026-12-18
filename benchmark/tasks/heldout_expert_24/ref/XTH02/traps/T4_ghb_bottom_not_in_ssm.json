@@ -1,0 +1,53 @@
+{
+ "trap": "T4_ghb_bottom_not_in_ssm",
+ "trap_type": "missing_ssm",
+ "description": "basal GHB (8,000 mg/L upward leakage) not listed in SSM: MF6 silently uses 0 mg/L for the inflow",
+ "variant": {
+  "drop_ghb_b": true
+ },
+ "keys": {
+  "drain_tds_2045_mg_per_L": {
+   "value": 1801.338431047681,
+   "shift": -17.982566458845895,
+   "shift_over_tol": 0.24710546521878118
+  },
+  "drain_salt_2045_tonnes": {
+   "value": 820.3053376879891,
+   "shift": -8.189019340991308,
+   "shift_over_tol": 0.247105465218783
+  },
+  "salt_storage_gain_2026_2045_tonnes": {
+   "value": 3012.41372914054,
+   "shift": -7349.485644563991,
+   "shift_over_tol": 11.82132956436995
+  },
+  "mw3_tds_end2045_mg_per_L": {
+   "value": 1371.3441880950359,
+   "shift": -673.7450741889277,
+   "shift_over_tol": 8.236132850217093
+  }
+ },
+ "keys_beyond_tol": [
+  "salt_storage_gain_2026_2045_tonnes",
+  "mw3_tds_end2045_mg_per_L"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "drain_tds_2045_mg_per_L": [
+   "rel",
+   0.04
+  ],
+  "drain_salt_2045_tonnes": [
+   "rel",
+   0.04
+  ],
+  "salt_storage_gain_2026_2045_tonnes": [
+   "rel",
+   0.06
+  ],
+  "mw3_tds_end2045_mg_per_L": [
+   "rel",
+   0.04
+  ]
+ }
+}

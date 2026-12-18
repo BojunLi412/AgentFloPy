@@ -1,0 +1,16 @@
+{
+  "years_after_removal_to_5ug": {
+    "value": 62.49897738049249,
+    "shift": 20.0,
+    "rel_shift": 0.47059955868915154,
+    "shift_over_tol": 7.843325978152526,
+    "outside_tol": true
+  },
+  "tce_5yr_after_removal_ug_per_L": {
+    "value": 73.07928794955461,
+    "shift": 0.0,
+    "rel_shift": 0.0,
+    "shift_over_tol": 0.0,
+    "outside_tol": false
+  }
+}

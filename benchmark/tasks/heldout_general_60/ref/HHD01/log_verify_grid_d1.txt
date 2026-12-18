@@ -1,0 +1,11 @@
+srun: job 13826943 queued and waiting for resources
+srun: job 13826943 has been allocated resources
+---------------------------------------
+Begin Slurm Prolog: Oct-03-2026 11:48:12
+Job ID:    13826943
+User ID:   user
+Account:   SLURM_ACCOUNT
+Job name:  bash
+Partition: cpu-small
+QOS:       embers
+---------------------------------------

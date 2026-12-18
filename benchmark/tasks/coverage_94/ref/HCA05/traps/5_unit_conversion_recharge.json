@@ -1,0 +1,33 @@
+{
+ "trap": "5_unit_conversion_recharge",
+ "type": "unit_conversion",
+ "what": "Monthly recharge depth (mm per month) used as a rate in mm/d (not divided by the days of the month).",
+ "runs": {
+  "mm_per_month_as_mm_per_day": {
+   "keys": {
+    "phi_min_m2": {
+     "trap": 131212.7126589114,
+     "reference": 0.15101064401288278,
+     "shift_over_tol": 28963203.78
+    },
+    "specific_yield": {
+     "trap": 0.3499999999932857,
+     "reference": 0.1179652286781074,
+     "shift_over_tol": 98.35
+    },
+    "recharge_fraction": {
+     "trap": 0.050000000000000634,
+     "reference": 0.20983559873601146,
+     "shift_over_tol": 38.09
+    },
+    "head_ow2_end_2022_m": {
+     "trap": 114.72422379413,
+     "reference": 61.659012980572,
+     "shift_over_tol": 1768.84
+    }
+   },
+   "max_shift_over_tol": 28963203.78
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,38 @@
+{
+ "trap": "3_data_issue_repeated_round",
+ "type": "data_issue",
+ "what": "The sampling round of 2021-05-18 is listed twice; kept, its residuals count twice.",
+ "runs": {
+  "duplicates_kept": {
+   "keys": {
+    "phi_min": {
+     "trap": 0.18376504152430476,
+     "reference": 0.1637807688973302,
+     "shift_over_tol": 4.07
+    },
+    "kd_L_per_kg": {
+     "trap": 0.24758897043928546,
+     "reference": 0.24769180904426505,
+     "shift_over_tol": 0.01
+    },
+    "half_life_yr": {
+     "trap": 3.1778773778431413,
+     "reference": 3.1778399651812124,
+     "shift_over_tol": 0.0
+    },
+    "mass_discharge_line_2024_g_per_d": {
+     "trap": 4.083525980582735,
+     "reference": 4.079595846159869,
+     "shift_over_tol": 0.03
+    },
+    "conc_mw2_2030_ug_per_L": {
+     "trap": 423.0724951,
+     "reference": 423.2737638,
+     "shift_over_tol": 0.01
+    }
+   },
+   "max_shift_over_tol": 4.07
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

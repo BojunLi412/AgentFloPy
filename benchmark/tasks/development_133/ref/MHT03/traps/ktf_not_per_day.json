@@ -1,0 +1,31 @@
+{
+ "trap": "liner conductivity 1.1 W/m/K entered without x86400",
+ "kwargs": {
+  "ktf": 1.1
+ },
+ "keys": {
+  "pit_temp_180d_C": {
+   "value": 69.99794943595819,
+   "ref": 43.94448110229439,
+   "shift": 26.0534683336638,
+   "tol": [
+    "abs",
+    1.0
+   ],
+   "tol_abs": 1.0,
+   "shift_over_tol": 26.0534683336638
+  },
+  "ground_temp_3m_below_floor_180d_C": {
+   "value": 10.001965755724678,
+   "ref": 30.908815448557093,
+   "shift": -20.906849692832417,
+   "tol": [
+    "abs",
+    1.0
+   ],
+   "tol_abs": 1.0,
+   "shift_over_tol": 20.906849692832417
+  }
+ },
+ "any_key_outside_tol": true
+}

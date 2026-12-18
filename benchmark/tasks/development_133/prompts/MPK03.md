@@ -1,0 +1,11 @@
+Our irrigation district has a canal headgate on the Rio Seco and the state engineer wants to know how much water the canal actually receives under the instream-flow rule, how much it loses to seepage, and what is left in the river at the bottom of the reach. Please set this up in MODFLOW 6 (metres, days, steady state). Aquifer: one unconfined layer, 50 m x 50 m cells, 40 rows x 44 columns (row 1 north, column 1 west), top 35 m, bottom -20 m, K = 50 m/d, constant head 10.0 m along the full west column (1) and east column (44); north and south edges no-flow; no recharge. River (SFR): enters at the west and flows east along row 3 through columns 3 to 42, one 50-m reach per cell (reaches 1-40, numbered downstream). Rectangular channel 15 m wide, Manning n = 0.030, slope 0.0008, streambed top 26.00 m in reach 1 dropping 0.04 m per reach, streambed 0.5 m thick with vertical K 0.6 m/d. Upstream inflow 2.0 m3/s. Headgate: at the downstream end of river reach 15 (row 3, column 17). The water right says the river must keep a minimum instream flow of 0.8 m3/s below the headgate; every bit of river flow arriving at the headgate above that minimum goes into the canal, and when the river carries 0.8 m3/s or less nothing is diverted. Canal (SFR): starts just below the headgate and runs in a straight line toward the south-east at 45 degrees, crossing the cells (row 4, column 18), (row 5, column 19), ..., (row 28, column 42) corner to corner, one reach per cell (25 reaches). Rectangular, 3 m wide, Manning n = 0.025, bed slope 0.0005 along the canal, invert (streambed top) 25.20 m in the first canal reach and falling with the slope, unlined bed 0.3 m thick with vertical K 0.15 m/d. Water leaving the last canal reach goes to the farm laterals (out of the model). Converge heads to 1e-6 m. Report: the flow entering the canal at the headgate in m3/s (canal_diversion_m3_per_s), the total seepage from the canal to the aquifer in m3/d (canal_seepage_m3_per_d), and the river flow leaving reach 40 in m3/s (river_gauge_m3_per_s).
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `canal_diversion_m3_per_s`
+- `canal_seepage_m3_per_d`
+- `river_gauge_m3_per_s`
+
+Compute every value from MODFLOW 6 output written by your own model run.

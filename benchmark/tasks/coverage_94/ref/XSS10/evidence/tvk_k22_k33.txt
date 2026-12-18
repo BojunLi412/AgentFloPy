@@ -1,0 +1,20 @@
+--- flow in the y direction (K22); hand values: unchanged 7.5000e-05, isotropic grout 9.0909e-06 m3/s
+no TVK                                : Q = 7.5000e-05 m3/s
+abs arrays, TVK K only                : Q = 7.5000e-05 m3/s
+abs arrays, TVK K and K22 = 1e-7      : Q = 9.0909e-06 m3/s
+OVERK ratios, TVK K only              : Q = 7.5000e-05 m3/s
+OVERK ratios, TVK K and K22 = 1.0     : Q = 9.0909e-06 m3/s
+OVERK ratios, TVK K and K22 = 1e-7    : Q = 1.0000e-12 m3/s
+K22 not in NPF, TVK K only            : Q = 9.7087e-06 m3/s
+--- flow in the z direction (K33); hand values: unchanged 1.2500e-04, isotropic grout 9.4340e-06 m3/s
+no TVK                                : Q = 1.2500e-04 m3/s
+abs arrays, TVK K only                : Q = 1.2500e-04 m3/s
+abs arrays, TVK K and K33 = 1e-7      : Q = 9.4340e-06 m3/s
+OVERK ratios, TVK K only              : Q = 1.2500e-04 m3/s
+OVERK ratios, TVK K and K33 = 1.0     : Q = 9.4340e-06 m3/s
+OVERK ratios, TVK K and K33 = 1e-7    : Q = 1.0000e-12 m3/s
+K33 not in NPF, TVK K only            : Q = 2.5000e-04 m3/s
+-> 'TVK K only' leaves the flow across the cell unchanged whenever NPF holds K22 / K33 (absolute or as ratio);
+   with K22OVERK / K33OVERK the TVK value is a ratio (1.0 = isotropic), an absolute value makes the cell practically impervious;
+   when NPF has no K22 at all a K entry does change the y direction; when NPF has no K33 the vertical conductance still stays as
+   it was (K33 was copied from K when NPF was read).

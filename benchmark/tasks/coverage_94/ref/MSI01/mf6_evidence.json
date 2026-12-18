@@ -1,0 +1,62 @@
+{
+ "A buy_boundary_density": {
+  "GHB flow into the model (m3/d), DENSITY column 1025": -0.4248,
+  "GHB flow into the model (m3/d), column named like the BUY species (CONCENTRATION = 35)": -0.4248,
+  "GHB flow into the model (m3/d), column with another name (SALT = 35)": -3.3985,
+  "GHB flow into the model (m3/d), no aux column": -3.3985,
+  "RIV flow into the model (m3/d), DENSITY column 1025": -0.4248,
+  "RIV flow into the model (m3/d), column named like the BUY species (CONCENTRATION = 35)": -0.4248,
+  "RIV flow into the model (m3/d), column with another name (SALT = 35)": -3.3985,
+  "RIV flow into the model (m3/d), no aux column": -3.3985,
+  "reading": "With DENSITY or the species-named column the boundary is a sea-water column: its freshwater-equivalent head at -35 m is 0.875 m, so much less water leaves than with a fresh-water stage of 0 m. A column with another name gives exactly the no-aux result."
+ },
+ "B head_of_local_fluid": {
+  "MF6 heads of a hydrostatic sea-water column (m), layers 1-5": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "equivalent freshwater heads h + 0.025 (h - z) (m)": [
+   0.125,
+   0.375,
+   0.625,
+   0.875,
+   1.125
+  ],
+  "reading": "A SEAWAT-style boundary would need the second row; MF6 needs the first (all zero)."
+ },
+ "C ath2_not_atv": {
+  "mixing-zone thickness 175 m downstream (m), ATH2 0.05, ATV 1.0": 8.38,
+  "mixing-zone thickness 175 m downstream (m), ATH2 1.0, ATV 0.05": 19.0,
+  "mixing-zone thickness 175 m downstream (m), ATH1 1.0, ATV 0.05, ATH2 not given": 19.0,
+  "mixing-zone thickness 175 m downstream (m), ATH1 0.05, ATV 1.0, ATH2 not given": 8.38,
+  "reading": "The thickness follows ATH2 (2 sqrt(2 ATH2 x) = 8.4 m for 0.05 m and 37 m > aquifer for 1 m); ATV has no influence; without ATH2 it follows ATH1."
+ },
+ "D period_blocks": {
+  "WEL: period 1 lists two wells (-10, -5), period 2 lists one other well (-1), period 3 has no block; total WEL flow per period (m3/d)": [
+   -15.0,
+   -1.0,
+   -1.0
+  ],
+  "MAW: period 1 sets both wells (-3, -2), period 2 mentions only well 1 (-0.5), period 3 has no block; total MAW flow per period (m3/d)": [
+   -5.0,
+   -2.5,
+   -2.5
+  ],
+  "reading": "The WEL block of period 2 replaced the whole list (-1, not -16) and stayed in force in period 3; the MAW well that was not mentioned kept its rate (-2.5 = -0.5 - 2)."
+ },
+ "E vsc_viscref": {
+  "flow through the column (m3/d), no VSC package": 1.11111,
+  "flow through the column (m3/d), VSC, viscosities in Pa s, VISCREF 1.0e-3": 0.42735,
+  "flow through the column (m3/d), VSC, viscosities in Pa s, VISCREF not given": 1.10934,
+  "flow through the column (m3/d), VSC, viscosities in mPa s, VISCREF not given": 0.42735,
+  "reading": "Only with VISCREF = viscosity of fresh water in the unit used is the flow reduced by 2.6; with Pa s and the default VISCREF 1.0 the ratio is 1.0016."
+ },
+ "F ats_listed_periods": {
+  "time steps in period 1 (listed in the ATS file: first step 1 d, doubling, at most 10 d)": 13,
+  "time steps in period 2 (not listed; TDIS says 1 step)": 1,
+  "reading": "The unlisted period runs with the TDIS step count: one step of 100 days."
+ }
+}

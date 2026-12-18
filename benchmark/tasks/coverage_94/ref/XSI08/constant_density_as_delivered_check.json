@@ -1,0 +1,61 @@
+{
+ "trap": "trap7_existing_model_setting",
+ "wrong_setup": "delivered constant-density model used as it is (no Buoyancy package)",
+ "options": {
+  "density": "none"
+ },
+ "answer": {
+  "toe_2050_no_barrier_ft": 3011.128,
+  "tds_wells_2050_full_capacity_mgL": 1410.145,
+  "min_injection_afy": 5.0
+ },
+ "reference": {
+  "toe_2050_no_barrier_ft": 3909.506,
+  "tds_wells_2050_full_capacity_mgL": 1128.889,
+  "min_injection_afy": 50.0
+ },
+ "shift_in_units_of_tol": {
+  "toe_2050_no_barrier_ft": -4.6,
+  "min_injection_afy": -4.5,
+  "tds_wells_2050_full_capacity_mgL": 2.49
+ },
+ "mf6_error": null,
+ "runs": [
+  {
+   "q_afy": 0.0,
+   "toe_2050_ft": 3011.1278164554815,
+   "tds_wells_2050_mgL": 400.0003632912912,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 150.0,
+   "toe_2050_ft": 0.0,
+   "tds_wells_2050_mgL": 1410.144701668364,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 75.0,
+   "toe_2050_ft": 418.217318122912,
+   "tds_wells_2050_mgL": 874.8458239279017,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 35.0,
+   "toe_2050_ft": 1791.146671883458,
+   "tds_wells_2050_mgL": 405.45935780072153,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 15.0,
+   "toe_2050_ft": 2706.6952384521765,
+   "tds_wells_2050_mgL": 400.0528061486698,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 5.0,
+   "toe_2050_ft": 2934.01577629176,
+   "tds_wells_2050_mgL": 400.002383874395,
+   "flow_max_pct_discrepancy": 0.0
+  }
+ ]
+}

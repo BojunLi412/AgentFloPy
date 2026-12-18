@@ -1,0 +1,14 @@
+{
+ "reference": {
+  "no3N_pumped_15yr_mg_per_L": 5.328808060117953,
+  "time_pumped_exceeds_6_mgN_per_L_yr": 17.30817652241995
+ },
+ "dt15": {
+  "no3N_pumped_15yr_mg_per_L": 5.328230848603175,
+  "time_pumped_exceeds_6_mgN_per_L_yr": 17.30619778366333
+ },
+ "rel_diff_dt15": {
+  "no3N_pumped_15yr_mg_per_L": -0.00010831906652786216,
+  "time_pumped_exceeds_6_mgN_per_L_yr": -0.00011432392973675931
+ }
+}

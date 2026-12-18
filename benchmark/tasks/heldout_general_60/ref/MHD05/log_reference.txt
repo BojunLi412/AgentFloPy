@@ -1,0 +1,12 @@
+srun: job 13826934 queued and waiting for resources
+srun: job 13826934 has been allocated resources
+---------------------------------------
+Begin Slurm Prolog: Oct-03-2026 11:48:03
+Job ID:    13826934
+User ID:   user
+Account:   SLURM_ACCOUNT
+Job name:  bash
+Partition: cpu-small
+QOS:       embers
+---------------------------------------
+reference {'pumped_temp_end_C': 17.16830010516457, 'heat_recovery_fraction': 0.7074432305482147, 'cell_temp_layer1_end_C': 17.14126918350316, 'cell_temp_layer2_end_C': 17.17106751128842, 'maw_connection_flows_end_m3d': [79.75384615390067, 179.44615384584176]}

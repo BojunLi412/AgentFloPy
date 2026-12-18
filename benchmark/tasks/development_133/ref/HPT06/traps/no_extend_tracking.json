@@ -1,0 +1,21 @@
+{
+ "answer": {
+  "median_travel_time_yr": NaN,
+  "first_arrival_yr": NaN
+ },
+ "info": {
+  "frac_captured": 0.0,
+  "R": [
+   1.65625,
+   1.3303571428571428
+  ],
+  "n": 192,
+  "status": {
+   "10": 192
+  }
+ },
+ "rel_shift": {
+  "median_travel_time_yr": NaN,
+  "first_arrival_yr": NaN
+ }
+}

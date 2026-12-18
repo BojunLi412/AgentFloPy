@@ -1,0 +1,34 @@
+{
+ "task": "MSS03",
+ "trap": 41,
+ "name": "top_layer_left_confined",
+ "trap_type": "default_values",
+ "description": "Top layer left at the default cell type 0 (confined): transmissivity and flow cross-section use the full 25 m.",
+ "keys": {
+  "median_travel_time_well_yr": {
+   "ref": 42.611980477241154,
+   "value": 46.720481458747045,
+   "shift": 4.108500981505891,
+   "tol_abs": 1.7044792190896463,
+   "ratio": 2.4104142400165025
+  },
+  "median_travel_time_brook_yr": {
+   "ref": 50.6343954783618,
+   "value": 59.22666156051892,
+   "shift": 8.592266082157117,
+   "tol_abs": 2.025375819134472,
+   "ratio": 4.24230703308631
+  },
+  "travel_time_site_a_yr": {
+   "ref": 49.52505325221026,
+   "value": 53.29348086497876,
+   "shift": 3.768427612768498,
+   "tol_abs": 1.9810021300884106,
+   "ratio": 1.9022834733652285
+  }
+ },
+ "max_shift_over_tol": 4.24230703308631,
+ "proven": true,
+ "comfortable": true,
+ "note": "not listed as a trap (the text says the sand is unconfined); kept for information | particles: 564 to the well, 940 to the brook, 0 to neither; PRT status counts {5: 1504}; site A ends at the well"
+}

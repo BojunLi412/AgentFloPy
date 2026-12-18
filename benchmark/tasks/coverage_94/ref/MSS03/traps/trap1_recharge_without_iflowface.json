@@ -1,0 +1,34 @@
+{
+ "task": "MSS03",
+ "trap": 1,
+ "name": "recharge_without_iflowface",
+ "trap_type": "mf6_behavior",
+ "description": "Recharge package without the auxiliary variable IFLOWFACE: PRT treats the recharge as a source inside the cell, the vertical velocity at the water table is zero and the particles creep along the top of the sand.",
+ "keys": {
+  "median_travel_time_well_yr": {
+   "ref": 42.611980477241154,
+   "value": 876.2840796138535,
+   "shift": 833.6720991366124,
+   "tol_abs": 1.7044792190896463,
+   "ratio": 489.1066372647667
+  },
+  "median_travel_time_brook_yr": {
+   "ref": 50.6343954783618,
+   "value": 291.62230967665323,
+   "shift": 240.98791419829143,
+   "tol_abs": 2.025375819134472,
+   "ratio": 118.98429512270748
+  },
+  "travel_time_site_a_yr": {
+   "ref": 49.52505325221026,
+   "value": 935.2555628329401,
+   "shift": 885.7305095807299,
+   "tol_abs": 1.9810021300884106,
+   "ratio": 447.1123458818292
+  }
+ },
+ "max_shift_over_tol": 489.1066372647667,
+ "proven": true,
+ "comfortable": true,
+ "note": "particles: 148 to the well, 1356 to the brook, 0 to neither; PRT status counts {5: 1504}; site A ends at the brook"
+}

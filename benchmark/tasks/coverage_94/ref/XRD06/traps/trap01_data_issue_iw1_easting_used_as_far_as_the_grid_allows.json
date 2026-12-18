@@ -1,0 +1,26 @@
+{
+ "what": "IW-1 left at the easting of wells.csv (2025 m) and therefore placed in the last column of the grid instead of 300 m west of EW-1.",
+ "options": {
+  "fix_iw": false
+ },
+ "answer": {
+  "mass_removed_kg": 6.117321494139453,
+  "c_ew1_15yr_ug_L": 15.132562631835093,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": 7.0
+ },
+ "reference": {
+  "mass_removed_kg": 6.4943,
+  "c_ew1_15yr_ug_L": 15.5581,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": 11.0
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 0.73,
+  "c_ew1_15yr_ug_L": 0.34,
+  "fraction_to_fw2": 0.0,
+  "q_min_m3_per_h": 2.0
+ },
+ "fails": true,
+ "searched": true
+}

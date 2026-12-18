@@ -1,0 +1,52 @@
+{
+ "trap": "T8_baseline_keeps_water",
+ "trap_type": "boundary_type",
+ "description": "baseline run keeps the basin discharge but at ambient temperature instead of removing the discharge",
+ "variant": {
+  "baseline_ambient_water": true
+ },
+ "keys": {
+  "gage_temp_aug2030_F": {
+   "value": 64.56146754576665,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "basin_warming_at_gage_aug2030_F": {
+   "value": 0.8544404624738959,
+   "shift": 0.4180934964051559,
+   "shift_over_tol": 4.180934964051559
+  },
+  "gw_discharge_to_creek_aug2030_cfs": {
+   "value": 0.9533942005618736,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "bw2_temp_end_aug2030_F": {
+   "value": 80.40819963535236,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  }
+ },
+ "keys_beyond_tol": [
+  "basin_warming_at_gage_aug2030_F"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "gage_temp_aug2030_F": [
+   "abs",
+   0.3
+  ],
+  "basin_warming_at_gage_aug2030_F": [
+   "abs",
+   0.1
+  ],
+  "gw_discharge_to_creek_aug2030_cfs": [
+   "rel",
+   0.05
+  ],
+  "bw2_temp_end_aug2030_F": [
+   "abs",
+   1.0
+  ]
+ }
+}

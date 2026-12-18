@@ -1,0 +1,12 @@
+Ghost nodes + NEWTON on the XSS09 grid: mining run without TVK/TVS (drains, bores, mover as in the reference),
+CONTINUE switched on so that the run finishes and the time steps that did not converge can be counted.
+
+top flat     ghost nodes on : time steps that did not converge in 200 outer iterations: 0
+top flat     ghost nodes off: time steps that did not converge in 200 outer iterations: 0
+top terrain  ghost nodes on : time steps that did not converge in 200 outer iterations: 5  (period, step: 2-39, 4-34, 5-51, 5-53, 5-63)
+top terrain  ghost nodes off: time steps that did not converge in 200 outer iterations: 0
+
+Reading: with a flat top every step converges, with or without ghost nodes. With tops that differ between
+neighbouring cells the run without ghost nodes converges too, but with ghost nodes some steps cycle for ever.
+The delivered model therefore has a flat top (the water table is below it everywhere, so the top has no
+hydraulic meaning).

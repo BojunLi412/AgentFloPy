@@ -1,0 +1,27 @@
+{
+ "trap": "1_existing_model_setting_iconvert",
+ "description": "the storage file of the handed-over model has ICONVERT 0 in every layer; kept, so the specific yield of layer 1 is never used",
+ "changed": {
+  "l1_iconvert": 0
+ },
+ "keys": {
+  "subsidence_design_mm": {
+   "reference": 84.62342466779822,
+   "trap": 94.91497645841406,
+   "shift_over_tol": 4.05
+  },
+  "years_to_limit_design": {
+   "reference": 8.958419346941191,
+   "trap": 3.8748827795928578,
+   "shift_over_tol": 18.92
+  },
+  "drawdown_town_design_m": {
+   "reference": 5.2976047762407745,
+   "trap": 5.870432647372596,
+   "shift_over_tol": 3.6
+  }
+ },
+ "note": "",
+ "max_abs_budget_discrepancy_pct": 0.0,
+ "moves_a_key_beyond_tol": true
+}

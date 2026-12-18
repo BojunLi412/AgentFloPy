@@ -1,0 +1,41 @@
+{
+ "wall_s": 17.558821439743042,
+ "run_s": 14.520875692367554,
+ "nsteps": 191,
+ "n_nonconverged_steps": 0,
+ "n_tvs_set_lines": 730,
+ "max_abs_percent_discrepancy": 0.0,
+ "head_mb3_0": 191.94065624122075,
+ "head_pit_0": 191.763755323227,
+ "pit_level_end": 179.3339371127981,
+ "pit_level_at_stop": 140.02458400754512,
+ "gauge_premining_ML_d": 4.092242850338794,
+ "gauge_min_ML_d": 2.970679378976056,
+ "gauge_end_ML_d": 3.16010002721252,
+ "outlet_at_stop_ML_d": 4.941749811984631,
+ "outlet_end_ML_d": 3.3952638325213913,
+ "r_gauge": 31,
+ "r_dis": 23,
+ "nreach": 42,
+ "sump_rate_at_stop_ML_d": 1.684669294626321,
+ "sump_rate_max_ML_d": 42.368158053522215,
+ "vol_at_stage_ML": [
+  0.0,
+  1505.9030776004734,
+  2499.886673995946,
+  3721.9391745474773
+ ],
+ "drn_term_volume_ML": 1302.681459084799,
+ "maw_head_min": [
+  159.70704488161175,
+  158.19399582536914
+ ],
+ "maw_rate_at_stop_m3d": -302.4,
+ "maw_to_mvr_at_stop_m3d": -561.6,
+ "records": [
+  "DRN",
+  "DRN-TO-MVR",
+  "MAW",
+  "SFR"
+ ]
+}

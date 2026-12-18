@@ -1,0 +1,48 @@
+{
+ "task": "XSS14",
+ "trap": 3,
+ "name": "inflow_age_as_fixed_concentration",
+ "trap_type": "inlet_type",
+ "description": "The 9000-yr age of the northern inflow imposed as a constant concentration in the 18 boundary cells (CNC) instead of being given to the inflowing water (SSM with an auxiliary variable of the GHB package): the boundary cells also receive recharge and leakage, which a fixed value ignores.",
+ "keys": {
+  "age_mw3_yr": {
+   "ref": 10114.426561443213,
+   "value": 10378.919526998607,
+   "shift": 264.4929655553933,
+   "tol_abs": 303.4327968432964,
+   "ratio": 0.8716690097675467
+  },
+  "age_mw9_yr": {
+   "ref": 74879.02991395428,
+   "value": 75030.3005477324,
+   "shift": 151.27063377812738,
+   "tol_abs": 2246.3708974186284,
+   "ratio": 0.06734000781080139
+  },
+  "age_mw10_yr": {
+   "ref": 7432.798149119776,
+   "value": 8139.523732159382,
+   "shift": 706.7255830396061,
+   "tol_abs": 222.98394447359328,
+   "ratio": 3.1694012082708474
+  },
+  "mean_age_warm_springs_yr": {
+   "ref": 7026.75191555876,
+   "value": 7434.757280466357,
+   "shift": 408.00536490759714,
+   "tol_abs": 210.80255746676278,
+   "ratio": 1.935485839501389
+  },
+  "playa_et_m3_per_yr": {
+   "ref": 3713794.903818965,
+   "value": 3713794.903818965,
+   "shift": 0.0,
+   "tol_abs": 74275.89807637931,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 3.1694012082708474,
+ "proven": true,
+ "comfortable": true,
+ "note": "for information, inflow left at the default age 0 (no SSM entry): shift/tol {\"age_mw3_yr\": 6.2, \"age_mw9_yr\": 1.2, \"age_mw10_yr\": 32.0, \"mean_age_warm_springs_yr\": 27.9, \"playa_et_m3_per_yr\": 0.0}"
+}

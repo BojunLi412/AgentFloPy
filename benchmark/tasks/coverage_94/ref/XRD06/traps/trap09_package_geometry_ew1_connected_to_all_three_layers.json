@@ -1,0 +1,25 @@
+{
+ "what": "EW-1 connected to all three layers although its screen (28 to 14 m) reaches layers 1 and 2 only.",
+ "options": {
+  "ew_layers": "all"
+ },
+ "answer": {
+  "mass_removed_kg": 3.151341659350858,
+  "c_ew1_15yr_ug_L": 6.2246016398114055,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": null
+ },
+ "reference": {
+  "mass_removed_kg": 6.4943,
+  "c_ew1_15yr_ug_L": 15.5581,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": 11.0
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 6.43,
+  "c_ew1_15yr_ug_L": 7.5,
+  "fraction_to_fw2": 0.0,
+  "q_min_m3_per_h": "not computed in this run"
+ },
+ "fails": true
+}

@@ -1,0 +1,27 @@
+{
+ "what": "DSP option XT3D_OFF (the request prescribes the default XT3D formulation; second review)",
+ "keys": {
+  "toe_2025_m": {
+   "reference": 222.5382,
+   "trap": 208.4669,
+   "shift_in_tol": -1.17
+  },
+  "toe_shift_2100_m": {
+   "reference": 59.659,
+   "trap": 59.2218,
+   "shift_in_tol": -0.09
+  },
+  "canal_flow_change_m3d": {
+   "reference": 0.309,
+   "trap": 0.309,
+   "shift_in_tol": 0.0
+  },
+  "salt_mass_increase_t": {
+   "reference": 7.8375,
+   "trap": 7.79,
+   "shift_in_tol": -0.1
+  }
+ },
+ "max_abs_shift_in_tol": 1.17,
+ "max_flow_budget_discrepancy_pct": 0.0
+}

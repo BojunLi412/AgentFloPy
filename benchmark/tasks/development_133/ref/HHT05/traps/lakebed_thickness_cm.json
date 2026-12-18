@@ -1,0 +1,31 @@
+{
+ "trap": "lakebed conduction thickness 50 cm entered as 50",
+ "kwargs": {
+  "rb_lak": 50.0
+ },
+ "keys": {
+  "lake_temp_45d_C": {
+   "value": 20.107654439435514,
+   "ref": 18.74255473990125,
+   "shift": 1.3650996995342624,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 4.550332331780875
+  },
+  "temp_mw_east_layer1_45d_C": {
+   "value": 10.000130756825518,
+   "ref": 10.000225045214243,
+   "shift": -9.42883887251611e-05,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 0.00031429462908387035
+  }
+ },
+ "any_key_outside_tol": true
+}

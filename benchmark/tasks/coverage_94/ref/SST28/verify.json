@@ -1,0 +1,65 @@
+{
+ "reference": {
+  "conc_well_mg_per_L": 49.89293055863937
+ },
+ "advective_travel_time_trench_to_well_d": 1051.8400507941437,
+ "advective_travel_time_without_well_d": 1250.0,
+ "variants_mg_per_L": {
+  "grid_x3_tvd_472_steps": 50.81810045293408,
+  "grid_x3_upstream_315_steps": 51.23512606745562,
+  "tvd_scheme": 49.02741240255074,
+  "420_steps": 50.37320602684484,
+  "default_closure_bicgstab": 49.89692421195574,
+  "convertible_cells": 49.89293055863937
+ },
+ "rel_diff_variants": {
+  "grid_x3_tvd_472_steps": 0.01854310588565955,
+  "grid_x3_upstream_315_steps": 0.026901516783800927,
+  "tvd_scheme": 0.017347510887767648,
+  "420_steps": 0.0096261226355705,
+  "default_closure_bicgstab": 8.004447266696246e-05,
+  "convertible_cells": 0.0
+ },
+ "other_setups_mg_per_L": {
+  "no_well": 29.492583272919823
+ },
+ "scheme_and_dispersion_formulation_on_stated_grid": {
+  "upstream/xt3d": {
+   "mg_per_L": 49.89293055863937,
+   "rel_diff": 0.0
+  },
+  "upstream/xt3d_off": {
+   "mg_per_L": 48.709889394515066,
+   "rel_diff": -0.023711599035736608
+  },
+  "utvd/xt3d": {
+   "mg_per_L": 50.02066055187701,
+   "rel_diff": 0.0025600819957352083
+  },
+  "utvd/xt3d_off": {
+   "mg_per_L": 48.33775978507508,
+   "rel_diff": -0.031170162909883503
+  },
+  "tvd/xt3d": {
+   "mg_per_L": 49.02741240255074,
+   "rel_diff": -0.017347510887767648
+  },
+  "tvd/xt3d_off": {
+   "mg_per_L": 47.39995107875134,
+   "rel_diff": -0.049966587489945424
+  },
+  "central/xt3d": {
+   "mg_per_L": 46.25836766369446,
+   "rel_diff": -0.07284725219083288
+  },
+  "central/xt3d_off": {
+   "mg_per_L": 44.62006789005216,
+   "rel_diff": -0.10568356297271397
+  }
+ },
+ "schemes_on_grid_x3_315_steps_mg_per_L": {
+  "upstream": 51.23512606745562,
+  "tvd": 50.69616538478382,
+  "central": 50.30153312517059
+ }
+}

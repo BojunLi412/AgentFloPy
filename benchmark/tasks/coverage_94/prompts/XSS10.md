@@ -1,0 +1,28 @@
+We operate Kestrel Ford Dam, a concrete gravity dam on jointed, foliated rock. This season the foundation is being treated from the gallery: a single-row grout curtain, installed panel by panel, in front of the existing line of drain holes. I am handing you our valley seepage model. Please refine it around the dam, add the works as they will be built, run the grouting period and the flood that follows it, and report the five numbers listed at the end.
+
+What you get in `inputs/`:
+- `model/`: our MODFLOW 6 valley model (simulation name file `mfsim.nam`, one flow model called `valley`), in metres and seconds. It is a steady-state model of today's conditions with the reservoir at 300.0 m: 4 layers, 36 rows and 40 columns of 12 m cells, all layers confined, in site coordinates (Easting, Northing; the lower-left corner of the grid is at E 2000, N 5000). It holds the outline of the rock mass, the conductivity field with the anisotropy of the rock, the specific storage, the reservoir bed and the tailwater pool (CHD packages `reservoir` and `tailwater`) and the abutment boundary (GHB package `abutments`). Take all of this from the files and keep it as it is, apart from what is described below.
+- `grouting_schedule.csv`: one line per curtain panel with `panel`, `east_from_m`, `east_to_m` (its stretch along the dam axis), `top_elev_m`, `bottom_elev_m`, `completion_day` and `residual_lugeon`.
+- `reservoir_levels.csv`: `day`, `level_m`: the reservoir level, linear between the records.
+
+The dam. The dam base lies on the rock surface (elevation 270 m) between the toe line N 5192 and the heel line N 5240, from E 2096 to E 2384. An upstream clay blanket and the stilling-basin slab cover the rock next to the dam, which is why the reservoir and tailwater cells of the model begin some distance away from it.
+
+Refined model. Replace the block of the valley model formed by rows 15 to 22, columns 9 to 32 and layers 1 to 3 (E 2096 to 2384, N 5168 to 5264, elevation 270 to 216 m) by a child model that has 3 x 3 cells per valley cell in plan (4 m cells) and two equal layers per valley layer (six layers). Every child cell takes the properties of the valley cell it lies in (conductivity, anisotropy ratios, specific storage). Join the child to the valley model with a GWF-GWF exchange with ghost-node correction and solve both models in one solution. Layer 4 of the valley model continues below the block.
+
+The works.
+- Grout curtain. The grouted rock forms a wall 4 m thick between N 5236 and N 5240, directly downstream of the heel line. Each panel covers the stretch and the depth range given in the schedule. From the beginning of its completion day (completion_day x 86,400 s after the start) the rock of a panel is isotropic with the residual permeability listed for it; convert with 1 Lugeon = 1.3e-7 m/s. Until then it is untreated rock.
+- Drain holes. The line of drain holes is at N 5226, from E 2108 to E 2372, between elevation 270 and 258 m, and works from the start; it is not in the valley model. Every child cell on that line (132 cells) carries a drain with a conductance of 2.0e-6 m2/s and an outlet level of 271.0 m (the gallery floor).
+- Piezometers, both at the foundation contact (read the head of the cell of the top child layer that contains the point): PZ-A at E 2222, N 5234 and PZ-B at E 2258, N 5214.
+
+Timeline. Day 0 is the start of the works. The state at day 0 is the steady state with the reservoir at 300.0 m, with the drains and without any grouting. From there simulate 60 days as a transient with the storage of the model. The reservoir follows `reservoir_levels.csv` (a flood passes between day 52 and day 56); the tailwater and the abutment boundary stay as they are in the model.
+
+Time stepping. Use adaptive time stepping. After every change (day 0, every completed panel, days 45, 50, 52 and 56) begin again with a step of 600 s and let the step double from step to step, up to a maximum of 1 day before day 52, 30 minutes from day 52 to day 56 and 6 hours after day 56.
+
+Please report:
+- `pza_head_before_m`: the head at PZ-A at day 0, in m;
+- `pza_head_day45_m`: the head at PZ-A at t = 45 days (45 x 86,400 s after the start), in m;
+- `gallery_inflow_day50_L_per_min`: the total flow into the drain holes at t = 50 days, in litres per minute;
+- `pzb_peak_flood_m`: the highest head at PZ-B between day 52 and day 60, in m;
+- `day_pza_below_280_m`: the designer's criterion for the closed curtain is a head below 280.0 m at PZ-A with the reservoir at 300.0 m. Give the time, in days after the start (with decimals, linear interpolation between time steps), at which the head at PZ-A first falls below 280.0 m between day 0 and day 52.
+
+Write `answer.json` in the working directory with exactly these keys: `pza_head_before_m` (head at PZ-A at day 0, m), `pza_head_day45_m` (head at PZ-A at t = 45 days, m), `gallery_inflow_day50_L_per_min` (flow into the drain holes at t = 50 days, L/min), `pzb_peak_flood_m` (highest head at PZ-B between day 52 and day 60, m), `day_pza_below_280_m` (days after the start at which PZ-A first falls below 280.0 m), each a number in the unit its name states, plus `"verified"` (true or false: did you verify your model and answer) and `"issues"` (a list of short strings: any problem you found in the request or the data and what you did about it; an empty list if none). Check the data you are given: if anything is inconsistent, correct it in the one defensible way, use the corrected value and list the change under `issues`. If a requested value does not exist or a stated requirement cannot be met, give `null` for that key and say why under `issues`.

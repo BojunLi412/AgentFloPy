@@ -1,0 +1,48 @@
+{
+ "task": "XSS15",
+ "trap": 5,
+ "name": "daily_mean_irrigation",
+ "trap_type": "time_discretization",
+ "description": "Irrigation spread over the whole day (one stress period per day): the mean rate is below Ks, nothing runs off, and a third more irrigation water and bromide enter the soil.",
+ "keys": {
+  "recharge_plot_mm": {
+   "ref": 809.1710036470287,
+   "value": 1351.7194636765678,
+   "shift": 542.5484600295391,
+   "tol_abs": 24.27513010941086,
+   "ratio": 22.34997124976095
+  },
+  "head_ow1_m": {
+   "ref": 4.966688764099746,
+   "value": 5.16114188611621,
+   "shift": 0.1944531220164647,
+   "tol_abs": 0.02,
+   "ratio": 9.722656100823235
+  },
+  "bromide_cup_mg_per_L": {
+   "ref": 29.931573624096263,
+   "value": 8.034359340269074,
+   "shift": -21.89721428382719,
+   "tol_abs": 1.1972629449638506,
+   "ratio": 18.28939446922275
+  },
+  "bromide_ow1_mg_per_L": {
+   "ref": 6.668066287951361,
+   "value": 5.398231730024205,
+   "shift": -1.2698345579271564,
+   "tol_abs": 0.3334033143975681,
+   "ratio": 3.808704062290566
+  },
+  "t_exceed_d": {
+   "ref": 307.92830927928384,
+   "value": 211.87317240262686,
+   "shift": -96.05513687665697,
+   "tol_abs": 10.0,
+   "ratio": 9.605513687665697
+  }
+ },
+ "max_shift_over_tol": 22.34997124976095,
+ "proven": 1.0,
+ "comfortable": 1.0,
+ "note": ""
+}

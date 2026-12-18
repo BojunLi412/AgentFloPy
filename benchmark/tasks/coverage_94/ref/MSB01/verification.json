@@ -1,0 +1,61 @@
+{
+ "reference": {
+  "subsidence_end_pumping_mm": 38.88979360029911,
+  "residual_subsidence_mm": 35.28083600248138,
+  "drawdown_l3_hospital_m": 15.90140314534542
+ },
+ "time_steps_x4_pct": {
+  "subsidence_end_pumping_mm": 0.386,
+  "residual_subsidence_mm": 0.403,
+  "drawdown_l3_hospital_m": 0.215
+ },
+ "grid_150m_pct": {
+  "subsidence_end_pumping_mm": 0.103,
+  "residual_subsidence_mm": 0.116,
+  "drawdown_l3_hospital_m": 0.069
+ },
+ "grid_100m_pct": {
+  "subsidence_end_pumping_mm": 0.132,
+  "residual_subsidence_mm": 0.149,
+  "drawdown_l3_hospital_m": 0.089
+ },
+ "open_no_water_compressibility_pct": {
+  "subsidence_end_pumping_mm": 0.281,
+  "residual_subsidence_mm": 0.291,
+  "drawdown_l3_hospital_m": 0.151
+ },
+ "open_newton_formulation_pct": {
+  "subsidence_end_pumping_mm": -0.022,
+  "residual_subsidence_mm": -0.027,
+  "drawdown_l3_hospital_m": -0.013
+ },
+ "open_equal_steps_of_30.4375_d_pct": {
+  "subsidence_end_pumping_mm": 0.414,
+  "residual_subsidence_mm": 0.432,
+  "drawdown_l3_hospital_m": 0.23
+ },
+ "hand_calc_end_pumping_mm": {
+  "hand": 38.889793613621976,
+  "mf6": 38.88979360029911,
+  "diff_pct": 0.0
+ },
+ "hand_calc_end_recovery_mm": {
+  "hand": 35.28083601241605,
+  "mf6": 35.28083600248138,
+  "diff_pct": 0.0
+ },
+ "volume_balance_m3": {
+  "zdisplacement_x_area": 4268729.974156721,
+  "csub_skeletal_budget": 4268729.859375,
+  "diff_pct": -0.0
+ },
+ "max_abs_budget_discrepancy_pct": 0.0,
+ "states": {
+  "max_predevelopment_head_layer1_m (top 45)": 43.41958098441848,
+  "min_head_by_layer_m": [
+   33.0,
+   31.03918288686917,
+   22.671473324550348
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "trap": "trap1_density_units",
+ "wrong_setup": "density slope of TDS (0.7143 kg/m3 per g/L = 7.143e-4 per mg/L) applied to chloride in mg/L instead of 25/19000 = 1.316e-3",
+ "options": {
+  "drhodc": 0.0007143
+ },
+ "answer": {
+  "toe_year40_m": 105.825,
+  "toe_year50_m": 142.084,
+  "cl_mw_year50_mgL": 4761.78
+ },
+ "reference": {
+  "toe_year40_m": 131.528,
+  "toe_year50_m": 176.809,
+  "cl_mw_year50_mgL": 12271.284
+ },
+ "shift_in_units_of_tol": {
+  "toe_year40_m": -3.91,
+  "toe_year50_m": -3.93,
+  "cl_mw_year50_mgL": -6.12
+ },
+ "normal_termination": true,
+ "diag": {
+  "mf6_seconds": 6.8,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": 0.1352564978114571,
+  "head_max_m": 0.9167514583891584,
+  "conc_min": 5.907275637919997e-35,
+  "conc_max": 18982.55540962588
+ }
+}

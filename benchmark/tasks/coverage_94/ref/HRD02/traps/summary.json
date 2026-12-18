@@ -1,0 +1,178 @@
+{
+ "trap1_unit_conversion_meinzer_units_not_converted": {
+  "what": "K = 300 and 11 gpd/ft2 and T = 9425 gpd/ft used as ft/d and ft2/d (no division by 7.48 gal/ft3).",
+  "options": {
+   "kh": [
+    300.0,
+    300.0,
+    11.0,
+    336.60714285714283
+   ]
+  },
+  "answer": {
+   "q_min_gpm": 36,
+   "capture_fraction_6gpm": 0.16666666666666666,
+   "median_travel_time_20gpm_yr": 3.322936642474022
+  },
+  "reference": {
+   "q_min_gpm": 13,
+   "capture_fraction_6gpm": 0.6458,
+   "median_travel_time_20gpm_yr": 7.0174
+  },
+  "shift_in_units_of_tol": {
+   "q_min_gpm": 9.2,
+   "capture_fraction_6gpm": 7.99,
+   "median_travel_time_20gpm_yr": 10.53
+  },
+  "captured_at_20gpm": 78,
+  "fails": true
+ },
+ "trap2_package_geometry_wall_in_all_four_layers": {
+  "what": "The barrier is entered in every layer instead of layers 1-2 only (it ends at elevation 72 ft).",
+  "options": {
+   "wall_layers": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "answer": {
+   "q_min_gpm": 15,
+   "capture_fraction_6gpm": 0.5,
+   "median_travel_time_20gpm_yr": 7.320647574316815
+  },
+  "reference": {
+   "q_min_gpm": 13,
+   "capture_fraction_6gpm": 0.6458,
+   "median_travel_time_20gpm_yr": 7.0174
+  },
+  "shift_in_units_of_tol": {
+   "q_min_gpm": 0.8,
+   "capture_fraction_6gpm": 2.43,
+   "median_travel_time_20gpm_yr": 0.86
+  },
+  "captured_at_20gpm": 144,
+  "fails": true
+ },
+ "trap2b_package_geometry_wall_in_layer_1_only": {
+  "what": "The barrier is entered in layer 1 only.",
+  "options": {
+   "wall_layers": [
+    1
+   ]
+  },
+  "answer": {
+   "q_min_gpm": 11,
+   "capture_fraction_6gpm": 0.5347222222222222,
+   "median_travel_time_20gpm_yr": 7.045755049288587
+  },
+  "reference": {
+   "q_min_gpm": 13,
+   "capture_fraction_6gpm": 0.6458,
+   "median_travel_time_20gpm_yr": 7.0174
+  },
+  "shift_in_units_of_tol": {
+   "q_min_gpm": 0.8,
+   "capture_fraction_6gpm": 1.85,
+   "median_travel_time_20gpm_yr": 0.08
+  },
+  "captured_at_20gpm": 144,
+  "fails": true
+ },
+ "trap3_weak_sink_drain_as_distributed_sink": {
+  "what": "No IFLOWFACE: drain, river and recharge are distributed over the cell volume, drain cells are weak sinks and particles pass through them (PRT default).",
+  "options": {
+   "iflowface": false
+  },
+  "answer": {
+   "q_min_gpm": 6,
+   "capture_fraction_6gpm": 1.0,
+   "median_travel_time_20gpm_yr": 7.056363130005367
+  },
+  "reference": {
+   "q_min_gpm": 13,
+   "capture_fraction_6gpm": 0.6458,
+   "median_travel_time_20gpm_yr": 7.0174
+  },
+  "shift_in_units_of_tol": {
+   "q_min_gpm": 2.8,
+   "capture_fraction_6gpm": 5.9,
+   "median_travel_time_20gpm_yr": 0.11
+  },
+  "captured_at_20gpm": 144,
+  "fails": true
+ },
+ "trap3b_weak_sink_stop_at_weak_sink": {
+  "what": "No IFLOWFACE and STOP_AT_WEAK_SINK: every particle that enters a flowing drain cell stops there.",
+  "options": {
+   "iflowface": false,
+   "stop_weak": true
+  },
+  "answer": {
+   "q_min_gpm": 19,
+   "capture_fraction_6gpm": 0.6180555555555556,
+   "median_travel_time_20gpm_yr": 7.056363130005367
+  },
+  "reference": {
+   "q_min_gpm": 13,
+   "capture_fraction_6gpm": 0.6458,
+   "median_travel_time_20gpm_yr": 7.0174
+  },
+  "shift_in_units_of_tol": {
+   "q_min_gpm": 2.4,
+   "capture_fraction_6gpm": 0.46,
+   "median_travel_time_20gpm_yr": 0.11
+  },
+  "captured_at_20gpm": 144,
+  "fails": true
+ },
+ "trap4_mf6_behavior_tracking_ends_with_the_simulation_10yr": {
+  "what": "Steady stress period of 3650 d without EXTEND_TRACKING: particles still under way at the end of the simulation are not captured.",
+  "options": {
+   "extend": false,
+   "perlen": 3650.0
+  },
+  "answer": {
+   "q_min_gpm": 24,
+   "capture_fraction_6gpm": 0.013888888888888888,
+   "median_travel_time_20gpm_yr": 6.943591061375581
+  },
+  "reference": {
+   "q_min_gpm": 13,
+   "capture_fraction_6gpm": 0.6458,
+   "median_travel_time_20gpm_yr": 7.0174
+  },
+  "shift_in_units_of_tol": {
+   "q_min_gpm": 4.4,
+   "capture_fraction_6gpm": 10.53,
+   "median_travel_time_20gpm_yr": 0.21
+  },
+  "captured_at_20gpm": 139,
+  "fails": true
+ },
+ "trap4b_mf6_behavior_tracking_ends_with_the_simulation_1d": {
+  "what": "Steady stress period of 1 d without EXTEND_TRACKING.",
+  "options": {
+   "extend": false,
+   "perlen": 1.0
+  },
+  "answer": {
+   "q_min_gpm": null,
+   "capture_fraction_6gpm": 0.0,
+   "median_travel_time_20gpm_yr": null
+  },
+  "reference": {
+   "q_min_gpm": 13,
+   "capture_fraction_6gpm": 0.6458,
+   "median_travel_time_20gpm_yr": 7.0174
+  },
+  "shift_in_units_of_tol": {
+   "q_min_gpm": "no value (no rate up to 40 gpm captures all / no captured particle): fails",
+   "capture_fraction_6gpm": 10.76,
+   "median_travel_time_20gpm_yr": "no value (no rate up to 40 gpm captures all / no captured particle): fails"
+  },
+  "captured_at_20gpm": 0,
+  "fails": true
+ }
+}

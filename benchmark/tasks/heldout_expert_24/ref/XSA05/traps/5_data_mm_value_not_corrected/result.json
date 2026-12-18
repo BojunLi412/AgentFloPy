@@ -1,0 +1,49 @@
+{
+ "trap": "5_data_mm_value_not_corrected",
+ "description": "The 65-min hyetograph value 6.91 (millimetres) used as inches.",
+ "answer": {
+  "peak_outflow_cfs": 374.25329160448985,
+  "time_of_peak_min": 65.0,
+  "runoff_depth_in": 7.5477916176332105,
+  "infiltration_depth_in": 1.5202444801929453,
+  "max_depth_outlet_in": 6.654333773140934
+ },
+ "shifts": {
+  "peak_outflow_cfs": {
+   "value": 374.25329160448985,
+   "reference": 17.167404914059517,
+   "shift": 20.80022510554226,
+   "shift_over_tol": 297.146072936318
+  },
+  "time_of_peak_min": {
+   "value": 65.0,
+   "reference": 65.0,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "runoff_depth_in": {
+   "value": 7.5477916176332105,
+   "reference": 0.9516495459808262,
+   "shift": 6.931272230949273,
+   "shift_over_tol": 231.04240769830912
+  },
+  "infiltration_depth_in": {
+   "value": 1.5202444801929453,
+   "reference": 1.4784225488507798,
+   "shift": 0.028288212578112315,
+   "shift_over_tol": 1.4144106289056158
+  },
+  "max_depth_outlet_in": {
+   "value": 6.654333773140934,
+   "reference": 1.2476768569690648,
+   "shift": 4.333379180652641,
+   "shift_over_tol": 36.11149317210534
+  }
+ },
+ "moved_beyond_tol": [
+  "peak_outflow_cfs",
+  "runoff_depth_in",
+  "infiltration_depth_in",
+  "max_depth_outlet_in"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "reference": {
+  "head_north_m": 31.6369215332115,
+  "head_south_m": 32.09045600947588
+ },
+ "conductance_m2_per_d": 120.0,
+ "river_gain_model_m3_per_d": 2949.999999937035,
+ "recharge_minus_pumping_m3_per_d": 2950.0,
+ "no_well_closed_form_head_row23_m": 32.29166666666667,
+ "refined_x3": {
+  "head_north_m": 31.637200980547266,
+  "head_south_m": 32.090417645485694
+ },
+ "max_abs_diff_refined_x3_m": 0.0002794473357674576,
+ "max_abs_diff_default_solver_m": 0.00024061097525063246,
+ "max_abs_diff_convertible_cells_m": 0.0,
+ "min_head_m": 29.74745543033951
+}

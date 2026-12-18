@@ -1,0 +1,97 @@
+{
+ "reference": {
+  "ext_compaction_1950_2020_ft": 9.6941,
+  "subsidence_1950_2020_ft": 12.3008,
+  "ext_compaction_2012_2016_ft": 1.3766,
+  "ext_compaction_2016_2020_ft": -0.0967,
+  "clay_compaction_1950_2020_ft": 0.6394
+ },
+ "checks": {
+  "time_steps_24_per_year": {
+   "answer": {
+    "ext_compaction_1950_2020_ft": 9.6966,
+    "subsidence_1950_2020_ft": 12.3039,
+    "ext_compaction_2012_2016_ft": 1.3759,
+    "ext_compaction_2016_2020_ft": -0.0937,
+    "clay_compaction_1950_2020_ft": 0.6395
+   },
+   "shift_over_tol": {
+    "ext_compaction_1950_2020_ft": 0.005,
+    "subsidence_1950_2020_ft": 0.005,
+    "ext_compaction_2012_2016_ft": 0.008,
+    "ext_compaction_2016_2020_ft": 0.12,
+    "clay_compaction_1950_2020_ft": 0.002
+   },
+   "all_below_half_tol": true
+  },
+  "clay_12_sublayers": {
+   "answer": {
+    "ext_compaction_1950_2020_ft": 9.6819,
+    "subsidence_1950_2020_ft": 12.2886,
+    "ext_compaction_2012_2016_ft": 1.3737,
+    "ext_compaction_2016_2020_ft": -0.0962,
+    "clay_compaction_1950_2020_ft": 0.6272
+   },
+   "shift_over_tol": {
+    "ext_compaction_1950_2020_ft": 0.025,
+    "subsidence_1950_2020_ft": 0.02,
+    "ext_compaction_2012_2016_ft": 0.035,
+    "ext_compaction_2016_2020_ft": 0.02,
+    "clay_compaction_1950_2020_ft": 0.191
+   },
+   "all_below_half_tol": true
+  },
+  "clay_24_sublayers": {
+   "answer": {
+    "ext_compaction_1950_2020_ft": 9.6759,
+    "subsidence_1950_2020_ft": 12.2826,
+    "ext_compaction_2012_2016_ft": 1.3732,
+    "ext_compaction_2016_2020_ft": -0.097,
+    "clay_compaction_1950_2020_ft": 0.6212
+   },
+   "shift_over_tol": {
+    "ext_compaction_1950_2020_ft": 0.038,
+    "subsidence_1950_2020_ft": 0.03,
+    "ext_compaction_2012_2016_ft": 0.041,
+    "ext_compaction_2016_2020_ft": 0.012,
+    "clay_compaction_1950_2020_ft": 0.285
+   },
+   "all_below_half_tol": true
+  },
+  "ndelaycells_39": {
+   "answer": {
+    "ext_compaction_1950_2020_ft": 9.6959,
+    "subsidence_1950_2020_ft": 12.303,
+    "ext_compaction_2012_2016_ft": 1.3766,
+    "ext_compaction_2016_2020_ft": -0.097,
+    "clay_compaction_1950_2020_ft": 0.6394
+   },
+   "shift_over_tol": {
+    "ext_compaction_1950_2020_ft": 0.004,
+    "subsidence_1950_2020_ft": 0.004,
+    "ext_compaction_2012_2016_ft": 0.0,
+    "ext_compaction_2016_2020_ft": 0.012,
+    "clay_compaction_1950_2020_ft": 0.0
+   },
+   "all_below_half_tol": true
+  },
+  "analytic_nodelay_and_coarse": {
+   "lower_upper_nodelay": {
+    "max_abs_err_nodelay_ft": 1.582502361063831e-05,
+    "nodelay_2020_sim_ft": 3.932101172054304,
+    "nodelay_2020_analytic_ft": 3.932107086614173,
+    "max_abs_err_coarse_ft": 7.4478302370950544e-06,
+    "coarse_2020_sim_ft": 0.1198019206909028,
+    "coarse_2020_analytic_ft": 0.11979448818897638
+   },
+   "lower_lower_nodelay": {
+    "max_abs_err_nodelay_ft": 2.5164064095272755e-06,
+    "nodelay_2020_sim_ft": 1.31070369229561,
+    "nodelay_2020_analytic_ft": 1.3107023622047245,
+    "max_abs_err_coarse_ft": 2.806175055429516e-06,
+    "coarse_2020_sim_ft": 0.04524433900016066,
+    "coarse_2020_analytic_ft": 0.04524153543307086
+   }
+  }
+ }
+}

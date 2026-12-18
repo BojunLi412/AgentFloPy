@@ -1,0 +1,40 @@
+{
+ "trap": "2_mf6_behavior_pcs0_sign_effective_stress",
+ "description": "overconsolidation of the layer-2 clay entered as PCS0 = -2.04 (the head-based habit): in the effective-stress formulation an overconsolidated bed needs a positive offset; the negative one is silently reset (normally consolidated)",
+ "changed": {
+  "l2_pcs_sign": -1.0
+ },
+ "keys": {
+  "compaction_l2_2025_mm": {
+   "reference": 23.01452187820897,
+   "trap": 58.85268762208012,
+   "shift_over_tol": 62.29
+  },
+  "compaction_l3_2025_mm": {
+   "reference": 95.25126776322226,
+   "trap": 94.34575679213134,
+   "shift_over_tol": 0.32
+  },
+  "days_to_100mm": {
+   "reference": 4088.5083417422297,
+   "trap": 3038.841309916245,
+   "shift_over_tol": 8.56
+  },
+  "residual_subsidence_2080_mm": {
+   "reference": 88.77638766922362,
+   "trap": 123.73528547308004,
+   "shift_over_tol": 15.75
+  },
+  "days_after_shutdown_back_to_50mm": {
+   "reference": null,
+   "trap": null,
+   "wrong": false
+  }
+ },
+ "minimum_subsidence_after_shutdown_mm": {
+  "reference": 88.77638766922362,
+  "trap": 123.73528547308004
+ },
+ "note": "shift_over_tol null = 100 mm is never reached in the trap run; 'wrong' = the trap run returns a number for the key whose correct answer is null",
+ "moves_a_key_beyond_tol": true
+}

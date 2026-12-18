@@ -1,0 +1,30 @@
+{
+ "1_mf6_lengthconv_1.486": [
+  "depth_gauge_ft",
+  "depth_outlet_ft"
+ ],
+ "2_mf6_zdg_ignores_unitconv_ft_s": [
+  "depth_outlet_ft"
+ ],
+ "3_mf6_no_conversion_ft_s": [
+  "depth_gauge_ft",
+  "depth_outlet_ft"
+ ],
+ "4_exchange_cfact_area": [
+  "depletion_day120_cfs",
+  "depletion_volume_acft",
+  "creek_gain_day120_cfs"
+ ],
+ "5_units_bedleak_no_thickness": [
+  "depletion_day120_cfs",
+  "depletion_volume_acft"
+ ],
+ "6_bc_no_initial_steady_state": [
+  "depth_gauge_ft",
+  "creek_gain_day120_cfs"
+ ],
+ "7_output_depletion_without_baseline": [
+  "depletion_day120_cfs",
+  "depletion_volume_acft"
+ ]
+}

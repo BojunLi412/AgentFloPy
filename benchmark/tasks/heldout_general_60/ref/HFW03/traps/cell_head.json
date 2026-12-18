@@ -1,0 +1,36 @@
+{
+ "variant": "cell_head",
+ "trap": "pumping water level taken from the GWF cell head instead of the MAW well-bore head",
+ "trap_type": "cell_vs_wellbore",
+ "keys": {
+  "Q_min_per_well_L_per_s": {
+   "reference": 13.050644206433109,
+   "trap_value": 13.050644206433109,
+   "abs_shift": 0.0,
+   "rel_shift": 0.0,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 0.0
+  },
+  "min_wellbore_level_12Lps_m": {
+   "reference": 11.062676471397161,
+   "trap_value": 12.330324955117396,
+   "abs_shift": 1.2676484837202349,
+   "rel_shift": 0.11458786551317605,
+   "tol": [
+    "abs",
+    0.2
+   ],
+   "shift_over_tol": 4.225494945734116
+  }
+ },
+ "keys_outside_tol": [
+  "min_wellbore_level_12Lps_m"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "pit_max_head_12Lps_m": 14.018017049765168
+ }
+}

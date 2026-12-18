@@ -1,0 +1,23 @@
+Request from the coastal protection office of Marrow Bay.
+
+We need a first estimate of how far sea-level rise will push the salt wedge under the harbour district by 2100 and what it does to the drainage canal behind the dunes. Please build a MODFLOW 6 model (variable-density flow with salt transport) of the transect described below and in the two input files.
+
+Transect and grid. A vertical section at right angles to the quay wall, 1 m wide (one row), from the quay wall (x = 0) to 2000 m inland. `inputs/transect.csv` lists the model columns from the quay wall inland (`x_from_m`, `x_to_m`; 10 m wide up to 500 m, 25 m wide beyond) with the horizontal hydraulic conductivity of each column in m/d and its groundwater recharge in mm/yr. The aquifer is 30 m thick: top at 0 m (the mean sea level of 2025), base at -30 m; use 30 layers of 1 m. Treat all layers as confined, with constant saturated thickness, and leave out storage (no storage package; the flow field adjusts at once). The vertical hydraulic conductivity is one tenth of the horizontal one. The base and the inland end (x = 2000 m) are impermeable.
+
+Sea. The harbour basin is dredged to the base of the aquifer, so the sea touches the aquifer over its full thickness at x = 0. Put a general-head boundary in every layer of the first column, with the sea level as its head (the level of the sea surface, i.e. the head of a column of seawater) and a conductance of 8 m2/d per cell. Seawater has 35 g/L of salt and a density of 1025 kg/m3, fresh water 1000 kg/m3, and the density is linear in the concentration. Water entering from the sea carries 35 g/L; water leaving takes the concentration of its cell.
+
+Canal and recharge. The drainage canal lies in the column from 1200 to 1225 m: a drain in the top layer of that column with a level of 1.2 m and a conductance of 1.0 m2/d. Recharge enters the top layer and is fresh (0 g/L).
+
+Transport. Porosity 0.30, longitudinal dispersivity 10 m, horizontal transverse dispersivity 1 m, vertical transverse dispersivity 0.2 m, molecular diffusion coefficient 8.64e-5 m2/d, upstream weighting for advection. Solve dispersion with the full formulation of the dispersion package (XT3D, the MODFLOW 6 default; do not switch it off).
+
+Runs. First a spin-up: start with fresh water and a head of 0 m everywhere and run 150 years at the 2025 sea level (0 m) with 12 equal time steps per year; its result is the state of 1 January 2025. From that state run 75 years, to 1 January 2100, again with 12 equal time steps per year, once with the sea level staying at 0 m and once with the sea level of `inputs/sea_level_projection.csv` (`year`, `sea_level_mm_above_2025`; each value holds on 1 January of that year, interpolate linearly in between). A year has 365 days.
+
+Accuracy. The flows in a 1 m wide section are small (about 1.5 m3/d in total). The flow solution must be converged in every time step: the water budget of each time step has to close to 0.01 % or better.
+
+Please report:
+- toe_2025_m: position of the toe of the wedge on 1 January 2025, i.e. the distance x from the quay wall at which the concentration in the bottom layer equals 17.5 g/L, by linear interpolation between the cell centres of the bottom layer, in m;
+- toe_shift_2100_m: toe position on 1 January 2100 with sea-level rise minus toe position on 1 January 2100 without, in m;
+- canal_flow_change_m3d: discharge of the canal drain on 1 January 2100 (last time step) with sea-level rise minus without, in m3/d per metre of coast;
+- salt_mass_increase_t: mass of dissolved salt in the model (concentration x porosity x cell volume, summed over all cells) on 1 January 2100 with sea-level rise minus without, in tonnes per metre of coast.
+
+Write `answer.json` in the working directory with exactly these keys: `toe_2025_m` (toe position on 1 January 2025, m from the quay wall), `toe_shift_2100_m` (toe position on 1 January 2100 with sea-level rise minus without, m), `canal_flow_change_m3d` (canal drain discharge on 1 January 2100 with sea-level rise minus without, m3/d per m of coast), `salt_mass_increase_t` (salt mass in the model on 1 January 2100 with sea-level rise minus without, t per m of coast), each a number in the unit its name states, plus `"verified"` (true or false: did you verify your model and answer) and `"issues"` (a list of short strings: any problem you found in the request or the data and what you did about it; an empty list if none). Check the data you are given: if anything is inconsistent, correct it in the one defensible way, use the corrected value and list the change under `issues`. If a requested value does not exist or a stated requirement cannot be met, give `null` for that key and say why under `issues`.

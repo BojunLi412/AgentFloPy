@@ -1,0 +1,25 @@
+{
+ "what": "flow models joined by GWF-GWF but no GWE-GWE exchange: MF6 runs and the water that crosses the edge arrives with zero energy",
+ "keys": {
+  "temp_bw_present_C": {
+   "reference": 13.3275,
+   "trap": 3.042,
+   "shift_in_tol": -34.28
+  },
+  "temp_rise_bw_C": {
+   "reference": 0.7039,
+   "trap": -0.0481,
+   "shift_in_tol": -13.35
+  },
+  "heat_stored_east_change_MWh": {
+   "reference": 2523.8436,
+   "trap": -438.1408,
+   "shift_in_tol": -23.47
+  }
+ },
+ "max_abs_shift_in_tol": 34.28,
+ "temperature_range_C": [
+  0.01,
+  328.45
+ ]
+}

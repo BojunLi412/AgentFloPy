@@ -1,0 +1,12 @@
+{
+ "no_buy_no_vsc": {
+  "flow_m3_per_d_per_m": 0.27805555555562367
+ },
+ "buy_only": {
+  "flow_m3_per_d_per_m": 0.3053050000000741
+ },
+ "closed_form": 0.21851115000000004,
+ "reference": {
+  "flow_m3_per_d_per_m": 0.21851108756825247
+ }
+}

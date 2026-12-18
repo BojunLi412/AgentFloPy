@@ -1,0 +1,10 @@
+A municipal utility has drilled a new production well through a buried-valley aquifer system and wants to know what the pump will see during the 48-hour acceptance test. Below an impermeable clay cap (base at 50.0 m above datum) the units are, from the top: (1) an upper sand from 50.0 to 38.0 m, horizontal K 8 m/d, vertical K 0.8 m/d, specific storage 2e-5 1/m; (2) a silt aquitard from 38.0 to 34.0 m, horizontal K 0.05 m/d, vertical K 0.005 m/d, specific storage 1e-4 1/m; (3) a lower gravelly sand from 34.0 to 14.0 m, horizontal K 35 m/d, vertical K 5 m/d, specific storage 1e-5 1/m; the base at 14.0 m is bedrock (no flow). All units are laterally continuous and extend more than 10 km from the well in every direction, all remain confined during the test, and the static head before pumping is 61.5 m in every unit. The borehole was drilled with a 10-inch diameter and is completed as a single well bore that is screened across the whole upper sand (50.0-38.0 m), blank-cased through the aquitard, and screened in the lower gravelly sand from 34.0 m down to 26.0 m only (blank below). The drilling mud invaded the formation around the borehole: a damaged zone extending 5 cm beyond the borehole wall has a hydraulic conductivity of 1.2 m/d in both sands. We want the water level inside the well bore including the extra head loss through this damaged zone.  The well will be pumped at a constant 18 L/s for 2.0 days. Build a transient MODFLOW 6 model (metres, days) with the well as a single MAW well connected to the screened intervals; choose the grid and time stepping so the results are converged. Report in answer.json: well_water_level_m, the water level inside the pumping well at t = 2.0 days (m above datum), and lower_sand_fraction, the fraction (0-1) of the well discharge entering the well from the lower gravelly sand at t = 2.0 days.
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `well_water_level_m`
+- `lower_sand_fraction`
+
+Compute every value from MODFLOW 6 output written by your own model run.

@@ -1,0 +1,25 @@
+{
+ "what": "MW-C located by x and y only: the search returns the layer-1 node (the DISU grid has no layer index; the layer-2 node is 1740 nodes further).",
+ "options": {
+  "mwc_layer": 1
+ },
+ "answer": {
+  "c_mwa_30yr_ug_L": 4.311046419887816,
+  "c_mwc_2yr_ug_L": 379.1833185505471,
+  "t_mwb_below_10_yr": 10.737123014329056,
+  "mass_degraded_kg": 55.712934089696645
+ },
+ "reference": {
+  "c_mwa_30yr_ug_L": 4.311,
+  "c_mwc_2yr_ug_L": 5.4822,
+  "t_mwb_below_10_yr": 10.7371,
+  "mass_degraded_kg": 55.7129
+ },
+ "shift_in_units_of_tol": {
+  "c_mwa_30yr_ug_L": 0.0,
+  "c_mwc_2yr_ug_L": 681.66,
+  "t_mwb_below_10_yr": 0.0,
+  "mass_degraded_kg": 0.0
+ },
+ "fails": true
+}

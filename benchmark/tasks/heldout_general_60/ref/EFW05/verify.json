@@ -1,0 +1,17 @@
+{
+ "reference": {
+  "t_recharge_arrival_d": 818.1309781888476,
+  "cum_recharge_3yr_mm": 694.0922142009307
+ },
+ "steps_x4": {
+  "t_recharge_arrival_d": 818.2499998375741,
+  "cum_recharge_3yr_mm": 694.092214201108
+ },
+ "kinematic_wave": {
+  "t_recharge_arrival_d": 820.1814319098671,
+  "cum_recharge_3yr_mm": 688.9708910224278,
+  "theta_in": 0.2224264554488786,
+  "K_i": 2.3463964462280277e-06,
+  "v": 0.024384848549214508
+ }
+}

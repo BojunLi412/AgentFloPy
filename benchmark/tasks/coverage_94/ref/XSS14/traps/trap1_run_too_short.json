@@ -1,0 +1,48 @@
+{
+ "task": "XSS14",
+ "trap": 1,
+ "name": "run_too_short",
+ "trap_type": "mf6_behavior",
+ "description": "GWT has no steady-state option: a steady flow period does not give steady ages, the age cannot exceed the elapsed time. Trap run: 100 000 yr in 200 steps (more than ten times the inflow age), which still leaves the old water at MW-9 short of its steady-state age.",
+ "keys": {
+  "age_mw3_yr": {
+   "ref": 10114.426561443213,
+   "value": 10114.426053907515,
+   "shift": -0.0005075356984889368,
+   "tol_abs": 303.4327968432964,
+   "ratio": 1.6726461469194659e-06
+  },
+  "age_mw9_yr": {
+   "ref": 74879.02991395428,
+   "value": 66723.69242895105,
+   "shift": -8155.337485003227,
+   "tol_abs": 2246.3708974186284,
+   "ratio": 3.630450115951363
+  },
+  "age_mw10_yr": {
+   "ref": 7432.798149119776,
+   "value": 7432.798149123435,
+   "shift": 3.6588971852324903e-09,
+   "tol_abs": 222.98394447359328,
+   "ratio": 1.6408792094292656e-11
+  },
+  "mean_age_warm_springs_yr": {
+   "ref": 7026.75191555876,
+   "value": 7026.751707163225,
+   "shift": -0.00020839553508267272,
+   "tol_abs": 210.80255746676278,
+   "ratio": 9.88581626271448e-07
+  },
+  "playa_et_m3_per_yr": {
+   "ref": 3713794.903818965,
+   "value": 3713794.9038161486,
+   "shift": -2.816319465637207e-06,
+   "tol_abs": 74275.89807637931,
+   "ratio": 3.791700320797377e-11
+  }
+ },
+ "max_shift_over_tol": 3.630450115951363,
+ "proven": true,
+ "comfortable": true,
+ "note": "shift/tol of other run lengths: {\"delivered_tdis_1yr\": {\"age_mw3_yr\": 33.33, \"age_mw9_yr\": 33.33, \"age_mw10_yr\": 33.33, \"mean_age_warm_springs_yr\": 33.33, \"playa_et_m3_per_yr\": 0.0}, \"50000yr_100steps\": {\"age_mw3_yr\": 0.01, \"age_mw9_yr\": 13.53, \"age_mw10_yr\": 0.0, \"mean_age_warm_springs_yr\": 0.0, \"playa_et_m3_per_yr\": 0.0}, \"200000yr_200steps\": {\"age_mw3_yr\": 0.0, \"age_mw9_yr\": 0.14, \"age_mw10_yr\": 0.0, \"mean_age_warm_springs_yr\": 0.0, \"playa_et_m3_per_yr\": 0.0}}"
+}

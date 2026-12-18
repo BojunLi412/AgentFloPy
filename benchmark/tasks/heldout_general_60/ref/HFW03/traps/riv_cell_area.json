@@ -1,0 +1,37 @@
+{
+ "variant": "riv_cell_area",
+ "trap": "river conductance computed with the cell area instead of channel width x length",
+ "trap_type": "package_geometry",
+ "keys": {
+  "Q_min_per_well_L_per_s": {
+   "reference": 13.050644206433109,
+   "trap_value": 13.822580044879514,
+   "abs_shift": 0.7719358384464048,
+   "rel_shift": 0.05914925165654974,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 1.9716417218849913
+  },
+  "min_wellbore_level_12Lps_m": {
+   "reference": 11.062676471397161,
+   "trap_value": 11.434767387672697,
+   "abs_shift": 0.3720909162755355,
+   "rel_shift": 0.033634800514828964,
+   "tol": [
+    "abs",
+    0.2
+   ],
+   "shift_over_tol": 1.240303054251785
+  }
+ },
+ "keys_outside_tol": [
+  "Q_min_per_well_L_per_s",
+  "min_wellbore_level_12Lps_m"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "pit_max_head_12Lps_m": 14.302164513996564
+ }
+}

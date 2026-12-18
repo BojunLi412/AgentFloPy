@@ -1,0 +1,66 @@
+{
+ "T1_sfe_latent_heat_default": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "gage_temp_aug2030_F"
+  ],
+  "max_shift_over_tol": 4.41
+ },
+ "T2_ft_model_density_water_default": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "gage_temp_aug2030_F",
+   "basin_warming_at_gage_aug2030_F",
+   "bw2_temp_end_aug2030_F"
+  ],
+  "max_shift_over_tol": 8.12
+ },
+ "T3_sfr_unit_conversion_default": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "gage_temp_aug2030_F",
+   "basin_warming_at_gage_aug2030_F",
+   "gw_discharge_to_creek_aug2030_cfs",
+   "bw2_temp_end_aug2030_F"
+  ],
+  "max_shift_over_tol": 231.17
+ },
+ "T4_density_solid_bulk": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "bw2_temp_end_aug2030_F"
+  ],
+  "max_shift_over_tol": 2.26
+ },
+ "T5_atv_not_ath2": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "bw2_temp_end_aug2030_F"
+  ],
+  "max_shift_over_tol": 1.6
+ },
+ "T6_sfe_inflow_temp_missing": {
+  "type": "default_values",
+  "keys_beyond_tol": [
+   "gage_temp_aug2030_F",
+   "basin_warming_at_gage_aug2030_F"
+  ],
+  "max_shift_over_tol": 98.98
+ },
+ "T7_gw_temp_unconverted": {
+  "type": "unit_conversion",
+  "keys_beyond_tol": [
+   "gage_temp_aug2030_F",
+   "basin_warming_at_gage_aug2030_F",
+   "bw2_temp_end_aug2030_F"
+  ],
+  "max_shift_over_tol": 16.34
+ },
+ "T8_baseline_keeps_water": {
+  "type": "boundary_type",
+  "keys_beyond_tol": [
+   "basin_warming_at_gage_aug2030_F"
+  ],
+  "max_shift_over_tol": 4.18
+ }
+}

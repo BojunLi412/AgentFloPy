@@ -1,0 +1,38 @@
+{
+  "reference": {
+    "kd_fitted_L_per_kg": 0.3480499586325771,
+    "half_life_fitted_yr": 2.198494574853155,
+    "supply_well_exceeds_0p5ug_yr": 5.8645800623370015
+  },
+  "true_kd": 0.35,
+  "true_half_life_yr": 2.2,
+  "prediction_with_true_parameters_yr": 5.8961295888536815,
+  "start2": {
+    "kd_fitted_L_per_kg": {
+      "value": 0.34804981204039415,
+      "rel_change": -4.2118144051481625e-07
+    },
+    "half_life_fitted_yr": {
+      "value": 2.1984938457625836,
+      "rel_change": -3.316317355572988e-07
+    },
+    "supply_well_exceeds_0p5ug_yr": {
+      "value": 5.8645786601583465,
+      "rel_change": -2.3909276368624303e-07
+    }
+  },
+  "dt5": {
+    "kd_fitted_L_per_kg": {
+      "value": 0.3496519084922461,
+      "rel_change": 0.0046026434422309775
+    },
+    "half_life_fitted_yr": {
+      "value": 2.201558984652896,
+      "rel_change": 0.00139386734668002
+    },
+    "supply_well_exceeds_0p5ug_yr": {
+      "value": 5.867073730118613,
+      "rel_change": 0.0004252082425519704
+    }
+  }
+}

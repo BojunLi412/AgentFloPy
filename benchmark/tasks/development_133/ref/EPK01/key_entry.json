@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "well_water_level_m": 301.1326856192768,
+  "drawdown_obs_100m_m": 3.0606285418171524
+ },
+ "reference_script": "ref/EPK01/model.py",
+ "verification": "Thiem closed form: well level 301.142 m, drawdown at 100 m 3.056 m. Grid: dx=20/10/5 m give well level 301.130/301.133/301.134 m and drawdown 3.067/3.061/3.058 m (dx=50 m: 301.124 m, 3.102 m) - all within tol/2 of reference (dx=10). Trap (cell head reported as well level): 304.520 m at dx=10 (+3.39 m = 34x tol), 305.37 m at dx=20."
+}

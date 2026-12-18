@@ -1,0 +1,5 @@
+#!/bin/bash
+export PYTHONNOUSERSITE=1
+PY=/opt/agentflopy/envs/flopy/bin/python
+cd /opt/agentflopy/Agent-FloPy-bench/tasks/development_133/ref/HPK03
+$PY model.py && $PY traps/run_traps.py > traps/trap.log 2>&1 && $PY verify.py > verify.log 2>&1

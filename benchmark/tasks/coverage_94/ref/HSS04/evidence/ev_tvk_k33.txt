@@ -1,0 +1,37 @@
+TVK evidence, MF6 6.8.1. Column of 3 cells, 30 m head drop between the centres of the top and bottom cell.
+Flow down the column (m3/d) in period 1 (before), period 2 (middle cell changed) and period 3 (a further
+change in the top cell only: its K -> 2, K33 not listed; the middle cell is not listed again).
+
+hand values: before 0.150000;  middle Kv stays 0.1 -> 0.150000;  middle Kv = 10 -> 0.297030;  middle Kv = 100 -> 0.299700;  middle Kv = 1 (K33 = K, case a period 1) -> 1.500000; middle 10 of 1 -> 2.727273
+
+a_no_k33_in_npf__tvk_K
+    NPF has K only (K33 defaults to K = 1). TVK changes K of the middle cell to 10.
+    flow: before 1.500000   after the change 1.500000   period 3 1.500000
+b_k33_absolute__tvk_K
+    NPF has K = 1 and K33 = 0.1 (absolute). TVK changes K of the middle cell to 10; K33 is not listed.
+    flow: before 0.150000   after the change 0.150000   period 3 0.150000
+c_k33overk__tvk_K
+    NPF has K = 1 and K33OVERK with ratio 0.1. TVK changes K of the middle cell to 10; K33 is not listed.
+    flow: before 0.150000   after the change 0.150000   period 3 0.150000
+d_k33_absolute__tvk_K_and_K33
+    NPF has K = 1 and K33 = 0.1 (absolute). TVK sets K = 10 and K33 = 10 in the middle cell (the intent).
+    flow: before 0.150000   after the change 0.297030   period 3 0.297030
+e_k33overk__tvk_K_and_K33_absolute
+    NPF has K33OVERK (ratio 0.1). TVK sets K = 10 and K33 = 10, meant as an absolute value.
+    flow: before 0.150000   after the change 0.299700   period 3 0.299700
+f_k33overk__tvk_K_and_K33_ratio1
+    NPF has K33OVERK (ratio 0.1). TVK sets K = 10 and K33 = 1 (a ratio).
+    flow: before 0.150000   after the change 0.297030   period 3 0.297030
+
+Reading:
+ a: with NO K33 in NPF (listing: 'K33 not provided. Setting K33 = K.') a TVK change of K still leaves the
+    vertical flow exactly unchanged: K33 is a copy of K made when NPF is read and does not follow K.
+ b, c: the same with K33 in NPF, absolute or as a ratio (under K33OVERK the ratio is not re-applied).
+    So a TVK change of K alone never changes the vertical conductance in MF6 6.8.1.
+ d: K and K33 both listed gives the intended flow (hand value for Kv 0.1, 10, 0.1).
+ e: under K33OVERK a K33 entry of TVK is read as a ratio and multiplied by the new K (10 x 10 = 100).
+ f: under K33OVERK the ratio 1 gives the intent.
+ period 3: the middle cell is not listed again and keeps its changed values; a TVK change stays until it is
+    changed again (a later PERIOD block does not undo it, unlike the list of a stress package).
+ (Horizontal flow: with no K22 in NPF a TVK change of K acts in both horizontal directions; with K22 in NPF
+  the y direction keeps the old K22. Checked separately on a row of 3 cells: 150 -> 272.73 and 150 -> 150.)

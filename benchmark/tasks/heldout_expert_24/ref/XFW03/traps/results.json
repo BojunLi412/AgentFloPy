@@ -1,0 +1,238 @@
+{
+ "reference": {
+  "lake_stage_oct31_ft": 1047.622,
+  "outlet_cessation_day": 96.0,
+  "brook_gauge_jun15_cfs": 1.3982,
+  "lake_net_gw_inflow_acft_jun_sep": 90.67
+ },
+ "tol": {
+  "lake_stage_oct31_ft": [
+   "abs",
+   0.02
+  ],
+  "outlet_cessation_day": [
+   "abs",
+   3.0
+  ],
+  "brook_gauge_jun15_cfs": [
+   "rel",
+   0.05
+  ],
+  "lake_net_gw_inflow_acft_jun_sep": [
+   "rel",
+   0.05
+  ]
+ },
+ "traps": {
+  "T1_lak_weir_time_conversion_only": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "lak_conv": "time_only"
+   },
+   "description": "LAK TIME_CONVERSION 86400 given, LENGTH_CONVERSION omitted: MF6 LAK ignores the model LENGTH_UNITS and uses g = 9.81 m/s2 in the weir equation for a feet model (weir discharge x0.55).",
+   "keys": {
+    "lake_stage_oct31_ft": {
+     "value": 1047.6793,
+     "shift": 0.0573,
+     "shift_over_tol": 2.865
+    },
+    "outlet_cessation_day": {
+     "value": 98.0,
+     "shift": 2.0,
+     "shift_over_tol": 0.667
+    },
+    "brook_gauge_jun15_cfs": {
+     "value": 1.4295,
+     "shift": 0.0313,
+     "shift_over_tol": 0.448
+    },
+    "lake_net_gw_inflow_acft_jun_sep": {
+     "value": 91.26,
+     "shift": 0.59,
+     "shift_over_tol": 0.13
+    }
+   },
+   "max_shift_over_tol": 2.865
+  },
+  "T2_mvr_june_block_without_lake_mover": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "mvr_relist": false
+   },
+   "description": "June MVR PERIOD block lists only the new well -> brook mover: a new MVR block replaces ALL earlier movers (unlike SFR/LAK/MAW period data), so the lake outlet water silently leaves the model from June 1.",
+   "keys": {
+    "lake_stage_oct31_ft": {
+     "value": 1047.6211,
+     "shift": -0.0009,
+     "shift_over_tol": 0.045
+    },
+    "outlet_cessation_day": {
+     "value": 96.0,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "brook_gauge_jun15_cfs": {
+     "value": 0.7417,
+     "shift": -0.6565,
+     "shift_over_tol": 9.391
+    },
+    "lake_net_gw_inflow_acft_jun_sep": {
+     "value": 89.91,
+     "shift": -0.76,
+     "shift_over_tol": 0.168
+    }
+   },
+   "max_shift_over_tol": 9.391
+  },
+  "T3_sto_period1_default_transient": {
+   "trap_type": "mf6_behavior",
+   "cfg": {
+    "ss_first": false
+   },
+   "description": "STO with only TRANSIENT from period 2: MF6 makes period 1 transient (1 day from STRT = 1048 ft), so the season does not start from the average-condition steady state.",
+   "keys": {
+    "lake_stage_oct31_ft": {
+     "value": 1047.6093,
+     "shift": -0.0127,
+     "shift_over_tol": 0.635
+    },
+    "outlet_cessation_day": {
+     "value": 94.0,
+     "shift": -2.0,
+     "shift_over_tol": 0.667
+    },
+    "brook_gauge_jun15_cfs": {
+     "value": 1.3496,
+     "shift": -0.0486,
+     "shift_over_tol": 0.695
+    },
+    "lake_net_gw_inflow_acft_jun_sep": {
+     "value": 54.46,
+     "shift": -36.21,
+     "shift_over_tol": 7.987
+    }
+   },
+   "max_shift_over_tol": 7.987
+  },
+  "T4_weir_width_metres_as_feet": {
+   "trap_type": "unit_conversion",
+   "cfg": {
+    "weir_width_ft": 3.66
+   },
+   "description": "Weir crest width 3.66 m entered as 3.66 ft.",
+   "keys": {
+    "lake_stage_oct31_ft": {
+     "value": 1047.7599,
+     "shift": 0.1379,
+     "shift_over_tol": 6.895
+    },
+    "outlet_cessation_day": {
+     "value": 101.0,
+     "shift": 5.0,
+     "shift_over_tol": 1.667
+    },
+    "brook_gauge_jun15_cfs": {
+     "value": 1.497,
+     "shift": 0.0988,
+     "shift_over_tol": 1.413
+    },
+    "lake_net_gw_inflow_acft_jun_sep": {
+     "value": 92.01,
+     "shift": 1.34,
+     "shift_over_tol": 0.296
+    }
+   },
+   "max_shift_over_tol": 6.895
+  },
+  "T5_pan_coefficient_omitted": {
+   "trap_type": "default_values",
+   "cfg": {
+    "pan_coef": 1.0
+   },
+   "description": "Lake evaporation taken equal to class-A pan evaporation (pan coefficient 0.75 omitted).",
+   "keys": {
+    "lake_stage_oct31_ft": {
+     "value": 1047.6154,
+     "shift": -0.0066,
+     "shift_over_tol": 0.33
+    },
+    "outlet_cessation_day": {
+     "value": 94.0,
+     "shift": -2.0,
+     "shift_over_tol": 0.667
+    },
+    "brook_gauge_jun15_cfs": {
+     "value": 1.2445,
+     "shift": -0.1537,
+     "shift_over_tol": 2.199
+    },
+    "lake_net_gw_inflow_acft_jun_sep": {
+     "value": 99.95,
+     "shift": 9.28,
+     "shift_over_tol": 2.047
+    }
+   },
+   "max_shift_over_tol": 2.199
+  },
+  "T6_monthly_time_steps": {
+   "trap_type": "time_discretization",
+   "cfg": {
+    "nstp_per_day": 0
+   },
+   "description": "One time step per monthly stress period: the outlet cessation cannot be resolved and storage changes lag.",
+   "keys": {
+    "lake_stage_oct31_ft": {
+     "value": 1047.5764,
+     "shift": -0.0456,
+     "shift_over_tol": 2.28
+    },
+    "outlet_cessation_day": {
+     "value": 122.0,
+     "shift": 26.0,
+     "shift_over_tol": 8.667
+    },
+    "brook_gauge_jun15_cfs": {
+     "value": 2.6953,
+     "shift": 1.2971,
+     "shift_over_tol": 18.554
+    },
+    "lake_net_gw_inflow_acft_jun_sep": {
+     "value": 90.44,
+     "shift": -0.23,
+     "shift_over_tol": 0.051
+    }
+   },
+   "max_shift_over_tol": 18.554
+  },
+  "T7_lak_obs_sign_as_inflow": {
+   "trap_type": "sign_convention",
+   "cfg": {
+    "flip_gw_sign": true
+   },
+   "description": "LAK 'lak' observation (positive = loss from the lake to the aquifer, gain to GWF) reported as lake inflow.",
+   "keys": {
+    "lake_stage_oct31_ft": {
+     "value": 1047.622,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "outlet_cessation_day": {
+     "value": 96.0,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "brook_gauge_jun15_cfs": {
+     "value": 1.3982,
+     "shift": 0.0,
+     "shift_over_tol": 0.0
+    },
+    "lake_net_gw_inflow_acft_jun_sep": {
+     "value": -90.67,
+     "shift": -181.34,
+     "shift_over_tol": 40.0
+    }
+   },
+   "max_shift_over_tol": 40.0
+  }
+ }
+}

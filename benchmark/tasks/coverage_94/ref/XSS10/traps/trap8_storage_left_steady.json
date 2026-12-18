@@ -1,0 +1,46 @@
+{
+ "task": "XSS10",
+ "trap": 8,
+ "name": "storage_left_steady",
+ "trap_type": "existing_model_setting",
+ "description": "The delivered STO package says STEADY-STATE for period 1 and that keyword persists: without TRANSIENT from period 2 on (in both models) every step is a steady state and the flood peak at PZ-B comes out too high.",
+ "keys": {
+  "pza_head_before_m": {
+   "ref": 285.799972384,
+   "value": 285.799972384,
+   "shift": 0.0,
+   "tol_abs": 0.1,
+   "ratio": 0.0
+  },
+  "pza_head_day45_m": {
+   "ref": 282.198757862,
+   "value": 282.194982722,
+   "shift": -0.003775139999959265,
+   "tol_abs": 0.1,
+   "ratio": 0.03775139999959265
+  },
+  "gallery_inflow_day50_L_per_min": {
+   "ref": 154.46333210533058,
+   "value": 154.46308902756198,
+   "shift": -0.00024307776860155172,
+   "tol_abs": 3.0892666421066117,
+   "ratio": 7.868461896050313e-05
+  },
+  "pzb_peak_flood_m": {
+   "ref": 280.617616723,
+   "value": 280.973900609,
+   "shift": 0.3562838859999715,
+   "tol_abs": 0.1,
+   "ratio": 3.562838859999715
+  },
+  "day_pza_below_280_m": {
+   "ref": null,
+   "value": null,
+   "ratio": null
+  }
+ },
+ "max_shift_over_tol": 3.562838859999715,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "nh4_well_steady_mg_per_L": {
+    "value": 5.514496449019263,
+    "shift": 0.0,
+    "rel_shift": 0.0,
+    "shift_over_tol": 0.0,
+    "outside_tol": false
+  },
+  "no3_well_steady_mg_per_L": {
+    "value": 17.572032239499553,
+    "shift": -42.83024555707482,
+    "rel_shift": -0.7090832849271105,
+    "shift_over_tol": 14.18166569854221,
+    "outside_tol": true
+  }
+}

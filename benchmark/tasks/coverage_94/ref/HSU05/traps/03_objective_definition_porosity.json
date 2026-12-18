@@ -1,0 +1,35 @@
+{
+ "trap": "porosity perturbed in the EST/CND input while the solid-phase values computed for the base porosity are kept: the bulk conductivity and heat capacity, which are parameters in their own right, change with it",
+ "trap_type": "objective_definition",
+ "answer": {
+  "dT_well_K": -0.920117609773,
+  "t_half_kelvin_d": 793.8452357691874,
+  "energy_deficit_GJ": 194.41904681973813,
+  "css_dT_hk_K": 0.7452288803999951,
+  "css_dT_lambda_K": 0.22736370429999875,
+  "css_thalf_heatcap_d": 994.0189682452569,
+  "css_dT_porosity_K": -0.07796417,
+  "css_energy_hk_GJ": -226.23778824609246
+ },
+ "reference": {
+  "dT_well_K": -0.920117609773,
+  "t_half_kelvin_d": 793.8452357691874,
+  "energy_deficit_GJ": 194.41904681973813,
+  "css_dT_hk_K": 0.7452288803999951,
+  "css_dT_lambda_K": 0.22736370429999875,
+  "css_thalf_heatcap_d": 994.0189682452569,
+  "css_dT_porosity_K": 0.0,
+  "css_energy_hk_GJ": -226.23778824609246
+ },
+ "shift_over_tol": {
+  "dT_well_K": 0.0,
+  "t_half_kelvin_d": 0.0,
+  "energy_deficit_GJ": 0.0,
+  "css_dT_hk_K": 0.0,
+  "css_dT_lambda_K": 0.0,
+  "css_thalf_heatcap_d": 0.0,
+  "css_dT_porosity_K": 7.796417,
+  "css_energy_hk_GJ": 0.0
+ },
+ "moves_a_key_beyond_tol": true
+}

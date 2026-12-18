@@ -1,0 +1,23 @@
+{
+ "what": "No IFLOWFACE: drain, river and recharge are distributed over the cell volume, drain cells are weak sinks and particles pass through them (PRT default).",
+ "options": {
+  "iflowface": false
+ },
+ "answer": {
+  "q_min_gpm": 6,
+  "capture_fraction_6gpm": 1.0,
+  "median_travel_time_20gpm_yr": 7.056363130005367
+ },
+ "reference": {
+  "q_min_gpm": 13,
+  "capture_fraction_6gpm": 0.6458,
+  "median_travel_time_20gpm_yr": 7.0174
+ },
+ "shift_in_units_of_tol": {
+  "q_min_gpm": 2.8,
+  "capture_fraction_6gpm": 5.9,
+  "median_travel_time_20gpm_yr": 0.11
+ },
+ "captured_at_20gpm": 144,
+ "fails": true
+}

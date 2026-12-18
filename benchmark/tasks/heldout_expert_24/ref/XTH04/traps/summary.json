@@ -1,0 +1,74 @@
+{
+ "T1_density_solid_bulk": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "warm_bubble_radius_14C_east_m",
+   "clay_temp_m33_above_W_end_sep2029_C"
+  ],
+  "max_shift_over_tol": 2.15
+ },
+ "T2_kts_bulk": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "clay_temp_m33_above_W_end_sep2029_C"
+  ],
+  "max_shift_over_tol": 2.68
+ },
+ "T3_atv_not_ath2": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "clay_temp_m38p5_above_W_end_sep2029_C",
+   "clay_temp_m33_above_W_end_sep2029_C"
+  ],
+  "max_shift_over_tol": 1.65
+ },
+ "T4_conductivity_W_not_per_day": {
+  "type": "unit_conversion",
+  "keys_beyond_tol": [
+   "warm_extraction_temp_winter5_C",
+   "warm_recovery_efficiency_cycle5",
+   "cold_extraction_temp_summer5_C",
+   "warm_bubble_radius_14C_east_m",
+   "clay_temp_m38p5_above_W_end_sep2029_C",
+   "clay_temp_m33_above_W_end_sep2029_C"
+  ],
+  "max_shift_over_tol": 20.15
+ },
+ "T5_degF_season_uncorrected": {
+  "type": "data_issue",
+  "keys_beyond_tol": [
+   "warm_extraction_temp_winter5_C",
+   "warm_recovery_efficiency_cycle5",
+   "warm_bubble_radius_14C_east_m",
+   "clay_temp_m38p5_above_W_end_sep2029_C",
+   "clay_temp_m33_above_W_end_sep2029_C"
+  ],
+  "max_shift_over_tol": 43.41
+ },
+ "T6_cell_temp_for_well": {
+  "type": "cell_vs_wellbore",
+  "keys_beyond_tol": [
+   "warm_recovery_efficiency_cycle5"
+  ],
+  "max_shift_over_tol": 1.8
+ },
+ "T7_efficiency_vs_0C": {
+  "type": "output_extraction",
+  "keys_beyond_tol": [
+   "warm_recovery_efficiency_cycle5"
+  ],
+  "max_shift_over_tol": 9.08
+ },
+ "T8_mwe_injection_temp_missing": {
+  "type": "default_values",
+  "keys_beyond_tol": [
+   "warm_extraction_temp_winter5_C",
+   "warm_recovery_efficiency_cycle5",
+   "cold_extraction_temp_summer5_C",
+   "warm_bubble_radius_14C_east_m",
+   "clay_temp_m38p5_above_W_end_sep2029_C",
+   "clay_temp_m33_above_W_end_sep2029_C"
+  ],
+  "max_shift_over_tol": 123.28
+ }
+}

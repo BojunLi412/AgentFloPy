@@ -1,0 +1,9 @@
+A creek crosses an alluvial aquifer and receives warm cooling water from a small plant; a municipal well nearby pumps from the aquifer. Build a MODFLOW 6 model (GWF with SFR, GWE with SFE) and report the creek temperature at the downstream model edge and the temperature of the water pumped by the well, 5 years after the start of the effluent discharge.
+
+Aquifer: one confined layer, top 30 m, bottom 0 m; domain x = 0-2000 m, y = 0-1250 m with 50-m square cells (40 columns x 25 rows); K = 15 m/d, except 4 m/d where x > 1400 m and y < 500 m (by cell centre). Heads are fixed at 36.0 m along the west edge (x = 0 column) and 33.0 m along the east edge; water entering across these edges is at 10 °C. Areal recharge 250 mm/yr at 10 °C. Supply well at (x, y) = (1125, 525) m pumping 6000 m³/d. Flow is steady (all stresses constant).
+
+Creek: one SFR reach per cell along the row centred at y = 625 m, flowing west to east, 40 reaches of 50 m. Width 6 m, slope 0.0015, Manning n = 0.04 (s/m^(1/3)), streambed 1.0 m thick with K = 1.0 m/d; streambed top elevation at the centre of each reach is 35.0 - 0.0015 x_c (m). Upstream inflow into reach 1: 0.08 m³/s at 9 °C. The plant outfall discharges 0.03 m³/s of 27 °C water into the reach spanning x = 700-750 m. No rainfall, runoff or evaporation on the creek.
+
+Heat: everything (aquifer and creek) starts at 10 °C. Aquifer porosity 0.28, grain density 2650 kg/m³, solids specific heat 800 J/kg/K, thermal conductivity of solids 2.8 W/m/K and of water 0.58 W/m/K, dispersivities 10 m longitudinal and 1 m transverse. Streambed thermal conductivity 1.2 W/m/K over a conduction thickness of 1.0 m. Water 1000 kg/m³, 4184 J/kg/K. Simulate 5 years of heat transport with daily time steps and TVD advection; units metres and days.
+
+Write answer.json with exactly these keys: "outlet_stream_temp_5yr_C", "well_temp_5yr_C", plus "verified": true|false and "issues": [...] (a list of strings; not graded).

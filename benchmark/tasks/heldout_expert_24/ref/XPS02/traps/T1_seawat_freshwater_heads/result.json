@@ -1,0 +1,100 @@
+{
+ "trap": "T1_seawat_freshwater_heads",
+ "trap_type": "mf6_behavior",
+ "description": "Sea boundaries given SEAWAT-style equivalent-freshwater heads (z + rho_s/rho_f (0 - z)). MF6 BUY uses hydraulic (point-water) heads: the sea is at 0 m in every boundary cell and on the sea floor, so the freshwater-equivalent values over-pressure the sea by up to 1.2 m.",
+ "options": {
+  "sea_head": "freshwater"
+ },
+ "answer": {
+  "toe_2024_m": 135.9,
+  "year_pumped_exceeds_250": 2026.77,
+  "chloride_pumped_2039_mgL": 1986.5,
+  "toe_2039_m": 287.6
+ },
+ "shifts": {
+  "toe_2024_m": {
+   "ref": 24.7,
+   "value": 135.9,
+   "shift": 111.2,
+   "shift_over_tol": 13.9,
+   "beyond_tol": true
+  },
+  "year_pumped_exceeds_250": {
+   "ref": 2035.91,
+   "value": 2026.77,
+   "shift": 9.14,
+   "shift_over_tol": 5.376,
+   "beyond_tol": true
+  },
+  "chloride_pumped_2039_mgL": {
+   "ref": 594.9,
+   "value": 1986.5,
+   "shift": 2.339217,
+   "shift_over_tol": 8.997,
+   "beyond_tol": true
+  },
+  "toe_2039_m": {
+   "ref": 164.6,
+   "value": 287.6,
+   "shift": 123.0,
+   "shift_over_tol": 12.3,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "cw_every_year": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.3,
+   2.2,
+   11.3,
+   29.4,
+   75.0,
+   160.5,
+   280.3,
+   422.1,
+   573.4,
+   724.5,
+   875.8,
+   1023.5,
+   1161.7,
+   1300.7,
+   1430.6,
+   1555.7,
+   1673.2,
+   1783.4,
+   1887.3,
+   1986.5
+  ],
+  "toe_1990_from_ic": -291.6
+ }
+}

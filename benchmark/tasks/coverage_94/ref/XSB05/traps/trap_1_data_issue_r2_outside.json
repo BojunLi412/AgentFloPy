@@ -1,0 +1,30 @@
+{
+ "trap": "1_data_issue_r2_outside",
+ "description": "replacement_wells.csv used as given: R-2 (easting and northing transposed) falls outside the grid and is left out",
+ "changed": {
+  "fix_r2": false
+ },
+ "keys": {
+  "subsidence_A_ft": {
+   "reference": 0.198356495132413,
+   "trap": 0.198356495132413,
+   "shift_over_tol": 0.0
+  },
+  "extra_subsidence_B_ft": {
+   "reference": 0.029061228018725127,
+   "trap": 0.029061228018725127,
+   "shift_over_tol": 0.0
+  },
+  "change_subsidence_C_ft": {
+   "reference": -0.07520616309651589,
+   "trap": -0.08079783824014776,
+   "shift_over_tol": 2.48
+  },
+  "watertable_change_C_ft": {
+   "reference": 1.4583304830750876,
+   "trap": 3.8108123063939843,
+   "shift_over_tol": 32.26
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

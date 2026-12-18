@@ -1,0 +1,1 @@
+{"gauge_mean_Ls": ["rel", 0.04], "gauge_p5_Ls": ["rel", 0.05], "prob_below_min": ["abs", 0.04], "drawdown_hollins_p95_m": ["rel", 0.05], "lake_outflow_mean_Ls": ["rel", 0.03], "max_wellfield_rate_Ls": ["abs", 5.0]}

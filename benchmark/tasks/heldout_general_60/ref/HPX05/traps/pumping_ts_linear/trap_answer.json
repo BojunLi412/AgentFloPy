@@ -1,0 +1,11 @@
+{
+ "fraction_reaching_wetland_3yr": 0.2777777777777778,
+ "min_travel_time_to_wetland_d": 973.1341991201421,
+ "n_particles": 108,
+ "n_arrived": 30,
+ "status_counts": {
+  "5": 75,
+  "6": 30,
+  "10": 3
+ }
+}

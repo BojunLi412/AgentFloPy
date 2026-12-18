@@ -1,0 +1,16 @@
+{
+  "min_interception_rate_L_per_s": {
+    "value": 0.0,
+    "shift": -0.97216796875,
+    "rel_shift": -1.0,
+    "shift_over_tol": 16.666666666666668,
+    "outside_tol": true
+  },
+  "max_dca_mw_no_pumping_ug_per_L": {
+    "value": 1.262356708166457e-64,
+    "shift": -15.548929558416672,
+    "rel_shift": -1.0,
+    "shift_over_tol": 16.666666666666668,
+    "outside_tol": true
+  }
+}

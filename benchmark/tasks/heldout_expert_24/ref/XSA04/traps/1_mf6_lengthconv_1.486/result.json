@@ -1,0 +1,47 @@
+{
+ "trap": "1_mf6_lengthconv_1.486",
+ "description": "DFW LENGTH_CONVERSION set to 1.486 (the US Manning constant k), with the ZDG roughness scaled consistently with that belief. MF6 takes the cube root of LENGTH_CONVERSION internally (unit factor = LENGTH_CONVERSION**(1/3) * TIME_CONVERSION), so it must be 3.28081 for feet.",
+ "answer": {
+  "depletion_day120_cfs": 1.9665687912702552,
+  "depletion_volume_acft": 318.7240680381066,
+  "depth_gauge_ft": 0.9070379274680818,
+  "depth_outlet_ft": 0.9260403228417999,
+  "creek_gain_day120_cfs": 0.8928492378610786
+ },
+ "shifts": {
+  "depletion_day120_cfs": {
+   "value": 1.9665687912702552,
+   "reference": 1.9621899219354013,
+   "shift": 0.0022316235986651013,
+   "shift_over_tol": 0.037193726644418355
+  },
+  "depletion_volume_acft": {
+   "value": 318.7240680381066,
+   "reference": 316.16986921750913,
+   "shift": 0.008078564940166167,
+   "shift_over_tol": 0.10098206175207708
+  },
+  "depth_gauge_ft": {
+   "value": 0.9070379274680818,
+   "reference": 0.7769774389271333,
+   "shift": 0.1673928765815114,
+   "shift_over_tol": 5.579762552717047
+  },
+  "depth_outlet_ft": {
+   "value": 0.9260403228417999,
+   "reference": 0.7924991441450402,
+   "shift": 0.1685064011530586,
+   "shift_over_tol": 5.616880038435287
+  },
+  "creek_gain_day120_cfs": {
+   "value": 0.8928492378610786,
+   "reference": 0.8289046740972781,
+   "shift": 0.07714344696323448,
+   "shift_over_tol": 0.593411130486419
+  }
+ },
+ "moved_beyond_tol": [
+  "depth_gauge_ft",
+  "depth_outlet_ft"
+ ]
+}

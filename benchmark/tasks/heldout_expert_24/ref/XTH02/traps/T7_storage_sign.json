@@ -1,0 +1,52 @@
+{
+ "trap": "T7_storage_sign",
+ "trap_type": "sign_convention",
+ "description": "salt storage gain computed as STORAGE-AQUEOUS IN minus OUT (MF6 'IN' is mass released from storage)",
+ "variant": {
+  "storage_sign_flip": true
+ },
+ "keys": {
+  "drain_tds_2045_mg_per_L": {
+   "value": 1819.320997506527,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "drain_salt_2045_tonnes": {
+   "value": 828.4943570289804,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  },
+  "salt_storage_gain_2026_2045_tonnes": {
+   "value": -10361.899373704531,
+   "shift": -20723.798747409062,
+   "shift_over_tol": 33.333333333333336
+  },
+  "mw3_tds_end2045_mg_per_L": {
+   "value": 2045.0892622839635,
+   "shift": 0.0,
+   "shift_over_tol": 0.0
+  }
+ },
+ "keys_beyond_tol": [
+  "salt_storage_gain_2026_2045_tonnes"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "drain_tds_2045_mg_per_L": [
+   "rel",
+   0.04
+  ],
+  "drain_salt_2045_tonnes": [
+   "rel",
+   0.04
+  ],
+  "salt_storage_gain_2026_2045_tonnes": [
+   "rel",
+   0.06
+  ],
+  "mw3_tds_end2045_mg_per_L": [
+   "rel",
+   0.04
+  ]
+ }
+}

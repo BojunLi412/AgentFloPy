@@ -1,0 +1,18 @@
+{
+  "trap": "trap2_azimuth_55_used_as_grid_rotation",
+  "kwargs": {
+    "azimuth_trap": true
+  },
+  "answer": {
+    "h_obs_m": 52.10915655602411,
+    "q_fault_m3_per_d": 597.4187889858883
+  },
+  "reference": {
+    "h_obs_m": 53.527757375311715,
+    "q_fault_m3_per_d": 3695.475100354734
+  },
+  "shift": {
+    "h_obs_m_abs": -1.4186008192876045,
+    "q_fault_rel": -0.8383377582686077
+  }
+}

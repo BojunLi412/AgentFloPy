@@ -1,0 +1,43 @@
+{
+ "trap": "2_mf6_behavior_ts_method",
+ "type": "mf6_behavior",
+ "what": "Measured rate steps written into the delivered time-series file with its METHOD LINEAR: MF6 ramps the rate between entries (step-averaged) instead of holding it.",
+ "runs": {
+  "ts_linear": {
+   "keys": {
+    "phi_min": {
+     "trap": 133776.93309409867,
+     "reference": 101.08992743576825,
+     "shift_over_tol": 33058.65
+    },
+    "k_gravel_m_per_d": {
+     "trap": 39.65202077360431,
+     "reference": 59.88448600855478,
+     "shift_over_tol": 16.89
+    },
+    "streambed_k_m_per_d": {
+     "trap": 0.02000000065468126,
+     "reference": 0.6030534549671361,
+     "shift_over_tol": 16.11
+    },
+    "drawdown_n1_90d_m": {
+     "trap": 0.7388776880000023,
+     "reference": 0.6885246566999967,
+     "shift_over_tol": 3.66
+    },
+    "depletion_90d_L_per_s": {
+     "trap": 2.7176023875099458,
+     "reference": 21.542064432970466,
+     "shift_over_tol": 43.69
+    },
+    "sens_depletion_to_streambed_k_L_per_s": {
+     "trap": 2.2060071690656713,
+     "reference": 3.430196774828431,
+     "shift_over_tol": 5.95
+    }
+   },
+   "max_shift_over_tol": 33058.65
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

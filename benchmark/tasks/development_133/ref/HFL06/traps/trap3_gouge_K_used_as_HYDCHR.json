@@ -1,0 +1,18 @@
+{
+  "trap": "trap3_gouge_K_used_as_HYDCHR",
+  "kwargs": {
+    "hydchr_trap": true
+  },
+  "answer": {
+    "h_obs_m": 53.3564278850049,
+    "q_fault_m3_per_d": 2647.125932197487
+  },
+  "reference": {
+    "h_obs_m": 53.527757375311715,
+    "q_fault_m3_per_d": 3695.475100354734
+  },
+  "shift": {
+    "h_obs_m_abs": -0.17132949030681743,
+    "q_fault_rel": -0.2836845438511043
+  }
+}

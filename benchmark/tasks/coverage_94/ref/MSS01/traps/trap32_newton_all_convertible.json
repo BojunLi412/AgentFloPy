@@ -1,0 +1,34 @@
+{
+ "task": "MSS01",
+ "trap": 32,
+ "name": "newton_all_convertible",
+ "trap_type": "mf6_behavior",
+ "description": "NEWTON with every layer convertible.",
+ "keys": {
+  "water_table_upper_sand_at_house_m": {
+   "ref": -2.886005670588258,
+   "value": -3.228857216303795,
+   "shift": -0.3428515457155368,
+   "tol_abs": 0.05,
+   "ratio": 6.8570309143107355
+  },
+  "water_level_pit_centre_m": {
+   "ref": -18.735667225008573,
+   "value": -18.59068694206961,
+   "shift": 0.14498028293896326,
+   "tol_abs": 0.35,
+   "ratio": 0.4142293798256093
+  },
+  "leakage_through_silt_L_per_s": {
+   "ref": 23.3753211576581,
+   "value": 24.792986212887616,
+   "shift": 1.4176650552295165,
+   "tol_abs": 0.467506423153162,
+   "ratio": 3.032396957603016
+  }
+ },
+ "max_shift_over_tol": 6.8570309143107355,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant of trap 3 | state: dry cells outside ring by layer [0, 0, 0, 0], min saturated thickness upper sand outside ring 2.66 m"
+}

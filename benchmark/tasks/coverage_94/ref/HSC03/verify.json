@@ -1,0 +1,83 @@
+{
+ "reference": {
+  "toe_2025_m": 222.5382,
+  "toe_shift_2100_m": 59.659,
+  "canal_flow_change_m3d": 0.309,
+  "salt_mass_increase_t": 7.8375
+ },
+ "variants": {
+  "grid_2x": {
+   "toe_2025_m": {
+    "value": 226.8346,
+    "change_in_tol": 0.358
+   },
+   "toe_shift_2100_m": {
+    "value": 61.6345,
+    "change_in_tol": 0.395
+   },
+   "canal_flow_change_m3d": {
+    "value": 0.3112,
+    "change_in_tol": 0.14
+   },
+   "salt_mass_increase_t": {
+    "value": 7.9964,
+    "change_in_tol": 0.338
+   },
+   "runtime_s": 838.8
+  },
+  "steps_24": {
+   "toe_2025_m": {
+    "value": 222.5379,
+    "change_in_tol": -0.0
+   },
+   "toe_shift_2100_m": {
+    "value": 59.6974,
+    "change_in_tol": 0.008
+   },
+   "canal_flow_change_m3d": {
+    "value": 0.3091,
+    "change_in_tol": 0.009
+   },
+   "salt_mass_increase_t": {
+    "value": 7.8398,
+    "change_in_tol": 0.005
+   },
+   "runtime_s": 355.4
+  },
+  "spinup_300": {
+   "toe_2025_m": {
+    "value": 222.5382,
+    "change_in_tol": -0.0
+   },
+   "toe_shift_2100_m": {
+    "value": 59.659,
+    "change_in_tol": -0.0
+   },
+   "canal_flow_change_m3d": {
+    "value": 0.309,
+    "change_in_tol": 0.0
+   },
+   "salt_mass_increase_t": {
+    "value": 7.8375,
+    "change_in_tol": -0.0
+   },
+   "runtime_s": 274.1
+  },
+  "mass_balance": {
+   "salt_mass_2025_kg_per_m": 27637.466347553054,
+   "salt_mass_2100_slr_kg_per_m": 35474.93002000261,
+   "increase_from_concentrations_kg": 7837.463672449558,
+   "net_boundary_mass_inflow_2025_2100_from_gwt_budget_kg": 7837.375,
+   "baseline_drift_2025_2100_kg": 0.006843225404736586,
+   "toe_2025_m": 222.5382285076156,
+   "toe_2100_no_rise_m": 222.53823385948962,
+   "fresh_discharge_to_sea_2025_m3d": 1.2244117997577164,
+   "recharge_m3d": 1.4520546098500002,
+   "canal_2025_m3d": 0.22764328565498326,
+   "max_head_m": 2.370152529980346,
+   "flow_budget_discrepancy_pct": 0.0,
+   "mass_budget_discrepancy_pct": 0.0,
+   "runtime_reference_s": 181.2
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "runs": {
+  "reference": {
+   "k_fault_ft_per_d": 0.020321,
+   "calibration_rmse_ft": 0.1496,
+   "spring_flow_ss_cfs": 1.2272,
+   "spring_flow_2yr_cfs": 1.1042,
+   "mw5_drawdown_2yr_ft": 1.3505
+  },
+  "dt_72_steps": {
+   "k_fault_ft_per_d": 0.020321,
+   "calibration_rmse_ft": 0.1496,
+   "spring_flow_ss_cfs": 1.2272,
+   "spring_flow_2yr_cfs": 1.1067,
+   "mw5_drawdown_2yr_ft": 1.3278
+  },
+  "newton": {
+   "k_fault_ft_per_d": 0.019349,
+   "calibration_rmse_ft": 0.1528,
+   "spring_flow_ss_cfs": 1.2348,
+   "spring_flow_2yr_cfs": 1.1082,
+   "mw5_drawdown_2yr_ft": 1.3986
+  },
+  "grid_fine": {
+   "k_fault_ft_per_d": 0.020613,
+   "calibration_rmse_ft": 0.2212,
+   "spring_flow_ss_cfs": 1.2134,
+   "spring_flow_2yr_cfs": 1.0751,
+   "mw5_drawdown_2yr_ft": 1.3748
+  }
+ },
+ "max_shift_over_tol": {
+  "reference": {
+   "k_fault_ft_per_d": 0.0,
+   "spring_flow_ss_cfs": 0.0,
+   "spring_flow_2yr_cfs": 0.0,
+   "mw5_drawdown_2yr_ft": 0.0
+  },
+  "dt_72_steps": {
+   "k_fault_ft_per_d": 0.0,
+   "spring_flow_ss_cfs": 0.0,
+   "spring_flow_2yr_cfs": 0.038,
+   "mw5_drawdown_2yr_ft": 0.21
+  },
+  "newton": {
+   "k_fault_ft_per_d": 0.478,
+   "spring_flow_ss_cfs": 0.206,
+   "spring_flow_2yr_cfs": 0.06,
+   "mw5_drawdown_2yr_ft": 0.445
+  },
+  "grid_fine": {
+   "k_fault_ft_per_d": 0.144,
+   "spring_flow_ss_cfs": 0.375,
+   "spring_flow_2yr_cfs": 0.439,
+   "mw5_drawdown_2yr_ft": 0.225
+  }
+ },
+ "hand_checks": {
+  "synthetic_true_k_fault": 0.02,
+  "fitted_k_fault": 0.020321,
+  "rmse_profile_ft": {
+   "0.0100": 2.3266,
+   "0.0150": 1.0926,
+   "0.0180": 0.4709,
+   "0.0203": 0.1496,
+   "0.0230": 0.4958,
+   "0.0260": 0.9664,
+   "0.0300": 1.5384
+  },
+  "spring_flow_ss_hand_cfs": 1.2272290468827862,
+  "spring_flow_2yr_hand_cfs": 1.1042035682549738,
+  "spring_flow_ss_model_cfs": 1.2272,
+  "spring_flow_2yr_model_cfs": 1.1042,
+  "max_abs_budget_discrepancy_pct": 0.0
+ },
+ "tol": {
+  "k_fault_ft_per_d": [
+   "rel",
+   0.1
+  ],
+  "spring_flow_ss_cfs": [
+   "rel",
+   0.03
+  ],
+  "spring_flow_2yr_cfs": [
+   "rel",
+   0.06
+  ],
+  "mw5_drawdown_2yr_ft": [
+   "rel",
+   0.08
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "trap": "T2_kts_bulk",
+ "trap_type": "mf6_behavior",
+ "description": "bulk (saturated) thermal conductivity entered as CND KTS with KTW = water: MF6 forms theta*KTW*sat + (1-theta)*KTS, so KTS must be the solid-grain conductivity",
+ "variant": {
+  "kts_is_bulk": true
+ },
+ "keys": {
+  "warm_extraction_temp_winter5_C": {
+   "value": 15.73564474890034,
+   "shift": 0.057981024251040125,
+   "shift_over_tol": 0.2899051212552006
+  },
+  "warm_recovery_efficiency_cycle5": {
+   "value": 0.8155901963397026,
+   "shift": 0.011164476191060202,
+   "shift_over_tol": 0.5582238095530101
+  },
+  "cold_extraction_temp_summer5_C": {
+   "value": 8.144908439409585,
+   "shift": -0.04678328515786134,
+   "shift_over_tol": 0.23391642578930671
+  },
+  "warm_bubble_radius_14C_east_m": {
+   "value": 72.66381726304792,
+   "shift": 1.5131179228181963,
+   "shift_over_tol": 0.4323194065194847
+  },
+  "clay_temp_m38p5_above_W_end_sep2029_C": {
+   "value": 15.28855047336196,
+   "shift": -0.14571778091566046,
+   "shift_over_tol": 0.7285889045783023
+  },
+  "clay_temp_m33_above_W_end_sep2029_C": {
+   "value": 13.25123320947391,
+   "shift": -0.2679747609702705,
+   "shift_over_tol": 2.679747609702705
+  }
+ },
+ "keys_beyond_tol": [
+  "clay_temp_m33_above_W_end_sep2029_C"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "warm_extraction_temp_winter5_C": [
+   "abs",
+   0.2
+  ],
+  "warm_recovery_efficiency_cycle5": [
+   "abs",
+   0.02
+  ],
+  "cold_extraction_temp_summer5_C": [
+   "abs",
+   0.2
+  ],
+  "warm_bubble_radius_14C_east_m": [
+   "abs",
+   3.5
+  ],
+  "clay_temp_m38p5_above_W_end_sep2029_C": [
+   "abs",
+   0.2
+  ],
+  "clay_temp_m33_above_W_end_sep2029_C": [
+   "abs",
+   0.1
+  ]
+ }
+}

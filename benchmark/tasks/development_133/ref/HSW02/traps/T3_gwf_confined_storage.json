@@ -1,0 +1,45 @@
+{
+  "trap_fitted_K": null,
+  "ref_K": 0.2011132384036032,
+  "history": [
+    [
+      0.01,
+      7386.9023
+    ],
+    [
+      0.02,
+      7390.2231
+    ],
+    [
+      0.04,
+      7392.5667
+    ],
+    [
+      0.08,
+      7394.1622
+    ],
+    [
+      0.16,
+      7395.1909
+    ],
+    [
+      0.32,
+      7395.809
+    ],
+    [
+      0.64,
+      7396.1562
+    ],
+    [
+      1.28,
+      7396.3418
+    ],
+    [
+      2.56,
+      null
+    ]
+  ],
+  "error": "",
+  "note": "no K in [0.01, 1e4] m/d (doubling scan, stopping at the first failed run) reproduces V_obs=2650.0 m3; simulated volumes span 7386.9023..7396.3418",
+  "shift_over_tol": Infinity
+}

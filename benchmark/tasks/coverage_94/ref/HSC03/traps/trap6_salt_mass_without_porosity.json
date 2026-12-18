@@ -1,0 +1,11 @@
+{
+ "what": "salt mass computed as concentration x cell volume, without the porosity 0.30",
+ "keys": {
+  "salt_mass_increase_t": {
+   "reference": 7.8375,
+   "trap": 26.125,
+   "shift_in_tol": 38.89
+  }
+ },
+ "max_abs_shift_in_tol": 38.89
+}

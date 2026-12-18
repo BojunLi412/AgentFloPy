@@ -1,0 +1,28 @@
+{
+ "what": "Barriers only on the two wings; the two 4 m side walls of the gate box are not entered.",
+ "options": {
+  "walls": [
+   "wing_south",
+   "wing_north"
+  ]
+ },
+ "answer": {
+  "capture_fraction_gate": 0.5625,
+  "median_gate_residence_d": 5.50482655047179,
+  "gate_flow_m3_d": 17.333609521797843,
+  "conc_mp3_ug_L": 116.91903059109605
+ },
+ "reference": {
+  "capture_fraction_gate": 0.5,
+  "median_gate_residence_d": 5.6204,
+  "gate_flow_m3_d": 15.9586,
+  "conc_mp3_ug_L": 165.5217
+ },
+ "shift_in_units_of_tol": {
+  "capture_fraction_gate": 1.25,
+  "median_gate_residence_d": 0.41,
+  "gate_flow_m3_d": 2.87,
+  "conc_mp3_ug_L": 1.96
+ },
+ "fails": true
+}

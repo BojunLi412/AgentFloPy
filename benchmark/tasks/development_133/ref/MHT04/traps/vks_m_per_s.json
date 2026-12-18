@@ -1,0 +1,31 @@
+{
+ "trap": "vertical Ksat 1.75e-5 m/s entered without x86400 (infiltration rejected)",
+ "kwargs": {
+  "vks": 1.75e-05
+ },
+ "keys": {
+  "temp_mw1_150d_C": {
+   "value": 10.999997880232756,
+   "ref": 16.940257357160913,
+   "shift": -5.940259476928157,
+   "tol": [
+    "abs",
+    1.0
+   ],
+   "tol_abs": 1.0,
+   "shift_over_tol": 5.940259476928157
+  },
+  "temp_mw2_150d_C": {
+   "value": 10.99999833430743,
+   "ref": 18.568661771188744,
+   "shift": -7.568663436881314,
+   "tol": [
+    "abs",
+    1.0
+   ],
+   "tol_abs": 1.0,
+   "shift_over_tol": 7.568663436881314
+  }
+ },
+ "any_key_outside_tol": true
+}

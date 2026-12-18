@@ -1,0 +1,11 @@
+{
+ "front_position_m_with_SORPTION_keyword": 80.44804052289996,
+ "front_position_m_without_keyword": 99.5,
+ "expected_with_R_2.02_m": 79.20792079207921,
+ "expected_without_retardation_m": 160.0,
+ "warnings_without_keyword": [
+  "1. Sorption is not active but BULK_DENSITY was specified.  BULK_DENSITY",
+  "2. Sorption is not active but distribution coefficient was specified."
+ ],
+ "normal_termination_without_keyword": true
+}

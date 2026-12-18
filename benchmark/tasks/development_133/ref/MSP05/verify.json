@@ -1,0 +1,14 @@
+{
+ "dt0.1": {
+  "time_ow1_drawdown_4p5m_d": 91.7899526581516,
+  "ow2_drawdown_end_sep_m": 0.199661845493452
+ },
+ "dt1": {
+  "time_ow1_drawdown_4p5m_d": 92.3705868422946,
+  "ow2_drawdown_end_sep_m": 0.19951555964652812
+ },
+ "reference": {
+  "time_ow1_drawdown_4p5m_d": 91.89091498096076,
+  "ow2_drawdown_end_sep_m": 0.19963757736717724
+ }
+}

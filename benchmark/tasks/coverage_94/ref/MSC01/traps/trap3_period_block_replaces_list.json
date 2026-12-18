@@ -1,0 +1,26 @@
+{
+ "what": "year-2 WEL block lists only the two wells whose rate changes: MF6 replaces the whole list, so well P1 stops",
+ "keys": {
+  "outflow_base_Ls": {
+   "reference": 319.2302,
+   "trap": 319.2302,
+   "shift_in_tol": 0.0
+  },
+  "gain_change_drought_Ls": {
+   "reference": -53.0619,
+   "trap": -53.0619,
+   "shift_in_tol": 0.0
+  },
+  "depletion_emergency_Ls": {
+   "reference": 6.3193,
+   "trap": -2.0154,
+   "shift_in_tol": -21.98
+  },
+  "drawdown_obs_m": {
+   "reference": 0.746,
+   "trap": 0.6321,
+   "shift_in_tol": -3.05
+  }
+ },
+ "max_abs_shift_in_tol": 21.98
+}

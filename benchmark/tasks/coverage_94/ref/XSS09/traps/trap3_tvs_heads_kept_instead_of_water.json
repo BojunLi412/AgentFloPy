@@ -1,0 +1,48 @@
+{
+ "task": "XSS09",
+ "trap": 3,
+ "name": "tvs_heads_kept_instead_of_water",
+ "trap_type": "mf6_behavior",
+ "description": "The storage of the void is set with DISABLE_STORAGE_CHANGE_INTEGRATION (or by restarting from saved heads with new storage arrays): the head is kept, so a mined-out cell counts as full of water (specific yield 1) up to the old water level and that water, which never existed, runs to the sump.",
+ "keys": {
+  "sump_volume_ML": {
+   "ref": 3721.9391745474773,
+   "value": 14193.801020575522,
+   "shift": 10471.861846028045,
+   "tol_abs": 111.65817523642431,
+   "ratio": 93.78499893854607
+  },
+  "creek_flow_gauge_end_of_pumping_ML_per_d": {
+   "ref": 4.697765675998678,
+   "value": 4.700626743990101,
+   "shift": 0.0028610679914233828,
+   "tol_abs": 0.09395531351997356,
+   "ratio": 0.030451369744140765
+  },
+  "creek_flow_gauge_2046_ML_per_d": {
+   "ref": 3.16010002721252,
+   "value": 3.160286253481494,
+   "shift": 0.00018622626897402128,
+   "tol_abs": 0.0632020005442504,
+   "ratio": 0.0029465249101353424
+  },
+  "drawdown_mb3_end_of_pumping_m": {
+   "ref": 22.59612364502246,
+   "value": 22.585168520426038,
+   "shift": -0.010955124596421228,
+   "tol_abs": 0.6778837093506738,
+   "ratio": 0.01616077277755331
+  },
+  "pit_lake_days_to_165m": {
+   "ref": 1202.0801712711232,
+   "value": 1201.2965484532738,
+   "shift": -0.7836228178493911,
+   "tol_abs": 60.104008563556164,
+   "ratio": 0.013037779618654884
+  }
+ },
+ "max_shift_over_tol": 93.78499893854607,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'tvs': 'disable'}; non-converged steps 0; TVS 'Setting' lines 730; largest step discrepancy 0.00 %"
+}

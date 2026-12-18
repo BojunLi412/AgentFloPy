@@ -1,0 +1,26 @@
+{
+ "what": "L/s converted with 3.6 (m3/h) instead of 86.4 (m3/d) for wells and stream inflow",
+ "keys": {
+  "outflow_base_Ls": {
+   "reference": 319.2302,
+   "trap": 112.6679,
+   "shift_in_tol": -64.71
+  },
+  "gain_change_drought_Ls": {
+   "reference": -53.0619,
+   "trap": -54.6349,
+   "shift_in_tol": -0.59
+  },
+  "depletion_emergency_Ls": {
+   "reference": 6.3193,
+   "trap": 0.2751,
+   "shift_in_tol": -15.94
+  },
+  "drawdown_obs_m": {
+   "reference": 0.746,
+   "trap": 0.6927,
+   "shift_in_tol": -1.43
+  }
+ },
+ "max_abs_shift_in_tol": 64.71
+}

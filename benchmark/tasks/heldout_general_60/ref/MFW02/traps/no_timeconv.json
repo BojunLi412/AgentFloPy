@@ -1,0 +1,70 @@
+{
+ "variant": "no_timeconv",
+ "trap": "SFR TIME_CONVERSION not set although the model runs in days (Manning evaluated in seconds)",
+ "trap_type": "unit_conversion",
+ "keys": {
+  "q_gauge_with_pumping_m3_per_s": {
+   "reference": 0.8060562143898845,
+   "trap_value": 0.006256373067213024,
+   "abs_shift": -0.7997998413226715,
+   "rel_shift": -0.9922382918765181,
+   "tol": [
+    "rel",
+    0.01
+   ],
+   "shift_over_tol": 99.22382918765182
+  },
+  "stream_gain_with_pumping_L_per_s": {
+   "reference": 6.056214389884489,
+   "trap_value": -793.7436269327869,
+   "abs_shift": -799.7998413226715,
+   "rel_shift": -132.06266981871593,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "shift_over_tol": 3301.5667454678983
+  },
+  "streamflow_depletion_L_per_s": {
+   "reference": 6.10089158291329,
+   "trap_value": 0.26583170624880487,
+   "abs_shift": -5.835059876664485,
+   "rel_shift": -0.956427400383033,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "shift_over_tol": 23.910685009575825
+  }
+ },
+ "keys_outside_tol": [
+  "q_gauge_with_pumping_m3_per_s",
+  "stream_gain_with_pumping_L_per_s",
+  "streamflow_depletion_L_per_s"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "_pump": {
+   "q_gauge_m3_per_d": 540.5506330072053,
+   "sfr_gw_net_m3_per_d": -68579.44936699279,
+   "nreach": 115,
+   "stage_mid": 97.5867527370073,
+   "depth_mid": 76.59716940367397,
+   "h_min": 18.03904065366474,
+   "h_max": 133.84569104999215,
+   "Lstream": 4436.935879635856,
+   "sum_rlen": 4436.935879635856
+  },
+  "_nopump": {
+   "q_gauge_m3_per_d": 563.518492427102,
+   "sfr_gw_net_m3_per_d": -68556.48150757291,
+   "nreach": 115,
+   "stage_mid": 98.28227686444365,
+   "depth_mid": 77.29269353111032,
+   "h_min": 18.040092208497434,
+   "h_max": 134.2113459753912,
+   "Lstream": 4436.935879635856,
+   "sum_rlen": 4436.935879635856
+  }
+ }
+}

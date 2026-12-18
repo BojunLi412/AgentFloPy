@@ -1,0 +1,43 @@
+{
+ "trap": "3_time_discretization_offset",
+ "type": "time_discretization",
+ "what": "Pumping record (hours since pump start) put into the time series without the 1-day steady period that precedes the test in model time.",
+ "runs": {
+  "ts_no_offset": {
+   "keys": {
+    "phi_min": {
+     "trap": 272167.730356545,
+     "reference": 101.08992743576825,
+     "shift_over_tol": 67283.32
+    },
+    "k_gravel_m_per_d": {
+     "trap": 299.99999999999983,
+     "reference": 59.88448600855478,
+     "shift_over_tol": 200.48
+    },
+    "streambed_k_m_per_d": {
+     "trap": 4.999999999999999,
+     "reference": 0.6030534549671361,
+     "shift_over_tol": 121.52
+    },
+    "drawdown_n1_90d_m": {
+     "trap": 0.20584776679999095,
+     "reference": 0.6885246566999967,
+     "shift_over_tol": 35.05
+    },
+    "depletion_90d_L_per_s": {
+     "trap": 9.355874651736336,
+     "reference": 21.542064432970466,
+     "shift_over_tol": 28.28
+    },
+    "sens_depletion_to_streambed_k_L_per_s": {
+     "trap": 0.33982334422617555,
+     "reference": 3.430196774828431,
+     "shift_over_tol": 15.02
+    }
+   },
+   "max_shift_over_tol": 67283.32
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

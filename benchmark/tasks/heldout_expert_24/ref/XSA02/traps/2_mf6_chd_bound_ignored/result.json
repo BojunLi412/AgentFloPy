@@ -1,0 +1,50 @@
+{
+ "trap": "2_mf6_chd_bound_ignored",
+ "description": "Weir level written to the CHD 'BOUND' array; MF6 6.8.1 keeps CHD heads in the 'HEAD' array and ignores BOUND, so the ditches stay at -0.90 m.",
+ "answer": {
+  "inlet_m3": 387.15666352534697,
+  "net_drainage_m3": 1733.1839408416777,
+  "h_mw_max_m": -0.6486972350067318,
+  "h_mw_min_m": -0.9489887736700786,
+  "weir_level_day122_m": -0.3
+ },
+ "shifts": {
+  "inlet_m3": {
+   "value": 387.15666352534697,
+   "reference": 1839.893567441761,
+   "shift": 0.7895765981378694,
+   "shift_over_tol": 3.947882990689347
+  },
+  "net_drainage_m3": {
+   "value": 1733.1839408416777,
+   "reference": 829.5870461429392,
+   "shift": 1.0892128787447908,
+   "shift_over_tol": 14.522838383263878
+  },
+  "h_mw_max_m": {
+   "value": -0.6486972350067318,
+   "reference": -0.34246525507580755,
+   "shift": 0.30623197993092427,
+   "shift_over_tol": 10.207732664364142
+  },
+  "h_mw_min_m": {
+   "value": -0.9489887736700786,
+   "reference": -0.7792051964031973,
+   "shift": 0.1697835772668813,
+   "shift_over_tol": 5.65945257556271
+  },
+  "weir_level_day122_m": {
+   "value": -0.3,
+   "reference": -0.4747381320785329,
+   "shift": 0.1747381320785329,
+   "shift_over_tol": 17.47381320785329
+  }
+ },
+ "moved_beyond_tol": [
+  "inlet_m3",
+  "net_drainage_m3",
+  "h_mw_max_m",
+  "h_mw_min_m",
+  "weir_level_day122_m"
+ ]
+}

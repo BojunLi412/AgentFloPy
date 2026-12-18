@@ -1,0 +1,77 @@
+{
+ "thiem": {
+  "answer": {
+   "max_rate_L_per_s": 75.9415283203125,
+   "depletion_at_max_rate_L_per_s": 35.87850100204983,
+   "_well_level": 10.000516676505722
+  },
+  "shift": {
+   "max_rate_L_per_s": 19.7413330078125,
+   "depletion_at_max_rate_L_per_s": 8.893332472314512
+  },
+  "shift_over_tol": {
+   "max_rate_L_per_s": 11.708934994526404,
+   "depletion_at_max_rate_L_per_s": 6.591274360591693
+  }
+ },
+ "skin_only": {
+  "answer": {
+   "max_rate_L_per_s": 67.2838134765625,
+   "depletion_at_max_rate_L_per_s": 31.817023695838856,
+   "_well_level": 10.000410850695538
+  },
+  "shift": {
+   "max_rate_L_per_s": 11.0836181640625,
+   "depletion_at_max_rate_L_per_s": 4.831855166103537
+  },
+  "shift_over_tol": {
+   "max_rate_L_per_s": 6.573890655499372,
+   "depletion_at_max_rate_L_per_s": 3.5811191327408247
+  }
+ },
+ "cell_head": {
+  "answer": {
+   "max_rate_L_per_s": 84.7445068359375,
+   "depletion_at_max_rate_L_per_s": 39.99993226475294,
+   "_well_level": 12.176223687706699
+  },
+  "shift": {
+   "max_rate_L_per_s": 28.5443115234375,
+   "depletion_at_max_rate_L_per_s": 13.014763735017624
+  },
+  "shift_over_tol": {
+   "max_rate_L_per_s": 16.930137795617647,
+   "depletion_at_max_rate_L_per_s": 9.645864335200635
+  }
+ },
+ "iconvert0": {
+  "answer": {
+   "max_rate_L_per_s": 51.435546875,
+   "depletion_at_max_rate_L_per_s": 39.99554479353657,
+   "_well_level": 11.09941269742027
+  },
+  "shift": {
+   "max_rate_L_per_s": -4.7646484375,
+   "depletion_at_max_rate_L_per_s": 13.010376263801248
+  },
+  "shift_over_tol": {
+   "max_rate_L_per_s": 2.825997555706152,
+   "depletion_at_max_rate_L_per_s": 9.642612570282775
+  }
+ },
+ "one_layer": {
+  "answer": {
+   "max_rate_L_per_s": 66.25244140625,
+   "depletion_at_max_rate_L_per_s": 32.18146506452828,
+   "_well_level": 10.002967941828338
+  },
+  "shift": {
+   "max_rate_L_per_s": 10.05224609375,
+   "depletion_at_max_rate_L_per_s": 5.196296534792964
+  },
+  "shift_over_tol": {
+   "max_rate_L_per_s": 5.962165574843467,
+   "depletion_at_max_rate_L_per_s": 3.8512240744889885
+  }
+ }
+}

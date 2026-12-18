@@ -1,0 +1,55 @@
+{
+ "task": "HSS06",
+ "trap": 1,
+ "name": "parent_cells_left_active",
+ "trap_type": "exchange_setup",
+ "description": "The 180 parent cells that the child replaces are not made inactive (IDOMAIN stays 1): both models carry water through the dam area, the parent copy without a cutoff wall.",
+ "keys": {
+  "reservoir_seepage_L_per_min": {
+   "ref": 4882.908690592356,
+   "value": 8902.062115003419,
+   "shift": 4019.1534244110626,
+   "tol_abs": 146.48726071777068,
+   "ratio": 27.436880208679405
+  },
+  "trench_inflow_north_L_per_min": {
+   "ref": 2493.952945424587,
+   "value": 4505.304573599067,
+   "shift": 2011.35162817448,
+   "tol_abs": 74.81858836273761,
+   "ratio": 26.88304700996212
+  },
+  "trench_inflow_south_L_per_min": {
+   "ref": 2388.9557451582,
+   "value": 4396.757541383087,
+   "shift": 2007.8017962248873,
+   "tol_abs": 71.668672354746,
+   "ratio": 28.015054978089434
+  },
+  "head_pz_a_m": {
+   "ref": 101.1690319398568,
+   "value": 100.72868171347622,
+   "shift": -0.4403502263805734,
+   "tol_abs": 0.25,
+   "ratio": 1.7614009055222937
+  },
+  "head_pz_b_m": {
+   "ref": 111.22819078748991,
+   "value": 109.82755944206717,
+   "shift": -1.4006313454227381,
+   "tol_abs": 0.25,
+   "ratio": 5.602525381690953
+  },
+  "head_pz_c_m": {
+   "ref": 108.98382337119507,
+   "value": 107.61821062161692,
+   "shift": -1.3656127495781476,
+   "tol_abs": 0.25,
+   "ratio": 5.46245099831259
+  }
+ },
+ "max_shift_over_tol": 28.015054978089434,
+ "proven": true,
+ "comfortable": true,
+ "note": ""
+}

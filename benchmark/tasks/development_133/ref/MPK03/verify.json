@@ -1,0 +1,17 @@
+{
+  "reference": {
+    "canal_diversion_m3_per_s": 1.074474601422073,
+    "canal_seepage_m3_per_d": 2315.189765174598,
+    "river_gauge_m3_per_s": 0.6264559206763908,
+    "_canal_end_m3_s": 1.047678423584404,
+    "_max_head_under_river": 15.640020085287441,
+    "_river_seep_m3_d": 25839.60289069274,
+    "_canal_depth1": 0.5772810753926301
+  },
+  "semi_analytical_disconnected": {
+    "canal_diversion_m3_per_s": 1.074474601450286,
+    "canal_seepage_m3_per_d": 2315.189765052805,
+    "river_gauge_m3_per_s": 0.6264559207144718
+  },
+  "check_heads_below_beds": true
+}

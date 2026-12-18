@@ -1,0 +1,20 @@
+{
+ "reference": {
+  "leakage_m3_per_d": 278.8150360965899,
+  "head_clay_m": 28.486930545182968
+ },
+ "closed_form": {
+  "leakage_m3_per_d": 278.8150360965895,
+  "head_clay_m": 28.48693054518297
+ },
+ "rel_diff_leakage": 1.3322676295501878e-15,
+ "abs_diff_head_m": 3.552713678800501e-15,
+ "default_solver_settings": {
+  "leakage_m3_per_d": 278.8150360965892,
+  "head_clay_m": 28.486930545173585
+ },
+ "convertible_cells": {
+  "leakage_m3_per_d": 278.8150360965899,
+  "head_clay_m": 28.486930545182968
+ }
+}

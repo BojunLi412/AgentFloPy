@@ -1,0 +1,38 @@
+{
+ "trap": "5_objective_definition",
+ "type": "objective_definition",
+ "what": "Residuals of the concentrations instead of residuals of log10 concentration.",
+ "runs": {
+  "linear_residuals": {
+   "keys": {
+    "phi_min": {
+     "trap": 3.8207841139035073,
+     "reference": 0.1637807688973302,
+     "shift_over_tol": 744.29
+    },
+    "kd_L_per_kg": {
+     "trap": 0.2824478838413983,
+     "reference": 0.24769180904426505,
+     "shift_over_tol": 4.68
+    },
+    "half_life_yr": {
+     "trap": 3.7802141784643375,
+     "reference": 3.1778399651812124,
+     "shift_over_tol": 6.32
+    },
+    "mass_discharge_line_2024_g_per_d": {
+     "trap": 4.346891777268183,
+     "reference": 4.079595846159869,
+     "shift_over_tol": 2.18
+    },
+    "conc_mw2_2030_ug_per_L": {
+     "trap": 591.4347155,
+     "reference": 423.2737638,
+     "shift_over_tol": 6.62
+    }
+   },
+   "max_shift_over_tol": 744.29
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,48 @@
+{
+ "task": "XSS14",
+ "trap": 4,
+ "name": "well_node_from_plan_position_only",
+ "trap_type": "grid_numbering",
+ "description": "The well is assigned to the first (uppermost) node whose polygon contains (x, y) instead of the node that also contains the screen elevation; on this DISU grid the nodes are not regular layers (2796 nodes over 742 plan positions).",
+ "keys": {
+  "age_mw3_yr": {
+   "ref": 10114.426561443213,
+   "value": 7620.011902993684,
+   "shift": -2494.4146584495293,
+   "tol_abs": 303.4327968432964,
+   "ratio": 8.220649463076118
+  },
+  "age_mw9_yr": {
+   "ref": 74879.02991395428,
+   "value": 10900.01701692989,
+   "shift": -63979.01289702438,
+   "tol_abs": 2246.3708974186284,
+   "ratio": 28.481054918644364
+  },
+  "age_mw10_yr": {
+   "ref": 7432.798149119776,
+   "value": 5394.280722947185,
+   "shift": -2038.5174261725915,
+   "tol_abs": 222.98394447359328,
+   "ratio": 9.141991953658357
+  },
+  "mean_age_warm_springs_yr": {
+   "ref": 7026.75191555876,
+   "value": 7026.75191555876,
+   "shift": 0.0,
+   "tol_abs": 210.80255746676278,
+   "ratio": 0.0
+  },
+  "playa_et_m3_per_yr": {
+   "ref": 3713794.903818965,
+   "value": 3713794.903818965,
+   "shift": 0.0,
+   "tol_abs": 74275.89807637931,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 28.481054918644364,
+ "proven": true,
+ "comfortable": true,
+ "note": "for information, regular-layer arithmetic (node = top node + k x number of top-layer nodes): shift/tol {\"age_mw3_yr\": 6.8, \"age_mw9_yr\": 33.1, \"age_mw10_yr\": 3.3, \"mean_age_warm_springs_yr\": 0.0, \"playa_et_m3_per_yr\": 0.0}"
+}

@@ -1,0 +1,32 @@
+{
+ "reach_temperatures_all_set (runoff 12 C, infiltration 22 C)": [
+  20.0,
+  20.0,
+  18.6667,
+  18.6667,
+  19.1429,
+  19.1429
+ ],
+ "A_no_RUNOFF_temperature": [
+  20.0,
+  20.0,
+  16.6667,
+  16.6667,
+  17.4286,
+  17.4286
+ ],
+ "B_no_INFILTRATION_temperature": [
+  20.0,
+  20.0,
+  18.6667,
+  18.6667,
+  16.0,
+  16.0
+ ],
+ "mixing_by_hand": {
+  "after_runoff_C": 18.666666666666668,
+  "after_mover_C": 19.142857142857142,
+  "after_runoff_at_0C": 16.666666666666668,
+  "after_mover_at_0C": 16.0
+ }
+}

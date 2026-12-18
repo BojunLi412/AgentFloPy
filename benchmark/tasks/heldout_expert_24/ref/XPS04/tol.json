@@ -1,0 +1,7 @@
+{
+ "maw_head_rise_m": ["rel", 0.05],
+ "ow1_head_rise_m": ["rel", 0.06],
+ "temp_top_8m_C": ["abs", 1.0],
+ "r_37p5C_mid_m": ["rel", 0.04],
+ "temp_caprock_4m_C": ["abs", 0.3]
+}

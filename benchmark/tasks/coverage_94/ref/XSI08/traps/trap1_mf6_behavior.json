@@ -1,0 +1,67 @@
+{
+ "trap": "trap1_mf6_behavior",
+ "wrong_setup": "injection wells written as a period-2 block of the delivered WELLS package: a PERIOD block replaces the whole list, so the production wells stop on 1 January 2028",
+ "options": {
+  "injection": "replaces_wells"
+ },
+ "answer": {
+  "toe_2050_no_barrier_ft": 3909.506,
+  "tds_wells_2050_full_capacity_mgL": 1612.495,
+  "min_injection_afy": 25.0
+ },
+ "reference": {
+  "toe_2050_no_barrier_ft": 3909.506,
+  "tds_wells_2050_full_capacity_mgL": 1128.889,
+  "min_injection_afy": 50.0
+ },
+ "shift_in_units_of_tol": {
+  "toe_2050_no_barrier_ft": -0.0,
+  "min_injection_afy": -2.5,
+  "tds_wells_2050_full_capacity_mgL": 4.28
+ },
+ "mf6_error": null,
+ "runs": [
+  {
+   "q_afy": 0.0,
+   "toe_2050_ft": 3909.505750286948,
+   "tds_wells_2050_mgL": 535.6565152749796,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 150.0,
+   "toe_2050_ft": 167.80399524207428,
+   "tds_wells_2050_mgL": 1612.494716879483,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 75.0,
+   "toe_2050_ft": 738.7887555799254,
+   "tds_wells_2050_mgL": 2054.8419248191926,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 35.0,
+   "toe_2050_ft": 2527.8179987701747,
+   "tds_wells_2050_mgL": 490.00817124479374,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 15.0,
+   "toe_2050_ft": 3132.4498560622396,
+   "tds_wells_2050_mgL": 401.6805699512383,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 25.0,
+   "toe_2050_ft": 2918.6190988298686,
+   "tds_wells_2050_mgL": 415.95326761527787,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 20.0,
+   "toe_2050_ft": 3026.1560902031338,
+   "tds_wells_2050_mgL": 405.5178948541981,
+   "flow_max_pct_discrepancy": 0.0
+  }
+ ]
+}

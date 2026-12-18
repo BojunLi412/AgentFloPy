@@ -1,0 +1,58 @@
+{
+ "bedleak_k": {
+  "description": "lakebed leakance = liner K (5e-9 m/s = 4.32e-4 m/d) instead of K / 0.5 m thickness",
+  "normal_termination": true,
+  "pond_stage_3yr_m": {
+   "answer": 110.29035796732012,
+   "shift": 1.4010579673201136,
+   "shift_over_tol": 9.340386448800757
+  },
+  "pond_sulfate_3yr_mg_per_L": {
+   "answer": 658.9603509730352,
+   "shift": 0.004701877522727652,
+   "shift_over_tol": 0.1175469380681913
+  }
+ },
+ "vertical_walls": {
+  "description": "pond simulated with vertical walls (no stage-volume-area table for the 3H:1V side slopes)",
+  "normal_termination": true,
+  "pond_stage_3yr_m": {
+   "answer": 111.08938059489809,
+   "shift": 2.2000805948980826,
+   "shift_over_tol": 14.667203965987218
+  },
+  "pond_sulfate_3yr_mg_per_L": {
+   "answer": 611.1361153428002,
+   "shift": -0.06821464811927215,
+   "shift_over_tol": 1.7053662029818037
+  }
+ },
+ "mvr_upto": {
+  "description": "MVR UPTO 750 m3/d (pond gets the mill's 750 m3/d) instead of EXCESS 750 (pond gets the surplus)",
+  "normal_termination": true,
+  "pond_stage_3yr_m": {
+   "answer": 117.78262677597893,
+   "shift": 8.89332677597892,
+   "shift_over_tol": 59.288845173192804
+  },
+  "pond_sulfate_3yr_mg_per_L": {
+   "answer": 497.374579044981,
+   "shift": -0.24166427819112135,
+   "shift_over_tol": 6.041606954778033
+  }
+ },
+ "runoff_conc0": {
+  "description": "LKT RUNOFF concentration (1,800 mg/L) not set, dump runoff enters at 0 mg/L",
+  "normal_termination": true,
+  "pond_stage_3yr_m": {
+   "answer": 108.88933332274173,
+   "shift": 3.332274172862526e-05,
+   "shift_over_tol": 0.0002221516115241684
+  },
+  "pond_sulfate_3yr_mg_per_L": {
+   "answer": 409.50536341932207,
+   "shift": -0.3756364751301166,
+   "shift_over_tol": 9.390911878252915
+  }
+ }
+}

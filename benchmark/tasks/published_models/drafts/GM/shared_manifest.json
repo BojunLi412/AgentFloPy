@@ -1,0 +1,146 @@
+[
+ {
+  "path": "great_miami/externalfiles/2007_MF6.chd",
+  "zip": "great_miami/model.zip",
+  "member": "model/externalfiles/2007_MF6.chd",
+  "sha1": "5987f67f9eb1dca5520c0346ec1263a060de6fc2"
+ },
+ {
+  "path": "great_miami/externalfiles/2007_MF6.dis",
+  "zip": "great_miami/model.zip",
+  "member": "model/externalfiles/2007_MF6.dis",
+  "sha1": "f4eb66983aaa841e7d541e5f57eb2f8c167f57ac"
+ },
+ {
+  "path": "great_miami/externalfiles/2007_MF6.drn",
+  "zip": "great_miami/model.zip",
+  "member": "model/externalfiles/2007_MF6.drn",
+  "sha1": "ec927ebee592213d330876911648b54c5f076f97"
+ },
+ {
+  "path": "great_miami/externalfiles/2007_MF6.ic",
+  "zip": "great_miami/model.zip",
+  "member": "model/externalfiles/2007_MF6.ic",
+  "sha1": "3f71f1b16776541a27b1968ea850af1f0bbddd1b"
+ },
+ {
+  "path": "great_miami/externalfiles/2007_MF6.tdis",
+  "zip": "great_miami/model.zip",
+  "member": "model/externalfiles/2007_MF6.tdis",
+  "sha1": "4a34e06281b5a04769a57e472fe4cb9a6a5905db"
+ },
+ {
+  "path": "great_miami/externalfiles/calib.rch",
+  "zip": "great_miami/model.zip",
+  "member": "model/externalfiles/calib.rch",
+  "sha1": "2ad30e43177a2fae7e472e3c744b35516580a8a7"
+ },
+ {
+  "path": "great_miami/externalfiles/k33_lay1_start.ref",
+  "zip": "great_miami/model.zip",
+  "member": "model/externalfiles/k33_lay1_start.ref",
+  "sha1": "72fc90f0a3bb232925db1dba4775a5ab080312b7"
+ },
+ {
+  "path": "great_miami/externalfiles/k33_lay2_start.ref",
+  "zip": "great_miami/model.zip",
+  "member": "model/externalfiles/k33_lay2_start.ref",
+  "sha1": "dcc608e04a4a07af23053c736e3be5265cb6151d"
+ },
+ {
+  "path": "great_miami/externalfiles/k33_lay3_start.ref",
+  "zip": "great_miami/model.zip",
+  "member": "model/externalfiles/k33_lay3_start.ref",
+  "sha1": "fea6523380c657bc3f215e43a7203b1721207114"
+ },
+ {
+  "path": "great_miami/externalfiles/k_lay1_calib.ref",
+  "zip": "great_miami/model.zip",
+  "member": "model/externalfiles/k_lay1_calib.ref",
+  "sha1": "42cc92a2bc0f6dcead426a4ed62a02ece27082d0"
+ },
+ {
+  "path": "great_miami/externalfiles/k_lay2_start.ref",
+  "zip": "great_miami/model.zip",
+  "member": "model/externalfiles/k_lay2_start.ref",
+  "sha1": "707086d225ac11df3e1eef11b1a7581745ec792b"
+ },
+ {
+  "path": "great_miami/externalfiles/k_lay3_start.ref",
+  "zip": "great_miami/model.zip",
+  "member": "model/externalfiles/k_lay3_start.ref",
+  "sha1": "1625eac7bbb69dbf2cd4bdf778d2f4fd80ad4f9b"
+ },
+ {
+  "path": "great_miami/externalfiles/rch_calib.ref",
+  "zip": "great_miami/model.zip",
+  "member": "model/externalfiles/rch_calib.ref",
+  "sha1": "f2872f72faa987adf56ed0a7802fe89ee5fd8d7a"
+ },
+ {
+  "path": "great_miami/model.calib/calib.ims",
+  "zip": "great_miami/model.zip",
+  "member": "model/model.calib/calib.ims",
+  "sha1": "d85f947aceaa913b872c23d1b13561129e83b58f"
+ },
+ {
+  "path": "great_miami/model.calib/calib.nam",
+  "zip": "great_miami/model.zip",
+  "member": "model/model.calib/calib.nam",
+  "sha1": "4399b84cc08856a9f73a57a66ccdaccc32a35988"
+ },
+ {
+  "path": "great_miami/model.calib/calib.npf",
+  "zip": "great_miami/model.zip",
+  "member": "model/model.calib/calib.npf",
+  "sha1": "700374b45b3bea068a4e1db71a4eb8601a89d8a5"
+ },
+ {
+  "path": "great_miami/model.calib/calib.ob_gw",
+  "zip": "great_miami/model.zip",
+  "member": "model/model.calib/calib.ob_gw",
+  "sha1": "adeef8550ac2213e6f6e76cd1eb065b95e4f0993"
+ },
+ {
+  "path": "great_miami/model.calib/calib.ob_rvob",
+  "zip": "great_miami/model.zip",
+  "member": "model/model.calib/calib.ob_rvob",
+  "sha1": "16e596e2ec237107ba8eb6d60d082d7a0643dfb8"
+ },
+ {
+  "path": "great_miami/model.calib/calib.oc",
+  "zip": "great_miami/model.zip",
+  "member": "model/model.calib/calib.oc",
+  "sha1": "19065eea88ccec9f0c560b9501303b1d20b43198"
+ },
+ {
+  "path": "great_miami/model.calib/calib.riv6",
+  "zip": "great_miami/model.zip",
+  "member": "model/model.calib/calib.riv6",
+  "sha1": "513fe2581e99f5c26ee3cd2cd75f8d45023ded78"
+ },
+ {
+  "path": "great_miami/model.calib/calib.wel",
+  "zip": "great_miami/model.zip",
+  "member": "model/model.calib/calib.wel",
+  "sha1": "5bc7f0ce75be3bc6e2dd047219d67d8fa7aeac44"
+ },
+ {
+  "path": "great_miami/model.calib/mfsim.nam",
+  "zip": "great_miami/model.zip",
+  "member": "model/model.calib/mfsim.nam",
+  "sha1": "98700dd9e653a047846600e97d280a38d11722ff"
+ },
+ {
+  "path": "great_miami/model.calib/runmf6.bat",
+  "zip": "great_miami/model.zip",
+  "member": "model/model.calib/runmf6.bat",
+  "sha1": "de856a64aae4a67b4ffeaa3811c3d339eb69cfd9"
+ },
+ {
+  "path": "great_miami/model.calib/usgs.model.reference",
+  "zip": "great_miami/model.zip",
+  "member": "model/model.calib/usgs.model.reference",
+  "sha1": "e49144d564820e6427f52b386b9d916635e86387"
+ }
+]

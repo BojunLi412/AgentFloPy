@@ -1,0 +1,16 @@
+{
+  "trap": "trap2_well_screened_in_all_layers",
+  "kwargs": {
+    "screen": "all"
+  },
+  "answer": {
+    "Sy": 0.10354248046874999
+  },
+  "reference": {
+    "Sy": 0.07487548828125
+  },
+  "shift": {
+    "Sy_abs": 0.02866699218749999,
+    "Sy_rel": 0.38286217353027463
+  }
+}

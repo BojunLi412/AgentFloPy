@@ -1,0 +1,52 @@
+{
+ "trap": "T3_atv_not_ath2",
+ "trap_type": "mf6_behavior",
+ "description": "vertical transverse dispersivity entered as ATV only; for horizontal flow MF6 uses ATH2, which then defaults to ATH1 = 1 m",
+ "variant": {
+  "atv_only": true
+ },
+ "keys": {
+  "drain_tds_2045_mg_per_L": {
+   "value": 1801.8431953476513,
+   "shift": -17.477802158875647,
+   "shift_over_tol": 0.24016930193778166
+  },
+  "drain_salt_2045_tonnes": {
+   "value": 820.5352005734987,
+   "shift": -7.959156455481661,
+   "shift_over_tol": 0.24016930193778172
+  },
+  "salt_storage_gain_2026_2045_tonnes": {
+   "value": 10449.079400489036,
+   "shift": 87.18002678450466,
+   "shift_over_tol": 0.14022529982251142
+  },
+  "mw3_tds_end2045_mg_per_L": {
+   "value": 1896.7669933890634,
+   "shift": -148.32226889490016,
+   "shift_over_tol": 1.8131515287657087
+  }
+ },
+ "keys_beyond_tol": [
+  "mw3_tds_end2045_mg_per_L"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "drain_tds_2045_mg_per_L": [
+   "rel",
+   0.04
+  ],
+  "drain_salt_2045_tonnes": [
+   "rel",
+   0.04
+  ],
+  "salt_storage_gain_2026_2045_tonnes": [
+   "rel",
+   0.06
+  ],
+  "mw3_tds_end2045_mg_per_L": [
+   "rel",
+   0.04
+  ]
+ }
+}

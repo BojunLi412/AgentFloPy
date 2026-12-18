@@ -1,0 +1,27 @@
+{
+ "what": "sea-level table (mm) converted with 0.01 instead of 0.001",
+ "keys": {
+  "toe_2025_m": {
+   "reference": 222.5382,
+   "trap": 222.5382,
+   "shift_in_tol": 0.0
+  },
+  "toe_shift_2100_m": {
+   "reference": 59.659,
+   "trap": 1068.2834,
+   "shift_in_tol": 201.72
+  },
+  "canal_flow_change_m3d": {
+   "reference": 0.309,
+   "trap": 3.0262,
+   "shift_in_tol": 175.87
+  },
+  "salt_mass_increase_t": {
+   "reference": 7.8375,
+   "trap": 272.9314,
+   "shift_in_tol": 563.73
+  }
+ },
+ "max_abs_shift_in_tol": 563.73,
+ "max_flow_budget_discrepancy_pct": 0.0
+}

@@ -1,0 +1,9 @@
+A water utility wants the largest constant pumping rate for a new well in a confined gravel aquifer such that, after 180 days of pumping, the water table under a protected fen has dropped by no more than 0.25 m. Model area: 0 <= x <= 4000 m (east), 0 <= y <= 3000 m (north); cells no larger than 50 m. Three layers: (1) unconfined sand, top 20 m, bottom 5 m, Kh = 8 m/d, Kv = 0.8 m/d, specific yield 0.20, Ss = 1e-4 1/m; (2) peaty clay aquitard, 5 m to 0 m, Kh = 0.01 m/d, characterised by its vertical leakance Kv/b = 2.0e-4 1/d, Ss = 5e-4 1/m; (3) gravel, 0 m to -30 m, confined, Kh = 40 m/d, Kv = 4 m/d, Ss = 5e-6 1/m. Boundaries: a river along the west edge (x = 0) is in contact with the sand only and holds its head at 12.0 m (fixed head in layer 1 of the westernmost column); the gravel is not connected to the river but continues 2000 m east of the model's east edge to a regional lake that fixes its head at 14.0 m (represent that connection along the east edge of layer 3; the gravel there is 30 m thick with Kh = 40 m/d); all other boundaries are no-flow. Recharge is 150 mm/yr (365 d/yr). Before pumping the system is in equilibrium with these boundaries and the recharge. The well is in the gravel at (2525, 1525) m and the fen's monitoring point is in the sand at (2525, 2125) m. Water-table drawdown is measured relative to the pre-pumping equilibrium. Drawdown at the fen increases monotonically with the pumping rate. Find the largest constant pumping rate, in L/s (key Q_max_L_per_s), for which the fen drawdown after 180 days does not exceed 0.25 m; report it to about 1%.
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `Q_max_L_per_s`
+
+Compute every value from MODFLOW 6 output written by your own model run.

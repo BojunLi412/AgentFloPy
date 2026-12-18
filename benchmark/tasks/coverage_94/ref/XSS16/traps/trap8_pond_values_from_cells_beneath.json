@@ -1,0 +1,55 @@
+{
+ "task": "XSS16",
+ "trap": 8,
+ "name": "pond_values_from_cells_beneath",
+ "trap_type": "output_extraction",
+ "description": "Pond stage and pond chloride are taken from the head and concentration of the cells beneath the pond instead of the LAK stage and the LKT concentration.",
+ "keys": {
+  "pond_stage_2022_08_31_m": {
+   "ref": 99.9575869736956,
+   "value": 100.0258147734451,
+   "shift": 0.06822779974950777,
+   "tol_abs": 0.01,
+   "ratio": 6.822779974950777
+  },
+  "pond_chloride_2022_09_30_mg_per_L": {
+   "ref": 72.40524152731925,
+   "value": 89.60780953485327,
+   "shift": 17.202568007534026,
+   "tol_abs": 2.1721572458195775,
+   "ratio": 7.919577664389264
+  },
+  "pond_chloride_2023_09_30_mg_per_L": {
+   "ref": 58.85367939512874,
+   "value": 75.92170544257056,
+   "shift": 17.06802604744182,
+   "tol_abs": 1.765610381853862,
+   "ratio": 9.666926646365022
+  },
+  "gw_chloride_p1_2023_09_30_mg_per_L": {
+   "ref": 80.0838048167635,
+   "value": 80.0838048167635,
+   "shift": 0.0,
+   "tol_abs": 2.4025141445029052,
+   "ratio": 0.0
+  },
+  "gw_chloride_p2_2023_09_30_mg_per_L": {
+   "ref": 31.70838009240716,
+   "value": 31.70838009240716,
+   "shift": 0.0,
+   "tol_abs": 0.9512514027722148,
+   "ratio": 0.0
+  },
+  "seepage_chloride_wy2023_kg": {
+   "ref": 1069.7507240999998,
+   "value": 1069.7507240999998,
+   "shift": 0.0,
+   "tol_abs": 32.092521723,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 9.666926646365022,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant of model.solve: {\"lake_from\": \"cells\"}"
+}

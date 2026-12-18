@@ -1,0 +1,36 @@
+{
+  "reference": {
+    "age_supply_well_yr": 45.90454435201967,
+    "age_shallow_obs_yr": 28.398787399898303
+  },
+  "nstp600": {
+    "age_supply_well_yr": {
+      "value": 45.90454440976036,
+      "rel_change": 1.2578426176010054e-09
+    },
+    "age_shallow_obs_yr": {
+      "value": 28.398787398852463,
+      "rel_change": -3.682695083458666e-11
+    }
+  },
+  "nstp150": {
+    "age_supply_well_yr": {
+      "value": 45.904544230905024,
+      "rel_change": -2.638402082702081e-09
+    },
+    "age_shallow_obs_yr": {
+      "value": 28.398787401287702,
+      "rel_change": 4.8924582541293796e-11
+    }
+  },
+  "d12.5_informational": {
+    "age_supply_well_yr": {
+      "value": 46.08430784496911,
+      "rel_change": 0.0039160282600982105
+    },
+    "age_shallow_obs_yr": {
+      "value": 28.35773768702144,
+      "rel_change": -0.0014454741429209595
+    }
+  }
+}

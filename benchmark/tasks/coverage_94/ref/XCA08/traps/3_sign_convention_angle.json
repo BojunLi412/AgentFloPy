@@ -1,0 +1,48 @@
+{
+ "trap": "3_sign_convention_angle",
+ "type": "sign_convention",
+ "what": "Strike N60E (clockwise from north) entered directly as ANGLE1 = 60; MF6 measures ANGLE1 counter-clockwise from the x axis (east), so it is 30.",
+ "runs": {
+  "angle_as_azimuth": {
+   "keys": {
+    "phi_min": {
+     "trap": 1502.3668236000542,
+     "reference": 11.33712091179806,
+     "shift_over_tol": 3287.94
+    },
+    "kmax_sandstone_m_per_d": {
+     "trap": 26.49255538763558,
+     "reference": 10.017446669974136,
+     "shift_over_tol": 54.82
+    },
+    "recharge_factor": {
+     "trap": 1.9999999999999998,
+     "reference": 1.1070729950651084,
+     "shift_over_tol": 40.33
+    },
+    "head_s07_pred_m": {
+     "trap": 122.04633862143,
+     "reference": 120.87013570024,
+     "shift_over_tol": 23.52
+    },
+    "spring_flow_drought_L_per_s": {
+     "trap": 10.61771995310218,
+     "reference": 10.580570940847725,
+     "shift_over_tol": 0.12
+    },
+    "max_rate_average_L_per_s": {
+     "trap": 40.0,
+     "reference": 24.267578125,
+     "shift_over_tol": 31.46
+    },
+    "max_rate_drought_L_per_s": {
+     "trap": null,
+     "reference": null,
+     "shift_over_tol": 0.0
+    }
+   },
+   "max_shift_over_tol": 3287.94
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,46 @@
+{
+ "trap": "4_bc_seepage_conductance_per_m2",
+ "description": "Seepage GHB conductance entered as 1/c (per m2) without multiplying by the 100-m2 cell area.",
+ "answer": {
+  "inlet_m3": 1799.2084333629073,
+  "net_drainage_m3": 996.8357381951428,
+  "h_mw_max_m": -0.339310514565643,
+  "h_mw_min_m": -0.7858484362437593,
+  "weir_level_day122_m": -0.4727730103802076
+ },
+ "shifts": {
+  "inlet_m3": {
+   "value": 1799.2084333629073,
+   "reference": 1839.893567441761,
+   "shift": 0.02211276499837077,
+   "shift_over_tol": 0.11056382499185385
+  },
+  "net_drainage_m3": {
+   "value": 996.8357381951428,
+   "reference": 829.5870461429392,
+   "shift": 0.20160475362989974,
+   "shift_over_tol": 2.6880633817319968
+  },
+  "h_mw_max_m": {
+   "value": -0.339310514565643,
+   "reference": -0.34246525507580755,
+   "shift": 0.0031547405101645665,
+   "shift_over_tol": 0.10515801700548555
+  },
+  "h_mw_min_m": {
+   "value": -0.7858484362437593,
+   "reference": -0.7792051964031973,
+   "shift": 0.006643239840562032,
+   "shift_over_tol": 0.2214413280187344
+  },
+  "weir_level_day122_m": {
+   "value": -0.4727730103802076,
+   "reference": -0.4747381320785329,
+   "shift": 0.0019651216983253006,
+   "shift_over_tol": 0.19651216983253006
+  }
+ },
+ "moved_beyond_tol": [
+  "net_drainage_m3"
+ ]
+}

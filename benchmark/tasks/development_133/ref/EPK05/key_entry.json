@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "flow_rate_L_per_s": 20.610210956529627,
+  "well_water_level_m": 132.58286431680864
+ },
+ "reference_script": "ref/EPK05/model.py",
+ "verification": "Closed form (image well across outcrop + outlet conductance in series, Q=(H0-fwelev)/(ln(2d/rw)/(2piT)+1/C)): 20.647 L/s, 132.590 m. Grid (cell size at well): dx=20 20.609 L/s, 132.583 m; dx=10 (ref) 20.610 L/s, 132.583 m; dx=5 20.609 L/s, 132.583 m; domain to 12 km: 20.629 L/s, 132.587 m - all within tol/2 (1.5 %, 0.05 m). Trap (fwcond entered as 25 m2/d): 5.320 L/s, 146.988 m (flow -74 % = 25x tol; level +14.4 m)."
+}

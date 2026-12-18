@@ -1,0 +1,30 @@
+{
+ "trap": "7_mf6_behavior_wel_period_block",
+ "description": "scenario C: R-1 and R-2 written as a new PERIOD block of the existing WEL file; a new block replaces the whole list, so the 12 irrigation wells stop in 2031",
+ "changed": {
+  "repl_mode": "same_package"
+ },
+ "keys": {
+  "subsidence_A_ft": {
+   "reference": 0.198356495132413,
+   "trap": 0.198356495132413,
+   "shift_over_tol": 0.0
+  },
+  "extra_subsidence_B_ft": {
+   "reference": 0.029061228018725127,
+   "trap": 0.029061228018725127,
+   "shift_over_tol": 0.0
+  },
+  "change_subsidence_C_ft": {
+   "reference": -0.07520616309651589,
+   "trap": -0.14217415187349225,
+   "shift_over_tol": 29.68
+  },
+  "watertable_change_C_ft": {
+   "reference": 1.4583304830750876,
+   "trap": 4.768489853190204,
+   "shift_over_tol": 45.4
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

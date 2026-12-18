@@ -1,0 +1,34 @@
+{
+ "primary_10m_dt0.5min": {
+  "peak_outflow_L_per_s": 249.66362444664395,
+  "time_below_100Lps_after_peak_min": 156.67188291576377,
+  "time_of_peak_min": 60.0,
+  "outflow_volume_m3": 1665.0420199827327,
+  "rain_volume_m3": 2100.0000000000005,
+  "q_at_60min_L_per_s": 249.66362444664395
+ },
+ "dt_0.25min": {
+  "peak_outflow_L_per_s": 249.66372387321107,
+  "time_below_100Lps_after_peak_min": 156.48880253141542,
+  "time_of_peak_min": 60.0,
+  "outflow_volume_m3": 1666.9426672302193,
+  "rain_volume_m3": 2100.0000000000005,
+  "q_at_60min_L_per_s": 249.66372387321107
+ },
+ "grid_5m": {
+  "peak_outflow_L_per_s": 249.6637449200672,
+  "time_below_100Lps_after_peak_min": 156.596528091991,
+  "time_of_peak_min": 60.0,
+  "outflow_volume_m3": 1677.761263314661,
+  "rain_volume_m3": 2100.0000000000005,
+  "q_at_60min_L_per_s": 249.6637449200672
+ },
+ "seconds_units": {
+  "peak_outflow_L_per_s": 249.66362445311674,
+  "time_below_100Lps_after_peak_min": 156.67188397860053,
+  "time_of_peak_min": 60.0,
+  "outflow_volume_m3": 1665.0420202056773,
+  "rain_volume_m3": 2100.0000000000005,
+  "q_at_60min_L_per_s": 249.66362445311674
+ }
+}

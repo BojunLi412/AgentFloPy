@@ -1,0 +1,92 @@
+[
+ {
+  "case": "ref_17x17x16_dt5",
+  "days_to_250_seasonal": 412.0340990541515,
+  "cl_end_season2_mgL": 495.88,
+  "season_end": [
+   178.47,
+   495.88,
+   690.12
+  ],
+  "sec": 23.4,
+  "shift_in_tol": {
+   "days_to_250_seasonal": 0.0,
+   "cl_end_season2_mgL": 0.0
+  }
+ },
+ {
+  "case": "17x17x32_dt2.5",
+  "days_to_250_seasonal": 420.00449616390176,
+  "cl_end_season2_mgL": 465.21,
+  "season_end": [
+   151.98,
+   465.21,
+   661.18
+  ],
+  "sec": 94.4,
+  "shift_in_tol": {
+   "days_to_250_seasonal": 0.322,
+   "cl_end_season2_mgL": -0.412
+  }
+ },
+ {
+  "case": "17x17x64_dt2.5",
+  "days_to_250_seasonal": 419.9303818219215,
+  "cl_end_season2_mgL": 466.01,
+  "season_end": [
+   151.56,
+   466.01,
+   662.58
+  ],
+  "sec": 197.2,
+  "shift_in_tol": {
+   "days_to_250_seasonal": 0.319,
+   "cl_end_season2_mgL": -0.402
+  }
+ },
+ {
+  "case": "ring250_33x33x32_dt2.5",
+  "days_to_250_seasonal": 419.1613310293498,
+  "cl_end_season2_mgL": 477.37,
+  "season_end": [
+   150.88,
+   477.37,
+   684.23
+  ],
+  "sec": 420.8,
+  "shift_in_tol": {
+   "days_to_250_seasonal": 0.288,
+   "cl_end_season2_mgL": -0.249
+  }
+ },
+ {
+  "case": "ring250_33x33x64_dt2.5",
+  "days_to_250_seasonal": 421.0468271650923,
+  "cl_end_season2_mgL": 468.71,
+  "season_end": [
+   146.55,
+   468.71,
+   673.32
+  ],
+  "sec": 903.8,
+  "shift_in_tol": {
+   "days_to_250_seasonal": 0.365,
+   "cl_end_season2_mgL": -0.365
+  }
+ },
+ {
+  "case": "xt3d_off",
+  "days_to_250_seasonal": 407.6624831687623,
+  "cl_end_season2_mgL": 512.21,
+  "season_end": [
+   182.06,
+   512.21,
+   709.95
+  ],
+  "sec": 10.6,
+  "shift_in_tol": {
+   "days_to_250_seasonal": -0.177,
+   "cl_end_season2_mgL": 0.22
+  }
+ }
+]

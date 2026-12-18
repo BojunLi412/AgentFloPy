@@ -1,0 +1,27 @@
+{
+ "what": "vertical transverse dispersivity entered as ATV only: ATH2 defaults to ATH1 = 1 m",
+ "keys": {
+  "toe_2025_m": {
+   "reference": 222.5382,
+   "trap": 149.692,
+   "shift_in_tol": -6.07
+  },
+  "toe_shift_2100_m": {
+   "reference": 59.659,
+   "trap": 31.4343,
+   "shift_in_tol": -5.64
+  },
+  "canal_flow_change_m3d": {
+   "reference": 0.309,
+   "trap": 0.309,
+   "shift_in_tol": 0.0
+  },
+  "salt_mass_increase_t": {
+   "reference": 7.8375,
+   "trap": 5.5736,
+   "shift_in_tol": -4.81
+  }
+ },
+ "max_abs_shift_in_tol": 6.07,
+ "max_flow_budget_discrepancy_pct": 0.0
+}

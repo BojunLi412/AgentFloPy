@@ -1,0 +1,68 @@
+{
+ "trap": "T6_landsurface_as_extensometer",
+ "trap_type": "output_extraction",
+ "description": "Extensometer compaction taken as the land-surface z-displacement, i.e. including compaction below the anchor (-400 ft).",
+ "options": {
+  "_report": "landsurface"
+ },
+ "answer": {
+  "ext_compaction_1950_2020_ft": 12.3008,
+  "subsidence_1950_2020_ft": 12.3008,
+  "ext_compaction_2012_2016_ft": 1.3766,
+  "ext_compaction_2016_2020_ft": -0.0967,
+  "clay_compaction_1950_2020_ft": 0.6394
+ },
+ "shifts": {
+  "ext_compaction_1950_2020_ft": {
+   "ref": 9.6941,
+   "value": 12.3008,
+   "shift": 0.268896,
+   "shift_over_tol": 5.378,
+   "beyond_tol": true
+  },
+  "subsidence_1950_2020_ft": {
+   "ref": 12.3008,
+   "value": 12.3008,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "ext_compaction_2012_2016_ft": {
+   "ref": 1.3766,
+   "value": 1.3766,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "ext_compaction_2016_2020_ft": {
+   "ref": -0.0967,
+   "value": -0.0967,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "clay_compaction_1950_2020_ft": {
+   "ref": 0.6394,
+   "value": 0.6394,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "head_L8_2020": -112.41475380650006,
+  "cmp_by_layer_2020": [
+   0.0,
+   0.0019,
+   0.0574,
+   0.1211,
+   0.138,
+   0.153,
+   0.168,
+   9.0547,
+   2.6067
+  ],
+  "inelastic_fraction_2020": 0.9924
+ }
+}

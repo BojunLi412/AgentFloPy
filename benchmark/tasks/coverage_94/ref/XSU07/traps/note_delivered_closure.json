@@ -1,0 +1,32 @@
+{
+ "trap": "finite differences taken with the solver closure of the delivered model (flow 1e-2 m, transport 1e-3 mg/L)",
+ "trap_type": "not listed (moves no key beyond tolerance)",
+ "answer": {
+  "peak_pw2_ugL": 135.37369467212,
+  "sd_prior_ugL": 74.5995639980754,
+  "s_peak_porosity_ugL": -293.3725389186211,
+  "s_peak_halflife_ugL": 336.9776224136517,
+  "sd_post_A_ugL": 74.36774362126188,
+  "sd_post_B_ugL": 55.051328589691884,
+  "sd_post_C_ugL": 29.210307269251178
+ },
+ "reference": {
+  "peak_pw2_ugL": 135.37350481257,
+  "sd_prior_ugL": 74.58842652901401,
+  "s_peak_porosity_ugL": -293.4177895009088,
+  "s_peak_halflife_ugL": 337.04689367665526,
+  "sd_post_A_ugL": 74.3569738175668,
+  "sd_post_B_ugL": 55.040316171196,
+  "sd_post_C_ugL": 29.20576970070116
+ },
+ "shift_over_tol": {
+  "peak_pw2_ugL": 2.8049735473427398e-05,
+  "sd_prior_ugL": 0.0024886499554210603,
+  "s_peak_porosity_ugL": 0.002570315769688452,
+  "s_peak_halflife_ugL": 0.0034254018408685773,
+  "sd_post_A_ugL": 0.0024139864633515753,
+  "sd_post_B_ugL": 0.0033346521428749905,
+  "sd_post_C_ugL": 0.0015536548416691517
+ },
+ "moves_a_key_beyond_tol": false
+}

@@ -1,0 +1,48 @@
+{
+ "task": "XSS11",
+ "trap": 7,
+ "name": "drn_record_only",
+ "trap_type": "output_extraction",
+ "description": "Toe-drain discharge read from the DRN budget record alone: with the mover active that record holds only the water that is not moved (south reach); the pumped-back water is in DRN-TO-MVR.",
+ "keys": {
+  "stage_15may_ft": {
+   "ref": 5223.742746220956,
+   "value": 5223.742746220956,
+   "shift": 0.0,
+   "tol_abs": 0.1,
+   "ratio": 0.0
+  },
+  "stage_30sep_ft": {
+   "ref": 5218.575496134972,
+   "value": 5218.575496134972,
+   "shift": 0.0,
+   "tol_abs": 0.1,
+   "ratio": 0.0
+  },
+  "seepage_jul_sep_acft": {
+   "ref": 80.82547480100872,
+   "value": 80.82547480100872,
+   "shift": 0.0,
+   "tol_abs": 4.041273740050436,
+   "ratio": 0.0
+  },
+  "toe_drain_peak_gpm": {
+   "ref": 566.9995960027082,
+   "value": 152.56642735053197,
+   "shift": -414.4331686521763,
+   "tol_abs": 22.67998384010833,
+   "ratio": 18.27308042077497
+  },
+  "head_pzn2_31aug_ft": {
+   "ref": 5208.277273540946,
+   "value": 5208.277273540946,
+   "shift": 0.0,
+   "tol_abs": 0.05,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 18.27308042077497,
+ "proven": true,
+ "comfortable": true,
+ "note": "time steps reported as not converged in this trap run: 0 (the run ends with normal termination)"
+}

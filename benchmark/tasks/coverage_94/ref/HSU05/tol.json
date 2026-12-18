@@ -1,0 +1,1 @@
+{"dT_well_K": ["rel", 0.05], "t_half_kelvin_d": ["rel", 0.05], "energy_deficit_GJ": ["rel", 0.05], "css_dT_hk_K": ["rel", 0.08], "css_dT_lambda_K": ["rel", 0.10], "css_thalf_heatcap_d": ["rel", 0.08], "css_dT_porosity_K": ["abs", 0.01], "css_energy_hk_GJ": ["rel", 0.08]}

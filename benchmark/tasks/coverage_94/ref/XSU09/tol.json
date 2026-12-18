@@ -1,0 +1,1 @@
+{"capture_base": ["abs", 0.02], "capture_worst": ["abs", 0.02], "capture_best": ["abs", 0.02], "capture_mean_corners": ["abs", 0.02], "river_discharge_base_cfs": ["rel", 0.02], "river_discharge_min_cfs": ["rel", 0.02]}

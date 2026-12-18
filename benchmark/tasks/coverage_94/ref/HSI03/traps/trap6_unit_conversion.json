@@ -1,0 +1,27 @@
+{
+ "trap": "trap6_unit_conversion",
+ "wrong_setup": "recharge 182.5 mm/yr divided by 1000 only (0.1825 m/d instead of 5.0e-4 m/d)",
+ "options": {
+  "rech": "0.1825"
+ },
+ "answer": {
+  "toe_stage1_m": null,
+  "q_max_m3d_per_km": null,
+  "toe_at_q_max_m": null,
+  "tds_at_150_gL": 0.0
+ },
+ "reference": {
+  "toe_stage1_m": 215.314,
+  "q_max_m3d_per_km": 130.0,
+  "toe_at_q_max_m": 335.607,
+  "tds_at_150_gL": 0.766
+ },
+ "shift_in_units_of_tol": {
+  "toe_stage1_m": "undefined (no limit / no wedge)",
+  "q_max_m3d_per_km": "undefined (no limit / no wedge)",
+  "toe_at_q_max_m": "undefined (no limit / no wedge)",
+  "tds_at_150_gL": -4.0
+ },
+ "mf6_error": null,
+ "max_flow_pct_discrepancy": 0.0
+}

@@ -1,0 +1,25 @@
+MF6 6.8.1 evidence models for XSS16
+
+E1  closed box, initial concentration 100, head falls from 8 m by ET only
+    EVT in SSM: none       head 6.0000 m   concentration 100.0000   (mass conserved would give 133.3334)
+    EVT in SSM: aux        head 6.0000 m   concentration 100.0000   (mass conserved would give 133.3334)
+    EVT in SSM: spc        head 6.0000 m   concentration 100.0000   (mass conserved would give 133.3334)
+    EVT in SSM: auxmixed   head 6.0000 m   concentration 133.3334   (mass conserved would give 133.3334)
+    EVT in SSM: spc_mixed  head 6.0000 m   concentration 133.3334   (mass conserved would give 133.3334)
+
+E2  drain with 75 % of its water moved to a lake: cumulative budget entries (IN, OUT)
+    flow budget     : {'DRN': (0.0, 85.0299), 'DRN-TO-MVR': (0.0, 255.0897), 'percent discrepancy (cumulative)': 0.0}
+    transport budget: {'DRN': (0.0, 4249.6974), 'DRN-TO-MVR': (0.0, 12749.0923), 'percent discrepancy (cumulative)': 0.0}
+    coupled simulation without MVT -> MF6 stops: GWF water mover is active but the GWT MVT package has not been specified. activate GWT MVT package.
+
+E3  lake concentration at the end (lake starts at 0; all its solute comes with the moved water)
+    one simulation (exchange + MVT)            : 36.3320   mass rate from mover 69.6050
+    separate run, FMI with GWFMOVER + MVT      : 36.3320   mass rate from mover 69.6050
+    separate run, FMI without GWFMOVER and MVT : 0.1683   mass rate from mover 0.0000   (normal termination; warnings in mfsim.lst: none)
+
+E4  UZT with rejected infiltration (infiltration 10 mg/L on soil water of 50 mg/L): cumulative UZT budget (IN, OUT)
+    {'INFILTRATION': (400.0, 0.0), 'REJ-INF': (0.0, 200.0), 'GWF': (0.0, 2.4286), 'STORAGE': (278.7886, 0.0), 'percent discrepancy (cumulative)': 108.11}
+
+E5  UZF groundwater ET (closed box) and UZF seepage to the surface (solute-free inflow); initial concentration 100
+    gwet   : heads [8.0721, 8.0721] m, cumulative water budget (IN, OUT) {'UZF-GWET': (0.0, 46.4126), 'percent discrepancy (cumulative)': -0.0}, cell concentrations [111.4998, 111.4998]; entries of the transport budget: ['STORAGE-AQUEOUS', 'UZT']
+    gwseep : heads [9.8516, 9.8406] m, cumulative water budget (IN, OUT) {'UZF-GWD': (0.0, 132.255), 'GHB': (129.5613, 0.0), 'percent discrepancy (cumulative)': -0.0}, cell concentrations [80.7459, 120.3705]; entries of the transport budget: ['GHB', 'STORAGE-AQUEOUS', 'UZT']

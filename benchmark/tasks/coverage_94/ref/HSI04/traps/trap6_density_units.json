@@ -1,0 +1,77 @@
+{
+ "trap": "trap6_density_units",
+ "wrong_setup": "densities in g/cm3 (slope 0.21/300 per g/L) with DENSEREF left at 1000",
+ "options": {
+  "drhodc": "0.0006999999999999999"
+ },
+ "answer": {
+  "toe_1996_m": 11.546,
+  "toe_2020_m": 11.545,
+  "years_to_half_brine_mw": null
+ },
+ "reference": {
+  "toe_1996_m": 137.782,
+  "toe_2020_m": 67.663,
+  "years_to_half_brine_mw": 4.685
+ },
+ "shift_in_units_of_tol": {
+  "toe_1996_m": -18.32,
+  "toe_2020_m": -10.37,
+  "years_to_half_brine_mw": "undefined (no crossing)"
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 13.6,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": -419.9870833333333,
+  "head_max_m": -405.4,
+  "inland_inflow_1996_m3d": 2.5917389604382812,
+  "toe_5yr_before_1996_m": 11.545554733716573,
+  "mw_tds_1996_gL": 3.80705791616e-05,
+  "mw_tds_2020_gL": 3.80684139071e-05,
+  "toe_every_4yr_from_1996": [
+   11.55,
+   11.55,
+   11.55,
+   11.55,
+   11.55,
+   11.55,
+   11.55
+  ],
+  "years_to_half_at_x": {
+   "75.0": NaN,
+   "85.0": NaN,
+   "95.0": NaN,
+   "105.0": NaN,
+   "115.0": NaN,
+   "125.0": NaN
+  },
+  "mw_tds_each_year_gL": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

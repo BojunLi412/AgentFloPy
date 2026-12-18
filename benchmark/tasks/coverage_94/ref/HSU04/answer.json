@@ -1,0 +1,8 @@
+{
+ "capture_mean": 0.6256723716381418,
+ "capture_p10": 0.4078239608801956,
+ "capture_p90": 0.882640586797066,
+ "prob_capture_over_70pct": 0.3,
+ "drawdown_n2_mean_m": 0.3884801991006679,
+ "drawdown_n2_p95_m": 0.6312867287937751
+}

@@ -1,0 +1,27 @@
+{
+ "what": "sea GHB without an auxiliary concentration that BUY can use (AUXSPECIESNAME): the boundary water is treated as fresh although SSM gives the inflow 35 g/L",
+ "keys": {
+  "toe_2025_m": {
+   "reference": 222.5382,
+   "trap": 0.0,
+   "shift_in_tol": -18.54
+  },
+  "toe_shift_2100_m": {
+   "reference": 59.659,
+   "trap": 0.0,
+   "shift_in_tol": -11.93
+  },
+  "canal_flow_change_m3d": {
+   "reference": 0.309,
+   "trap": 0.3015,
+   "shift_in_tol": -0.49
+  },
+  "salt_mass_increase_t": {
+   "reference": 7.8375,
+   "trap": 0.0,
+   "shift_in_tol": -16.67
+  }
+ },
+ "max_abs_shift_in_tol": 18.54,
+ "max_flow_budget_discrepancy_pct": 0.0
+}

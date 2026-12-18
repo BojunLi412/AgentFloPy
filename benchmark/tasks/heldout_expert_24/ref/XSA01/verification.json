@@ -1,0 +1,68 @@
+{
+ "reference": {
+  "total_pumped_mgal": 380.346328437333,
+  "q_day61_gpm": 2379.3589291571943,
+  "q_day120_gpm": 2734.4474775739636,
+  "max_h_pz1_days31_60_ft": 83.69665690655094,
+  "pond_seepage_day120_gpm": 258.79026696627955
+ },
+ "max_percent_discrepancy": 0.0,
+ "dt_half_day": {
+  "total_pumped_mgal": 380.29840084409733,
+  "q_day61_gpm": 2379.3438033852576,
+  "q_day120_gpm": 2734.4461928556702,
+  "max_h_pz1_days31_60_ft": 83.70687598616297,
+  "pond_seepage_day120_gpm": 258.800545923085
+ },
+ "grid_refine3": {
+  "total_pumped_mgal": 377.9903165432403,
+  "q_day61_gpm": 2369.342020396921,
+  "q_day120_gpm": 2717.9502661129445,
+  "max_h_pz1_days31_60_ft": 83.7124279378897,
+  "pond_seepage_day120_gpm": 262.99562812898955
+ },
+ "replay_without_api": {
+  "total_pumped_mgal": 380.3463285434143,
+  "q_day61_gpm": 2379.3589194805195,
+  "q_day120_gpm": 2734.4474805194805,
+  "max_h_pz1_days31_60_ft": 83.69665690654914,
+  "pond_seepage_day120_gpm": 258.79026729000714
+ },
+ "modflowapi_callbacks": {
+  "total_pumped_mgal": 380.346328437333,
+  "q_day61_gpm": 2379.3589291571943,
+  "q_day120_gpm": 2734.4474775739636,
+  "max_h_pz1_days31_60_ft": 83.69665690655094,
+  "pond_seepage_day120_gpm": 258.79026696627955
+ },
+ "relative_change_vs_reference": {
+  "dt_half_day": {
+   "total_pumped_mgal": -0.00012601040065926826,
+   "q_day61_gpm": -6.357078686765128e-06,
+   "q_day120_gpm": -4.6982737972750166e-07,
+   "max_h_pz1_days31_60_ft": 0.00012209662834488234,
+   "pond_seepage_day120_gpm": 3.971925577398081e-05
+  },
+  "grid_refine3": {
+   "total_pumped_mgal": -0.006194385795105422,
+   "q_day61_gpm": -0.004209919166681444,
+   "q_day120_gpm": -0.0060331059917287716,
+   "max_h_pz1_days31_60_ft": 0.00018843083967340438,
+   "pond_seepage_day120_gpm": 0.016250074672468133
+  },
+  "replay_without_api": {
+   "total_pumped_mgal": 2.789071276189693e-10,
+   "q_day61_gpm": -4.0669252196739626e-09,
+   "q_day120_gpm": 1.0771890300179247e-09,
+   "max_h_pz1_days31_60_ft": -2.1563328997067676e-14,
+   "pond_seepage_day120_gpm": 1.2509264521695358e-09
+  },
+  "modflowapi_callbacks": {
+   "total_pumped_mgal": 0.0,
+   "q_day61_gpm": 0.0,
+   "q_day120_gpm": 0.0,
+   "max_h_pz1_days31_60_ft": 0.0,
+   "pond_seepage_day120_gpm": 0.0
+  }
+ }
+}

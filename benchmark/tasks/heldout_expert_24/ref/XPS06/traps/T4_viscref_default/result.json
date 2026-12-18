@@ -1,0 +1,60 @@
+{
+ "trap": "T4_viscref_default",
+ "trap_type": "default_values",
+ "description": "VSC with DVISCDC in Pa s per g/L but VISCREF left at its default 1.0: the viscosity ratio changes by only ~2e-4, i.e. no viscosity effect (brine 23 % more viscous than fresh water).",
+ "options": {
+  "vsc": "viscref_default"
+ },
+ "answer": {
+  "tds_pumped_10yr_mgL": 872.6,
+  "brine_inflow_10yr_m3d": 43.91,
+  "years_to_500_mgL": 3.95,
+  "z_1gL_below_well_10yr_m": -63.35
+ },
+ "shifts": {
+  "tds_pumped_10yr_mgL": {
+   "ref": 710.1,
+   "value": 872.6,
+   "shift": 0.228841,
+   "shift_over_tol": 2.861,
+   "beyond_tol": true
+  },
+  "brine_inflow_10yr_m3d": {
+   "ref": 35.89,
+   "value": 43.91,
+   "shift": 0.223461,
+   "shift_over_tol": 2.483,
+   "beyond_tol": true
+  },
+  "years_to_500_mgL": {
+   "ref": 5.52,
+   "value": 3.95,
+   "shift": 1.57,
+   "shift_over_tol": 3.14,
+   "beyond_tol": true
+  },
+  "z_1gL_below_well_10yr_m": {
+   "ref": -64.13,
+   "value": -63.35,
+   "shift": 0.78,
+   "shift_over_tol": 0.78,
+   "beyond_tol": false
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "net_ghb_m3d": -254.19291255345905,
+  "cw_yearly": [
+   193.0,
+   319.1,
+   418.7,
+   504.1,
+   579.9,
+   648.4,
+   711.1,
+   768.9,
+   822.6,
+   872.6
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+Minimal evidence for the mf6_behavior trap of HSS06 (MF6 6.8.1).
+
+Two one-layer strips, A (4 cells) and B (4 cells), joined end to end by a GWF-GWF exchange. A has a fixed head of
+10 m in its first cell; B has a fixed head of 0 m in its FIRST cell, i.e. in the cell at the exchange. All water
+that reaches B's fixed-head cell arrives through the exchange. Analytical flow: K * area * dh / L = 1*100*10/40 = 25.
+
+Result: the CHD term of model B (listing budget and the CHD record of the budget file) is 0; the 25 m3/d appear
+only as FLOW-JA-FACE / FLOW-JA-FACE-CHD of the exchange. A CHD budget therefore misses whatever a constant-head
+cell exchanges with another model.
+
+model a: CHD record q = [25.0]; exchange record q = [-25.0]
+  listing budget of model a:
+    IN: IN:
+    CHD = 25.0000 CHD = 25.0000 CHD_0
+    FLOW-JA-FACE = 0.0000 FLOW-JA-FACE = 0.0000 GWF-GWF_1
+    FLOW-JA-FACE-CHD = 0.0000 FLOW-JA-FACE-CHD = 0.0000 GWF-GWF_1
+    OUT: OUT:
+    CHD = 0.0000 CHD = 0.0000 CHD_0
+    FLOW-JA-FACE = 25.0000 FLOW-JA-FACE = 25.0000 GWF-GWF_1
+    FLOW-JA-FACE-CHD = 0.0000 FLOW-JA-FACE-CHD = 0.0000 GWF-GWF_1
+    UBDSV06 SAVING FLOW-JA-FACE IN MODEL A PACKAGE GWF-GWF_1 CONNECTED TO MODEL B PACKAGE GWF-GWF_1 ON UNIT 1022 AT TIME STEP 1, STRESS PERIOD 1
+model b: CHD record q = [-0.0]; exchange record q = [25.0]
+  listing budget of model b:
+    IN: IN:
+    CHD = 0.0000 CHD = 0.0000 CHD_0
+    FLOW-JA-FACE = 25.0000 FLOW-JA-FACE = 25.0000 GWF-GWF_1
+    FLOW-JA-FACE-CHD = 0.0000 FLOW-JA-FACE-CHD = 0.0000 GWF-GWF_1
+    OUT: OUT:
+    CHD = 1.0206E-43 CHD = 1.0206E-43 CHD_0
+    FLOW-JA-FACE = 0.0000 FLOW-JA-FACE = 0.0000 GWF-GWF_1
+    FLOW-JA-FACE-CHD = 25.0000 FLOW-JA-FACE-CHD = 25.0000 GWF-GWF_1
+    UBDSV06 SAVING FLOW-JA-FACE IN MODEL B PACKAGE GWF-GWF_1 CONNECTED TO MODEL A PACKAGE GWF-GWF_1 ON UNIT 1025 AT TIME STEP 1, STRESS PERIOD 1

@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "nitrate_gauge_mg_per_L": 6.5064,
+  "nitrate_load_gauge_kg_per_d": 143.1305
+ },
+ "reference_script": "ref/MPK06/model.py",
+ "verification": "Grid refinement 50 m -> 25 m cells: gauge conc 6.5064 -> 6.4900 mg/L (-0.25 %), load 143.13 -> 144.37 kg/d (+0.87 %), both < tol/2 = 1.5 % (the text also fixes the 50 m grid). Steady state: gauge conc changes < 1e-8 mg/L over the last 5 years of the 80-yr run. Upstream vs TVD advection: < 0.01 %. SFT budget closes: GWF 30754 + EXT-INFLOW 112376 + EXT-OUTFLOW -143131 g/d = -5.92e-11 (EXT-INFLOW = 0.12*86400*1.2 + 1.2*3785.41*22 g/d exactly). Trap shifts (tol 3 % rel): sft_inflow_conc0: conc -78.5 % (26.2 tol), load -78.5 % (26.2 tol); rch_no_ssm: conc -9.7 % (3.2 tol), load -9.7 % (3.2 tol); no_time_conv: conc +222.7 % (74.2 tol), load -100.0 % (33.3 tol). All trap runs reach Normal termination."
+}

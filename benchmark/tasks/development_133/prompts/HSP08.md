@@ -1,0 +1,9 @@
+A town wants the largest well-field pumping rate that keeps subsidence at its benchmark within 10 cm over 15 years. Use MODFLOW 6 + CSUB (default effective-stress formulation, specific storages specified, not compression indices). Grid: 51 x 51 cells of 100 m (origin at the south-west corner, x east, y north), two layers: layer 1 clay cap (top 60 m, bottom 40 m; Kh 0.01, Kv 0.002 m/d), layer 2 aquifer (40 to -30 m; Kh 1.5, Kv 0.15 m/d); treat both as confined. Initial head 55.0 m; perimeter cells of both layers are held at 55.0 m. Run a 1-day steady-state period and then 15 years (5478.75 days, 90 equal steps). Two wells in layer 2 at (2050, 2550) and (2950, 2550) share the total rate equally. Every non-perimeter layer-2 cell contains (a) thin clay interbeds treated as no-delay, total thickness 3 m, inelastic and elastic skeletal specific storage 2.5e-4 and 8.0e-6 1/m, porosity 0.40, and (b) six thicker clay beds, each 3.0 m thick, that drain slowly (vertical K 3e-6 m/d, inelastic 3.5e-4 and elastic 1.0e-5 1/m, porosity 0.45, bed heads initially equal to the aquifer head). Coarse-grained skeletal specific storage is 1.5e-6 1/ft with porosity 0.30 in both layers. All interbeds are overconsolidated: preconsolidation stress exceeds the initial effective stress by the equivalent of 5.0 m of water. No specific storage in STO. Land subsidence = total compaction of both layers (coarse-grained and all interbeds) beneath the benchmark at (2550, 2550). Report max_rate_L_per_s: the largest total pumping rate (L/s) for which subsidence at the benchmark after 15 years does not exceed 0.100 m.
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `max_rate_L_per_s`
+
+Compute every value from MODFLOW 6 output written by your own model run.

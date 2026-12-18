@@ -1,0 +1,48 @@
+{
+ "task": "XSS09",
+ "trap": 9,
+ "name": "creek_flow_from_model_outflow",
+ "trap_type": "output_extraction",
+ "description": "The creek flow is taken from the outflow of the SFR package at the model edge (EXT-OUTFLOW of the last reach) instead of the flow leaving the gauge reach, 11 reaches upstream.",
+ "keys": {
+  "sump_volume_ML": {
+   "ref": 3721.9391745474773,
+   "value": 3721.9391745474773,
+   "shift": 0.0,
+   "tol_abs": 111.65817523642431,
+   "ratio": 0.0
+  },
+  "creek_flow_gauge_end_of_pumping_ML_per_d": {
+   "ref": 4.697765675998678,
+   "value": 4.941749811984631,
+   "shift": 0.24398413598595337,
+   "tol_abs": 0.09395531351997356,
+   "ratio": 2.5968104074719074
+  },
+  "creek_flow_gauge_2046_ML_per_d": {
+   "ref": 3.16010002721252,
+   "value": 3.3952638325213913,
+   "shift": 0.23516380530887115,
+   "tol_abs": 0.0632020005442504,
+   "ratio": 3.7208285067530893
+  },
+  "drawdown_mb3_end_of_pumping_m": {
+   "ref": 22.59612364502246,
+   "value": 22.59612364502246,
+   "shift": 0.0,
+   "tol_abs": 0.6778837093506738,
+   "ratio": 0.0
+  },
+  "pit_lake_days_to_165m": {
+   "ref": 1202.0801712711232,
+   "value": 1202.0801712711232,
+   "shift": 0.0,
+   "tol_abs": 60.104008563556164,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 3.7208285067530893,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'gauge_from_outlet': True}; non-converged steps 0; TVS 'Setting' lines 730; largest step discrepancy 0.00 %"
+}

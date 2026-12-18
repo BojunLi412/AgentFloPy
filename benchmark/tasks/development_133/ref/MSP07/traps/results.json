@@ -1,0 +1,18 @@
+{
+ "no_gwt_gwt_exchange": {
+  "conc_well_year10_ug_per_L": 0.0,
+  "time_well_exceeds_5ug_per_L_yr": NaN
+ },
+ "bulk_density_kg_m3_with_kd_mL_g": {
+  "conc_well_year10_ug_per_L": 4.51998887958709e-139,
+  "time_well_exceeds_5ug_per_L_yr": NaN
+ },
+ "decay_applied_to_sorbed_phase": {
+  "conc_well_year10_ug_per_L": 8.135580650122463,
+  "time_well_exceeds_5ug_per_L_yr": 7.388245198536086
+ },
+ "reference": {
+  "conc_well_year10_ug_per_L": 30.894294151078213,
+  "time_well_exceeds_5ug_per_L_yr": 6.501037271838763
+ }
+}

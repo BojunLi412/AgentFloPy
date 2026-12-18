@@ -1,0 +1,16 @@
+{
+ "salt_mass_2025_kg_per_m": 27637.466347553054,
+ "salt_mass_2100_slr_kg_per_m": 35474.93002000261,
+ "increase_from_concentrations_kg": 7837.463672449558,
+ "net_boundary_mass_inflow_2025_2100_from_gwt_budget_kg": 7837.375,
+ "baseline_drift_2025_2100_kg": 0.006843225404736586,
+ "toe_2025_m": 222.5382285076156,
+ "toe_2100_no_rise_m": 222.53823385948962,
+ "fresh_discharge_to_sea_2025_m3d": 1.2244117997577164,
+ "recharge_m3d": 1.4520546098500002,
+ "canal_2025_m3d": 0.22764328565498326,
+ "max_head_m": 2.370152529980346,
+ "flow_budget_discrepancy_pct": 0.0,
+ "mass_budget_discrepancy_pct": 0.0,
+ "runtime_reference_s": 181.2
+}

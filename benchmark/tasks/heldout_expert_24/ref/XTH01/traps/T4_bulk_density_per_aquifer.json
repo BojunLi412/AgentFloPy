@@ -1,0 +1,61 @@
+{
+ "trap": "T4_bulk_density_per_aquifer",
+ "trap_type": "mf6_behavior",
+ "description": "porosities converted correctly but the aquifer dry bulk density (1-0.33)*2.65 used in MST and IST; MF6 bulk densities are per domain volume, (1-n_domain)*rho_s",
+ "variant": {
+  "rb_aquifer_both": true
+ },
+ "keys": {
+  "influent_tce_end2026_ug_per_L": {
+   "value": 482.18669520956587,
+   "shift": -0.3031811257320669,
+   "shift_over_tol": 0.012567356978962869
+  },
+  "influent_tce_end2030_ug_per_L": {
+   "value": 143.30634859869596,
+   "shift": 5.547691969201338,
+   "shift_over_tol": 0.8054219030491848
+  },
+  "tce_removed_2026_2030_kg": {
+   "value": 176.78718089726274,
+   "shift": 1.5637021448327744,
+   "shift_over_tol": 0.17848089262536562
+  },
+  "days_to_influent_below_100_ug_per_L": {
+   "value": 2324.914287638328,
+   "shift": 69.46300080248511,
+   "shift_over_tol": 0.7699457000901833
+  },
+  "tce_remaining_end2030_kg": {
+   "value": 89.70662858007908,
+   "shift": 7.6023208408388,
+   "shift_over_tol": 1.5432241113307237
+  }
+ },
+ "keys_beyond_tol": [
+  "tce_remaining_end2030_kg"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "influent_tce_end2026_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "influent_tce_end2030_ug_per_L": [
+   "rel",
+   0.05
+  ],
+  "tce_removed_2026_2030_kg": [
+   "rel",
+   0.05
+  ],
+  "days_to_influent_below_100_ug_per_L": [
+   "rel",
+   0.04
+  ],
+  "tce_remaining_end2030_kg": [
+   "rel",
+   0.06
+  ]
+ }
+}

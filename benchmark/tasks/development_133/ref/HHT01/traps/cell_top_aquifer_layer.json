@@ -1,0 +1,31 @@
+{
+ "trap": "produced temperature read from the uppermost screened aquifer cell instead of the MWE well temperature",
+ "kwargs": {
+  "report": "cell2"
+ },
+ "keys": {
+  "produced_temp_end_C": {
+   "value": 13.367795953195238,
+   "ref": 13.528930797421753,
+   "shift": -0.16113484422651503,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 0.5371161474217168
+  },
+  "recovered_energy_MWh": {
+   "value": 475.3317743950915,
+   "ref": 508.29470522530585,
+   "shift": -32.96293083021436,
+   "tol": [
+    "rel",
+    0.04
+   ],
+   "tol_abs": 20.331788209012235,
+   "shift_over_tol": 1.621250944154694
+  }
+ },
+ "any_key_outside_tol": true
+}

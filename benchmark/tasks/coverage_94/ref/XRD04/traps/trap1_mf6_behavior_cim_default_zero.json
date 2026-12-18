@@ -1,0 +1,28 @@
+{
+ "what": "CIM not given in the IST package: the matrix starts clean (MF6 default 0).",
+ "options": {
+  "set_cim": false
+ },
+ "answer": {
+  "mass_removed_kg": 19.623024060420303,
+  "mass_left_at_shutdown_kg": 13.01964015707701,
+  "c_ew1_shutdown_ug_L": 0.7388480444441411,
+  "c_ew1_rebound_peak_ug_L": 3.7225361055728072,
+  "t_compliance_yr": 0.28454061400263636
+ },
+ "reference": {
+  "mass_removed_kg": 144.5722,
+  "mass_left_at_shutdown_kg": 1742.6899,
+  "c_ew1_shutdown_ug_L": 361.8695,
+  "c_ew1_rebound_peak_ug_L": 1769.1383,
+  "t_compliance_yr": null
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 17.29,
+  "mass_left_at_shutdown_kg": 33.08,
+  "c_ew1_shutdown_ug_L": 12.47,
+  "c_ew1_rebound_peak_ug_L": 12.47,
+  "t_compliance_yr": "gives 0.28 where no value exists: fails"
+ },
+ "fails": true
+}

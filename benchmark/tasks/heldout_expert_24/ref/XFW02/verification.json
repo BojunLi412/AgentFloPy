@@ -1,0 +1,95 @@
+{
+ "runs": {
+  "reference": {
+   "gauge_baseline_cfs": 14.9447,
+   "gauge_depth_baseline_ft": 1.1945,
+   "max_rate_gpm": 814.0,
+   "depletion_pct_at_max": 57.586
+  },
+  "dt_240_steps": {
+   "gauge_baseline_cfs": 14.9447,
+   "gauge_depth_baseline_ft": 1.1945,
+   "max_rate_gpm": 814.0,
+   "depletion_pct_at_max": 57.642
+  },
+  "newton": {
+   "gauge_baseline_cfs": 14.9398,
+   "gauge_depth_baseline_ft": 1.1944,
+   "max_rate_gpm": 806.2,
+   "depletion_pct_at_max": 57.885
+  },
+  "grid_83ft": {
+   "gauge_baseline_cfs": 14.9175,
+   "gauge_depth_baseline_ft": 1.1938,
+   "max_rate_gpm": 803.2,
+   "depletion_pct_at_max": 56.83,
+   "_fine_grid": {
+    "nrow": 120,
+    "ncol": 180,
+    "cell": 83.33333333333333,
+    "gauge_reach": 233,
+    "trib_reach": 133,
+    "s_gauge_coarse": 14702.620000000003,
+    "s_gauge_fine": 14702.639031429588
+   }
+  }
+ },
+ "max_shift_over_tol": {
+  "reference": {
+   "gauge_baseline_cfs": 0.0,
+   "gauge_depth_baseline_ft": 0.0,
+   "max_rate_gpm": 0.0,
+   "depletion_pct_at_max": 0.0
+  },
+  "dt_240_steps": {
+   "gauge_baseline_cfs": 0.0,
+   "gauge_depth_baseline_ft": 0.0,
+   "max_rate_gpm": 0.0,
+   "depletion_pct_at_max": 0.028
+  },
+  "newton": {
+   "gauge_baseline_cfs": 0.033,
+   "gauge_depth_baseline_ft": 0.003,
+   "max_rate_gpm": 0.24,
+   "depletion_pct_at_max": 0.149
+  },
+  "grid_83ft": {
+   "gauge_baseline_cfs": 0.182,
+   "gauge_depth_baseline_ft": 0.023,
+   "max_rate_gpm": 0.332,
+   "depletion_pct_at_max": 0.378
+  }
+ },
+ "hand_checks": {
+  "sfr_mass_balance_gauge_cfs": 14.944745024465883,
+  "model_gauge_cfs": 14.9447,
+  "manning_depth_hand_ft (composite conveyance, ft-s)": 1.1948800725394793,
+  "model_depth_ft": 1.1945,
+  "glover_depletion_pct": 60.42467804982703,
+  "glover_inputs": {
+   "distance_ft": 1602.2175457229723,
+   "T_ft2d": 7166.985825209302,
+   "Sy": 0.18,
+   "t_d": 120.0
+  },
+  "model_depletion_pct": 57.586
+ },
+ "tol": {
+  "gauge_baseline_cfs": [
+   "rel",
+   0.01
+  ],
+  "gauge_depth_baseline_ft": [
+   "abs",
+   0.03
+  ],
+  "max_rate_gpm": [
+   "rel",
+   0.04
+  ],
+  "depletion_pct_at_max": [
+   "abs",
+   2.0
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "frac_pw1_by_end_2024": ["abs", 0.015],
+ "frac_pw1_ultimate": ["abs", 0.015],
+ "median_tt_pw1_yr": ["rel", 0.05],
+ "frac_river_ultimate": ["abs", 0.03],
+ "area_10yr_pw1_acres": ["rel", 0.08]
+}

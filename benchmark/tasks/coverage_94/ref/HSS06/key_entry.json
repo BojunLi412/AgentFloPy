@@ -1,0 +1,13 @@
+{
+ "answer": {
+  "reservoir_seepage_L_per_min": 4882.908690592356,
+  "trench_inflow_north_L_per_min": 2493.952945424587,
+  "trench_inflow_south_L_per_min": 2388.9557451582,
+  "head_pz_a_m": 101.1690319398568,
+  "head_pz_b_m": 111.22819078748991,
+  "head_pz_c_m": 108.98382337119507
+ },
+ "verification": "Steady, linear (all layers confined). Refinement: both grids refined 3 x in x, y, z (parent 20 m / 9 layers, child 4 m / 27 layers) moves the keys by at most 0.441 tol. Independent check of every key: one uniform 12 m, 9-layer grid over the whole valley, no exchange and no ghost nodes (trench inflow then from a complete CHD record), agrees within 0.408 tol; the uniform 4 m grid within 0.454 tol. Water balance: reservoir seepage minus trench north minus trench south = 9.6e-09 L/min; the two flows recomputed from the listing files (GHB of both models; CHD + FLOW-JA-FACE-CHD of the parent) match (selfcheck.py). Open choices: ghost nodes from flopy Lgr 0.084 tol, explicit ghost nodes 0.0 tol, no ghost nodes 0.093 tol, looser IMS closure 0.0 tol. States: heads between 97.0 and 118.0 m, budget discrepancy 0.00 % in both models, every trench cell gains water. Traps (max shift/tol): parent_cells_left_active 28.0, ihc_1_on_split_layers 3.2, trench_from_chd_budget 32.2, blanket_conductance_not_scaled 24.3, wall_in_child_layers_1_2 2.4, k33_not_given 2.5, flows_in_m3_per_d 14.7. Index sets rebuilt from the text in selfcheck.py.",
+ "runtime_s": 2,
+ "reference_script": "ref/HSS06/model.py"
+}

@@ -1,0 +1,39 @@
+{
+ "trap": "1_unit_conversion_gpm",
+ "type": "unit_conversion",
+ "what": "Pumping rate converted as gpm x 1440 (gallons per day) and used as ft3/d, i.e. without 7.48 gal/ft3, in test and prediction.",
+ "keys": {
+  "phi_min_ft2": {
+   "trap": 0.5420369921772951,
+   "reference": 0.0023375224234995252,
+   "shift_over_tol": 5772.13
+  },
+  "k_aquifer_ft_per_d": {
+   "trap": 499.99999999999943,
+   "reference": 84.96798458761785,
+   "shift_over_tol": 162.82
+  },
+  "storativity": {
+   "trap": 0.002016818906643758,
+   "reference": 0.0001516061300861743,
+   "shift_over_tol": 246.06
+  },
+  "kv_clay_ft_per_d": {
+   "trap": 0.4254643832612163,
+   "reference": 0.01982228137035149,
+   "shift_over_tol": 409.28
+  },
+  "drawdown_hollis_180d_ft": {
+   "trap": 3.131130475340001,
+   "reference": 1.5253030907000493,
+   "shift_over_tol": 35.09
+  },
+  "watertable_decline_tw1_180d_ft": {
+   "trap": 5.732463652170054,
+   "reference": 1.0734741555299934,
+   "shift_over_tol": 108.5
+  }
+ },
+ "max_shift_over_tol": 5772.13,
+ "moves_a_key_beyond_tol": true
+}

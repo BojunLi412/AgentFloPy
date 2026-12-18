@@ -1,0 +1,16 @@
+{
+  "trap": "trap3_extinction_depth_6ft_used_as_6m",
+  "kwargs": {
+    "ext_ft_as_m": true
+  },
+  "answer": {
+    "K_m_per_d": null,
+    "note": "no K in [2.5, 100] m/d reproduces the observed head: (2.5, 100.0, -0.09696765519596084, -4.070586015522007)"
+  },
+  "reference": {
+    "K_m_per_d": 3.9951255634791627
+  },
+  "shift": {
+    "K_rel": null
+  }
+}

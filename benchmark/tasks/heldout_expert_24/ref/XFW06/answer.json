@@ -1,0 +1,7 @@
+{
+  "k_fault_ft_per_d": 0.020321,
+  "calibration_rmse_ft": 0.1496,
+  "spring_flow_ss_cfs": 1.2272,
+  "spring_flow_2yr_cfs": 1.1042,
+  "mw5_drawdown_2yr_ft": 1.3505
+}

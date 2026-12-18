@@ -1,0 +1,39 @@
+{
+ "trap": "2_objective_definition",
+ "type": "objective_definition",
+ "what": "Plain sum of squared residuals (heads in m, gain in L/s) instead of residuals divided by their standard deviations.",
+ "keys": {
+  "phi_min": {
+   "trap": 1.0775772543120115,
+   "reference": 13.064694531186076,
+   "shift_over_tol": 22.94
+  },
+  "k_sand_m_per_d": {
+   "trap": 7.8664792963519865,
+   "reference": 7.865114115571065,
+   "shift_over_tol": 0.01
+  },
+  "k_gravel_m_per_d": {
+   "trap": 54.40146743328438,
+   "reference": 46.94068989442854,
+   "shift_over_tol": 5.3
+  },
+  "recharge_mm_per_yr": {
+   "trap": 228.18798600261985,
+   "reference": 219.60677411100025,
+   "shift_over_tol": 1.95
+  },
+  "head_b08_pred_m": {
+   "trap": 26.37312708956245,
+   "reference": 26.294671102337905,
+   "shift_over_tol": 2.62
+  },
+  "river_gain_pred_L_per_s": {
+   "trap": 23.877144350958144,
+   "reference": 23.38573347168752,
+   "shift_over_tol": 1.05
+  }
+ },
+ "max_shift_over_tol": 22.94,
+ "moves_a_key_beyond_tol": true
+}

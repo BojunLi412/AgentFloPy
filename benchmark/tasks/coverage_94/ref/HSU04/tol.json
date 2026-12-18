@@ -1,0 +1,1 @@
+{"capture_mean": ["abs", 0.03], "capture_p10": ["abs", 0.03], "capture_p90": ["abs", 0.03], "prob_capture_over_70pct": ["abs", 0.04], "drawdown_n2_mean_m": ["rel", 0.04], "drawdown_n2_p95_m": ["rel", 0.04]}

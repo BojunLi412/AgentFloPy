@@ -1,0 +1,31 @@
+{
+ "trap": "produced temperature taken as the arithmetic mean of the two layer cells instead of flow-weighted",
+ "kwargs": {
+  "weighting": "mean"
+ },
+ "keys": {
+  "produced_temp_10yr_C": {
+   "value": 9.862347682247776,
+   "ref": 9.842391761859606,
+   "shift": 0.01995592038817051,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 0.06651973462723504
+  },
+  "time_below_11p5C_d": {
+   "value": 243.26803098868353,
+   "ref": 169.20931998671315,
+   "shift": 74.05871100197038,
+   "tol": [
+    "rel",
+    0.1
+   ],
+   "tol_abs": 16.920931998671318,
+   "shift_over_tol": 4.3767512928830214
+  }
+ },
+ "any_key_outside_tol": true
+}

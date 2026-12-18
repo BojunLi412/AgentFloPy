@@ -1,0 +1,41 @@
+{
+ "what": "after 2028 the flow is still divided by the whole basin area (6000 m2) although it is applied to the northern 3000 m2 only",
+ "keys": {
+  "temp_mw1_permit_C": {
+   "reference": 15.1587,
+   "trap": 13.8528,
+   "shift_in_tol": -6.53
+  },
+  "temp_change_mw1_C": {
+   "reference": -2.0143,
+   "trap": -1.114,
+   "shift_in_tol": 9.0
+  },
+  "infiltrated_winter_1000m3": {
+   "reference": 547.5,
+   "trap": 354.78,
+   "shift_in_tol": -11.73
+  },
+  "heat_delivered_change_MWh": {
+   "reference": -2692.0437,
+   "trap": -985.0182,
+   "shift_in_tol": 21.14
+  },
+  "head_change_basin_march_m": {
+   "reference": 1.4998,
+   "trap": 1.5102,
+   "shift_in_tol": 0.17
+  },
+  "river_volume_change_1000m3": {
+   "reference": -28.2713,
+   "trap": 15.4404,
+   "shift_in_tol": 25.77
+  },
+  "heat_stored_site_change_MWh": {
+   "reference": -5564.4333,
+   "trap": -4688.557,
+   "shift_in_tol": 3.15
+  }
+ },
+ "max_abs_shift_in_tol": 25.77
+}

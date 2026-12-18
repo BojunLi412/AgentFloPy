@@ -1,0 +1,14 @@
+{
+ "trap": "sign_convention",
+ "description": "well rate entered as +60 m3/d (injection of clean water) instead of -60 m3/d (extraction): the solute is pushed away from the well cell",
+ "keys": {
+  "conc_well_mg_per_L": {
+   "reference": 49.89293055863937,
+   "trap": 0.04548353846275768,
+   "shift": -49.84744702017662,
+   "tolerance": 2.993575833518362,
+   "shift_over_tol": 16.65147295152724
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

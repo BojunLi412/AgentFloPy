@@ -1,0 +1,17 @@
+{
+  "T1_no_time_conversion": {
+    "channel_leakage_m3_per_d": 100.56,
+    "discharge_to_lake_m3_per_s": 100.01,
+    "head_obs_well_m": 15.16
+  },
+  "T2_cfact_area": {
+    "channel_leakage_m3_per_d": 7.06,
+    "discharge_to_lake_m3_per_s": 7.02,
+    "head_obs_well_m": 6.64
+  },
+  "T3_wide_channel_no_cxs": {
+    "channel_leakage_m3_per_d": 2.53,
+    "discharge_to_lake_m3_per_s": 2.51,
+    "head_obs_well_m": 2.21
+  }
+}

@@ -1,0 +1,85 @@
+{
+ "answer": {
+  "pw2_months_to_250": 38.355,
+  "pw2_chloride_dec2034_mgL": 1855.614,
+  "pw1_chloride_dec2034_mgL": 716.688,
+  "blend_chloride_dec2034_mgL": 982.268,
+  "ow5_chloride_dec2034_mgL": 9113.131
+ },
+ "diagnostics": {
+  "mf6_seconds": 18.7,
+  "flow_max_pct_discrepancy": 0.0,
+  "pw2_mass_balance_max_rel_diff (MWT concentration vs sum(q c)/sum(q) of its connections)": 1.2630244856101164e-05,
+  "head_min_m": -1.243932689258743,
+  "head_max_m": 2.204769186656506,
+  "well_chloride_each_december": {
+   "PW-1": [
+    28.3,
+    28.6,
+    30.0,
+    53.4,
+    145.0,
+    286.5,
+    425.5,
+    561.1,
+    652.7,
+    716.7
+   ],
+   "PW-2": [
+    148.5,
+    169.8,
+    188.0,
+    323.4,
+    451.7,
+    759.4,
+    1106.4,
+    1435.6,
+    1676.8,
+    1855.6
+   ],
+   "PW-3": [
+    8323.3,
+    8443.0,
+    8470.2,
+    9399.7,
+    9756.9,
+    9756.9,
+    9756.9,
+    9756.9,
+    9756.9,
+    9756.9
+   ],
+   "PW-4": [
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0,
+    30.0
+   ]
+  },
+  "rates_dec2034_m3d": [
+   -785.5,
+   -1023.4,
+   0.0,
+   -719.5
+  ],
+  "pw4_cell_row_col_1based": [
+   16,
+   28
+  ],
+  "plain_mean_screen_cells_dec2034": {
+   "1": 720.7146423500001,
+   "2": 1696.0948853250002,
+   "3": 11333.81288675,
+   "4": 29.999999770000002
+  },
+  "blend_plain_mean_of_wells_dec2034": 867.4339205240889,
+  "blend_rate_weighted_of_cell_means_dec2034": 918.9532584641888,
+  "workflow_seconds": 20.2
+ }
+}

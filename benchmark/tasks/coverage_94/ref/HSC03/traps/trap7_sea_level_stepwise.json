@@ -1,0 +1,27 @@
+{
+ "what": "sea level held constant for 5 years after each table value instead of linear interpolation",
+ "keys": {
+  "toe_2025_m": {
+   "reference": 222.5382,
+   "trap": 222.5382,
+   "shift_in_tol": 0.0
+  },
+  "toe_shift_2100_m": {
+   "reference": 59.659,
+   "trap": 54.5058,
+   "shift_in_tol": -1.03
+  },
+  "canal_flow_change_m3d": {
+   "reference": 0.309,
+   "trap": 0.2752,
+   "shift_in_tol": -2.19
+  },
+  "salt_mass_increase_t": {
+   "reference": 7.8375,
+   "trap": 7.1546,
+   "shift_in_tol": -1.45
+  }
+ },
+ "max_abs_shift_in_tol": 2.19,
+ "max_flow_budget_discrepancy_pct": 0.0
+}

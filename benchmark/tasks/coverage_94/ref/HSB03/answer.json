@@ -1,0 +1,8 @@
+{
+ "compaction_total_mm": 334.458,
+ "compaction_aquitard_mm": 230.342,
+ "compaction_after_2008_low_mm": 23.066,
+ "days_to_150mm": 3440.212,
+ "verified": true,
+ "issues": []
+}

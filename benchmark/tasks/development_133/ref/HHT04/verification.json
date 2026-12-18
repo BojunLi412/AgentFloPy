@@ -1,0 +1,21 @@
+{
+ "ref": {
+  "pumped_temp_60d_C": 13.245334572470622,
+  "pumped_temp_120d_C": 14.265652042786032
+ },
+ "dt0.5": {
+  "pumped_temp_60d_C": 13.250867991530917,
+  "pumped_temp_120d_C": 14.26864557251924
+ },
+ "upstream": {
+  "pumped_temp_60d_C": 13.274328860437613,
+  "pumped_temp_120d_C": 14.290333947864642
+ },
+ "dx1.667": {
+  "pumped_temp_60d_C": 13.222235183662582,
+  "pumped_temp_120d_C": 14.237213401153966
+ },
+ "flow_weighted_cells_120d_C": 14.26565612446634,
+ "river_leakage_m3_per_d": 2300.4232675287813,
+ "well_rate_m3_per_d": 4320.0
+}

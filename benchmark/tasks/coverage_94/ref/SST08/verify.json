@@ -1,0 +1,18 @@
+{
+ "reference": {
+  "head_between_wells_m": 36.58997589626274,
+  "head_north_obs_m": 36.98974705994472
+ },
+ "series_solution": {
+  "head_between_wells_m": 36.592115590925,
+  "head_north_obs_m": 36.98966190714405
+ },
+ "max_abs_diff_series_m": 0.0021396946622544988,
+ "refined_x3": {
+  "head_between_wells_m": 36.59189144064986,
+  "head_north_obs_m": 36.98967103337491
+ },
+ "max_abs_diff_refined_x3_m": 0.0019155443871170519,
+ "max_abs_diff_default_solver_m": 0.0017330236032435664,
+ "max_abs_diff_convertible_cells_m": 0.0
+}

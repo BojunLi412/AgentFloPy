@@ -1,0 +1,55 @@
+{
+ "trap": "T2_decay_keyword_missing",
+ "trap_type": "mf6_behavior",
+ "description": "DECAY array given without FIRST_ORDER_DECAY in MST: MF6 only warns and simulates no denitrification",
+ "variant": {
+  "no_decay_kw": true
+ },
+ "keys": {
+  "seepage_nitrate_fw_mgN_per_L": {
+   "value": 15.066002158913777,
+   "shift": 4.6463817270574985,
+   "shift_over_tol": 11.148154957861875
+  },
+  "creek_inflow_nitrate_fw_mgN_per_L": {
+   "value": 14.192841243136675,
+   "shift": 8.519567365791936,
+   "shift_over_tol": 30.034042247857588
+  },
+  "pw1_nitrate_mgN_per_L": {
+   "value": 17.80039570518382,
+   "shift": 4.14693724154316,
+   "shift_over_tol": 6.074559427688608
+  },
+  "denitrification_kgN_per_yr": {
+   "value": 0.0,
+   "shift": -3348.651000474967,
+   "shift_over_tol": 19.999999999999996
+  }
+ },
+ "keys_beyond_tol": [
+  "seepage_nitrate_fw_mgN_per_L",
+  "creek_inflow_nitrate_fw_mgN_per_L",
+  "pw1_nitrate_mgN_per_L",
+  "denitrification_kgN_per_yr"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "seepage_nitrate_fw_mgN_per_L": [
+   "rel",
+   0.04
+  ],
+  "creek_inflow_nitrate_fw_mgN_per_L": [
+   "rel",
+   0.05
+  ],
+  "pw1_nitrate_mgN_per_L": [
+   "rel",
+   0.05
+  ],
+  "denitrification_kgN_per_yr": [
+   "rel",
+   0.05
+  ]
+ }
+}

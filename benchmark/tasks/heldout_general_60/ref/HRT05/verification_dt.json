@@ -1,0 +1,14 @@
+{
+ "reference": {
+  "lake_sulfate_30yr_mg_per_L": 794.642085821724,
+  "time_lake_exceeds_600_mg_per_L_yr": 21.371821746412362
+ },
+ "dt15": {
+  "lake_sulfate_30yr_mg_per_L": 794.6473980931453,
+  "time_lake_exceeds_600_mg_per_L_yr": 21.37178594075145
+ },
+ "rel_diff_dt15": {
+  "lake_sulfate_30yr_mg_per_L": 6.6851120976707534e-06,
+  "time_lake_exceeds_600_mg_per_L_yr": -1.6753677498648756e-06
+ }
+}

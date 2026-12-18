@@ -1,0 +1,11 @@
+A flow-through kettle lake sits in an outwash aquifer. Estimate its steady-state level, the outflow over its outlet weir, and its net groundwater exchange, using MODFLOW 6 with the LAK package (model time unit: days).
+
+Model area 3,000 m x 3,000 m (x east, y north, origin at the south-west corner), uniform 50 m grid (60 x 60) and three layers: layer 1 from 40 m (land surface) to 28 m, layer 2 from 28 to 18 m, layer 3 from 18 to 0 m. The sand is uniform with horizontal K = 25 m/d and vertical K = 2.5 m/d; layer 1 is a water-table layer and layers 2 and 3 are confined. The west edge is held at 37.0 m and the east edge at 33.0 m in all layers (constant head); the north and south edges are no-flow. Recharge of 300 mm/yr (365-day year) falls on all land cells.
+
+Lake: it occupies every layer-1 cell whose centre lies within 450 m of (1500, 1500) and, in its deep central part, every layer-2 cell whose centre lies within 300 m of that point. Lake cells are not part of the aquifer. The lake bottom is the top of the first aquifer cell below each lake cell (28 m under the shallow shelf, 18 m in the deep part). The lake exchanges water with the aquifer cell beneath its bottom and with every aquifer cell that shares a side face with a lake cell. The lake floor is covered by 1.5 m of organic silt (vertical K = 0.003 m/d); the lake sides are lined with 0.5 m of sandy sediment (K = 0.05 m/d). For the side connections use 25 m from the aquifer cell centre to the lake face, a face width of 50 m and the full thickness of the aquifer cell.
+
+Water budget: precipitation on the lake 850 mm/yr, open-water evaporation 1,100 mm/yr, a creek delivering 20 L/s. The lake drains through a sharp-crested weir (crest 35.20 m, width 4 m) into a channel that leaves the area; the weir discharge is Q = (2/3)(0.61) w d (2 g d)^0.5, with d the head above the crest.
+
+Report the lake stage (m), the weir outflow (L/s) and the net groundwater inflow to the lake (m3/d, positive into the lake).
+
+Write answer.json with exactly these keys: "lake_stage_m", "outlet_discharge_L_per_s", "net_groundwater_inflow_to_lake_m3_per_d", plus "verified": true|false and "issues": [...] (a list of strings). Use the units given in the key names.

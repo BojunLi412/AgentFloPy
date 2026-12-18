@@ -1,0 +1,16 @@
+{
+  "trap": "trap4_mountain_front_flux_per_cell_not_per_length",
+  "kwargs": {
+    "mf_per_cell": true
+  },
+  "answer": {
+    "K_m_per_d": null,
+    "note": "no K in [2.5, 100] m/d reproduces the observed head: (2.5, 100.0, -2.15244603574185, -4.540769907117134)"
+  },
+  "reference": {
+    "K_m_per_d": 3.9951255634791627
+  },
+  "shift": {
+    "K_rel": null
+  }
+}

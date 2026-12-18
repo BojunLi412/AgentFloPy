@@ -1,0 +1,36 @@
+{
+  "reference": {
+    "recovery_days_to_250mg_L": 61.53497064263257,
+    "mean_cl_recovered_mg_per_L": 105.85406303975812
+  },
+  "dt0.5": {
+    "recovery_days_to_250mg_L": {
+      "value": 62.08234256680295,
+      "rel_change": 0.008895298371868372
+    },
+    "mean_cl_recovered_mg_per_L": {
+      "value": 103.77371878654994,
+      "rel_change": -0.01965294664624085
+    }
+  },
+  "dt2": {
+    "recovery_days_to_250mg_L": {
+      "value": 60.462965941496456,
+      "rel_change": -0.01742106463919252
+    },
+    "mean_cl_recovered_mg_per_L": {
+      "value": 109.93236902183017,
+      "rel_change": 0.03852762817937623
+    }
+  },
+  "d2.5": {
+    "recovery_days_to_250mg_L": {
+      "value": 61.725125757397926,
+      "rel_change": 0.003090195912657355
+    },
+    "mean_cl_recovered_mg_per_L": {
+      "value": 105.68142951141242,
+      "rel_change": -0.0016308635057386408
+    }
+  }
+}

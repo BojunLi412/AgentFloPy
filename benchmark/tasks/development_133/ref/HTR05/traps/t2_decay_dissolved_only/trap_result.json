@@ -1,0 +1,23 @@
+{
+  "kd_fitted_L_per_kg": {
+    "value": 0.3480539365643304,
+    "shift": 3.9779317533295e-06,
+    "rel_shift": 1.1429197604154434e-05,
+    "shift_over_tol": 0.00014286497005193042,
+    "outside_tol": false
+  },
+  "half_life_fitted_yr": {
+    "value": 0.7716724431101104,
+    "shift": -1.4268221317430445,
+    "rel_shift": -0.6489996145832413,
+    "shift_over_tol": 8.112495182290516,
+    "outside_tol": true
+  },
+  "supply_well_exceeds_0p5ug_yr": {
+    "value": 5.864607683642672,
+    "shift": 2.7621305670244567e-05,
+    "rel_shift": 4.709852261653264e-06,
+    "shift_over_tol": 9.419704523306528e-05,
+    "outside_tol": false
+  }
+}

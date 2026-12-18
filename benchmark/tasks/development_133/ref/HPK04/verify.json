@@ -1,0 +1,84 @@
+{
+ "results": {
+  "base": {
+   "cum_mass_to_creek_1975_2030_kg": 349.99397188562335,
+   "peak_conc_gauge_ug_per_L": 7.942772887338764,
+   "_peak_year": 2013.75,
+   "_conc_2030": 2.754630584462325,
+   "_total_mass_to_creek_kg": 387.71766361317754
+  },
+  "grid_12.5m": {
+   "cum_mass_to_creek_1975_2030_kg": 360.0698136938,
+   "peak_conc_gauge_ug_per_L": 8.142709642818954,
+   "_peak_year": 2013.25,
+   "_conc_2030": 2.602455718572271,
+   "_total_mass_to_creek_kg": 394.18767811901813
+  },
+  "dt_0.125yr": {
+   "cum_mass_to_creek_1975_2030_kg": 351.18889761190314,
+   "peak_conc_gauge_ug_per_L": 8.06379646008004,
+   "_peak_year": 2013.75,
+   "_conc_2030": 2.703105437899543,
+   "_total_mass_to_creek_kg": 387.71176951016986
+  },
+  "grid_12.5m_dt_0.125yr": {
+   "cum_mass_to_creek_1975_2030_kg": 361.2569286782824,
+   "peak_conc_gauge_ug_per_L": 8.26560016211505,
+   "_peak_year": 2013.25,
+   "_conc_2030": 2.5468671434803545,
+   "_total_mass_to_creek_kg": 394.18095468010387
+  },
+  "upstream_adv": {
+   "cum_mass_to_creek_1975_2030_kg": 342.49529284520946,
+   "peak_conc_gauge_ug_per_L": 7.316933183679955,
+   "_peak_year": 2012.5,
+   "_conc_2030": 2.7111255781999017,
+   "_total_mass_to_creek_kg": 386.58124906580446
+  },
+  "grid_12.5m_upstream": {
+   "cum_mass_to_creek_1975_2030_kg": 355.4804042718213,
+   "peak_conc_gauge_ug_per_L": 7.786475055761794,
+   "_peak_year": 2012.5,
+   "_conc_2030": 2.608791211362209,
+   "_total_mass_to_creek_kg": 393.4067932260796
+  }
+ },
+ "rel_change_vs_base": {
+  "base": {
+   "cum_mass_to_creek_1975_2030_kg": 0.0,
+   "peak_conc_gauge_ug_per_L": 0.0,
+   "_conc_2030": 0.0,
+   "_total_mass_to_creek_kg": 0.0
+  },
+  "grid_12.5m": {
+   "cum_mass_to_creek_1975_2030_kg": 0.02878861528354941,
+   "peak_conc_gauge_ug_per_L": 0.025172160694522727,
+   "_conc_2030": -0.05524329351035535,
+   "_total_mass_to_creek_kg": 0.016687438084574013
+  },
+  "dt_0.125yr": {
+   "cum_mass_to_creek_1975_2030_kg": 0.0034141323058852237,
+   "peak_conc_gauge_ug_per_L": 0.01523694236986108,
+   "_conc_2030": -0.018704920671908862,
+   "_total_mass_to_creek_kg": -1.5202049225070051e-05
+  },
+  "grid_12.5m_dt_0.125yr": {
+   "cum_mass_to_creek_1975_2030_kg": 0.03218043079993316,
+   "peak_conc_gauge_ug_per_L": 0.04064415278584771,
+   "_conc_2030": -0.07542334066639417,
+   "_total_mass_to_creek_kg": 0.016670097015169003
+  },
+  "upstream_adv": {
+   "cum_mass_to_creek_1975_2030_kg": -0.021425166267904833,
+   "peak_conc_gauge_ug_per_L": -0.07879360426588969,
+   "_conc_2030": -0.01579340856368037,
+   "_total_mass_to_creek_kg": -0.002931036303021957
+  },
+  "grid_12.5m_upstream": {
+   "cum_mass_to_creek_1975_2030_kg": 0.015675791090456036,
+   "peak_conc_gauge_ug_per_L": -0.019677993289486852,
+   "_conc_2030": -0.05294335070652752,
+   "_total_mass_to_creek_kg": 0.014673382584338708
+  }
+ }
+}

@@ -1,0 +1,18 @@
+Minimal evidence for mf6_behavior trap 1 of XSS13 (MF6 6.8.1): which dispersivity spreads solute across the layers
+when the water moves along them.
+
+Vertical section, 1 row x 60 columns x 21 layers (10 ft x 2 ft cells), uniform horizontal flow of 1 ft/d (porosity
+0.25, K 25 ft/d, gradient 0.01). A constant concentration of 1 in the middle layer of the inflow column. After the
+plume is steady the vertical spread at x = 105 ft is measured as the standard deviation of the profile.
+Theory for a transverse dispersivity a: sigma = sqrt(2 a x), i.e. 4.6 ft for a = 0.1 ft and 14.5 ft for a = 1 ft
+(the section is 42 ft thick; a uniform profile has a standard deviation of 12.1 ft).
+
+  case A  ALH 10, ATH1 1, ATV 0.1            (ATH2 not given)
+  case B  ALH 10, ATH1 1, ATH2 0.1, ATV 0.1
+Result: case A spreads the plume exactly like ATH2 = 1 (case C); ATV has no effect on horizontally moving water
+(case D = case B). Only an explicit ATH2 gives the stated vertical transverse dispersivity.
+
+A  ATH1 1, ATV 0.1 (ATH2 default)    std of the vertical profile at x = 105 ft:  11.16 ft   max/min concentration in the profile:        1.7
+B  ATH1 1, ATH2 0.1, ATV 0.1         std of the vertical profile at x = 105 ft:   4.89 ft   max/min concentration in the profile:      352.8
+C  ATH1 1, ATH2 1, ATV 0.1           std of the vertical profile at x = 105 ft:  11.16 ft   max/min concentration in the profile:        1.7
+D  ATH1 1, ATH2 0.1, ATV 1           std of the vertical profile at x = 105 ft:   4.89 ft   max/min concentration in the profile:      352.8

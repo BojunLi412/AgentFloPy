@@ -1,0 +1,25 @@
+{
+ "what": "IW-1 as an ordinary injection of 70 % of the rate with clean water (no mover): the returned water carries no dioxane and all pumped mass counts as removed.",
+ "options": {
+  "mover": false
+ },
+ "answer": {
+  "mass_removed_kg": 14.592387297414572,
+  "c_ew1_15yr_ug_L": 8.925091482004893,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": null
+ },
+ "reference": {
+  "mass_removed_kg": 6.4943,
+  "c_ew1_15yr_ug_L": 15.5581,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": 11.0
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 15.59,
+  "c_ew1_15yr_ug_L": 5.33,
+  "fraction_to_fw2": 0.0,
+  "q_min_m3_per_h": "not computed in this run"
+ },
+ "fails": true
+}

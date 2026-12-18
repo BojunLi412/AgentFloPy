@@ -1,0 +1,108 @@
+{
+ "trap": "T5_sea_face_not_held_at_seawater",
+ "trap_type": "mf6_behavior",
+ "description": "Open-sea face as CHD with a seawater SSM auxiliary but no constant concentration: BUY uses the simulated concentration of the CHD cells, which freshen where groundwater discharges; the face is no longer a seawater column.",
+ "options": {
+  "sea_cnc": false
+ },
+ "answer": {
+  "toe_2024_m": 213.9,
+  "chloride_pumped_2024_mgL": 74.3,
+  "year_pumped_exceeds_250": 2026.62,
+  "chloride_pumped_2039_mgL": 1683.0,
+  "toe_2039_m": 326.3
+ },
+ "shifts": {
+  "toe_2024_m": {
+   "ref": 210.9,
+   "value": 213.9,
+   "shift": 3.0,
+   "shift_over_tol": 0.2,
+   "beyond_tol": false
+  },
+  "chloride_pumped_2024_mgL": {
+   "ref": 62.4,
+   "value": 74.3,
+   "shift": 0.190705,
+   "shift_over_tol": 0.763,
+   "beyond_tol": false
+  },
+  "year_pumped_exceeds_250": {
+   "ref": 2026.83,
+   "value": 2026.62,
+   "shift": 0.21,
+   "shift_over_tol": 0.42,
+   "beyond_tol": false
+  },
+  "chloride_pumped_2039_mgL": {
+   "ref": 1647.3,
+   "value": 1683.0,
+   "shift": 0.021672,
+   "shift_over_tol": 0.271,
+   "beyond_tol": false
+  },
+  "toe_2039_m": {
+   "ref": 324.3,
+   "value": 326.3,
+   "shift": 2.0,
+   "shift_over_tol": 0.1,
+   "beyond_tol": false
+  }
+ },
+ "moves_a_key_beyond_tol": false,
+ "diagnostics": {
+  "cw_every_year": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.1,
+   1.1,
+   7.7,
+   24.1,
+   74.3,
+   175.0,
+   296.9,
+   422.0,
+   544.9,
+   663.6,
+   774.6,
+   885.8,
+   1005.1,
+   1110.8,
+   1222.1,
+   1321.8,
+   1416.5,
+   1504.8,
+   1602.0,
+   1683.0
+  ],
+  "toe_1990_from_ic": -176.0
+ }
+}

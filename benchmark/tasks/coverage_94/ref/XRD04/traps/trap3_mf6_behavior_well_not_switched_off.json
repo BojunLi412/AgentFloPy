@@ -1,0 +1,28 @@
+{
+ "what": "No (empty) WEL PERIOD block for the time after shutdown: the last pumping rate stays in force.",
+ "options": {
+  "shutoff": false
+ },
+ "answer": {
+  "mass_removed_kg": 144.57223825196215,
+  "mass_left_at_shutdown_kg": 1742.6899273896584,
+  "c_ew1_shutdown_ug_L": 361.8694782845617,
+  "c_ew1_rebound_peak_ug_L": 361.8694782845617,
+  "t_compliance_yr": 0.3736164321504003
+ },
+ "reference": {
+  "mass_removed_kg": 144.5722,
+  "mass_left_at_shutdown_kg": 1742.6899,
+  "c_ew1_shutdown_ug_L": 361.8695,
+  "c_ew1_rebound_peak_ug_L": 1769.1383,
+  "t_compliance_yr": null
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 0.0,
+  "mass_left_at_shutdown_kg": 0.0,
+  "c_ew1_shutdown_ug_L": 0.0,
+  "c_ew1_rebound_peak_ug_L": 9.94,
+  "t_compliance_yr": "gives 0.37 where no value exists: fails"
+ },
+ "fails": true
+}

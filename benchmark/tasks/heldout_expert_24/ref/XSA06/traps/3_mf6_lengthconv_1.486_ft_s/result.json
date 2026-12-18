@@ -1,0 +1,47 @@
+{
+ "trap": "3_mf6_lengthconv_1.486_ft_s",
+ "description": "Model in ft and seconds with DFW LENGTH_CONVERSION 1.486 (US Manning constant); MF6 cube-roots LENGTH_CONVERSION, so it must be 3.28081.",
+ "answer": {
+  "headgate_volume_acft": 207.61172057602545,
+  "seepage_volume_acft": 33.48849822773275,
+  "headgate_q_hour72_cfs": 34.8882655944697,
+  "gauge_depth_hour72_ft": 2.48929966811734,
+  "tail_depth_hour72_ft": 0.7274452741090585
+ },
+ "shifts": {
+  "headgate_volume_acft": {
+   "value": 207.61172057602545,
+   "reference": 202.00925719932994,
+   "shift": 0.027733696239313203,
+   "shift_over_tol": 0.9244565413104402
+  },
+  "seepage_volume_acft": {
+   "value": 33.48849822773275,
+   "reference": 29.418410465891448,
+   "shift": 0.13835172252288333,
+   "shift_over_tol": 1.0642440194067948
+  },
+  "headgate_q_hour72_cfs": {
+   "value": 34.8882655944697,
+   "reference": 34.37121221735779,
+   "shift": 0.015043210400673534,
+   "shift_over_tol": 0.7521605200336767
+  },
+  "gauge_depth_hour72_ft": {
+   "value": 2.48929966811734,
+   "reference": 2.1731977631422694,
+   "shift": 0.14545473510796028,
+   "shift_over_tol": 4.848491170265343
+  },
+  "tail_depth_hour72_ft": {
+   "value": 0.7274452741090585,
+   "reference": 0.7341147512842241,
+   "shift": 0.009085060834833226,
+   "shift_over_tol": 0.30283536116110754
+  }
+ },
+ "moved_beyond_tol": [
+  "seepage_volume_acft",
+  "gauge_depth_hour72_ft"
+ ]
+}

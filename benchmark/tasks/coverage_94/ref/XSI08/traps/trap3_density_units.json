@@ -1,0 +1,61 @@
+{
+ "trap": "trap3_density_units",
+ "wrong_setup": "density slope in lb/ft3 per mg/L (1.6/35000) with DENSEREF left at its default 1000",
+ "options": {
+  "density": "denseref_default"
+ },
+ "answer": {
+  "toe_2050_no_barrier_ft": 3063.642,
+  "tds_wells_2050_full_capacity_mgL": 1400.552,
+  "min_injection_afy": 5.0
+ },
+ "reference": {
+  "toe_2050_no_barrier_ft": 3909.506,
+  "tds_wells_2050_full_capacity_mgL": 1128.889,
+  "min_injection_afy": 50.0
+ },
+ "shift_in_units_of_tol": {
+  "toe_2050_no_barrier_ft": -4.33,
+  "min_injection_afy": -4.5,
+  "tds_wells_2050_full_capacity_mgL": 2.41
+ },
+ "mf6_error": null,
+ "runs": [
+  {
+   "q_afy": 0.0,
+   "toe_2050_ft": 3063.641716118584,
+   "tds_wells_2050_mgL": 400.0013566344077,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 150.0,
+   "toe_2050_ft": 0.0,
+   "tds_wells_2050_mgL": 1400.5523773937418,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 75.0,
+   "toe_2050_ft": 486.1717211938773,
+   "tds_wells_2050_mgL": 975.7860010760736,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 35.0,
+   "toe_2050_ft": 1886.4826330210858,
+   "tds_wells_2050_mgL": 409.93436093221794,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 15.0,
+   "toe_2050_ft": 2832.653939423753,
+   "tds_wells_2050_mgL": 400.13234134703094,
+   "flow_max_pct_discrepancy": 0.0
+  },
+  {
+   "q_afy": 5.0,
+   "toe_2050_ft": 2986.1126875141986,
+   "tds_wells_2050_mgL": 400.00755097152717,
+   "flow_max_pct_discrepancy": 0.0
+  }
+ ]
+}

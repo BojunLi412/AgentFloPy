@@ -1,0 +1,43 @@
+{
+ "trap": "1_mf6_behavior_drawdown_obs",
+ "type": "mf6_behavior",
+ "what": "The delivered OBS file asks for DRAWDOWN; MF6 writes IC strt (100 m) minus head, not the change since the pre-test steady state.",
+ "runs": {
+  "drawdown_obs": {
+   "keys": {
+    "phi_min": {
+     "trap": 100145.88342150515,
+     "reference": 101.08992743576825,
+     "shift_over_tol": 24741.53
+    },
+    "k_gravel_m_per_d": {
+     "trap": 180.12010077438347,
+     "reference": 59.88448600855478,
+     "shift_over_tol": 100.39
+    },
+    "streambed_k_m_per_d": {
+     "trap": 0.020000000000000014,
+     "reference": 0.6030534549671361,
+     "shift_over_tol": 16.11
+    },
+    "drawdown_n1_90d_m": {
+     "trap": -0.383982526192,
+     "reference": 0.6885246566999967,
+     "shift_over_tol": 77.88
+    },
+    "depletion_90d_L_per_s": {
+     "trap": 1.4212247912464004,
+     "reference": 21.542064432970466,
+     "shift_over_tol": 46.7
+    },
+    "sens_depletion_to_streambed_k_L_per_s": {
+     "trap": 1.2714075024333304,
+     "reference": 3.430196774828431,
+     "shift_over_tol": 10.49
+    }
+   },
+   "max_shift_over_tol": 24741.53
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

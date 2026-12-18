@@ -1,0 +1,49 @@
+{
+ "trap": "4_exchange_cfact_length",
+ "description": "OLF-GWF CFACT entered as the cell edge length (the CHF-GWF meaning) instead of the cell area.",
+ "answer": {
+  "peak_outflow_cfs": 25.765672910541564,
+  "time_of_peak_min": 63.0,
+  "runoff_depth_in": 1.8965794510813123,
+  "infiltration_depth_in": 0.5334690071434391,
+  "max_depth_outlet_in": 1.594995550582098
+ },
+ "shifts": {
+  "peak_outflow_cfs": {
+   "value": 25.765672910541564,
+   "reference": 17.167404914059517,
+   "shift": 0.5008484415393709,
+   "shift_over_tol": 7.154977736276726
+  },
+  "time_of_peak_min": {
+   "value": 63.0,
+   "reference": 65.0,
+   "shift": 2.0,
+   "shift_over_tol": 1.0
+  },
+  "runoff_depth_in": {
+   "value": 1.8965794510813123,
+   "reference": 0.9516495459808262,
+   "shift": 0.9929389543569693,
+   "shift_over_tol": 33.097965145232315
+  },
+  "infiltration_depth_in": {
+   "value": 0.5334690071434391,
+   "reference": 1.4784225488507798,
+   "shift": 0.6391633720967528,
+   "shift_over_tol": 31.95816860483764
+  },
+  "max_depth_outlet_in": {
+   "value": 1.594995550582098,
+   "reference": 1.2476768569690648,
+   "shift": 0.2783723138511695,
+   "shift_over_tol": 2.319769282093079
+  }
+ },
+ "moved_beyond_tol": [
+  "peak_outflow_cfs",
+  "runoff_depth_in",
+  "infiltration_depth_in",
+  "max_depth_outlet_in"
+ ]
+}

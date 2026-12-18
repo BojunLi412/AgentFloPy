@@ -1,0 +1,31 @@
+{
+ "trap": "trap4b_solver_convergence_variant",
+ "wrong_setup": "IMS with complexity='COMPLEX' and nothing else (head closure 0.1 m)",
+ "options": {
+  "complexity": "COMPLEX"
+ },
+ "answer": {
+  "toe_year40_m": 194.125,
+  "toe_year50_m": 166.682,
+  "cl_mw_year50_mgL": 11215.094
+ },
+ "reference": {
+  "toe_year40_m": 131.528,
+  "toe_year50_m": 176.809,
+  "cl_mw_year50_mgL": 12271.284
+ },
+ "shift_in_units_of_tol": {
+  "toe_year40_m": 9.52,
+  "toe_year50_m": -1.15,
+  "cl_mw_year50_mgL": -0.86
+ },
+ "normal_termination": true,
+ "diag": {
+  "mf6_seconds": 4.8,
+  "flow_max_pct_discrepancy": 60.22,
+  "head_min_m": -0.017793801900861057,
+  "head_max_m": 0.9752574625820608,
+  "conc_min": 1.776072515913967e-25,
+  "conc_max": 18984.193107847947
+ }
+}

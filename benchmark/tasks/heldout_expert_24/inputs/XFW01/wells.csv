@@ -1,0 +1,6 @@
+well_id,x_ft,y_ft,type,unit,screen_top_elev_ft,screen_bottom_elev_ft,radius_ft
+PW-3,4050.0,4050.0,production (new),Upper Sand,72.0,60.0,0.5
+PW-3,4050.0,4050.0,production (new),Lower Sand,40.0,10.0,0.5
+PW-1,2550.0,4850.0,production (existing),Lower Sand,40.0,-60.0,0.5
+MW-1,4550.0,4050.0,monitoring,Upper Sand,70.0,65.0,0.083
+MW-2,4050.0,5050.0,monitoring,Lower Sand,100.0,110.0,0.083

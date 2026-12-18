@@ -1,0 +1,31 @@
+{
+ "what": "MST porosity 0.008, IST porosity 0.22 and bulk density 2100 entered directly with VOLFRAC 0.992 (the most favourable naive choice): the fracture storage becomes 0.008 x 0.008.",
+ "options": {
+  "mst_poro": 0.008,
+  "ist_poro": 0.22,
+  "ist_rhob": 2100.0,
+  "f_im": 0.992
+ },
+ "answer": {
+  "mass_removed_kg": 127.74495921035364,
+  "mass_left_at_shutdown_kg": 1737.3250452134275,
+  "c_ew1_shutdown_ug_L": 360.11092816775334,
+  "c_ew1_rebound_peak_ug_L": 1787.8557615981763,
+  "t_compliance_yr": null
+ },
+ "reference": {
+  "mass_removed_kg": 144.5722,
+  "mass_left_at_shutdown_kg": 1742.6899,
+  "c_ew1_shutdown_ug_L": 361.8695,
+  "c_ew1_rebound_peak_ug_L": 1769.1383,
+  "t_compliance_yr": null
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 2.33,
+  "mass_left_at_shutdown_kg": 0.1,
+  "c_ew1_shutdown_ug_L": 0.06,
+  "c_ew1_rebound_peak_ug_L": 0.13,
+  "t_compliance_yr": "correct (null)"
+ },
+ "fails": true
+}

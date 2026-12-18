@@ -1,0 +1,11 @@
+{
+  "trap": "Ss = S (storativity not divided by thickness)",
+  "answer": {
+    "s_obs_1d_m": 0.9825769310847662,
+    "s_obs_10d_m": 1.7435139508338664
+  },
+  "reference": {
+    "s_obs_1d_m": 2.0433884319192055,
+    "s_obs_10d_m": 2.8131561390315687
+  }
+}

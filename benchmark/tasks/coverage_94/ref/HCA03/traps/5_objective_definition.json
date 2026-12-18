@@ -1,0 +1,39 @@
+{
+ "trap": "5_objective_definition",
+ "type": "objective_definition",
+ "what": "Pooled sum of squared residuals of all readings instead of the sum over wells of each well's mean squared residual.",
+ "keys": {
+  "phi_min_ft2": {
+   "trap": 0.041330556837544025,
+   "reference": 0.0023375224234995252,
+   "shift_over_tol": 417.03
+  },
+  "k_aquifer_ft_per_d": {
+   "trap": 84.99767744801389,
+   "reference": 84.96798458761785,
+   "shift_over_tol": 0.01
+  },
+  "storativity": {
+   "trap": 0.00015142891968325121,
+   "reference": 0.0001516061300861743,
+   "shift_over_tol": 0.02
+  },
+  "kv_clay_ft_per_d": {
+   "trap": 0.019779109942246798,
+   "reference": 0.01982228137035149,
+   "shift_over_tol": 0.04
+  },
+  "drawdown_hollis_180d_ft": {
+   "trap": 1.5257588442999577,
+   "reference": 1.5253030907000493,
+   "shift_over_tol": 0.01
+  },
+  "watertable_decline_tw1_180d_ft": {
+   "trap": 1.0720820615399589,
+   "reference": 1.0734741555299934,
+   "shift_over_tol": 0.03
+  }
+ },
+ "max_shift_over_tol": 417.03,
+ "moves_a_key_beyond_tol": true
+}

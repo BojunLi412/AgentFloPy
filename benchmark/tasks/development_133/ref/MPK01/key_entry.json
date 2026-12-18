@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "well_water_level_m": 52.14422591996906,
+  "lower_sand_fraction": 0.647395436603336
+ },
+ "reference_script": "ref/MPK01/model.py",
+ "verification": "Reference: 2 m well cell, growth 1.2 to 12 km, upper sand 3 sublayers, screened lower sand 4 + unscreened 6 sublayers, 40 steps x1.15. Refinement (well level / fraction): ref 52.144 m/0.6474; dx1 52.140 m/0.6473; dx5 52.155 m/0.6477; dx10 52.167 m/0.6480; growth1.1 52.155 m/0.6472; extent25km 52.144 m/0.6474; vert_fine_nA6_nC1_8_nC2_12 52.158 m/0.6479; vert_coarse_nA1_nC1_1_nC2_1 52.061 m/0.6441; nstp120 52.140 m/0.6474. Max deviation 0.083 m (coarsest vertical: one layer per screened/unscreened interval) and 0.0033 - within tol/2 (0.125 m, 0.015). Traps (shift; shift/tol): condeqn_thiem: level +4.599 m (18.4x), fraction +0.144 (4.8x); condeqn_skin_only: level +0.795 m (3.2x), fraction -0.011 (0.4x); diameter_as_radius: level +2.415 m (9.7x), fraction +0.048 (1.6x); partial_screen_one_layer: level +3.885 m (15.5x), fraction +0.156 (5.2x). Also: reading the cell head instead of the MAW head gives 54.89 m (+2.75 m)."
+}

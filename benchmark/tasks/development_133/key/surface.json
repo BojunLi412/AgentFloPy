@@ -1,0 +1,81 @@
+{
+  "ESW01": {
+    "answer": {
+      "depth_upstream_ft": 5.10642718207022,
+      "depth_10000ft_upstream_of_dam_ft": 8.435944615177249
+    },
+    "reference_script": "ref/ESW01/model.py",
+    "verification": "Analytical limit: normal depth from Manning in ft units (Q = 1.486/n W y^(5/3) S^0.5) = 5.10638 ft vs model 5.10643 ft (upstream cell). Independent RK45 integration of the steady diffusive-wave profile dH/dx = -Sf from H = 112.0 ft at the last cell centre: depth 10,000 ft upstream 8.4311 ft vs model 8.4359 ft (0.06 %). Grid refinement 300 -> 600 cells: 5.10642 / 8.43451 ft (changes 0.0001 % and 0.017 %, << tol/2). Trap runs (ref/ESW01/traps/): T1_no_length_conversion: depth_upstream_ft: 6.47627 vs 5.10643 (13.413 x tol); depth_10000ft_upstream_of_dam_ft: 8.88424 vs 8.43594 (3.54271 x tol)."
+  },
+  "ESW02": {
+    "answer": {
+      "q_out_5min_L_per_s_per_m": 1.1937252427602907,
+      "time_to_90pct_equilibrium_min": 7.41830390433789
+    },
+    "reference_script": "ref/ESW02/model.py",
+    "verification": "Kinematic-wave closed form (q = S^0.5/n (i t)^(5/3) for t < te): q(5 min) = 1.193725 L/s/m vs model 1.193725 (exact, outlet influence has not reached the rising limb); kinematic t90 = 0.9^0.6 te = 7.314 min vs model 7.418 min (difference = diffusive-wave outlet effect). Refinement: dx 1 m dt 1 s -> 7.390 min (-0.4 %), dx 0.5 m dt 1 s -> 7.352 min (-0.9 %, < tol/2 = 2 %); q(5 min) unchanged. Grid and time step are specified in the text. Trap runs (ref/ESW02/traps/): T1_no_sto: q_out_5min_L_per_s_per_m: 2.5 vs 1.19373 (36.4761 x tol); time_to_90pct_equilibrium_min: 0.0333333 vs 7.4183 (24.8877 x tol)."
+  },
+  "ESW03": {
+    "answer": {
+      "depth_outfall_cell_m": 0.6391062969741554,
+      "depth_at_x2525m_m": 1.2714030194773756
+    },
+    "reference_script": "ref/ESW03/model.py",
+    "verification": "Analytical limit: outfall cell depth 0.639106 m vs critical depth (q^2/g)^(1/3) = 0.639034 m (0.01 %). Normal depth 1.5814 m reached upstream. Depth at x = 2525 m: 1.2714 m (50 m grid, as specified) vs 1.2916 (25 m), 1.3043 (10 m) and steady diffusive-wave ODE from yc at the last centre 1.3018 m; the grid is fixed in the text, so the reference is exact for that grid (difference to the ODE 2.3 %). Trap runs (ref/ESW03/traps/): T1_zdg_outlet: depth_outfall_cell_m: 1.58144 vs 0.639106 (73.7231 x tol); depth_at_x2525m_m: 1.58144 vs 1.2714 (8.12857 x tol)."
+  },
+  "MSW01": {
+    "answer": {
+      "channel_leakage_m3_per_d": 5377.898171263143,
+      "discharge_to_lake_m3_per_s": 0.18775580820297288,
+      "head_obs_well_m": 10.378006644991581
+    },
+    "reference_script": "ref/MSW01/model.py",
+    "verification": "Mass balance: leakage from the CHF budget (FLW - CHD) 5377.898 m3/d = CHF listing exchange term 5377.898 = GWF listing (CHD out 6144.496 - RCH 766.598) 5377.898 m3/d. Independent recomputation of every exchange flow from saved stage/head with q = (K/b) L (W + 2 d_ups)(stage - h): 5377.898 m3/d. Manning check in the upstream cell: Q = 0.2485 m3/s vs inflow 0.25 (leakage of cell 1). Grid sensitivity (25-m GWF and channel cells; grid is fixed in the text): leakage 5309.8 (-1.3 %), discharge 0.18854 (+0.4 %), head 10.4058 (+0.028 m). Trap runs (ref/MSW01/traps/): T1_no_time_conversion: channel_leakage_m3_per_d: 21602.3 vs 5377.9 (100.562 x tol); discharge_to_lake_m3_per_s: -2.70471e-05 vs 0.187756 (100.014 x tol); head_obs_well_m: 11.136 vs 10.378 (15.1606 x tol) | T2_cfact_area: channel_leakage_m3_per_d: 6517.43 vs 5377.9 (7.06309 x tol); discharge_to_lake_m3_per_s: 0.174567 vs 0.187756 (7.02459 x tol); head_obs_well_m: 10.7099 vs 10.378 (6.63761 x tol) | T3_wide_channel_no_cxs: channel_leakage_m3_per_d: 4970.03 vs 5377.9 (2.52805 x tol); discharge_to_lake_m3_per_s: 0.192476 vs 0.187756 (2.51427 x tol); head_obs_well_m: 10.2675 vs 10.378 (2.2099 x tol)."
+  },
+  "MSW02": {
+    "answer": {
+      "peak_outflow_L_per_s": 266.7519915207173,
+      "infiltration_volume_0_3h_m3": 455.7619
+    },
+    "reference_script": "ref/MSW02/model.py",
+    "verification": "Volume balance: rain 1000.0 m3 = runoff 544.248 + infiltration 455.762 (+ residual -0.010 m3). Time-step refinement 10 s -> 5 s: peak 267.25 vs 266.75 L/s (+0.19 %), infiltration 455.41 vs 455.76 m3 (-0.08 %). Grid refinement 10 m -> 5 m (grid fixed in the text): peak 270.80 (+1.5 %), infiltration 451.30 (-1.0 %). Trap runs (ref/MSW02/traps/): T1_no_olf_sto: peak_outflow_L_per_s: 289.973 vs 266.752 (2.90165 x tol); infiltration_volume_0_3h_m3: 308.723 vs 455.762 (10.7541 x tol) | T2_rain_not_stopped: peak_outflow_L_per_s: 300.677 vs 266.752 (4.23923 x tol); infiltration_volume_0_3h_m3: 1318.6 vs 455.762 (63.1058 x tol) | T3_gwf_confined_storage: peak_outflow_L_per_s: 400.24 vs 266.752 (16.6807 x tol); infiltration_volume_0_3h_m3: 109.797 vs 455.762 (25.303 x tol)."
+  },
+  "MSW03": {
+    "answer": {
+      "peak_inflow_to_lake_m3_per_s": 350.6080782915524,
+      "time_of_peak_h": 19.200441767972322
+    },
+    "reference_script": "ref/MSW03/model.py",
+    "verification": "Time-step refinement 0.1 h -> 0.05 h: peak 351.76 vs 350.61 m3/s (+0.33 %), time of peak 19.13 vs 19.20 h; grid 200 m -> 100 m: 350.97 m3/s, 19.24 h. Base-flow check: model depth in cell 1 at t = 0 (1.58249 m) equals the normal depth of 30 m3/s from an independent segment-wise conveyance sum A_i R_i^(2/3)/n_i (1.58247 m). Volume balance over 73 h: FLW in 3.186e7 m3 = CHD out 3.186e7 m3, storage in = out 8.756e6 m3. Trap runs (ref/MSW03/traps/): T1_no_time_conversion: peak_inflow_to_lake_m3_per_s: 30 vs 350.608 (45.7217 x tol); time_of_peak_h: 72 vs 19.2004 (105.599 x tol) | T2_no_sto_steady: peak_inflow_to_lake_m3_per_s: 399.229 vs 350.608 (6.93382 x tol); time_of_peak_h: 12.0833 vs 19.2004 (14.2342 x tol) | T3_uniform_main_channel_n: peak_inflow_to_lake_m3_per_s: 374.446 vs 350.608 (3.3995 x tol); time_of_peak_h: 16.2902 vs 19.2004 (5.82046 x tol)."
+  },
+  "MSW04": {
+    "answer": {
+      "peak_discharge_m3_per_s": 10.33312724311645
+    },
+    "reference_script": "ref/MSW04/model.py",
+    "verification": "Time-step convergence: peak 10.3496 (1 s), 10.3331 (2 s, reference), 10.2844 (5 s), 10.2055 (10 s) m3/s; first-order Richardson extrapolation to dt -> 0 gives 10.366 m3/s (reference within 0.32 %, tol/2 = 1.5 %). Volume balance: rain 19,440 m3 = outflow 18,526 + storage left 914 m3. Grid sensitivity: 10-m cells give 12.12 m3/s (+17 %), so the 20-m grid is fixed in the text; the reference is exact for that grid. Trap runs (ref/MSW04/traps/): T1_rain_not_stopped: peak_discharge_m3_per_s: 16.2 vs 10.3331 (18.9258 x tol) | T2_coarse_time_step_60s: peak_discharge_m3_per_s: 9.54409 vs 10.3331 (2.54533 x tol)."
+  },
+  "HSW01": {
+    "answer": {
+      "net_channel_to_aquifer_volume_0_10d_m3": 61154.511674596244,
+      "max_head_rise_obs_well_m": 0.07212328034270676
+    },
+    "reference_script": "ref/HSW01/model.py",
+    "verification": "Volume check: net channel->aquifer volume 0-10 d from the CHF budget (FLW - CHD + storage release) 61154.51 m3 = GWF listing cumulative CHF-GWF exchange minus the 1-d spin-up (64425.76 - 3271.25 = 61154.51 m3). Time-step refinement 0.02 d -> 0.01 d: 61153.88 m3 (-0.001 %), head rise 0.07216 vs 0.07212 m. Grid sensitivity (50-m cells; grid is fixed in the text): 60367 m3 (-1.3 %), 0.0779 m (+0.006 m). Trap runs (ref/HSW01/traps/): T1_no_time_conversion: net_channel_to_aquifer_volume_0_10d_m3: 7.79606e+06 vs 61154.5 (2529.63 x tol); max_head_rise_obs_well_m: 115.4 vs 0.0721233 (11532.8 x tol) | T2_cfact_area: net_channel_to_aquifer_volume_0_10d_m3: 135767 vs 61154.5 (24.4011 x tol); max_head_rise_obs_well_m: 0.417275 vs 0.0721233 (34.5152 x tol) | T3_gwf_confined_storage: net_channel_to_aquifer_volume_0_10d_m3: 44266.7 vs 61154.5 (5.523 x tol); max_head_rise_obs_well_m: 2.24199 vs 0.0721233 (216.986 x tol) | T4_no_steady_spinup: net_channel_to_aquifer_volume_0_10d_m3: 74034.5 vs 61154.5 (4.21229 x tol); max_head_rise_obs_well_m: 0.150444 vs 0.0721233 (7.83206 x tol)."
+  },
+  "HSW02": {
+    "answer": {
+      "soil_vertical_K_m_per_d": 0.2011132384036032
+    },
+    "reference_script": "ref/HSW02/model.py",
+    "verification": "Forward run at the fitted K = 0.20111 m/d gives 2649.89 m3 vs observed 2650 (bisection in log K, 18 runs, history in ref/HSW02/calibration_history.json). Volume balance: rain 7440.0 m3 = outflow 2649.89 + infiltration 4790.14 (surface storage in = out). Re-calibration with 5-s time steps: K = 0.20121 (+0.05 %); on a 10-m grid (grid is fixed in the text): K = 0.20307 (+0.97 %); both < tol/2 = 2.5 %. Trap runs (ref/HSW02/traps/): T1_no_olf_sto: fitted K 0.255951 vs 0.201113 m/d, rel shift 0.272671 = 5.45342 x tol | T2_rain_not_stopped: fitted K 2.95966 vs 0.201113 m/d, rel shift 13.7164 = 274.328 x tol | T3_gwf_confined_storage: no K in [0.01, 1e4] m/d (doubling scan, stopping at the first failed run) reproduces V_obs=2650.0 m3; simulated volumes span 7386.9023..7396.3418 (shift > tol) | T4_cfact_one_not_area: fitted K 80.4398 vs 0.201113 m/d, rel shift 398.973 = 7979.45 x tol."
+  },
+  "HSW03": {
+    "answer": {
+      "max_depth_at_inlet_m": 0.24390663693498915,
+      "duration_depth_above_5cm_min": 36.25666822635448
+    },
+    "reference_script": "ref/HSW03/model.py",
+    "verification": "Time-step convergence: max depth 0.243907 (5 s, reference) / 0.244114 (2.5 s) / 0.244237 (1 s) m (0.14 %); duration above 5 cm 36.257 / 36.195 / 36.157 min (0.10 min < tol/2). Volume balance: rain 272.0 m3 = inlet outflow 267.03 + surface storage left 4.97 m3. Inlet rating check: CDB outflow equals sqrt(g) 0.6 d^1.5 at every step (max difference 3.9e-5 m3/s). Mesh refinement to 5-m squares (mesh is fixed in the text): 0.2496 m, 34.94 min. Trap runs (ref/HSW03/traps/): T1_hyetograph_ts_linear: max_depth_at_inlet_m: 0.227063 vs 0.243907 (2.30196 x tol); duration_depth_above_5cm_min: 33.9756 vs 36.2567 (4.56217 x tol) | T2_rain_not_stopped: max_depth_at_inlet_m: 0.271459 vs 0.243907 (3.76543 x tol); duration_depth_above_5cm_min: inf vs 36.2567 (inf x tol) | T3_zdg_inlet: max_depth_at_inlet_m: 0.178593 vs 0.243907 (8.92608 x tol); duration_depth_above_5cm_min: 29.9637 vs 36.2567 (12.5858 x tol) | T4_one_step_per_period: max_depth_at_inlet_m: 0.213805 vs 0.243907 (4.11378 x tol); duration_depth_above_5cm_min: inf vs 36.2567 (inf x tol)."
+  }
+}

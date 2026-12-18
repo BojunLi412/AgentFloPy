@@ -1,0 +1,140 @@
+{
+ "reference": {
+  "phi_min_m2": 0.15101064401288278,
+  "specific_yield": 0.1179652286781074,
+  "recharge_fraction": 0.20983559873601146,
+  "head_ow2_end_2022_m": 61.659012980572
+ },
+ "identifiability": {
+  "sd_transformed": [
+   0.006660605705730353,
+   0.0010444338823669297
+  ],
+  "corr": [
+   [
+    0.9999999999999999,
+    0.8943599242423343
+   ],
+   [
+    0.8943599242423343,
+    1.0000000000000002
+   ]
+  ],
+  "cond_JTJ": 211.335820096456
+ },
+ "extra": {
+  "nfev": 37,
+  "nobs": 144,
+  "head_ow2_end_2021_m": 62.410970125377,
+  "head_ow2_steady_m": 62.006964813537,
+  "min_head_ow2_2022_m": 61.502035049629
+ },
+ "multistart": [
+  {
+   "start": [
+    0.025,
+    0.06
+   ],
+   "phi_min_m2": 0.15101065307891498,
+   "specific_yield": 0.11796534130818527,
+   "recharge_fraction": 0.20983562766169614,
+   "head_ow2_end_2022_m": 61.659013823541
+  },
+  {
+   "start": [
+    0.34,
+    0.48
+   ],
+   "phi_min_m2": 0.15101066902479054,
+   "specific_yield": 0.11796552249401573,
+   "recharge_fraction": 0.20983567853792925,
+   "head_ow2_end_2022_m": 61.659015271576
+  },
+  {
+   "start": [
+    0.03,
+    0.45
+   ],
+   "phi_min_m2": 0.15101065248336254,
+   "specific_yield": 0.11796533467285472,
+   "recharge_fraction": 0.2098356257638446,
+   "head_ow2_end_2022_m": 61.659013761295
+  },
+  {
+   "start": [
+    0.33,
+    0.07
+   ],
+   "phi_min_m2": 0.15101064189181213,
+   "specific_yield": 0.11796519681094768,
+   "recharge_fraction": 0.20983559206169167,
+   "head_ow2_end_2022_m": 61.659012772838
+  },
+  {
+   "start": [
+    0.08,
+    0.15
+   ],
+   "phi_min_m2": 0.15101070868806404,
+   "specific_yield": 0.11796599317294842,
+   "recharge_fraction": 0.20983580407051675,
+   "head_ow2_end_2022_m": 61.659018911715
+  },
+  {
+   "start": [
+    0.25,
+    0.35
+   ],
+   "phi_min_m2": 0.15101065971533337,
+   "specific_yield": 0.11796541637991295,
+   "recharge_fraction": 0.20983564799895657,
+   "head_ow2_end_2022_m": 61.659014423131
+  },
+  {
+   "start": "stated, Nelder-Mead",
+   "phi_min_m2": 0.15101064450621782,
+   "specific_yield": 0.11795901409026863,
+   "recharge_fraction": 0.2098335177519504,
+   "head_ow2_end_2022_m": 61.658954661109,
+   "nfev": 172
+  }
+ ],
+ "optimiser_spread": {
+  "phi_min_m2": 6.467518126607175e-08,
+  "specific_yield": 6.21458783876816e-06,
+  "recharge_fraction": 2.080984061070268e-06,
+  "head_ow2_end_2022_m": 5.831946300105528e-05
+ },
+ "optimiser_spread_over_tol": {
+  "phi_min_m2": 1.4276075634455339e-05,
+  "specific_yield": 0.002634076120738066,
+  "recharge_fraction": 0.0004958605864794891,
+  "head_ow2_end_2022_m": 0.0019439821000351762
+ },
+ "six_steps_per_month_recalibrated": {
+  "answer": {
+   "phi_min_m2": 0.15164411807869785,
+   "specific_yield": 0.11841515572753535,
+   "recharge_fraction": 0.20993657625643802,
+   "head_ow2_end_2022_m": 61.666983457566
+  },
+  "shift_over_tol": {
+   "phi_min_m2": 0.13982989299770346,
+   "specific_yield": 0.1907032497922205,
+   "recharge_fraction": 0.024061103319652197,
+   "head_ow2_end_2022_m": 0.26568256646655186
+  }
+ },
+ "prediction_time_step_halved_fixed_parameters_m": 0.0047764753189980524,
+ "max_head_change_time_step_halved_m": 0.005979722074997085,
+ "mean_recharge_mm_per_yr_2019_2021": 170.5434425242653,
+ "mean_pumping_m3_per_d_2019_2021": 3493.524087591242,
+ "state_check": {
+  "head_range_at_obs_wells_m": [
+   60.460553200388,
+   64.6729386463
+  ],
+  "layer_top_m": 70.0,
+  "layer_bottom_m": 10.0
+ }
+}

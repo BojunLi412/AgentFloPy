@@ -1,0 +1,44 @@
+{
+ "variant": "iconvert0",
+ "trap": "STO ICONVERT left at 0 (water-table aquifer given confined storage only)",
+ "trap_type": "storage_setting",
+ "keys": {
+  "rise_centre_40d_m": {
+   "reference": 4.120207750384253,
+   "trap_value": 1.1507625588892836,
+   "abs_shift": -2.9694451914949695,
+   "rel_shift": -0.7207027828191521,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 24.02342609397174
+  },
+  "rise_obs160_120d_m": {
+   "reference": 0.3231495306680543,
+   "trap_value": 0.011276270282586154,
+   "abs_shift": -0.31187326038546814,
+   "rel_shift": -0.9651051008513785,
+   "tol": [
+    "rel",
+    0.05
+   ],
+   "shift_over_tol": 19.30210201702757
+  }
+ },
+ "keys_outside_tol": [
+  "rise_centre_40d_m",
+  "rise_obs160_120d_m"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "peak_rise_centre_m": 18.056765507723945,
+  "t_peak_centre_d": 24.0,
+  "rise_obs160_40d_m": 1.0773780741988048,
+  "max_head": 56.056765507723945,
+  "cum_infiltration_m3": 240000.0,
+  "cum_recharge_m3": 190927.77485695545,
+  "cum_rejected_m3": 47999.999999999985,
+  "first_recharge_d": 1.0
+ }
+}

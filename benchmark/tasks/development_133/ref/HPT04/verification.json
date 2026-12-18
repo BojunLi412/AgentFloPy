@@ -1,0 +1,48 @@
+{
+ "reference": {
+  "frac_well": 0.77,
+  "frac_wetland": 0.23,
+  "median_travel_time_well_yr": 6.229638468417494
+ },
+ "no_newton": {
+  "answer": {
+   "frac_well": 0.7575,
+   "frac_wetland": 0.2425,
+   "median_travel_time_well_yr": 6.251750142099121
+  },
+  "diff": {
+   "frac_well": 0.012500000000000067,
+   "frac_wetland": 0.012499999999999983,
+   "median_travel_time_well_yr": 0.022111673681627586
+  }
+ },
+ "lattice_40x40": {
+  "answer": {
+   "frac_well": 0.775,
+   "frac_wetland": 0.225,
+   "median_travel_time_well_yr": 6.24021326582516
+  },
+  "diff": {
+   "frac_well": 0.0050000000000000044,
+   "frac_wetland": 0.0050000000000000044,
+   "median_travel_time_well_yr": 0.010574797407666203
+  }
+ },
+ "maw_connection_flows_m3d": {
+  "node_2525": -196.3784079152847,
+  "node_12125": -403.2308186626906
+ },
+ "wel_with_maw_connection_split": {
+  "f_upper": 0.32751065062162943,
+  "answer": {
+   "frac_well": 0.77,
+   "frac_wetland": 0.23,
+   "median_travel_time_well_yr": 6.229638467303028
+  },
+  "diff": {
+   "frac_well": 0.0,
+   "frac_wetland": 0.0,
+   "median_travel_time_well_yr": 1.114465852936064e-09
+  }
+ }
+}

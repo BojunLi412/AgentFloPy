@@ -1,0 +1,15 @@
+{
+ "answer": {
+  "contributing_area_ha": 167.9375,
+  "median_travel_time_yr": 78.76171433108446
+ },
+ "info": {
+  "npart": 7920,
+  "ncap": 2687,
+  "Q_over_R_ha": 172.55905511811025
+ },
+ "rel_shift": {
+  "contributing_area_ha": 0.02574329224075417,
+  "median_travel_time_yr": 1.3645514037690203
+ }
+}

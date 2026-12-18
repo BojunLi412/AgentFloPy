@@ -1,0 +1,30 @@
+{
+ "sea_face_freshwater_equivalent_heads": {
+  "chloride_pumped_year10_mg_per_L": 949.8808019374935,
+  "time_chloride_exceeds_250_yr": 1.542968307686983
+ },
+ "no_ssm_for_sea_chd": {
+  "chloride_pumped_year10_mg_per_L": 1.4269687710055178e-13,
+  "time_chloride_exceeds_250_yr": Infinity
+ },
+ "no_spinup_fresh_initial_aquifer": {
+  "chloride_pumped_year10_mg_per_L": 0.0,
+  "time_chloride_exceeds_250_yr": Infinity
+ },
+ "no_spinup_saline_initial_aquifer": {
+  "chloride_pumped_year10_mg_per_L": 1781.0554316654302,
+  "time_chloride_exceeds_250_yr": 0.0
+ },
+ "threshold_on_tds_not_chloride": {
+  "chloride_pumped_year10_mg_per_L": 507.86301070891744,
+  "time_chloride_exceeds_250_yr": 3.937169755513729
+ },
+ "single_bottom_screen_cell": {
+  "chloride_pumped_year10_mg_per_L": 721.2526148901278,
+  "time_chloride_exceeds_250_yr": 3.080082135523614
+ },
+ "reference": {
+  "chloride_pumped_year10_mg_per_L": 281.5012116500856,
+  "time_chloride_exceeds_250_yr": 7.244403917539041
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "task": "HSS07",
+ "trap": 1,
+ "name": "recharge_internal_source",
+ "trap_type": "mf6_behavior",
+ "description": "RCH written without the IFLOWFACE auxiliary: PRT treats recharge as a source spread inside the cell, the vertical velocity at the water table is zero and particles released there stay on it (they sink only through round-off).",
+ "keys": {
+  "mean_age_pumped_water_yr": {
+   "ref": 141.55766541783223,
+   "value": 141.55766541783223,
+   "shift": 0.0,
+   "tol_abs": 5.662306616713289,
+   "ratio": 0.0
+  },
+  "median_travel_time_yr": {
+   "ref": 118.39925653391822,
+   "value": 615.4885201113307,
+   "shift": 497.08926357741245,
+   "tol_abs": 4.735970261356729,
+   "ratio": 104.96038533717685
+  },
+  "area_100yr_zone_ha": {
+   "ref": 128.5,
+   "value": 0.0,
+   "shift": -128.5,
+   "tol_abs": 7.71,
+   "ratio": 16.666666666666668
+  }
+ },
+ "max_shift_over_tol": 104.96038533717685,
+ "proven": true,
+ "comfortable": true,
+ "note": "same error with particles started at mid-depth of layer 1 instead: {'median_travel_time_yr': 111.514, 'area_100yr_zone_ha': 150.75, '_n_well': 1472, '_status_counts': {5: 4672, 6: 1472}}"
+}

@@ -1,0 +1,3 @@
+{
+ "text": "Closed-form Dupuit solution (recharge on the strip between the canal half-cells, exact piecewise quadratic in h^2): h_max 22.11613 m, q_west 0.28304, q_east 1.19024 m2/d vs MF6 22.11613, 0.28304, 1.19024 (agreement < 1e-5 relative); the 2.5 m and 1.25 m grids match their own closed forms equally well. Trap runs (ref/EFW01/traps/): confined: q_west_m2_per_d 0.283 -> 0.08864 (22.9 x tol)."
+}

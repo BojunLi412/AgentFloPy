@@ -1,0 +1,16 @@
+{
+  "age_supply_well_yr": {
+    "value": 44.410815051595165,
+    "shift": -1.493729300424505,
+    "rel_shift": -0.0325399003848033,
+    "shift_over_tol": 0.6507980076960659,
+    "outside_tol": false
+  },
+  "age_shallow_obs_yr": {
+    "value": 25.036661227679836,
+    "shift": -3.362126172218467,
+    "rel_shift": -0.11838977928439673,
+    "shift_over_tol": 2.3677955856879342,
+    "outside_tol": true
+  }
+}

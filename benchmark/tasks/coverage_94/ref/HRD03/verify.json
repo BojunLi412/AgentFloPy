@@ -1,0 +1,197 @@
+{
+ "reference": {
+  "capture_fraction_gate": 0.5,
+  "median_gate_residence_d": 5.620396024654049,
+  "gate_flow_m3_d": 15.958638378446024,
+  "conc_mp3_ug_L": 165.5217353986396,
+  "_n_through": 24,
+  "_n_gate_cells": 96,
+  "_n_source_cells": 32,
+  "_n_hfb": 56,
+  "_wall_len": {
+   "wing_south": 17.0,
+   "wing_north": 17.0,
+   "gate_side_south": 4.0,
+   "gate_side_north": 4.0
+  },
+  "_runtime_s": 13.083683013916016,
+  "_mp3_cell_1based": 2163,
+  "_head_up_down_gate": [
+   9.04114969705356,
+   8.970546727139318
+  ],
+  "_min_sat_thickness": 7.002913782734815,
+  "_gate_sat_thickness": 8.231295246549815,
+  "_residence_min_max": [
+   4.287798936752608,
+   6.334284508544528
+  ],
+  "_conc_gate_inflow_face": 831.5840074763781,
+  "_conc_behind_wing": 406.8743984410249,
+  "_conc_3m_downstream_of_gate": 165.3332987033111,
+  "_gwt_warnings": []
+ },
+ "grid_0.25m_around_gate": {
+  "keys": {
+   "capture_fraction_gate": 0.5,
+   "median_gate_residence_d": 5.533149528453507,
+   "gate_flow_m3_d": 16.04143821176757,
+   "conc_mp3_ug_L": 173.6237711438567
+  },
+  "rel_change": {
+   "capture_fraction_gate": 0.0,
+   "median_gate_residence_d": -0.015523193706961714,
+   "gate_flow_m3_d": 0.005188402127926979,
+   "conc_mp3_ug_L": 0.04894847027615002
+  },
+  "n_gate_cells": 384
+ },
+ "time_steps_5d": {
+  "keys": {
+   "capture_fraction_gate": 0.5,
+   "median_gate_residence_d": 5.620396023454596,
+   "gate_flow_m3_d": 15.958638380149289,
+   "conc_mp3_ug_L": 165.5217354906334
+  },
+  "rel_change": {
+   "capture_fraction_gate": 0.0,
+   "median_gate_residence_d": -2.1341075897863258e-10,
+   "gate_flow_m3_d": 1.0672997558675831e-10,
+   "conc_mp3_ug_L": 5.557807694986243e-10
+  }
+ },
+ "duration_7300d": {
+  "keys": {
+   "capture_fraction_gate": 0.5,
+   "median_gate_residence_d": 5.620396024654049,
+   "gate_flow_m3_d": 15.958638380149289,
+   "conc_mp3_ug_L": 165.5217354909331
+  },
+  "rel_change": {
+   "capture_fraction_gate": 0.0,
+   "median_gate_residence_d": 0.0,
+   "gate_flow_m3_d": 1.0672997558675831e-10,
+   "conc_mp3_ug_L": 5.575914496804252e-10
+  }
+ },
+ "analytical": {
+  "gate_pore_volume_m3": 88.897988662738,
+  "residence_pore_volume_over_flow_d": 5.57052466222964,
+  "median_particle_residence_d": 5.620396024654049,
+  "conc_ratio_1d_advection_dispersion_decay": 0.18829294824640452,
+  "model_conc_ratio_mp3_over_inflow_face": 0.19904391367620353,
+  "note": "1-D steady solution C/C0 = exp[L/(2 aL) (1 - sqrt(1 + 4 lambda aL / v))] with C0 taken in the cells just upstream of the gate; the model value is higher because C0 is itself lowered by back-dispersion into the gate and the gate flow is not uniform."
+ },
+ "half_life_0.25d": {
+  "keys": {
+   "capture_fraction_gate": 0.5,
+   "median_gate_residence_d": 5.620396024654049,
+   "gate_flow_m3_d": 15.958638378446024,
+   "conc_mp3_ug_L": 1.3326795097356194
+  },
+  "rel_change": {
+   "capture_fraction_gate": 0.0,
+   "median_gate_residence_d": 0.0,
+   "gate_flow_m3_d": 0.0,
+   "conc_mp3_ug_L": -0.9919486132348359
+  }
+ },
+ "half_life_0.5d": {
+  "keys": {
+   "capture_fraction_gate": 0.5,
+   "median_gate_residence_d": 5.620396024654049,
+   "gate_flow_m3_d": 15.958638378446024,
+   "conc_mp3_ug_L": 14.844189758184212
+  },
+  "rel_change": {
+   "capture_fraction_gate": 0.0,
+   "median_gate_residence_d": 0.0,
+   "gate_flow_m3_d": 0.0,
+   "conc_mp3_ug_L": -0.9103187885117703
+  }
+ },
+ "half_life_1.0d": {
+  "keys": {
+   "capture_fraction_gate": 0.5,
+   "median_gate_residence_d": 5.620396024654049,
+   "gate_flow_m3_d": 15.958638378446024,
+   "conc_mp3_ug_L": 80.77564532437053
+  },
+  "rel_change": {
+   "capture_fraction_gate": 0.0,
+   "median_gate_residence_d": 0.0,
+   "gate_flow_m3_d": 0.0,
+   "conc_mp3_ug_L": -0.5119937262025926
+  }
+ },
+ "half_life_1.5d": {
+  "keys": {
+   "capture_fraction_gate": 0.5,
+   "median_gate_residence_d": 5.620396024654049,
+   "gate_flow_m3_d": 15.958638378446024,
+   "conc_mp3_ug_L": 165.5217353986396
+  },
+  "rel_change": {
+   "capture_fraction_gate": 0.0,
+   "median_gate_residence_d": 0.0,
+   "gate_flow_m3_d": 0.0,
+   "conc_mp3_ug_L": 0.0
+  }
+ },
+ "half_life_3.0d": {
+  "keys": {
+   "capture_fraction_gate": 0.5,
+   "median_gate_residence_d": 5.620396024654049,
+   "gate_flow_m3_d": 15.958638378446024,
+   "conc_mp3_ug_L": 390.9172424379357
+  },
+  "rel_change": {
+   "capture_fraction_gate": 0.0,
+   "median_gate_residence_d": 0.0,
+   "gate_flow_m3_d": 0.0,
+   "conc_mp3_ug_L": 1.3617275489316105
+  }
+ },
+ "half_life_6.0d": {
+  "keys": {
+   "capture_fraction_gate": 0.5,
+   "median_gate_residence_d": 5.620396024654049,
+   "gate_flow_m3_d": 15.958638378446024,
+   "conc_mp3_ug_L": 654.2789449274417
+  },
+  "rel_change": {
+   "capture_fraction_gate": 0.0,
+   "median_gate_residence_d": 0.0,
+   "gate_flow_m3_d": 0.0,
+   "conc_mp3_ug_L": 2.95282796758799
+  }
+ },
+ "fixed_adv_upstream": {
+  "keys": {
+   "capture_fraction_gate": 0.5,
+   "median_gate_residence_d": 5.620396024654049,
+   "gate_flow_m3_d": 15.958638378446024,
+   "conc_mp3_ug_L": 176.1333954714359
+  },
+  "rel_change": {
+   "capture_fraction_gate": 0.0,
+   "median_gate_residence_d": 0.0,
+   "gate_flow_m3_d": 0.0,
+   "conc_mp3_ug_L": 0.06411037225557939
+  }
+ },
+ "fixed_dsp_xt3d_off": {
+  "keys": {
+   "capture_fraction_gate": 0.5,
+   "median_gate_residence_d": 5.620396024654049,
+   "gate_flow_m3_d": 15.958638378446024,
+   "conc_mp3_ug_L": 151.7218902478838
+  },
+  "rel_change": {
+   "capture_fraction_gate": 0.0,
+   "median_gate_residence_d": 0.0,
+   "gate_flow_m3_d": 0.0,
+   "conc_mp3_ug_L": -0.08337180079414042
+  }
+ }
+}

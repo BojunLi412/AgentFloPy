@@ -1,0 +1,18 @@
+{
+ "parent_cells_under_child_left_active": {
+  "head_MW1_m": 21.072742737861688,
+  "lake_seepage_m3_per_d": -1411.6377433133684
+ },
+ "no_recharge_in_child_model": {
+  "head_MW1_m": 19.1867096081605,
+  "lake_seepage_m3_per_d": -854.2057495536937
+ },
+ "child_rows_counted_from_south": {
+  "head_MW1_m": 21.088425409125513,
+  "lake_seepage_m3_per_d": -1149.9448146118443
+ },
+ "reference": {
+  "head_MW1_m": 20.164884480427805,
+  "lake_seepage_m3_per_d": -1149.9448132107118
+ }
+}

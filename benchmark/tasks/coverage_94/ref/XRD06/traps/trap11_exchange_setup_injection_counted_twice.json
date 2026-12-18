@@ -1,0 +1,25 @@
+{
+ "what": "The mover delivers 70 % of the pumped water to IW-1 and IW-1 is also given that rate as its own injection rate: 140 % is injected.",
+ "options": {
+  "double_inject": true
+ },
+ "answer": {
+  "mass_removed_kg": 4.734356340501347,
+  "c_ew1_15yr_ug_L": 8.36626087877801,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": null
+ },
+ "reference": {
+  "mass_removed_kg": 6.4943,
+  "c_ew1_15yr_ug_L": 15.5581,
+  "fraction_to_fw2": 0.2,
+  "q_min_m3_per_h": 11.0
+ },
+ "shift_in_units_of_tol": {
+  "mass_removed_kg": 3.39,
+  "c_ew1_15yr_ug_L": 5.78,
+  "fraction_to_fw2": 0.0,
+  "q_min_m3_per_h": "not computed in this run"
+ },
+ "fails": true
+}

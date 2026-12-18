@@ -1,0 +1,34 @@
+{
+ "trap": "2_objective_definition_nondetects",
+ "type": "objective_definition",
+ "what": "Non-detect rows (nd = 1, field holds the reporting limit 0.5 mg/L) used as measured concentrations.",
+ "keys": {
+  "phi_min": {
+   "trap": 173.95188591231388,
+   "reference": 38.87432599369129,
+   "shift_over_tol": 115.82
+  },
+  "alpha_l_m": {
+   "trap": 2.216623918123887,
+   "reference": 2.190963387699003,
+   "shift_over_tol": 0.39
+  },
+  "porosity": {
+   "trap": 0.3090487868827618,
+   "reference": 0.3097978528718606,
+   "shift_over_tol": 0.12
+  },
+  "conc_pb1_day200_mg_per_L": {
+   "trap": 2.35957996456,
+   "reference": 2.35075448631,
+   "shift_over_tol": 0.08
+  },
+  "peak_conc_pb1_mg_per_L": {
+   "trap": 2.93190011398,
+   "reference": 2.95371699467,
+   "shift_over_tol": 0.11
+  }
+ },
+ "max_shift_over_tol": 115.82,
+ "moves_a_key_beyond_tol": true
+}

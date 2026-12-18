@@ -1,0 +1,17 @@
+{
+  "ref_dx50": {
+    "depth_outfall_cell_m": 0.6391062969741554,
+    "depth_at_x2525m_m": 1.2714030194773756
+  },
+  "dx25": {
+    "depth_outfall_cell_m": 0.6391062969729475,
+    "depth_at_x2525m_m": 1.2916119167774482
+  },
+  "dx10": {
+    "depth_outfall_cell_m": 0.6391062969703825,
+    "depth_at_x2525m_m": 1.3042535057167015
+  },
+  "critical_depth_analytic_m": 0.6390335395892411,
+  "normal_depth_analytic_m": 1.5814437205634153,
+  "ode_depth_x2525_from_yc_at_last_centre_m": 1.3018488018569485
+}

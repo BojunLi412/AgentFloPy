@@ -1,0 +1,10 @@
+{
+ "storativity_as_ss": {
+  "head_rise_obs_day1p5_m": 0.00533590052435796,
+  "head_rise_obs_day4_m": 0.2001536910862141
+ },
+ "reference": {
+  "head_rise_obs_day1p5_m": 0.6868558104901941,
+  "head_rise_obs_day4_m": 1.666113663623227
+ }
+}

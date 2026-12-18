@@ -1,0 +1,87 @@
+{
+ "answer": {
+  "toe_2050_no_barrier_ft": 3909.506,
+  "tds_wells_2050_full_capacity_mgL": 1128.889,
+  "min_injection_afy": 50.0
+ },
+ "runs": [
+  {
+   "q_afy": 0.0,
+   "toe_2050_ft": 3909.505750286948,
+   "tds_wells_2050_mgL": 535.6565152749796,
+   "tds_wells_plain_mean_mgL": 527.8023656862854,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.9970773231402632,
+   "head_max_ft": 2.0,
+   "mf6_seconds": 7.9,
+   "time_steps": null
+  },
+  {
+   "q_afy": 150.0,
+   "toe_2050_ft": 196.61565597001857,
+   "tds_wells_2050_mgL": 1128.8889510416923,
+   "tds_wells_plain_mean_mgL": 1150.9912515614292,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": 0.36326984818606717,
+   "head_max_ft": 11.117608597354923,
+   "mf6_seconds": 11.8,
+   "time_steps": null
+  },
+  {
+   "q_afy": 75.0,
+   "toe_2050_ft": 1643.2850138135095,
+   "tds_wells_2050_mgL": 2202.3571985635735,
+   "tds_wells_plain_mean_mgL": 2162.032098067021,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": 0.11751580004389658,
+   "head_max_ft": 6.56379119943674,
+   "mf6_seconds": 9.6,
+   "time_steps": null
+  },
+  {
+   "q_afy": 35.0,
+   "toe_2050_ft": 3170.986606258301,
+   "tds_wells_2050_mgL": 1662.7759769589481,
+   "tds_wells_plain_mean_mgL": 1592.3847986454416,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.07103393595203673,
+   "head_max_ft": 4.025615436001606,
+   "mf6_seconds": 8.8,
+   "time_steps": null
+  },
+  {
+   "q_afy": 55.0,
+   "toe_2050_ft": 2814.929571738488,
+   "tds_wells_2050_mgL": 2146.4827754351895,
+   "tds_wells_plain_mean_mgL": 2074.2686167569555,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": 0.016326879392928765,
+   "head_max_ft": 5.351242831003263,
+   "mf6_seconds": 9.2,
+   "time_steps": null
+  },
+  {
+   "q_afy": 45.0,
+   "toe_2050_ft": 3021.0279054732055,
+   "tds_wells_2050_mgL": 1957.4991793207491,
+   "tds_wells_plain_mean_mgL": 1880.012014421775,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.00670747288132419,
+   "head_max_ft": 4.716549773958808,
+   "mf6_seconds": 9.2,
+   "time_steps": null
+  },
+  {
+   "q_afy": 50.0,
+   "toe_2050_ft": 2918.8618929806044,
+   "tds_wells_2050_mgL": 2068.8972436560243,
+   "tds_wells_plain_mean_mgL": 1992.4778096014284,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": 0.002486923788662763,
+   "head_max_ft": 5.037159576581348,
+   "mf6_seconds": 8.9,
+   "time_steps": null
+  }
+ ],
+ "workflow_seconds": 69.3
+}

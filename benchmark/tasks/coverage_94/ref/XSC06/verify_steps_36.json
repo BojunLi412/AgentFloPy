@@ -1,0 +1,27 @@
+{
+ "toe_base_m": {
+  "value": 602.1618,
+  "change_in_tol": -0.0
+ },
+ "toe_advance_m": {
+  "value": 148.8457,
+  "change_in_tol": 0.017
+ },
+ "drawdown_ow1_3months_m": {
+  "value": 0.2657,
+  "change_in_tol": 0.33
+ },
+ "fw_head_mw3_m": {
+  "value": 0.7876,
+  "change_in_tol": -0.006
+ },
+ "creek_salinity_change_kgm3": {
+  "value": 0.2534,
+  "change_in_tol": -0.019
+ },
+ "sea_discharge_change_m3d": {
+  "value": -601.1596,
+  "change_in_tol": 0.002
+ },
+ "runtime_s": 299.5
+}

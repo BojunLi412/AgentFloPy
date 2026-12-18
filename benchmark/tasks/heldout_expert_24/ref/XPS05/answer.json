@@ -1,0 +1,10 @@
+{
+ "tce_supply_well_2025_ugL": 12.91,
+ "crossfault_flow_m3d": 844.7,
+ "frac_crossfault_into_lower_sand": 0.1578,
+ "tce_mass_crossed_fault_kg": 285.99,
+ "verified": true,
+ "issues": [
+  "site_features.csv: TCE source concentration labelled 5000 mg/L exceeds TCE solubility (~1100 mg/L); treated as 5000 ug/L"
+ ]
+}

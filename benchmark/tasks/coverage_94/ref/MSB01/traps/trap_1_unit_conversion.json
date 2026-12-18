@@ -1,0 +1,25 @@
+{
+ "trap": "1_unit_conversion",
+ "description": "pumping rates entered as L/s x 3.6 (m3 per hour) instead of x 86.4 (m3 per day)",
+ "changed": {
+  "lps_to_m3d": 3.6
+ },
+ "keys": {
+  "subsidence_end_pumping_mm": {
+   "reference": 38.88979360029911,
+   "trap": 0.16658396812724727,
+   "shift_over_tol": 33.19
+  },
+  "residual_subsidence_mm": {
+   "reference": 35.28083600248138,
+   "trap": 0.010804849525594944,
+   "shift_over_tol": 33.32
+  },
+  "drawdown_l3_hospital_m": {
+   "reference": 15.90140314534542,
+   "trap": 0.6893046456571099,
+   "shift_over_tol": 31.89
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

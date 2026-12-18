@@ -1,0 +1,43 @@
+TVS evidence, MF6 6.8.1. One closed cell, 10 m thick (bottom at 'bot'), no flow in or out.
+Heads at the end of period 1 (before), period 2 (the property changed at its start) and period 3.
+
+Part A. Convertible cell with a water table at 6 m; TVS: SY 0.02 -> 0.10 at the start of period 2.
+The STO file has its own PERIOD block (TRANSIENT) ...
+    ... for period 1 only : heads 6.0000  6.0000  6.0000   'TVS package: Setting' lines in the listing: 0
+    ... for every period  : heads 6.0000  1.2017  1.2017   'TVS package: Setting' lines in the listing: 1
+  Reading: MF6 6.8.1 reads the TVS data of a stress period only when the STO file itself has a PERIOD block
+  for that period (gwf-sto.f90, sto_rp: 'if (this%iper /= kper) return' comes before 'call this%tvs%rp()').
+  With the usual single 'BEGIN PERIOD 1 / TRANSIENT' block every later TVS change is skipped without any
+  message: the run ends normally and the storage properties never change. (TVK has no such condition.)
+
+Part B. STO PERIOD block in every period.
+1_convertible_watertable_SY: convertible cell with a water table (head 6 m, 4 m unsaturated); SY 0.02 -> 0.10
+    default (integration on) : 6.0000  1.2017  1.2017
+    integration disabled     : 6.0000  6.0000  6.0000
+2_convertible_fullysaturated_SY: convertible cell, head 50 m (40 m above its top); SY 0.02 -> 0.10
+    default (integration on) : 50.0000  2.0448  2.0448
+    integration disabled     : 50.0000  50.0000  50.0000
+3_convertible_fullysaturated_SS: convertible cell, head 205 m; SS 1e-5 -> 1e-4
+    default (integration on) : 205.0000  25.0000  25.0000
+    integration disabled     : 205.0000  205.0000  205.0000
+4_confined_SS_datum0: non-convertible cell (ICONVERT 0), bottom at 0 m, head 50 m; SS 1e-5 -> 1e-4
+    default (integration on) : 50.0000  5.0000  5.0000
+    integration disabled     : 50.0000  50.0000  50.0000
+5_confined_SS_datum1000: the same cell and the same pressure, all elevations 1000 m higher; SS 1e-5 -> 1e-4
+    default (integration on) : 1050.0000  105.0000  105.0000
+    integration disabled     : 1050.0000  1050.0000  1050.0000
+
+Reading:
+ With the default the volume of water stored in the cell is kept and the head follows:
+  1: stored volume 0.02 x 6 m = 0.12018 m; with SY 0.10 that is a saturated thickness of 1.202 m:
+     the water table falls from 6 m to 1.2 m although no water leaves. Disabled: the head stays at 6 m, so the
+     cell now holds 0.10 x 6 = 0.6 m of drainable water: five times the water that was there.
+  2: a cell that was full (0.02 x 10 m + compressible part = 0.20450 m) becomes about one fifth saturated:
+     the head falls from 50 m to about 2 m. Disabled: the head stays at 50 m.
+  3: SS x (head above the centre of the saturated part) is kept: (205 - 5) x 1e-5 = (h - 5) x 1e-4 -> h = 25 m.
+  4, 5: in a non-convertible cell SS x head is kept, with the head counted from the elevation datum:
+     50 m -> 5.0 m with the datum at the cell bottom, but 1050 m -> 105 m (895 m below the cell) when the same
+     cell sits 1000 m higher. The result depends on the datum; only convertible cells (cases 1 to 3) behave
+     physically.
+ With DISABLE_STORAGE_CHANGE_INTEGRATION (and equally when a run is stopped and restarted from its heads with
+ new storage values) the head is kept instead and the stored volume jumps.

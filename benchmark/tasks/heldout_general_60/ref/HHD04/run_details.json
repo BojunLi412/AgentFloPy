@@ -1,0 +1,11 @@
+{
+  "eff_cycle1": 0.6197387246674032,
+  "tprod_end_cycle1": 36.41516710985899,
+  "eff_cycle2": 0.6689826899133064,
+  "tprod_end_cycle2": 41.32943943339023,
+  "eff_cycle2_ref0C": 0.7351861519306452,
+  "eff_cycle2_topcell": 0.812326709329458,
+  "tprod_end_cycle2_topcell": 53.67787322633233,
+  "eff_cycle2_bottomcell": 0.43191957863402375,
+  "tprod_end_cycle2_bottomcell": 28.67901240428169
+}

@@ -1,0 +1,46 @@
+{
+ "reference": {
+  "peak_lake_stage_m": 31.74995414188778,
+  "t_peak_d": 2.0,
+  "lake_stage_30d_m": 31.005736915041908,
+  "weir_outflow_30d_m3": 1244504.6453525042,
+  "stage_ss": 31.005408895153025,
+  "weir_ss_m3_per_d": 371.3998714313853,
+  "max_wt_above_land_ss": -1.3021332968107444,
+  "drn_seepage_total_m3": 0.0,
+  "drn_max_rate": -0.0
+ },
+ "steps_x2": {
+  "peak_lake_stage_m": 31.751875879229473,
+  "t_peak_d": 2.0,
+  "lake_stage_30d_m": 31.006042312230967,
+  "weir_outflow_30d_m3": 1245924.0711798386,
+  "stage_ss": 31.005408895153025,
+  "weir_ss_m3_per_d": 371.3998714313853,
+  "max_wt_above_land_ss": -1.3021332968107444,
+  "drn_seepage_total_m3": 0.0,
+  "drn_max_rate": -0.0
+ },
+ "ims_simple": {
+  "peak_lake_stage_m": 31.749954105430913,
+  "t_peak_d": 2.0,
+  "lake_stage_30d_m": 31.005737190346323,
+  "weir_outflow_30d_m3": 1244503.5529088287,
+  "stage_ss": 31.00540825304825,
+  "weir_ss_m3_per_d": 371.3337385487078,
+  "max_wt_above_land_ss": -1.3021332553178553,
+  "drn_seepage_total_m3": 0.0,
+  "drn_max_rate": -0.0
+ },
+ "ims_complex": {
+  "peak_lake_stage_m": 31.749954150949225,
+  "t_peak_d": 2.0,
+  "lake_stage_30d_m": 31.005736754842843,
+  "weir_outflow_30d_m3": 1244505.0034765725,
+  "stage_ss": 31.005409007516572,
+  "weir_ss_m3_per_d": 371.4114445963545,
+  "max_wt_above_land_ss": -1.3021332731850919,
+  "drn_seepage_total_m3": 0.0,
+  "drn_max_rate": -0.0
+ }
+}

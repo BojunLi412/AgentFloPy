@@ -1,0 +1,43 @@
+{
+ "trap": "5_solver_convergence",
+ "type": "solver_convergence",
+ "what": "Delivered IMS settings kept (OUTER_DVCLOSE 0.02 m, INNER_DVCLOSE 0.01 m, RCLOSE 50 m3/d): Normal termination but flows not converged.",
+ "runs": {
+  "loose_ims": {
+   "keys": {
+    "phi_min": {
+     "trap": 10.487603558057236,
+     "reference": 10.890135704473927,
+     "shift_over_tol": 0.92
+    },
+    "k_zone1_m_per_d": {
+     "trap": 42.28257564321764,
+     "reference": 42.37325845438848,
+     "shift_over_tol": 0.07
+    },
+    "streambed_k_m_per_d": {
+     "trap": 0.23503577743960646,
+     "reference": 0.23484903548467148,
+     "shift_over_tol": 0.02
+    },
+    "flow_s5_pred_L_per_s": {
+     "trap": 120.63015283783182,
+     "reference": 118.89182516796423,
+     "shift_over_tol": 1.46
+    },
+    "depletion_s5_L_per_s": {
+     "trap": 22.61759358158045,
+     "reference": 22.420325964706237,
+     "shift_over_tol": 0.29
+    },
+    "sens_flow_s5_to_streambed_k_L_per_s": {
+     "trap": 8.54099620444515,
+     "reference": 5.03559190818379,
+     "shift_over_tol": 4.64
+    }
+   },
+   "max_shift_over_tol": 4.64
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

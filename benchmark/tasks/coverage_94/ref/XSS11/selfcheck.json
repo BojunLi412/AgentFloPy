@@ -1,0 +1,52 @@
+{
+ "derived_from_text": {
+  "floor_area_ft2": 1400000.0,
+  "floor_levels_ft": {
+   "5202.0": 210000.0,
+   "5204.0": 490000.0,
+   "5206.0": 700000.0
+  },
+  "start_stage_ft": 5206.566857142858,
+  "lined_cells": 139,
+  "piezometer_cell2d": 542,
+  "periods_days": [
+   31,
+   45,
+   25,
+   21,
+   41,
+   10,
+   41,
+   31
+  ],
+  "liner_period": 5,
+  "max_percent_discrepancy": 0.0
+ },
+ "comparison": {
+  "stage_15may_ft": {
+   "selfcheck": 5223.7427043124335,
+   "reference": 5223.742746220956,
+   "diff_over_tol": 0.00041908522689482197
+  },
+  "stage_30sep_ft": {
+   "selfcheck": 5218.575488019827,
+   "reference": 5218.575496134972,
+   "diff_over_tol": 8.1151447375305e-05
+  },
+  "seepage_jul_sep_acft": {
+   "selfcheck": 80.83307772304553,
+   "reference": 80.82547480100872,
+   "diff_over_tol": 0.0018813182491109878
+  },
+  "toe_drain_peak_gpm": {
+   "selfcheck": 566.9953981899872,
+   "reference": 566.9995960027082,
+   "diff_over_tol": 0.00018508887619257306
+  },
+  "head_pzn2_31aug_ft": {
+   "selfcheck": 5208.277456458417,
+   "reference": 5208.277273540946,
+   "diff_over_tol": 0.0036583494147635065
+  }
+ }
+}

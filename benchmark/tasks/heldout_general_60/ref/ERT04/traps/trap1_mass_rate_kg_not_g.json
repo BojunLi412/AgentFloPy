@@ -1,0 +1,17 @@
+{
+ "override": {
+  "mass_factor": 1.0
+ },
+ "answer": {
+  "conc_centerline_150m_ug_per_L": 0.04027173868032855,
+  "conc_offaxis_150m_15m_ug_per_L": 0.02627916096945617
+ },
+ "rel_shift": {
+  "conc_centerline_150m_ug_per_L": -0.9989999999992998,
+  "conc_offaxis_150m_15m_ug_per_L": -0.9989999999508089
+ },
+ "shift_over_tol": {
+  "conc_centerline_150m_ug_per_L": 33.29999999997666,
+  "conc_offaxis_150m_15m_ug_per_L": 33.2999999983603
+ }
+}

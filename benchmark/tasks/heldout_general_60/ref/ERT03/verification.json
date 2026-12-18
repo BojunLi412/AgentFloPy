@@ -1,0 +1,24 @@
+{
+ "analytic": {
+  "time_breakthrough_25mg_per_L_h": 58.73005268489318,
+  "time_after_switch_5mg_per_L_h": 144.26095179204643
+ },
+ "shock_retardation": 19.88888888888889,
+ "tw_offset_cm": -0.20307060938858612,
+ "reference": {
+  "time_breakthrough_25mg_per_L_h": 58.5628506781139,
+  "time_after_switch_5mg_per_L_h": 144.71385779762986
+ },
+ "refined_dx0.125_dt0.025": {
+  "time_breakthrough_25mg_per_L_h": 58.53609946017392,
+  "time_after_switch_5mg_per_L_h": 144.61629911137942
+ },
+ "rel_diff_vs_analytic": {
+  "time_breakthrough_25mg_per_L_h": -0.0028469582289731843,
+  "time_after_switch_5mg_per_L_h": 0.003139491317347698
+ },
+ "rel_diff_refined": {
+  "time_breakthrough_25mg_per_L_h": -0.00045679500963857755,
+  "time_after_switch_5mg_per_L_h": -0.0006741488875714463
+ }
+}

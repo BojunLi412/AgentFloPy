@@ -1,0 +1,36 @@
+{
+ "trap": "brewery pumping 3 L/s entered as 3 m3/d",
+ "kwargs": {
+  "qn": 3.0
+ },
+ "keys": {
+  "max_rate_L_per_s": {
+   "value": 21.55596923828125,
+   "ref": 13.42120361328125,
+   "shift": 8.134765625,
+   "tol": [
+    "rel",
+    0.05
+   ],
+   "tol_abs": 0.6710601806640626,
+   "shift_over_tol": 12.122259462556787
+  },
+  "extraction_temp_5yr_C": {
+   "value": 16.38040391586207,
+   "ref": 15.395102819729676,
+   "shift": 0.9853010961323925,
+   "tol": [
+    "abs",
+    0.3
+   ],
+   "tol_abs": 0.3,
+   "shift_over_tol": 3.284336987107975
+  }
+ },
+ "full_result": {
+  "max_rate_L_per_s": 21.55596923828125,
+  "extraction_temp_5yr_C": 16.38040391586207,
+  "neighbour_temp_5yr_C": 13.500737581514642
+ },
+ "any_key_outside_tol": true
+}

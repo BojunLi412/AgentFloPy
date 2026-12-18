@@ -1,0 +1,21 @@
+{
+ "trap": "unit_conversion",
+ "description": "maximum evapotranspiration rate 6 mm/d entered as 6 m/d (not divided by 1000): the water table in the grove is pulled down to the extinction elevation",
+ "keys": {
+  "et_flow_m3_per_d": {
+   "reference": 117.82978871172826,
+   "trap": 627.7202353338057,
+   "shift": 509.89044662207743,
+   "tolerance": 2.3565957742345653,
+   "shift_over_tol": 216.36737712800684
+  },
+  "head_grove_m": {
+   "reference": 8.289269570645144,
+   "trap": 6.000000183199122,
+   "shift": -2.289269387446023,
+   "tolerance": 0.03,
+   "shift_over_tol": 76.3089795815341
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

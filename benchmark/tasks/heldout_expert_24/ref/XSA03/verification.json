@@ -1,0 +1,54 @@
+{
+ "reference": {
+  "total_pumped_acft": 2593.9824904233046,
+  "min_spring_cfs": 1.514751498757137,
+  "spring_jul31_cfs": 1.7938234260922332,
+  "factor_week_aug04": 0.8429254337704171,
+  "spring_dec31_cfs": 2.376553245081838
+ },
+ "max_percent_discrepancy": 0.0,
+ "dt_half_day": {
+  "total_pumped_acft": 2593.5791864158573,
+  "min_spring_cfs": 1.5141150694189773,
+  "spring_jul31_cfs": 1.7932610383587975,
+  "factor_week_aug04": 0.8426878222815382,
+  "spring_dec31_cfs": 2.3767289638624276
+ },
+ "grid_refine3": {
+  "total_pumped_acft": 2596.3068486056545,
+  "min_spring_cfs": 1.5150057740732317,
+  "spring_jul31_cfs": 1.7965828272528597,
+  "factor_week_aug04": 0.8446183144687143,
+  "spring_dec31_cfs": 2.397886100156797
+ },
+ "replay_without_api": {
+  "total_pumped_acft": 2593.9824900914773,
+  "min_spring_cfs": 1.5147514989463984,
+  "spring_jul31_cfs": 1.7938234244540756,
+  "factor_week_aug04": 0.8429254337704171,
+  "spring_dec31_cfs": 2.376553246167713
+ },
+ "absolute_change_vs_reference": {
+  "dt_half_day": {
+   "total_pumped_acft": -0.40330400744733197,
+   "min_spring_cfs": -0.0006364293381597719,
+   "spring_jul31_cfs": -0.0005623877334357541,
+   "factor_week_aug04": -0.00023761148887890826,
+   "spring_dec31_cfs": 0.00017571878058975088
+  },
+  "grid_refine3": {
+   "total_pumped_acft": 2.324358182349897,
+   "min_spring_cfs": 0.00025427531609456544,
+   "spring_jul31_cfs": 0.0027594011606264512,
+   "factor_week_aug04": 0.0016928806982972056,
+   "spring_dec31_cfs": 0.021332855074958967
+  },
+  "replay_without_api": {
+   "total_pumped_acft": -3.318273229524493e-07,
+   "min_spring_cfs": 1.892612733200849e-10,
+   "spring_jul31_cfs": -1.6381576095625405e-09,
+   "factor_week_aug04": 0.0,
+   "spring_dec31_cfs": 1.0858749455167072e-09
+  }
+ }
+}

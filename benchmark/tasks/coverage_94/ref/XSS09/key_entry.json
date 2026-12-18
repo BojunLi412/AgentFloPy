@@ -1,0 +1,12 @@
+{
+ "answer": {
+  "sump_volume_ML": 3721.9391745474773,
+  "creek_flow_gauge_end_of_pumping_ML_per_d": 4.697765675998678,
+  "creek_flow_gauge_2046_ML_per_d": 3.16010002721252,
+  "drawdown_mb3_end_of_pumping_m": 22.59612364502246,
+  "pit_lake_days_to_165m": 1202.0801712711232
+ },
+ "reference_script": "ref/XSS09/model.py",
+ "verification": "Reference: the delivered model (2217 DISU nodes, 624 ghost nodes, 42 reaches) loaded and edited, 191 time steps, NEWTON, all layers convertible, TVK (K and K33) + TVS (default integration, STO PERIOD block in every period), DRN + MAW -> MVR (65 %) -> SFR; every step converged (closure 1e-5 m), largest budget discrepancy 0.00 %. Change of the five keys (sump volume / creek flow at stop / creek flow 2046 / MB3 drawdown / lake days): all time steps halved +0.15 / -0.21 / +0.01 / +0.15 / +0.06 %; refined check grid (every cell split in four, 8127 nodes, built from the same site description) -0.43 / -0.17 / -0.37 / +0.81 / +0.72 % (tolerances 3 / 2 / 2 / 3 / 5 %). Independent checks: sump volume = cumulative DRN + DRN-TO-MVR of the listing file (3721.9 ML) = sum of all other budget terms = mover budget / 0.65 (3721.9 ML); creek flow at the gauge = upstream inflow + mover inflow + groundwater gain of reaches 1-31 from the SFR budget file (differences -1.9e-16 and -1.4e-16); lake days: the lake level rebuilt from the cell-by-cell flows into the 24 deep void cells reaches 165 m after 1202.0 d (-0.01 %); MB3 drawdown: refined grid (+0.81 %). Solver: closure ten times tighter +0.00 / -0.00 / -0.00 / -0.00 / +0.00 %; closure at the limit the text allows (1 mm) +0.00 / +0.00 / +0.00 / +0.00 / -0.01 %. Left open by the text: NEWTON with or without UNDER_RELAXATION +0.00 / +0.00 / -0.00 / -0.00 / -0.00 %; initial well head -0.00 / -0.00 / -0.00 / -0.00 / -0.00 %. Trap runs (largest shift over tolerance): trap1 19.2, trap2 10.9, trap3 93.8, trap4 3.0, trap5 5.0, trap6 20.0, trap7 10.9, trap8 21.7, trap9 3.7, trap10 4.0.",
+ "runtime_s": 18
+}

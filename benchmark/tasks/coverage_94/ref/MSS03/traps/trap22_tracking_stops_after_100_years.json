@@ -1,0 +1,34 @@
+{
+ "task": "MSS03",
+ "trap": 22,
+ "name": "tracking_stops_after_100_years",
+ "trap_type": "default_values",
+ "description": "No EXTEND_TRACKING, one steady-state period of 100 years.",
+ "keys": {
+  "median_travel_time_well_yr": {
+   "ref": 42.611980477241154,
+   "value": 41.763557883751155,
+   "shift": -0.8484225934899996,
+   "tol_abs": 1.7044792190896463,
+   "ratio": 0.4977605968954774
+  },
+  "median_travel_time_brook_yr": {
+   "ref": 50.6343954783618,
+   "value": 49.72278133151152,
+   "shift": -0.9116141468502832,
+   "tol_abs": 2.025375819134472,
+   "ratio": 0.4500962923709902
+  },
+  "travel_time_site_a_yr": {
+   "ref": 49.52505325221026,
+   "value": 49.52505325221026,
+   "shift": 0.0,
+   "tol_abs": 1.9810021300884106,
+   "ratio": 0.0
+  }
+ },
+ "max_shift_over_tol": 0.4977605968954774,
+ "proven": false,
+ "comfortable": false,
+ "note": "variant of trap 2 (71 particles cut off; stays inside the tolerance) | particles: 538 to the well, 894 to the brook, 72 to neither; PRT status counts {10: 72, 5: 1432}; site A ends at the well"
+}

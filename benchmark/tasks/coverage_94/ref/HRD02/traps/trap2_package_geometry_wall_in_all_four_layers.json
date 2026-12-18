@@ -1,0 +1,28 @@
+{
+ "what": "The barrier is entered in every layer instead of layers 1-2 only (it ends at elevation 72 ft).",
+ "options": {
+  "wall_layers": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "answer": {
+  "q_min_gpm": 15,
+  "capture_fraction_6gpm": 0.5,
+  "median_travel_time_20gpm_yr": 7.320647574316815
+ },
+ "reference": {
+  "q_min_gpm": 13,
+  "capture_fraction_6gpm": 0.6458,
+  "median_travel_time_20gpm_yr": 7.0174
+ },
+ "shift_in_units_of_tol": {
+  "q_min_gpm": 0.8,
+  "capture_fraction_6gpm": 2.43,
+  "median_travel_time_20gpm_yr": 0.86
+ },
+ "captured_at_20gpm": 144,
+ "fails": true
+}

@@ -1,0 +1,23 @@
+{
+ "trap": "temperature of the lower-aquifer cell of the warm well instead of the MWE well temperature",
+ "trap_type": "cell_vs_wellbore",
+ "answer": {
+  "heat_recovered_mean_MWh": 572.025131272265,
+  "efficiency_p10": 0.3019680918349231,
+  "prob_efficiency_below_40pct": 0.20833333333333334,
+  "cooling_delivered_mean_MWh": 216.46682451530145
+ },
+ "reference": {
+  "heat_recovered_mean_MWh": 601.287455051305,
+  "efficiency_p10": 0.34663628494800003,
+  "prob_efficiency_below_40pct": 0.20833333333333334,
+  "cooling_delivered_mean_MWh": 216.46682451530145
+ },
+ "shift_over_tol": {
+  "heat_recovered_mean_MWh": 0.8111018984683788,
+  "efficiency_p10": 1.7867277245230762,
+  "prob_efficiency_below_40pct": 0.0,
+  "cooling_delivered_mean_MWh": 0.0
+ },
+ "moves_a_key_beyond_tol": true
+}

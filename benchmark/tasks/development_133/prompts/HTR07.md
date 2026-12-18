@@ -1,0 +1,10 @@
+Nitrate from farmland reaches a wellfield after passing a buried peat-rich zone where denitrification occurs. Use MODFLOW 6 (GWF + GWT) through FloPy. Build a one-layer confined plan-view model 1500 m (x) by 1000 m (y), 25 m thick, 20 m cells, porosity 0.30. K = 25 m/d except 60 m/d where 300 < x < 700 m and y > 600 m, and 12 m/d where 660 < x < 940 m and 260 < y < 800 m (cell centres; where the two zones overlap, 12 m/d applies). West and east columns are constant heads of 42.0 m and 39.0 m; water entering through either of these two boundaries has 3.0 mg/L nitrate-N. North and south edges are no-flow. Recharge of 280 mm/yr enters all columns except the two constant-head columns; north of y = 500 m (cell centres) it drains farmland and carries 22 mg/L nitrate-N, elsewhere (forest) 1.0 mg/L. Initial nitrate-N is 3.0 mg/L. In the peat-rich zone (cell centres 600 < x < 900 m, 300 < y < 740 m) denitrification is zero order: lab microcosms give a removal capacity of 0.6 g of nitrate-N per m3 of aquifer (sediment plus pore water) per year, which drops off only when nitrate runs out (use MF6's standard zero-order decay behaviour); there is no denitrification elsewhere and no sorption. Wells W-1 (350 US gpm, cell centred at (1110, 610) m) and W-2 (550 US gpm, cell centred at (1150, 370) m) pump continuously. Dispersivities 15 m and 1.5 m, no diffusion, steady flow, TVD advection, 10-day steps, 25 years. Use years of 365.25 days. Report: the nitrate concentration of the combined wellfield water after 25 years, in mg/L as NO3; and the mass of nitrate-N removed by denitrification during the 25th year (from t = 24 to 25 years), in kg N/yr. Keys: wellfield_nitrate_25yr_mg_per_L_as_NO3 and denitrification_year25_kgN_per_yr.
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `wellfield_nitrate_25yr_mg_per_L_as_NO3`
+- `denitrification_year25_kgN_per_yr`
+
+Compute every value from MODFLOW 6 output written by your own model run.

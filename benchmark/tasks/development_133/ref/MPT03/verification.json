@@ -1,0 +1,44 @@
+{
+ "reference": {
+  "frac_to_creek": 0.5416666666666666,
+  "median_travel_time_creek_yr": 2.635314542496322
+ },
+ "dis_uniform_12.5m": {
+  "answer": {
+   "frac_to_creek": 0.5416666666666666,
+   "median_travel_time_creek_yr": 2.6692613982173485
+  },
+  "info": {
+   "ncell": 9600,
+   "status": {
+    "6": 104,
+    "5": 88
+   },
+   "frac_well": 0.4583333333333333,
+   "n": 192
+  },
+  "diff": {
+   "frac_to_creek": 0.0,
+   "median_travel_time_creek_yr": 0.033946855721026736
+  }
+ },
+ "disv_level3_6.25m": {
+  "answer": {
+   "frac_to_creek": 0.5572916666666666,
+   "median_travel_time_creek_yr": 2.6772451850434367
+  },
+  "info": {
+   "ncell": 11040,
+   "status": {
+    "6": 107,
+    "5": 85
+   },
+   "frac_well": 0.4427083333333333,
+   "n": 192
+  },
+  "diff": {
+   "frac_to_creek": 0.015625,
+   "median_travel_time_creek_yr": 0.04193064254711487
+  }
+ }
+}

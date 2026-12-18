@@ -1,0 +1,246 @@
+{
+ "tolerances": {
+  "days_to_250_seasonal": [
+   "rel",
+   0.06
+  ],
+  "cl_end_season2_mgL": [
+   "rel",
+   0.15
+  ]
+ },
+ "reference": {
+  "days_to_250_seasonal": 412.0340990541515,
+  "cl_end_season2_mgL": 495.88,
+  "days_to_250_continuous": null,
+  "cl_continuous_end_mgL": 32.26913657886359,
+  "c_max_continuous_mgL": 32.26913657886359,
+  "season_end_A": [
+   178.47,
+   495.88,
+   690.12
+  ],
+  "year_end_B": [
+   0.97,
+   13.06,
+   32.27
+  ],
+  "diag_A": {
+   "mf6_seconds": 24.0,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.975609756,
+   "head_max_ft": 2.0
+  },
+  "diag_B": {
+   "mf6_seconds": 20.6,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.9829559021385822,
+   "head_max_ft": 2.0
+  }
+ },
+ "mass_balance_pumped_chloride": {
+  "mass_balance_max_abs_diff_mgL": 0.05199673882617617,
+  "mass_balance_max_rel_diff": 0.00016324418335907255
+ },
+ "dt_half (2.5 d)": {
+  "days_to_250_seasonal": 413.4821077964046,
+  "cl_end_season2_mgL": 492.55,
+  "days_to_250_continuous": null,
+  "cl_continuous_end_mgL": 32.06512757782819,
+  "c_max_continuous_mgL": 32.06512757782819,
+  "season_end_A": [
+   173.65,
+   492.55,
+   687.85
+  ],
+  "year_end_B": [
+   0.92,
+   12.86,
+   32.07
+  ],
+  "diag_A": {
+   "mf6_seconds": 45.5,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.975609756,
+   "head_max_ft": 2.0
+  },
+  "diag_B": {
+   "mf6_seconds": 37.9,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.9829716972981479,
+   "head_max_ft": 2.0
+  },
+  "shift_in_tol": {
+   "days_to_250_seasonal": 0.059,
+   "cl_end_season2_mgL": -0.045
+  }
+ },
+ "grid_fine (35 x 35 x 32, dt 2.5 d)": {
+  "days_to_250_seasonal": 417.462048143705,
+  "cl_end_season2_mgL": 490.83,
+  "days_to_250_continuous": null,
+  "cl_continuous_end_mgL": 15.37820326587033,
+  "c_max_continuous_mgL": 15.37820326587033,
+  "season_end_A": [
+   152.7,
+   490.83,
+   719.71
+  ],
+  "year_end_B": [
+   0.11,
+   3.76,
+   15.38
+  ],
+  "diag_A": {
+   "mf6_seconds": 466.2,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.975609756,
+   "head_max_ft": 2.0
+  },
+  "diag_B": {
+   "mf6_seconds": 379.5,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.9838733829444642,
+   "head_max_ft": 2.0
+  },
+  "shift_in_tol": {
+   "days_to_250_seasonal": 0.22,
+   "cl_end_season2_mgL": -0.068
+  }
+ },
+ "open_choice_well_density_not_linked (no MAW aux / flow_package_auxiliary_name)": {
+  "days_to_250_seasonal": 412.02467418798966,
+  "cl_end_season2_mgL": 495.97,
+  "days_to_250_continuous": null,
+  "cl_continuous_end_mgL": 32.27369180864365,
+  "c_max_continuous_mgL": 32.27369180864365,
+  "season_end_A": [
+   178.49,
+   495.97,
+   690.25
+  ],
+  "year_end_B": [
+   0.97,
+   13.06,
+   32.27
+  ],
+  "diag_A": {
+   "mf6_seconds": 23.9,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.975609756,
+   "head_max_ft": 2.0
+  },
+  "diag_B": {
+   "mf6_seconds": 20.6,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.9829562153052251,
+   "head_max_ft": 2.0
+  },
+  "shift_in_tol": {
+   "days_to_250_seasonal": -0.0,
+   "cl_end_season2_mgL": 0.001
+  }
+ },
+ "alt_WEL_cells_split_by_Kh_thickness": {
+  "days_to_250_seasonal": 411.42317412134656,
+  "cl_end_season2_mgL": 498.58,
+  "days_to_250_continuous": null,
+  "cl_continuous_end_mgL": 32.55679947916667,
+  "c_max_continuous_mgL": 32.55679947916667,
+  "season_end_A": [
+   179.75,
+   498.58,
+   692.78
+  ],
+  "year_end_B": [
+   0.99,
+   13.25,
+   32.56
+  ],
+  "diag_A": {
+   "mf6_seconds": 22.6,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.975609756,
+   "head_max_ft": 2.0
+  },
+  "diag_B": {
+   "mf6_seconds": 20.4,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.9829646075620257,
+   "head_max_ft": 2.0
+  },
+  "shift_in_tol": {
+   "days_to_250_seasonal": -0.025,
+   "cl_end_season2_mgL": 0.036
+  }
+ },
+ "stated_in_text_upstream_instead_of_TVD": {
+  "days_to_250_seasonal": 127.84691012266669,
+  "cl_end_season2_mgL": 704.48,
+  "days_to_250_continuous": null,
+  "cl_continuous_end_mgL": 37.31388789112054,
+  "c_max_continuous_mgL": 37.31388789112054,
+  "season_end_A": [
+   321.79,
+   704.48,
+   912.62
+  ],
+  "year_end_B": [
+   3.71,
+   18.85,
+   37.31
+  ],
+  "diag_A": {
+   "mf6_seconds": 17.4,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.975609756,
+   "head_max_ft": 2.0
+  },
+  "diag_B": {
+   "mf6_seconds": 16.1,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.9836361778833732,
+   "head_max_ft": 2.0
+  },
+  "shift_in_tol": {
+   "days_to_250_seasonal": -11.495,
+   "cl_end_season2_mgL": 2.804
+  }
+ },
+ "default_ims": {
+  "result": "MF6 stopped with a convergence failure (not a silent wrong answer)"
+ },
+ "default_closure_criteria (BICGSTAB, MF6 default DVCLOSE / RCLOSE)": {
+  "days_to_250_seasonal": 412.0010392477476,
+  "cl_end_season2_mgL": 495.89,
+  "days_to_250_continuous": null,
+  "cl_continuous_end_mgL": 31.52960077749498,
+  "c_max_continuous_mgL": 31.52960077749498,
+  "season_end_A": [
+   178.61,
+   495.89,
+   690.05
+  ],
+  "year_end_B": [
+   1.01,
+   12.74,
+   31.53
+  ],
+  "diag_A": {
+   "mf6_seconds": 20.9,
+   "flow_max_pct_discrepancy": 1.82,
+   "head_min_ft": -0.975609756,
+   "head_max_ft": 2.0
+  },
+  "diag_B": {
+   "mf6_seconds": 18.1,
+   "flow_max_pct_discrepancy": 0.99,
+   "head_min_ft": -0.9806182068877465,
+   "head_max_ft": 2.0
+  },
+  "shift_in_tol": {
+   "days_to_250_seasonal": -0.001,
+   "cl_end_season2_mgL": 0.0
+  }
+ }
+}

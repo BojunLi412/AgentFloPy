@@ -1,0 +1,49 @@
+{
+ "trap": "trap9_output_extraction",
+ "wrong_setup": "MF6 head at W12 reported as the equivalent freshwater head (MF6 heads are heads of the local water; the logger value needs the density correction with the simulated TDS)",
+ "options": {
+  "report_mf6_head": "True"
+ },
+ "answer": {
+  "toe_2025_m": 104.0012,
+  "toe_advance_2100_m": 85.3921,
+  "year_w12_exceeds": 2078.9688,
+  "head_range_p1_2024_m": 0.1865,
+  "fw_head_w12_2100_m": 0.7749
+ },
+ "reference": {
+  "toe_2025_m": 104.0012,
+  "toe_advance_2100_m": 85.3921,
+  "year_w12_exceeds": 2078.9688,
+  "head_range_p1_2024_m": 0.1865,
+  "fw_head_w12_2100_m": 0.9909
+ },
+ "shift_in_units_of_tol": {
+  "toe_2025_m": -0.0,
+  "toe_advance_2100_m": -0.0,
+  "year_w12_exceeds": 0.0,
+  "head_range_p1_2024_m": 0.0,
+  "fw_head_w12_2100_m": -7.2
+ },
+ "mf6_error": null,
+ "diag": {
+  "mf6_seconds": 85.3,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_m": 0.6084573721980636,
+  "head_max_m": 1.3,
+  "canal_inflow_2024_m3d": 0.4059345592493659,
+  "w12_tds_2025_gL": 0.00119022753277,
+  "w12_tds_2100_gL": 8.33656451895,
+  "toe_2100_m": 189.39323518036028,
+  "w12_mf6_head_2100_m": 0.774875343814,
+  "toe_10yr_before_2025_m": 103.9988290773907,
+  "toe_every_15yr_from_2025": [
+   104.0,
+   111.5,
+   125.7,
+   143.1,
+   164.1,
+   189.4
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "ref": {
+    "peak_inflow_to_lake_m3_per_s": 350.6080782915524,
+    "time_of_peak_h": 19.200441767972322
+  },
+  "dt0.05h": {
+    "peak_inflow_to_lake_m3_per_s": 351.75856787062236,
+    "time_of_peak_h": 19.12791371319314
+  },
+  "dx100m": {
+    "peak_inflow_to_lake_m3_per_s": 350.9665633785161,
+    "time_of_peak_h": 19.23796587071589
+  },
+  "normal_depth_base_flow_m": 1.5824659573149717,
+  "model_depth_cell1_t0_m": 1.582490372897034,
+  "cum_FLW_in,out_m3": [
+    31860000.0,
+    0.0
+  ],
+  "cum_CHD_in,out_m3": [
+    0.0,
+    31860000.0
+  ],
+  "cum_STO_in,out_m3": [
+    8756466.7596,
+    8756466.7596
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "dt=0.5": {
+    "time_recharge_half_infiltration_d": 39.671169700801414
+  },
+  "dt=0.1": {
+    "time_recharge_half_infiltration_d": 39.70166242164259
+  },
+  "dt=0.05": {
+    "time_recharge_half_infiltration_d": 39.70172269656326
+  },
+  "nwavesets=80,ntrail=14": {
+    "time_recharge_half_infiltration_d": 39.70166242164259
+  },
+  "analytic_kinematic_wave_d": 39.70324877443967,
+  "analytic_without_surfdep_offset_d": 39.76953132665076,
+  "trap_eps_3_plus_2lambda": {
+    "time_recharge_half_infiltration_d": 27.625507543276896
+  },
+  "trap_eps_mualem": {
+    "time_recharge_half_infiltration_d": 38.28311454806968
+  }
+}

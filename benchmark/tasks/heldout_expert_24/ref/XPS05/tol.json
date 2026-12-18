@@ -1,0 +1,6 @@
+{
+ "tce_supply_well_2025_ugL": ["rel", 0.5],
+ "crossfault_flow_m3d": ["rel", 0.13],
+ "frac_crossfault_into_lower_sand": ["abs", 0.05],
+ "tce_mass_crossed_fault_kg": ["rel", 0.40]
+}

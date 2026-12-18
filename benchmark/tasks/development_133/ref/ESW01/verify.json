@@ -1,0 +1,13 @@
+{
+  "ref_300": {
+    "depth_upstream_ft": 5.10642718207022,
+    "depth_10000ft_upstream_of_dam_ft": 8.435944615177249
+  },
+  "refined_600": {
+    "depth_upstream_ft": 5.1064210992076795,
+    "depth_10000ft_upstream_of_dam_ft": 8.434512988563625
+  },
+  "normal_depth_analytic_ft": 5.10638193328691,
+  "ode_depth_upstream_ft": 5.106416514591629,
+  "ode_depth_10000ft_ft": 8.43108534411067
+}

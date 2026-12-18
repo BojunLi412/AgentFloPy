@@ -1,0 +1,6 @@
+rectangular channel 3.0 ft wide, n = 0.017, slope 0.0003, Q = 4.5 ft3/s (LENGTH_CONVERSION 3.28081, seconds)
+hand, wide channel (R = d)             : depth 0.9944 ft
+hand, with wall friction (R = wd/(w+2d)): depth 1.2712 ft
+MF6 plain reach (RWID only)            : depth 0.9945 ft
+MF6 4-point table with vertical walls  : depth 1.2712 ft
+-> the plain reach reproduces the wide-channel depth (+0.0000 ft) and is 0.277 ft (22%) too shallow; the table reproduces the textbook depth (+0.0001 ft).

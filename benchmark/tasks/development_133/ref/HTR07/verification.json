@@ -1,0 +1,37 @@
+{
+  "reference": {
+    "wellfield_nitrate_25yr_mg_per_L_as_NO3": 12.46860853811576,
+    "denitrification_year25_kgN_per_yr": 1641.157174166045
+  },
+  "nominal_unlimited_removal_kgN_per_yr": 2025.0,
+  "dt5": {
+    "wellfield_nitrate_25yr_mg_per_L_as_NO3": {
+      "value": 12.468637784108305,
+      "rel_change": 2.34556987298575e-06
+    },
+    "denitrification_year25_kgN_per_yr": {
+      "value": 1641.1573280139344,
+      "rel_change": 9.374354374618497e-08
+    }
+  },
+  "dt20": {
+    "wellfield_nitrate_25yr_mg_per_L_as_NO3": {
+      "value": 12.468549305879042,
+      "rel_change": -4.75050897108144e-06
+    },
+    "denitrification_year25_kgN_per_yr": {
+      "value": 1641.1572327614958,
+      "rel_change": 3.570374107491399e-08
+    }
+  },
+  "d10m": {
+    "wellfield_nitrate_25yr_mg_per_L_as_NO3": {
+      "value": 12.506660417516656,
+      "rel_change": 0.0030518144253686495
+    },
+    "denitrification_year25_kgN_per_yr": {
+      "value": 1656.904563134796,
+      "rel_change": 0.009595296060996142
+    }
+  }
+}

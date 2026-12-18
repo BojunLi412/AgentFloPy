@@ -1,0 +1,16 @@
+{
+ "what": "temperature read at layer 1, row 15, column 22 of the site model instead of the regional model",
+ "keys": {
+  "temp_mw1_permit_C": {
+   "reference": 15.1587,
+   "trap": 19.6482,
+   "shift_in_tol": 22.45
+  },
+  "temp_change_mw1_C": {
+   "reference": -2.0143,
+   "trap": -4.1802,
+   "shift_in_tol": -21.66
+  }
+ },
+ "max_abs_shift_in_tol": 22.45
+}

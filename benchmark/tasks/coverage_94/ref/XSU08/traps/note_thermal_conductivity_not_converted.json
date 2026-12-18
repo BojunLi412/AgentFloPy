@@ -1,0 +1,23 @@
+{
+ "trap": "solid thermal conductivity of the parameter file (W/m/K) written into KTS without the factor 86,400",
+ "trap_type": "not listed unless beyond tolerance",
+ "answer": {
+  "heat_recovered_mean_MWh": 621.2177673364281,
+  "efficiency_p10": 0.35194731424046155,
+  "prob_efficiency_below_40pct": 0.20833333333333334,
+  "cooling_delivered_mean_MWh": 225.81736115645117
+ },
+ "reference": {
+  "heat_recovered_mean_MWh": 601.287455051305,
+  "efficiency_p10": 0.34663628494800003,
+  "prob_efficiency_below_40pct": 0.20833333333333334,
+  "cooling_delivered_mean_MWh": 216.46682451530145
+ },
+ "shift_over_tol": {
+  "heat_recovered_mean_MWh": 0.5524343949440561,
+  "efficiency_p10": 0.21244117169846088,
+  "prob_efficiency_below_40pct": 0.0,
+  "cooling_delivered_mean_MWh": 0.43196164872316273
+ },
+ "moves_a_key_beyond_tol": false
+}

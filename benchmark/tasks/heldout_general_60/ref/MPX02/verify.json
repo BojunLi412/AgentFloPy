@@ -1,0 +1,27 @@
+{
+ "primary": {
+  "drawdown_monitoring_well_m": 0.1618883596908809,
+  "stream_depletion_fraction": 0.9240916324015837,
+  "h_mon_pump": 30.374201774146883,
+  "riv_nopump": -11331.113861200538,
+  "riv_pump": -9335.075935213117
+ },
+ "single_uniform_50m": {
+  "drawdown_monitoring_well_m": 0.1626613528811376,
+  "stream_depletion_fraction": 0.925373134340284
+ },
+ "parent200_child25": {
+  "drawdown_monitoring_well_m": 0.16262940862848652,
+  "stream_depletion_fraction": 0.9246989060444447,
+  "h_mon_pump": 30.397584202394114,
+  "riv_nopump": -11013.156459577342,
+  "riv_pump": -9015.806822521341
+ },
+ "exchange_xt3d": {
+  "drawdown_monitoring_well_m": 0.16259401449840283,
+  "stream_depletion_fraction": 0.9245636304776487,
+  "h_mon_pump": 30.387177522480098,
+  "riv_nopump": -11296.665579620314,
+  "riv_pump": -9299.608137788593
+ }
+}

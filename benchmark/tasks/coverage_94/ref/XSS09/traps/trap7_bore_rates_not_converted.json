@@ -1,0 +1,48 @@
+{
+ "task": "XSS09",
+ "trap": 7,
+ "name": "bore_rates_not_converted",
+ "trap_type": "unit_conversion",
+ "description": "The bore rates of 6 and 4 L/s are entered as 6 and 4 m3/d instead of 518.4 and 345.6 m3/d.",
+ "keys": {
+  "sump_volume_ML": {
+   "ref": 3721.9391745474773,
+   "value": 4546.927208141209,
+   "shift": 824.9880335937319,
+   "tol_abs": 111.65817523642431,
+   "ratio": 7.3885143819241845
+  },
+  "creek_flow_gauge_end_of_pumping_ML_per_d": {
+   "ref": 4.697765675998678,
+   "value": 4.646491258886794,
+   "shift": -0.05127441711188396,
+   "tol_abs": 0.09395531351997356,
+   "ratio": 0.5457319569369938
+  },
+  "creek_flow_gauge_2046_ML_per_d": {
+   "ref": 3.16010002721252,
+   "value": 3.170258905850171,
+   "shift": 0.010158878637650748,
+   "tol_abs": 0.0632020005442504,
+   "ratio": 0.16073666260829966
+  },
+  "drawdown_mb3_end_of_pumping_m": {
+   "ref": 22.59612364502246,
+   "value": 15.210781311398705,
+   "shift": -7.385342333623754,
+   "tol_abs": 0.6778837093506738,
+   "ratio": 10.894703961388851
+  },
+  "pit_lake_days_to_165m": {
+   "ref": 1202.0801712711232,
+   "value": 1136.459802658208,
+   "shift": -65.62036861291517,
+   "tol_abs": 60.104008563556164,
+   "ratio": 1.0917802353153503
+  }
+ },
+ "max_shift_over_tol": 10.894703961388851,
+ "proven": true,
+ "comfortable": true,
+ "note": "variant {'bore_rate_factor': 1.0}; non-converged steps 0; TVS 'Setting' lines 730; largest step discrepancy 0.00 %"
+}

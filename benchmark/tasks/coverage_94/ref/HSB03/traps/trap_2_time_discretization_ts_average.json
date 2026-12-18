@@ -1,0 +1,31 @@
+{
+ "trap": "2_time_discretization_ts_average",
+ "description": "one time step per measurement interval with a LINEAR time series: the applied head is the time-step average, the seasonal lows are never reached",
+ "changed": {
+  "steps": 1
+ },
+ "keys": {
+  "compaction_total_mm": {
+   "reference": 334.45783175253734,
+   "trap": 321.64289307290534,
+   "shift_over_tol": 1.53
+  },
+  "compaction_aquitard_mm": {
+   "reference": 230.34184710367435,
+   "trap": 225.06329308324564,
+   "shift_over_tol": 0.92
+  },
+  "compaction_after_2008_low_mm": {
+   "reference": 23.06559026717798,
+   "trap": 24.833976482275716,
+   "shift_over_tol": 0.96
+  },
+  "days_to_150mm": {
+   "reference": 3440.2121646463306,
+   "trap": 3686.111067482659,
+   "shift_over_tol": 4.1
+  }
+ },
+ "note": "",
+ "moves_a_key_beyond_tol": true
+}

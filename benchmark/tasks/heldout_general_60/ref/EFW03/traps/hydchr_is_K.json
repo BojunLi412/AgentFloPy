@@ -1,0 +1,38 @@
+{
+ "variant": "hydchr_is_K",
+ "trap": "fault K entered as the HFB hydraulic characteristic (not divided by the 0.30 m width)",
+ "trap_type": "unit_conversion",
+ "keys": {
+  "Q_ditch_m3_per_d": {
+   "reference": 286.0295740454717,
+   "trap_value": 133.06865630775633,
+   "abs_shift": -152.96091773771536,
+   "rel_shift": -0.5347730850845456,
+   "tol": [
+    "rel",
+    0.02
+   ],
+   "shift_over_tol": 26.738654254227278
+  },
+  "dh_fault_m": {
+   "reference": 3.4723019201060126,
+   "trap_value": 5.358819905537935,
+   "abs_shift": 1.8865179854319223,
+   "rel_shift": 0.5433047093365444,
+   "tol": [
+    "rel",
+    0.02
+   ],
+   "shift_over_tol": 27.16523546682722
+  }
+ },
+ "keys_outside_tol": [
+  "Q_ditch_m3_per_d",
+  "dh_fault_m"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "h595": 44.34574577315334,
+  "h605": 38.986925867615405
+ }
+}

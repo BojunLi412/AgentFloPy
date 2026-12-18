@@ -1,0 +1,48 @@
+{
+ "trap": "T2_atv_for_vertical_transverse",
+ "trap_type": "mf6_behavior",
+ "description": "Vertical transverse dispersivity (0.05 m) entered as ATV: ATV is the transverse dispersivity for vertical flow; vertical spreading of the horizontal plume is ATH2, which then defaults to ATH1 = 1.0 m.",
+ "options": {
+  "disp": "atv"
+ },
+ "answer": {
+  "tce_supply_well_2025_ugL": 19.73,
+  "crossfault_flow_m3d": 844.7,
+  "frac_crossfault_into_lower_sand": 0.1578,
+  "tce_mass_crossed_fault_kg": 387.944
+ },
+ "shifts": {
+  "tce_supply_well_2025_ugL": {
+   "ref": 12.91,
+   "value": 19.73,
+   "shift": 0.528273,
+   "shift_over_tol": 1.057,
+   "beyond_tol": true
+  },
+  "crossfault_flow_m3d": {
+   "ref": 844.7,
+   "value": 844.7,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "frac_crossfault_into_lower_sand": {
+   "ref": 0.1578,
+   "value": 0.1578,
+   "shift": 0.0,
+   "shift_over_tol": 0.0,
+   "beyond_tol": false
+  },
+  "tce_mass_crossed_fault_kg": {
+   "ref": 285.99,
+   "value": 387.944,
+   "shift": 0.356495,
+   "shift_over_tol": 0.891,
+   "beyond_tol": false
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "n_exchanges": 440
+ }
+}

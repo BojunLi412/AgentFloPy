@@ -1,0 +1,17 @@
+{
+ "reference": {
+  "influent_tce_3yr_ug_per_L": 439.5219533066271,
+  "time_influent_below_100_ug_per_L_yr": 9.682996379928765,
+  "tce_mass_in_clay_10yr_kg": 27.286798879782424
+ },
+ "dt5": {
+  "influent_tce_3yr_ug_per_L": 439.4010426729798,
+  "time_influent_below_100_ug_per_L_yr": 9.668086348623117,
+  "tce_mass_in_clay_10yr_kg": 27.05989970253302
+ },
+ "rel_diff_dt5": {
+  "influent_tce_3yr_ug_per_L": -0.00027509577789608386,
+  "time_influent_below_100_ug_per_L_yr": -0.0015398158504483783,
+  "tce_mass_in_clay_10yr_kg": -0.008315346122095724
+ }
+}

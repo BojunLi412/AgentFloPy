@@ -1,0 +1,30 @@
+{
+ "trap": "2_mf6_behavior_maw_settings_persist",
+ "description": "M-1 removed from the MAW PERIOD blocks from 2031 on instead of RATE 0: advanced-package settings persist, the well keeps pumping its 2030 rate",
+ "changed": {
+  "m3_mode": "omitted"
+ },
+ "keys": {
+  "subsidence_A_ft": {
+   "reference": 0.198356495132413,
+   "trap": 0.198356495132413,
+   "shift_over_tol": 0.0
+  },
+  "extra_subsidence_B_ft": {
+   "reference": 0.029061228018725127,
+   "trap": 0.029061228018725127,
+   "shift_over_tol": 0.0
+  },
+  "change_subsidence_C_ft": {
+   "reference": -0.07520616309651589,
+   "trap": -0.006921016312815831,
+   "shift_over_tol": 30.27
+  },
+  "watertable_change_C_ft": {
+   "reference": 1.4583304830750876,
+   "trap": -1.886958584650472,
+   "shift_over_tol": 45.88
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,50 @@
+{
+ "what": "drought creek inflow changed in SFR but the inflow concentration of the SFT package left at 180 mg/L",
+ "keys": {
+  "stage_base_end_ft": {
+   "reference": 4196.2237,
+   "trap": 4196.2237,
+   "shift_in_tol": 0.0
+  },
+  "stage_drop_drought_ft": {
+   "reference": 2.6267,
+   "trap": 2.6267,
+   "shift_in_tol": 0.0
+  },
+  "stage_gain_cut_ft": {
+   "reference": 1.2493,
+   "trap": 1.2493,
+   "shift_in_tol": 0.0
+  },
+  "lake_tds_rise_mgL": {
+   "reference": 1536.3799,
+   "trap": 1416.3106,
+   "shift_in_tol": -2.61
+  },
+  "creek_to_lake_change_acft": {
+   "reference": -10268.8313,
+   "trap": -10268.8313,
+   "shift_in_tol": 0.0
+  },
+  "diverted_change_acft": {
+   "reference": -1482.704,
+   "trap": -1482.704,
+   "shift_in_tol": 0.0
+  }
+ },
+ "max_abs_shift_in_tol": 2.61,
+ "min_cut_pct": {
+  "reference": null,
+  "trap": null,
+  "changes": false
+ },
+ "note": {
+  "lowest_drought_stage_ft": 4193.19,
+  "base_end_stage_ft": 4196.224,
+  "lowest_drought_stage_by_cut_ft": {
+   "0.0": 4193.19,
+   "0.5": 4194.51,
+   "1.0": 4195.095
+  }
+ }
+}

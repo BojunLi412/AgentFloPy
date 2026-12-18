@@ -1,0 +1,11 @@
+{
+ "what": "stored heat computed with the bulk heat capacity times the saturated volume: the grains above the water table are left out",
+ "keys": {
+  "heat_stored_site_change_MWh": {
+   "reference": -5564.4333,
+   "trap": -4652.5681,
+   "shift_in_tol": 3.28
+  }
+ },
+ "max_abs_shift_in_tol": 3.28
+}

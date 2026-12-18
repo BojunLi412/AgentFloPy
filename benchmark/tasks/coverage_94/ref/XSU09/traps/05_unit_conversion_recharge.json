@@ -1,0 +1,29 @@
+{
+ "trap": "recharge range in in/yr converted to ft/d without the 12 inches per foot (taken as ft/yr)",
+ "trap_type": "unit_conversion",
+ "answer": {
+  "capture_base": 0.2708333333333333,
+  "capture_worst": 0.2986111111111111,
+  "capture_best": 0.14583333333333334,
+  "capture_mean_corners": 0.24739583333333334,
+  "river_discharge_base_cfs": 52.64694621455536,
+  "river_discharge_min_cfs": 35.01243402766
+ },
+ "reference": {
+  "capture_base": 0.25,
+  "capture_worst": 0.3611111111111111,
+  "capture_best": 0.0,
+  "capture_mean_corners": 0.2326388888888889,
+  "river_discharge_base_cfs": 13.395208634989675,
+  "river_discharge_min_cfs": 8.318579629024553
+ },
+ "shift_over_tol": {
+  "capture_base": 1.0416666666666656,
+  "capture_worst": 3.125,
+  "capture_best": 7.291666666666667,
+  "capture_mean_corners": 0.7378472222222223,
+  "river_discharge_base_cfs": 146.5140956335539,
+  "river_discharge_min_cfs": 160.44718923827625
+ },
+ "moves_a_key_beyond_tol": true
+}

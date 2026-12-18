@@ -1,0 +1,29 @@
+{
+ "primary": {
+  "basin_volume_infiltrated_m3": 347328.0,
+  "head_MW2_day150_m": 39.13984050777628,
+  "head_piezometer_day150_m": 44.03241308452624,
+  "volume_actually_applied_m3": 347328.0,
+  "days_on": 134.0
+ },
+ "replay_no_api": {
+  "head_piezometer_day150_m": 44.03241308452624,
+  "head_MW2_day150_m": 39.13984050777628,
+  "basin_volume_infiltrated_m3": 347328.0,
+  "days_on": 134
+ },
+ "dt_0.5_daily_decisions": {
+  "basin_volume_infiltrated_m3": 344736.0,
+  "head_MW2_day150_m": 39.134674527499975,
+  "head_piezometer_day150_m": 43.81379271810114,
+  "volume_actually_applied_m3": 344736.0,
+  "days_on": 133.0
+ },
+ "dt_0.25_daily_decisions": {
+  "basin_volume_infiltrated_m3": 344736.0,
+  "head_MW2_day150_m": 39.13120924581869,
+  "head_piezometer_day150_m": 43.990140718317626,
+  "volume_actually_applied_m3": 344736.0,
+  "days_on": 133.0
+ }
+}

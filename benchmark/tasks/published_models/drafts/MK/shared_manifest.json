@@ -1,0 +1,260 @@
+[
+ {
+  "path": "mekong_davis2023/model/external_files/nxv_tr6.dis",
+  "zip": "mekong/model.zip",
+  "member": "external_files/nxv_tr6.dis",
+  "sha1": "2a0aa66890e989f3d5071909079f0a85bd9a915d"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/chd/chd.inflow_data.txt",
+  "zip": "mekong/model.zip",
+  "member": "external_files/chd/chd.inflow_data.txt",
+  "sha1": "3ae63154f9da486f9eb01a068fb21804962501c7"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/chd/chd.ocean_data.txt",
+  "zip": "mekong/model.zip",
+  "member": "external_files/chd/chd.ocean_data.txt",
+  "sha1": "609e5ecfd1e549fdad9ce5ff9788e9aeb28e5c57"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/chd/chd.outflow_data.txt",
+  "zip": "mekong/model.zip",
+  "member": "external_files/chd/chd.outflow_data.txt",
+  "sha1": "af5188e3af31f0127895614f48e66fb904cf74be"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/evt/evt_extdp.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/evt/evt_extdp.dat",
+  "sha1": "a486b83583b4f8ea26b6849ec80d0be80f1cc730"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/evt/evt_layers.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/evt/evt_layers.dat",
+  "sha1": "4c48a600ebfc6d516ceb9f4909a23bdfc6326db2"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/evt/evt_ss.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/evt/evt_ss.dat",
+  "sha1": "2bdca7b03104b285f2512654f66b747705cd9c9d"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/evt/evt_surf.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/evt/evt_surf.dat",
+  "sha1": "82c31ce1fd3a1dce52c7b4560e2985a0c699b34d"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/ic/top1.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/ic/top1.dat",
+  "sha1": "82c31ce1fd3a1dce52c7b4560e2985a0c699b34d"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/id/id1.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/id/id1.dat",
+  "sha1": "1c93a36b45154ae66b0b5c60eecb97ddb08b20b2"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/id/id2.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/id/id2.dat",
+  "sha1": "1c93a36b45154ae66b0b5c60eecb97ddb08b20b2"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/id/id3.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/id/id3.dat",
+  "sha1": "1c93a36b45154ae66b0b5c60eecb97ddb08b20b2"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/id/id4.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/id/id4.dat",
+  "sha1": "1c93a36b45154ae66b0b5c60eecb97ddb08b20b2"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/id/id5.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/id/id5.dat",
+  "sha1": "1c93a36b45154ae66b0b5c60eecb97ddb08b20b2"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/id/id6.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/id/id6.dat",
+  "sha1": "1fd0c4ca5b0e49f362e6420a607620050c364882"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/rch/rch_layers.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/rch/rch_layers.dat",
+  "sha1": "4c48a600ebfc6d516ceb9f4909a23bdfc6326db2"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/sfr/sfr.connection.data.txt",
+  "zip": "mekong/model.zip",
+  "member": "external_files/sfr/sfr.connection.data.txt",
+  "sha1": "64a86354410909582d26f5a3e712b9c57aae0c53"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/sfr/sfr.reach_input.data.txt",
+  "zip": "mekong/model.zip",
+  "member": "external_files/sfr/sfr.reach_input.data.txt",
+  "sha1": "1413e8662402f0cb7d65235cbccc2668f6bc1048"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/surfs/bot1.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/surfs/bot1.dat",
+  "sha1": "35267bb0303766ec5dd6fb416669c69a5efbc4eb"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/surfs/bot2.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/surfs/bot2.dat",
+  "sha1": "546d4627ddac4a49b5c8b4e257fb267da64aaf50"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/surfs/bot3.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/surfs/bot3.dat",
+  "sha1": "f361608be806f66774fbec7e71970407b03f79bc"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/surfs/bot4.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/surfs/bot4.dat",
+  "sha1": "9b35f598f76872ce994aaec016682cc55ffc43e1"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/surfs/bot5.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/surfs/bot5.dat",
+  "sha1": "72100b9e4651e35fc38319eb3eb712d515f99377"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/surfs/bot6.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/surfs/bot6.dat",
+  "sha1": "0d3a4980f51e17cc53170d1cc9abaa2d63af3790"
+ },
+ {
+  "path": "mekong_davis2023/model/external_files/surfs/top1.dat",
+  "zip": "mekong/model.zip",
+  "member": "external_files/surfs/top1.dat",
+  "sha1": "82c31ce1fd3a1dce52c7b4560e2985a0c699b34d"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/mfsim.nam",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/mfsim.nam",
+  "sha1": "87500faa7ed7d35c17ac4c57de4c902695e38c51"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.nam",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.nam",
+  "sha1": "8c4c7912f745f4d898772b6d3147f1614154af4a"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.tdis",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.tdis",
+  "sha1": "cca7514df53c168b8e4b6c1e8fb412c546d17823"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.ic",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.ic",
+  "sha1": "3ba1b3763f21e8022c8ecdbe7cc2cdde334f0b3b"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.npf",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.npf",
+  "sha1": "bb03b3b0a302a1b2981cf0515a565c5d7d825749"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.sto",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.sto",
+  "sha1": "61ababdc1249c913a093383545f03388f9f52438"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.oc",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.oc",
+  "sha1": "f670a66cfc9d7832177b77e0fe271950d92c0eca"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.evt",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.evt",
+  "sha1": "0886e6a732e841904cd1bc1fcbe6af5a1045f7c4"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.rch",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.rch",
+  "sha1": "2eb3eac3859b42fd979b38035385db15bd738cc7"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.sfr",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.sfr",
+  "sha1": "b028609b3af742f43e9eae4009708525045f6b1a"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.sfr.obs",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.sfr.obs",
+  "sha1": "62b5e530a1bce2d2ae9d34558ad983ed73c28325"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.sfr.ts",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.sfr.ts",
+  "sha1": "9bac74e14409566b8228510a018a09d6f13d4653"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.ocean.chd",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.ocean.chd",
+  "sha1": "1cf875a716eed8fa8454bdd8df3513449bca8b13"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.ocean.chd.ts",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.ocean.chd.ts",
+  "sha1": "0f66e6687b5e5f3d8d385d2c9bd3ca408f51204c"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.flux.out.chd",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.flux.out.chd",
+  "sha1": "62ac06320d1defa359ff3c861b5d35a78ac281ca"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.flux.in.chd",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.flux.in.chd",
+  "sha1": "453f6ec0daff1db0466be790f59c0c1af150885f"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.gwf.head.obs",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.gwf.head.obs",
+  "sha1": "66dae2fb55e79cfaf966a4bd01460f0be882714f"
+ },
+ {
+  "path": "mekong_davis2023/model/tr_mf6_sim/nxv_tr6.ims",
+  "zip": "mekong/model.zip",
+  "member": "tr_mf6_sim/nxv_tr6.ims",
+  "sha1": "3e37cb75b95a3fae4e49261bff35b0d6243511b7"
+ }
+]

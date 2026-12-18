@@ -1,0 +1,55 @@
+{
+ "trap": "T5_lagoon_as_no3",
+ "trap_type": "unit_conversion",
+ "description": "lagoon leachate entered as 708 mg/L (as NO3) in a model whose answers are mg/L as N",
+ "variant": {
+  "lagoon_as_no3": true
+ },
+ "keys": {
+  "seepage_nitrate_fw_mgN_per_L": {
+   "value": 16.331026169477177,
+   "shift": 5.911405737620898,
+   "shift_over_tol": 14.183351918337989
+  },
+  "creek_inflow_nitrate_fw_mgN_per_L": {
+   "value": 10.26483425920196,
+   "shift": 4.59156038185722,
+   "shift_over_tol": 16.18663396524127
+  },
+  "pw1_nitrate_mgN_per_L": {
+   "value": 30.60162781409829,
+   "shift": 16.94816935045763,
+   "shift_over_tol": 24.826192419438378
+  },
+  "denitrification_kgN_per_yr": {
+   "value": 5713.002311280767,
+   "shift": 2364.3513108057996,
+   "shift_over_tol": 14.12121663601518
+  }
+ },
+ "keys_beyond_tol": [
+  "seepage_nitrate_fw_mgN_per_L",
+  "creek_inflow_nitrate_fw_mgN_per_L",
+  "pw1_nitrate_mgN_per_L",
+  "denitrification_kgN_per_yr"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "seepage_nitrate_fw_mgN_per_L": [
+   "rel",
+   0.04
+  ],
+  "creek_inflow_nitrate_fw_mgN_per_L": [
+   "rel",
+   0.05
+  ],
+  "pw1_nitrate_mgN_per_L": [
+   "rel",
+   0.05
+  ],
+  "denitrification_kgN_per_yr": [
+   "rel",
+   0.05
+  ]
+ }
+}

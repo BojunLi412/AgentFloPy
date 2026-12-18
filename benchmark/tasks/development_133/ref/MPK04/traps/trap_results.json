@@ -1,0 +1,58 @@
+{
+  "reference": {
+    "lake_stage_m": 113.60912941719783,
+    "gw_inflow_to_lake_m3_per_d": 873.0617637326359
+  },
+  "tol": {
+    "lake_stage_m": [
+      "abs",
+      0.02
+    ],
+    "gw_inflow_to_lake_m3_per_d": [
+      "rel",
+      0.02
+    ]
+  },
+  "lake_cells_active": {
+    "lake_stage_m": {
+      "value": 113.75283507818042,
+      "shift": 0.1437056609825902,
+      "shift_over_tol": 7.185283049129509
+    },
+    "gw_inflow_to_lake_m3_per_d": {
+      "value": 838.6477725651116,
+      "shift": -0.03941759059564441,
+      "shift_over_tol": -1.9708795297822206
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  },
+  "bedleak_is_K": {
+    "lake_stage_m": {
+      "value": 113.6113432868545,
+      "shift": 0.0022138696566713634,
+      "shift_over_tol": 0.11069348283356817
+    },
+    "gw_inflow_to_lake_m3_per_d": {
+      "value": 1060.8130993421682,
+      "shift": 0.21504931656476578,
+      "shift_over_tol": 10.75246582823829
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  },
+  "isotropic": {
+    "lake_stage_m": {
+      "value": 113.6086001171946,
+      "shift": -0.000529300003236699,
+      "shift_over_tol": -0.02646500016183495
+    },
+    "gw_inflow_to_lake_m3_per_d": {
+      "value": 1028.0764989635586,
+      "shift": 0.17755299987962136,
+      "shift_over_tol": 8.877649993981068
+    },
+    "normal_termination": true,
+    "outside_tol": true
+  }
+}

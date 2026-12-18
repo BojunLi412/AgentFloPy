@@ -1,0 +1,205 @@
+{
+ "EPK01": {
+  "answer": {
+   "well_water_level_m": 301.1326856192768,
+   "drawdown_obs_100m_m": 3.0606285418171524
+  },
+  "reference_script": "ref/EPK01/model.py",
+  "verification": "Thiem closed form: well level 301.142 m, drawdown at 100 m 3.056 m. Grid: dx=20/10/5 m give well level 301.130/301.133/301.134 m and drawdown 3.067/3.061/3.058 m (dx=50 m: 301.124 m, 3.102 m) - all within tol/2 of reference (dx=10). Trap (cell head reported as well level): 304.520 m at dx=10 (+3.39 m = 34x tol), 305.37 m at dx=20."
+ },
+ "EPK02": {
+  "answer": {
+   "depth_gauge_m": 0.9442691276790072,
+   "stage_gauge_m": 152.944269127679,
+   "velocity_gauge_m_per_s": 0.6149136755399495
+  },
+  "reference_script": "ref/EPK02/model.py",
+  "verification": "Closed-form Manning normal depth d=(Q n/(w S^0.5))^(3/5) with Q=14.158 m3/s, w=24.384 m, S=0.0005, n=0.035 gives d=0.94427 m, stage 152.94427 m, v=0.61491 m/s; MF6 SFR reference identical to 1e-12; halving reach length (dx=100 m, 60 reaches) gives the same values. Trap (no TIME_CONVERSION): depth 864.98 m, stage 1016.98 m, velocity 6.7e-4 m/s -> shifts of ~43,000x the depth tolerance; runs to Normal termination."
+ },
+ "EPK03": {
+  "answer": {
+   "reservoir_stage_m": 103.37366614401984,
+   "weir_outflow_L_per_s": 59.59267433600043
+  },
+  "reference_script": "ref/EPK03/model.py",
+  "verification": "Analytical steady balance (brentq-free closed form H=(Qnet/c)^(2/3), c=(2/3)(0.61)sqrt(2*9.80665)b): stage 103.37367 m, outflow 59.5927 L/s; MF6 reference identical to 1e-10 (stage 103.37367 m, 59.5927 L/s); 20 m cells instead of 50 m: identical. Trap (no TIME_CONVERSION): stage 442.61 m (shift 339 m = 67,800x tol 0.005 m); outflow unchanged by mass balance. Neglecting rain/evaporation (not a listed trap) would give 62.3 L/s (+4.5%, 4.5x tol)."
+ },
+ "EPK04": {
+  "answer": {
+   "time_recharge_half_infiltration_d": 39.70166242164259
+  },
+  "reference_script": "ref/EPK04/model.py",
+  "verification": "Analytical kinematic-wave arrival (Ks=0.288 m/d, eps=7, theta1=0.2857, v=0.15087 m/d, unsaturated thickness 6.0-0.01 m) = 39.703 d vs model 39.702 d (0.004 %). Time-step check: dt=0.5 d 39.671, dt=0.1 d 39.702, dt=0.05 d 39.702 (<0.1 %, tol/2=1 %); nwavesets 80/ntrail 14 identical. Trap (lambda->eps conversion): eps=3+2*lambda=4 gives 27.63 d (-30 %, 15x tol); Mualem eps=6.5 gives 38.28 d (-3.6 %, 1.8x tol); eps=lambda or 1/lambda stops MF6 with an error (eps must be 3.5-14). Note: ignoring the surface depression offset (surfdep/2) would only change the answer by 0.17 %."
+ },
+ "EPK05": {
+  "answer": {
+   "flow_rate_L_per_s": 20.610210956529627,
+   "well_water_level_m": 132.58286431680864
+  },
+  "reference_script": "ref/EPK05/model.py",
+  "verification": "Closed form (image well across outcrop + outlet conductance in series, Q=(H0-fwelev)/(ln(2d/rw)/(2piT)+1/C)): 20.647 L/s, 132.590 m. Grid (cell size at well): dx=20 20.609 L/s, 132.583 m; dx=10 (ref) 20.610 L/s, 132.583 m; dx=5 20.609 L/s, 132.583 m; domain to 12 km: 20.629 L/s, 132.587 m - all within tol/2 (1.5 %, 0.05 m). Trap (fwcond entered as 25 m2/d): 5.320 L/s, 146.988 m (flow -74 % = 25x tol; level +14.4 m)."
+ },
+ "EPK06": {
+  "answer": {
+   "outlet_flow_m3_per_s": 0.17780371806486403,
+   "head_east_mid_m": 24.02971790400251
+  },
+  "reference_script": "ref/EPK06/model.py",
+  "verification": "Mass balance: inflow 0.141584 + recharge 0.036219 = 0.177804 m3/s; model 0.177804 m3/s. Dupuit h^2 = hs^2 + (R/K)(2Lx - x^2) from the simulated stream-cell head hs=19.493 m (L=1475 m, x=1450 m) gives 24.052 m vs model 24.030 m (diff 0.022 m). Grid is specified in the text; for information a 25-m grid gives 24.111 m (cell centre moves) and identical outlet flow. Note: default IMS 'complex' closure (dvclose 0.1 m) from a poor start gave 0.194 m3/s (2.3% budget error), hence the tight-closure requirement in the text. Trap (K 25 entered as m/d): head 20.982 m, shift -3.05 m = 30x tol (outlet flow unchanged). Leaving out SFR TIME_CONVERSION is not silent here (convergence failure with every IMS complexity)."
+ },
+ "EPK07": {
+  "answer": {
+   "outlet_flow_cfs": 6.988304301711485
+  },
+  "reference_script": "ref/EPK07/model.py",
+  "verification": "Closed-form mass balance: Q_out = 3.5 cfs + sum over 35 clay-loam cells of (0.45-0.20 in/h)*1600 m2 (silt loam rejects nothing) = 6.98830 cfs; MF6 UZF->MVR->SFR gives 6.98830 cfs (identical to 1e-12). Steady state, no grid dependence. Trap (in/h treated as in/d for vks): 19.95 cfs (+185 %, 93x tol)."
+ },
+ "MPK01": {
+  "answer": {
+   "well_water_level_m": 52.14422591996906,
+   "lower_sand_fraction": 0.647395436603336
+  },
+  "reference_script": "ref/MPK01/model.py",
+  "verification": "Reference: 2 m well cell, growth 1.2 to 12 km, upper sand 3 sublayers, screened lower sand 4 + unscreened 6 sublayers, 40 steps x1.15. Refinement (well level / fraction): ref 52.144 m/0.6474; dx1 52.140 m/0.6473; dx5 52.155 m/0.6477; dx10 52.167 m/0.6480; growth1.1 52.155 m/0.6472; extent25km 52.144 m/0.6474; vert_fine_nA6_nC1_8_nC2_12 52.158 m/0.6479; vert_coarse_nA1_nC1_1_nC2_1 52.061 m/0.6441; nstp120 52.140 m/0.6474. Max deviation 0.083 m (coarsest vertical: one layer per screened/unscreened interval) and 0.0033 - within tol/2 (0.125 m, 0.015). Traps (shift; shift/tol): condeqn_thiem: level +4.599 m (18.4x), fraction +0.144 (4.8x); condeqn_skin_only: level +0.795 m (3.2x), fraction -0.011 (0.4x); diameter_as_radius: level +2.415 m (9.7x), fraction +0.048 (1.6x); partial_screen_one_layer: level +3.885 m (15.5x), fraction +0.156 (5.2x). Also: reading the cell head instead of the MAW head gives 54.89 m (+2.75 m)."
+ },
+ "MPK02": {
+  "answer": {
+   "depletion_60d_L_per_s": 6.362234635691695,
+   "depletion_365d_L_per_s": 12.57151054582664
+  },
+  "reference_script": "ref/MPK02/model.py",
+  "verification": "Reference uses 1-day steps. Time-step refinement: dt=0.5 d gives 6.377/12.574 L/s (+0.24%/+0.02%, < tol/2); dt=5 d (the coarsest allowed by the text) gives 6.241/12.549 (-1.9%/-0.2%, inside tol). Grid is specified. Baseline check: transient run without pumping reproduces the steady gauge flow (depletion 5e-7 L/s). Traps -> confined_storage: 60d 14.428 L/s (+126.8%, 25.4x tol), 365d 14.428 L/s (+14.8%, 3.0x tol); rlen_valley: 60d 5.687 L/s (-10.6%, 2.1x tol), 365d 12.162 L/s (-3.3%, 0.7x tol); total_exchange: 60d 9.231 L/s (+45.1%, 9.0x tol), 365d 19.798 L/s (+57.5%, 11.5x tol) Standard (non-Newton) formulation: 6.358/12.569 L/s (-0.07%/-0.02%)."
+ },
+ "MPK03": {
+  "answer": {
+   "canal_diversion_m3_per_s": 1.074474601422073,
+   "canal_seepage_m3_per_d": 2315.189765174598,
+   "river_gauge_m3_per_s": 0.6264559206763908
+  },
+  "reference_script": "ref/MPK03/model.py",
+  "verification": "Independent semi-analytical check: heads stay >8 m below all streambed bottoms (disconnected seepage), so each reach loses rhk*w*L*(d+rbth)/rbth with d the Manning depth of the mean reach flow; marching this down the river and canal gives diversion 1.074475 m3/s, canal seepage 2315.19 m3/d, gauge 0.626456 m3/s, identical to the MF6 reference (diff < 1e-6 rel). Grid is fixed by the text. Traps (all Normal termination) -> upto_fixed: canal_diversion_m3_per_s 1.2 (+11.7%, 3.9x tol), canal_seepage_m3_per_d 2420 (+4.5%, 0.9x tol), river_gauge_m3_per_s 0.5056 (-19.3%, 6.4x tol); no_time_conversion: canal_diversion_m3_per_s 0 (-100.0%, 33.3x tol), canal_seepage_m3_per_d -0 (-100.0%, 20.0x tol), river_gauge_m3_per_s -0 (-100.0%, 33.3x tol); canal_len_cell: canal_diversion_m3_per_s 1.074 (+0.0%, 0.0x tol), canal_seepage_m3_per_d 1639 (-29.2%, 5.8x tol), river_gauge_m3_per_s 0.6265 (+0.0%, 0.0x tol) Standard (non-Newton) formulation gives identical answers."
+ },
+ "MPK04": {
+  "answer": {
+   "lake_stage_m": 113.60912941719783,
+   "gw_inflow_to_lake_m3_per_d": 873.0617637326359
+  },
+  "reference_script": "ref/MPK04/model.py",
+  "verification": "Grid fixed in text (50 m). Lake water balance closes to 0.006 m3/d (gw in 873.06, gw out -943.71, rain 757.31, evap -686.65 m3/d). Information-only refinement to 25 m cells (same footprint): stage 113.626 m (+0.016 m), inflow 869.16 m3/d (-0.45%). Non-Newton and confined layer 2 give identical answers. Traps (tol stage 0.02 m abs, inflow 2% rel): lake cells active in layer 1 -> stage 113.753 (+0.144 m, 7.2x tol), inflow 838.6 (-3.9%, 2.0x tol); bedleak=K_sed -> inflow 1060.8 (+21.5%, 10.8x tol), stage +0.002 m; isotropic K33 -> inflow 1028.1 (+17.8%, 8.9x tol), stage -0.0005 m. All traps reach Normal termination."
+ },
+ "MPK05": {
+  "answer": {
+   "recharge_to_water_table_m3": 56019.05316546284,
+   "total_et_m3": 280737.21652155224
+  },
+  "reference_script": "ref/MPK05/model.py",
+  "verification": "Time-step and wave convergence: daily steps recharge 56019 m3 / ET 280737 m3; half-day steps 55935 / 280614 (-0.15 % / -0.04 %); 6 steps per month 56773 / 281787 (+1.3 % / +0.4 %); 80 wave sets / 14 trailing waves 56019 / 280738; grid is specified, but a 25 m grid gives 56360 / 280436 (+0.6 % / -0.1 %), all < tol/2. Traps (ref/MPK05/traps/trap_results.json): thti left at residual 0.08 -> recharge 1134 m3 (-98 %, 19.6x tol), ET -33 % (11x tol); no LINEAR_GWET -> ET 252551 m3 (-10.0 %, 3.3x tol; recharge +1.5 %, 0.3x tol)."
+ },
+ "MPK06": {
+  "answer": {
+   "nitrate_gauge_mg_per_L": 6.5064,
+   "nitrate_load_gauge_kg_per_d": 143.1305
+  },
+  "reference_script": "ref/MPK06/model.py",
+  "verification": "Grid refinement 50 m -> 25 m cells: gauge conc 6.5064 -> 6.4900 mg/L (-0.25 %), load 143.13 -> 144.37 kg/d (+0.87 %), both < tol/2 = 1.5 % (the text also fixes the 50 m grid). Steady state: gauge conc changes < 1e-8 mg/L over the last 5 years of the 80-yr run. Upstream vs TVD advection: < 0.01 %. SFT budget closes: GWF 30754 + EXT-INFLOW 112376 + EXT-OUTFLOW -143131 g/d = -5.92e-11 (EXT-INFLOW = 0.12*86400*1.2 + 1.2*3785.41*22 g/d exactly). Trap shifts (tol 3 % rel): sft_inflow_conc0: conc -78.5 % (26.2 tol), load -78.5 % (26.2 tol); rch_no_ssm: conc -9.7 % (3.2 tol), load -9.7 % (3.2 tol); no_time_conv: conc +222.7 % (74.2 tol), load -100.0 % (33.3 tol). All trap runs reach Normal termination."
+ },
+ "MPK07": {
+  "answer": {
+   "gauge_flow_L_per_s": 67.29727174948906,
+   "well_water_level_m": 21.12869857109529
+  },
+  "reference_script": "ref/MPK07/model.py",
+  "verification": "Reference dx=10 m, 30 steps x1.1: 67.30 L/s, 21.129 m. Refinement: dx=25 67.27 L/s, 21.180 m; dx=5 67.31 L/s, 21.101 m; 90 steps x1.03 67.20 L/s, 21.125 m - max change 0.14 % and 0.05 m (< tol/2 = 1.5 %, 0.075 m). SFR balance at day 60: inflow 40.0 + net groundwater gain 2.30 + MVR 25.0 = 67.30 L/s = gauge flow. Traps: cell_head: gauge +0.00 L/s (0.0x tol), level +1.559 m (10.4x tol); iconvert0: gauge -12.81 L/s (6.3x tol), level -0.405 m (2.7x tol). Dropped trap: omitting SFR TIME_CONVERSION makes the steady period fail to converge here (not silent)."
+ },
+ "MPK08": {
+  "answer": {
+   "lake_cl_10yr_mg_per_L": 70.24158486330796,
+   "lake_cl_30yr_mg_per_L": 133.60208526993577
+  },
+  "reference_script": "ref/MPK08/model.py",
+  "verification": "Grid fixed (100 m). Steady lake stage 48.346 m; lake water budget gw in 800.1, gw out -352.7, rain 619.9, creek 611.6, evap -1679.0 m3/d. Time step 10 d -> 5 d: 70.242 -> 70.233 (-0.01%), 133.602 -> 133.603 mg/L (+0.001%). Advection scheme TVD -> upstream: 71.55 (+1.9%), 133.00 (-0.45%) (tol 4%). Traps (tol 4% rel): no CHD SSM -> 69.13 (-1.6%, 0.4x) / 61.91 mg/L (-53.7%, 13.4x); no LKT EXT-INFLOW conc -> 59.21 (-15.7%, 3.9x) / 110.83 (-17.0%, 4.3x); no bathymetry table (flat footprint) -> 68.54 (-2.4%, 0.6x) / 122.06 (-8.6%, 2.2x). All traps Normal termination."
+ },
+ "MPK09": {
+  "answer": {
+   "time_recharge_exceeds_10mgL_yr": 3.1386082705565235,
+   "nitrate_load_to_water_table_kg_per_ha": 959.6235254030212
+  },
+  "reference_script": "ref/MPK09/model.py",
+  "verification": "Time-step convergence: dt 5/2/1 d -> t10 3.1209/3.1386/3.1445 yr (dt 1 vs 2: +0.19 %), load 959.65/959.62/959.46 kg/ha (-0.02 %); 80 wave sets/14 trailing waves identical. UZT mass balance of the answered load: infiltrated 1408.64 kg/ha (= 1.6 mm/d x (35x3 + 8x17) yr) - ET uptake 369.55 - storage gain 79.46 = 959.62 kg/ha delivered (closes to <1e-6). Traps (ref/MPK09/traps/trap_results.json): no UZT infiltration conc -> never exceeds 10 mg/L, load 50.2 (-95 %, 19x tol); default UZET conc (pure-water ET) -> t10 3.008 yr (-4.2 %, 1.04x tol), load 1283.7 (+34 %, 6.8x tol); UZF only in layer 1 -> t10 0.014 yr (-99.6 %, 25x tol), load 1239.9 (+29 %, 5.8x tol). Note (unlisted pitfall): without the Newton formulation the dry upper GWF cells silently receive no UZF infiltration."
+ },
+ "HPK01": {
+  "answer": {
+   "lake_stage_m": 27.271444189697863,
+   "gauge_flow_cfs": 4.39520940276339,
+   "wellbore_head_m": 14.697062043003003
+  },
+  "reference_script": "ref/HPK01/model.py",
+  "verification": "Grid fixed in text. GWF budget discrepancy 0.00%. Weir closed form from the simulated lake outflow (4.858 cfs): stage 27.27144 m = MF6 stage. Well-bore head by Thiem with MF6 effective radius 0.14*sqrt(2)*100 m, saturated thickness of layer 2 and the simulated cell head 20.584 m: 14.707 m vs MAW 14.697 m (0.01 m). Traps (tol stage 0.01 m, gauge 2%, well-bore 0.05 m): no outlet mover -> gauge 0 cfs (-1 (-50.0x tol)), well-bore -0.1313 (-2.6x tol); LAK no TIME_CONVERSION -> stage +3.657 (+365.7x tol), gauge -0.5888 (-29.4x tol); SFR no TIME_CONVERSION -> gauge 0 (-1 (-50.0x tol)), stage -0.04123 (-4.1x tol); lake cells active -> gauge +0.06021 (+3.0x tol), stage +0.002478 (+0.2x tol); cell head reported -> well-bore +5.887 (+117.7x tol). All traps reach Normal termination."
+ },
+ "HPK02": {
+  "answer": {
+   "max_rate_L_per_s": 56.2001953125,
+   "depletion_at_max_rate_L_per_s": 26.98516852973532
+  },
+  "reference_script": "ref/HPK02/model.py",
+  "verification": "Bisection (tol 0.02 L/s) on 2-layer model, 5 m cells at the well growing x1.2 to 50 m, 30 steps x1.1; condition (a) binds (well level 10.002 m), depletion is below 40 L/s. Refinement (max rate / depletion): ref 56.20/26.61; dmin2.5 56.20/27.33; dmin10 56.27/27.94; growth1.1_dmax25 56.23/27.29; lower_unit_3_sublayers 56.45/26.80; nstp80 56.17/26.81. Depletion at 56.2 L/s by grid (conv_study.json): 5 m->50 m 26.61, 5->25 m 27.24, 5->10 m 27.17, 2.5->10 m 26.91, 10 m uniform 27.01, 5 m uniform 26.99 (used as answer); all within 1.5 % (< tol/2 = 2.5 %). Rate varies <= 0.25 L/s (0.4 %). Traps (each re-optimised on the 5->50 m grid, shifts vs answer; grid offset is only -1.4 %; shift and shift/tol): thiem: rate +19.74 L/s (11.7x), depletion +8.89 L/s (6.6x); skin_only: rate +11.08 L/s (6.6x), depletion +4.83 L/s (3.6x); cell_head: rate +28.54 L/s (16.9x), depletion +13.01 L/s (9.6x); iconvert0: rate -4.76 L/s (2.8x), depletion +13.01 L/s (9.6x); one_layer: rate +10.05 L/s (6.0x), depletion +5.20 L/s (3.9x)"
+ },
+ "HPK03": {
+  "answer": {
+   "max_daily_mean_flow_m3s": 0.17768725576692887,
+   "seepage_volume_m3": 18516.57579225534
+  },
+  "reference_script": "ref/HPK03/model.py",
+  "verification": "Time-step convergence (2 h reference): 4 h / 2 h / 1 h / 0.5 h -> max daily mean 0.177719 / 0.177687 / 0.177672 / 0.177665 m3/s (0.5 h vs 2 h: -0.01 %), seepage 18470 / 18517 / 18547 / 18563 m3 (+0.25 %); 800 wave sets identical. Budget check: rejected infiltration routed to creek over the event 13006 m3, seepage 18517 m3, both pass through MVR (MF6 percent discrepancy ~0). Traps (ref/HPK03/traps/trap_results.json, shift/tol): iconvert=0 -> 1.517 m3/s (+754 %, 251x) and 129433 m3 (120x); no SFR TIME_CONVERSION -> 0.1785 m3/s (0.15x) but seepage 444642 m3 (+2301 %, 460x); no steady-state start (transient from heads 1 m below land) -> 0.1427 m3/s (-19.7 %, 6.6x), seepage 20688 m3 (+11.7 %, 2.3x); seepage taken from DRN term only -> 0.014 m3 (-100 %, 20x). Note: Drain discharge scaling is cubic under Newton (stated in text); an inconsistent Sy (0.12 vs thts-thtr) made the solution time-step dependent, so Sy = thts - thtr = 0.30 was used."
+ },
+ "HPK04": {
+  "answer": {
+   "cum_mass_to_creek_1975_2030_kg": 349.994,
+   "peak_conc_gauge_ug_per_L": 7.9428
+  },
+  "reference_script": "ref/HPK04/model.py",
+  "verification": "Reference (25 m grid, 0.25-yr steps, TVD, as stated in the text): cum mass 350.0 kg, peak 7.943 ug/L (peak in 2013.75). Time-step halving (0.125 yr): cum +0.3 %, peak +1.5 % (< tol/2 = 3 %). Not grid-converged, hence the grid is specified in the text: 12.5 m cells give cum +2.9 %, peak +2.5 %; upstream advection instead of TVD gives cum -2.1 %, peak -7.9 % (TVD is specified). Mass balance: 810 kg leached (0.6 m/yr x 22,500 m2 x 3 g/m3 x 20 yr); total delivered to the brook through 2100 387.7 kg, the rest decayed. Trap shifts (tol 6 % rel each): grain_density: cum -24.9 % (4.2 tol), peak -15.9 % (2.6 tol); decay_sorbed: cum -72.0 % (12.0 tol), peak -71.4 % (11.9 tol); lagoon_no_ssm: cum -100.0 % (16.7 tol), peak -100.0 % (16.7 tol); no_time_conv: cum -100.0 % (16.7 tol), peak -100.0 % (16.7 tol). All trap runs Normal termination."
+ },
+ "HPK05": {
+  "answer": {
+   "bore_downflow_m3_per_d": 127.7286,
+   "wellbore_head_m": 43.1507,
+   "conc_mw_10yr_ug_per_L": 30.213
+  },
+  "reference_script": "ref/HPK05/model.py",
+  "verification": "Hand check: CUMULATIVE conductances C1 = 19.52 m2/d (sand, Ks 0.1) and C3 = 2775 m2/d (gravel) from eq. 14-4 with r0 = sqrt(A/8pi); Q = (h1-h3)/(1/C1+1/C3) = 127.729 m3/d and h_well = 43.1507 m reproduce MF6 (127.729, 43.1507). Time-step halving: changes < 0.01 %. Grid 10 m -> 3.33 m (well and MW stay at cell centres): bore flow +0.02 %, well head -0.0051 m, MW conc +9.4 % (the last exceeds tol/2 because the bore discharge spreads over the receiving cell, so the 10 m grid is stated in the text). Trap shifts (tol: flow 5 % rel, head 0.03 m abs, conc 8 % rel): diameter_as_radius: flow +61.6 % (12.3 tol), head +0.082 m (2.7 tol), conc +35.8 % (4.5 tol); thiem_no_pack: flow +615.7 % (123.1 tol), head +1.016 m (33.9 tol), conc +94.9 % (11.9 tol); no_mwt: flow +0.0 % (0.0 tol), head +0.000 m (0.0 tol), conc -99.9 % (12.5 tol); cell_head: flow +0.0 % (0.0 tol), head +6.544 m (218.1 tol), conc +0.0 % (0.0 tol). Reporting the layer-3 cell head instead of the well head is also caught (0.046 m = 1.5 tol). All trap runs Normal termination."
+ },
+ "HPK06": {
+  "answer": {
+   "pond_stage_3yr_m": 108.8893,
+   "pond_sulfate_3yr_mg_per_L": 655.8765
+  },
+  "reference_script": "ref/HPK06/model.py",
+  "verification": "Time-step halving (24/yr): stage +0.029 m, sulfate -0.05 %; grid 25 -> 12.5 m: stage +0.000 m, sulfate -0.03 % (all < tol/2 = 0.075 m / 2 %). Geometry check: cumulative LAK storage change 660321 m3 equals the closed-form frustum volume at the final stage 660320 m3. Trap shifts (tol 0.15 m stage, 4 % sulfate): bedleak_k: stage +1.40 m (9.3 tol), sulfate +0.5 % (0.1 tol); vertical_walls: stage +2.20 m (14.7 tol), sulfate -6.8 % (1.7 tol); mvr_upto: stage +8.89 m (59.3 tol), sulfate -24.2 % (6.0 tol); runoff_conc0: stage +0.00 m (0.0 tol), sulfate -37.6 % (9.4 tol). All trap runs Normal termination. Omitting MVT is not a trap (MF6 stops with an error); omitting MWT shifts sulfate only ~1 % (not used)."
+ },
+ "HPK07": {
+  "answer": {
+   "lakebed_k_m_per_d": 0.029906758462819472,
+   "lake_seepage_loss_m3_per_d": 2228.4934955074827
+  },
+  "reference_script": "ref/HPK07/model.py",
+  "verification": "Grid fixed in text. Brentq fit in ln K: K = 0.0299068 m/d; forward stage residual -4.0e-08 m vs obs 98.377696 m; independent secant fit from K=0.2 gives 0.0299068 m/d. Gauge resolution +/-0.005 ft -> K 0.03008 to 0.02974 m/d (+/-0.6%, tol 5%). Seepage loss 2228.49 m3/d equals creek + rain - evaporation (closed steady lake). Traps (tol K 5%, seepage 2%): deep basin till cells left active -> no K in [1e-4, 10] m/d reaches the observed stage (stage >= 99.5 m even at high K), fit pegs at 10 m/d (+33,300%, 6,667x tol); isotropic K33 -> K 0.00469 (-84%, 16.9x); reporting leakance -> 0.0498 (+67%, 13.3x); pan coefficient ignored -> K 0.0111 (-63%, 12.6x) and seepage 1696.9 (-23.9%, 11.9x). All trap forward runs reach Normal termination."
+ },
+ "HPK08": {
+  "answer": {
+   "pumped_no3n_20yr_mg_per_L": 2.4371,
+   "time_exceed_3mgL_yr": 27.7942
+  },
+  "reference_script": "ref/HPK08/model.py",
+  "verification": "CORRECTED 2026-10-01 (review/CHANGES.md): ath2 = 0.1 m added (the text's vertical transverse dispersivity; the old reference set only ATV, so ATH2 defaulted to 1 m). Reference pumped_no3n_20yr_mg_per_L=2.4371, time_exceed_3mgL_yr=27.794. Convergence (20 m grid stated in the text): dt_half c20 +0.31 %, t3 -0.087 yr; grid_10m c20 +1.71 %, t3 -1.076 yr (grid-sensitive, hence prescribed); uzf_waves_x2 0. Traps (shift/tol c20, t3): uzf_ssm 5.2x / 14.9x; no3_not_n 57.1x / 21.8x; steady_flow 1.3x / 3.8x; cell_conc 10.8x / never; ath2_defaults_to_ath1: pumped_no3n_20yr_mg_per_L 2.74x, time_exceed_3mgL_yr 8.29x."
+ },
+ "HPK09": {
+  "answer": {
+   "gauge_flow_m3_per_s": 0.6785312914401919,
+   "gauge_nitrate_mgN_per_L": 4.883146702398373,
+   "ditch_load_kgN_per_d": 14.393196969632328
+  },
+  "reference_script": "ref/HPK09/model.py",
+  "verification": "Reference: 200 yr transient GWT with 0.5-yr steps (steady GWF). 300 yr with 0.25-yr steps changes the answers by <3e-7 rel (converged steady state). TVD instead of upstream advection: conc +0.014%, ditch load +0.025%. Stream solute balance above the gauge: inflow loads 248832 g/d + groundwater exchange 51836 g/d - ditch 14393 g/d = 286275.0 g/d vs gauge Q*C 286275.0 g/d. Grid fixed by text. GHB inflow and CHD outflow checked (no CHD inflow). Traps (all Normal termination) -> no_time_conversion: gauge_flow_m3_per_s 0.03309 (-95.1%, 31.7x tol), gauge_nitrate_mgN_per_L 7.28 (+49.1%, 9.8x tol), ditch_load_kgN_per_d 1.857 (-87.1%, 17.4x tol); no3_not_converted: gauge_flow_m3_per_s 0.6785 (+0.0%, 0.0x tol), gauge_nitrate_mgN_per_L 7.639 (+56.4%, 11.3x tol), ditch_load_kgN_per_d 28.97 (+101.3%, 20.3x tol); rch_missing_ssm: gauge_flow_m3_per_s 0.6785 (+0.0%, 0.0x tol), gauge_nitrate_mgN_per_L 4.079 (-16.5%, 3.3x tol), ditch_load_kgN_per_d 10.14 (-29.6%, 5.9x tol); sft_upstream_conc_missing: gauge_flow_m3_per_s 0.6785 (+0.0%, 0.0x tol), gauge_nitrate_mgN_per_L 3.994 (-18.2%, 3.6x tol), ditch_load_kgN_per_d 4.284 (-70.2%, 14.0x tol) Standard (non-Newton) GWF formulation: Q +0.009%, conc +0.018%, ditch load +0.018%."
+ }
+}

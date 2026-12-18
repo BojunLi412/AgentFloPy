@@ -1,0 +1,47 @@
+{
+ "trap": "7_geometry_rectangular_channel",
+ "description": "Cross-section package omitted: canal treated as a hydraulically wide rectangle of 23-ft width (side slopes ignored).",
+ "answer": {
+  "headgate_volume_acft": 201.51596793880663,
+  "seepage_volume_acft": 32.73514493277654,
+  "headgate_q_hour72_cfs": 34.545342206834405,
+  "gauge_depth_hour72_ft": 1.3314147803714462,
+  "tail_depth_hour72_ft": 0.37526125658799003
+ },
+ "shifts": {
+  "headgate_volume_acft": {
+   "value": 201.51596793880663,
+   "reference": 202.00925719932994,
+   "shift": 0.0024419141348387095,
+   "shift_over_tol": 0.08139713782795699
+  },
+  "seepage_volume_acft": {
+   "value": 32.73514493277654,
+   "reference": 29.418410465891448,
+   "shift": 0.11274349682252928,
+   "shift_over_tol": 0.8672576678656098
+  },
+  "headgate_q_hour72_cfs": {
+   "value": 34.545342206834405,
+   "reference": 34.37121221735779,
+   "shift": 0.005066157934013201,
+   "shift_over_tol": 0.25330789670066006
+  },
+  "gauge_depth_hour72_ft": {
+   "value": 1.3314147803714462,
+   "reference": 2.1731977631422694,
+   "shift": 0.3873476206572533,
+   "shift_over_tol": 12.911587355241778
+  },
+  "tail_depth_hour72_ft": {
+   "value": 0.37526125658799003,
+   "reference": 0.7341147512842241,
+   "shift": 0.4888247975789527,
+   "shift_over_tol": 16.294159919298423
+  }
+ },
+ "moved_beyond_tol": [
+  "gauge_depth_hour72_ft",
+  "tail_depth_hour72_ft"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+  "reference": {
+    "time_influent_below_5ug_yr": 17.701645790279937,
+    "influent_pce_2yr_ug_per_L": 121.20021969473231,
+    "pce_mass_removed_5yr_kg": 91.5392036443063
+  },
+  "dt5": {
+    "time_influent_below_5ug_yr": {
+      "value": 17.66377294893742,
+      "rel_change": -0.0021395096134683676
+    },
+    "influent_pce_2yr_ug_per_L": {
+      "value": 117.68577518178878,
+      "rel_change": -0.028997014376668444
+    },
+    "pce_mass_removed_5yr_kg": {
+      "value": 91.7280173923863,
+      "rel_change": 0.002062654475493161
+    }
+  },
+  "dt30": {
+    "time_influent_below_5ug_yr": {
+      "value": 17.75855251222669,
+      "rel_change": 0.0032147701191716587
+    },
+    "influent_pce_2yr_ug_per_L": {
+      "value": 126.1595188849183,
+      "rel_change": 0.04091823597908488
+    },
+    "pce_mass_removed_5yr_kg": {
+      "value": 91.26849177198206,
+      "rel_change": -0.002957332613206318
+    }
+  },
+  "d5m": {
+    "time_influent_below_5ug_yr": {
+      "value": 18.052353257583263,
+      "rel_change": 0.019812139021327713
+    },
+    "influent_pce_2yr_ug_per_L": {
+      "value": 131.36222072967306,
+      "rel_change": 0.08384474104532016
+    },
+    "pce_mass_removed_5yr_kg": {
+      "value": 95.64450067035435,
+      "rel_change": 0.044847419057740485
+    }
+  }
+}

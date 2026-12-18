@@ -1,0 +1,62 @@
+{
+ "model_time_end_of_2022-08-31": 336,
+ "model_time_end_of_2022-09-30": 366,
+ "model_time_end_of_2023-09-30": 731,
+ "delivered_nstp": [
+  1
+ ],
+ "rain_chloride_per_period": [
+  14.0,
+  14.0,
+  14.0,
+  14.0,
+  19.0,
+  19.0,
+  19.0,
+  8.0,
+  8.0,
+  8.0,
+  5.0,
+  5.0,
+  5.0,
+  12.0,
+  12.0,
+  12.0,
+  22.0,
+  22.0,
+  22.0,
+  9.0,
+  9.0,
+  9.0,
+  6.0,
+  6.0,
+  6.0
+ ],
+ "piezometer_cells_1based": {
+  "p1": {
+   "icell2d": 344,
+   "distance_to_cell_edge_m": 3.62
+  },
+  "p2": {
+   "icell2d": 775,
+   "distance_to_cell_edge_m": 8.69
+  }
+ },
+ "initial_chloride_range": [
+  29.8,
+  111.1
+ ],
+ "counts": {
+  "ghb_east": 17,
+  "ghb_west": 17,
+  "drains": 94,
+  "pond_connections": 122,
+  "uzf_cells": 586
+ },
+ "delivered_ims": {
+  "outer_dvclose": 0.01,
+  "inner_dvclose": 0.01,
+  "inner_rclose": 1.0
+ },
+ "inputs_size_MB": 0.509
+}

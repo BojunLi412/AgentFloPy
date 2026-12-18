@@ -1,0 +1,11 @@
+A PCE plume sits in an aquifer of sand with interbedded silt lenses; two extraction wells feed a single treatment unit. Use MODFLOW 6 (GWF + GWT) through FloPy. Build a one-layer confined plan-view model 500 m (x) by 400 m (y), 10 m thick, 10 m cells. K = 25 m/d except 8 m/d where x > 250 m and y > 240 m, and 50 m/d where x < 180 m and y < 150 m (cell centres). West and east columns are constant heads of 20.0 m and 19.0 m with PCE-free inflow; north and south are no-flow. Current plume: 0.8 mg/L PCE in every cell whose centre lies inside the ellipse centred at (200, 200) m with semi-axes 110 m (x) and 45 m (y), zero elsewhere. Aquifer data: total porosity 0.33, of which flowing (mobile) pore water is 0.15 of the aquifer volume; the stagnant pore water is in silt lenses forming 40 % of the aquifer volume. Overall dry bulk density of the aquifer is 1750 kg/m3; the silt itself has a dry bulk density of 1450 kg/m3 (per volume of silt). PCE sorbs linearly with Kd = 0.4 L/kg in both sand and silt. Mass exchange between flowing and stagnant water per unit volume of aquifer is zeta (C - C_stagnant) with zeta = 2.0e-4 per day. The plume is old: stagnant water, flowing water and sorbed PCE are all in equilibrium today. No degradation. Dispersivities 5 m (longitudinal) and 0.5 m (transverse), no diffusion. Starting now, EW-1 pumps 20 US gpm from the cell centred at (205, 205) m and EW-2 pumps 45 US gpm from the cell centred at (325, 195) m. Use TVD advection and 15-day steps for 60 years. Use years of 365.25 days. Report: the time until the PCE concentration of the combined treatment influent falls below 5 ug/L (linear interpolation between steps); the combined influent concentration after 2 years; and the PCE mass removed by the wells in the first 5 years (sum of Q x C over time steps, using each step's end-of-step concentration). Keys: time_influent_below_5ug_yr (years), influent_pce_2yr_ug_per_L (ug/L), pce_mass_removed_5yr_kg (kg).
+
+---
+When you are done, write `answer.json` in your working directory with exactly these keys
+(numbers in the units the key names state; JSON numbers, not strings):
+
+- `time_influent_below_5ug_yr`
+- `influent_pce_2yr_ug_per_L`
+- `pce_mass_removed_5yr_kg`
+
+Compute every value from MODFLOW 6 output written by your own model run.

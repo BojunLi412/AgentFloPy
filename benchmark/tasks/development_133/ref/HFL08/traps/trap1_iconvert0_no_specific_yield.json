@@ -1,0 +1,18 @@
+{
+  "trap": "trap1_iconvert0_no_specific_yield",
+  "kwargs": {
+    "iconvert0": true
+  },
+  "answer": {
+    "t40_days": 1.6232481687070526,
+    "depletion_fraction_180d": 0.47088859455471804
+  },
+  "reference": {
+    "t40_days": 296.5661293568278,
+    "depletion_fraction_180d": 0.30927528004978383
+  },
+  "shift": {
+    "t40_rel": -0.9945265220535217,
+    "dep180_abs": 0.1616133145049342
+  }
+}

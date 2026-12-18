@@ -1,0 +1,118 @@
+{
+ "runs": {
+  "reference": {
+   "arrival_day_mwb": 50.0,
+   "peak_rise_mwb_m": 0.9565,
+   "peak_day_mwb": 100.0,
+   "riparian_gwet_yr2_m3": 346609.8
+  },
+  "dt_12h": {
+   "arrival_day_mwb": 50.0,
+   "peak_rise_mwb_m": 0.9585,
+   "peak_day_mwb": 100.0,
+   "riparian_gwet_yr2_m3": 346608.5
+  },
+  "grid_16m": {
+   "arrival_day_mwb": 51.0,
+   "peak_rise_mwb_m": 0.9523,
+   "peak_day_mwb": 100.0,
+   "riparian_gwet_yr2_m3": 376549.7
+  },
+  "waves_7_40": {
+   "arrival_day_mwb": 50.0,
+   "peak_rise_mwb_m": 0.9569,
+   "peak_day_mwb": 100.0,
+   "riparian_gwet_yr2_m3": 346770.3
+  },
+  "waves_30_100": {
+   "arrival_day_mwb": 50.0,
+   "peak_rise_mwb_m": 0.9565,
+   "peak_day_mwb": 100.0,
+   "riparian_gwet_yr2_m3": 346601.9
+  }
+ },
+ "max_shift_over_tol": {
+  "reference": {
+   "arrival_day_mwb": 0.0,
+   "peak_rise_mwb_m": 0.0,
+   "peak_day_mwb": 0.0,
+   "riparian_gwet_yr2_m3": 0.0
+  },
+  "dt_12h": {
+   "arrival_day_mwb": 0.0,
+   "peak_rise_mwb_m": 0.042,
+   "peak_day_mwb": 0.0,
+   "riparian_gwet_yr2_m3": 0.0
+  },
+  "grid_16m": {
+   "arrival_day_mwb": 0.333,
+   "peak_rise_mwb_m": 0.088,
+   "peak_day_mwb": 0.0,
+   "riparian_gwet_yr2_m3": 0.432
+  },
+  "waves_7_40": {
+   "arrival_day_mwb": 0.0,
+   "peak_rise_mwb_m": 0.008,
+   "peak_day_mwb": 0.0,
+   "riparian_gwet_yr2_m3": 0.002
+  },
+  "waves_30_100": {
+   "arrival_day_mwb": 0.0,
+   "peak_rise_mwb_m": 0.0,
+   "peak_day_mwb": 0.0,
+   "riparian_gwet_yr2_m3": 0.0
+  }
+ },
+ "checks": {
+  "uzf_2yr_volumes_m3": {
+   "INFILTRATION": 809342.705544168,
+   "GWF": -760085.0724610637,
+   "STORAGE": 12341.57279391263,
+   "UZET": -61599.30585634511,
+   "REJ-INF": 0.0
+  },
+  "uzf_closure_m3": -0.09997932820988353,
+  "front_velocity_m_per_d": 1.1980058779971647,
+  "uz_thickness_below_basin_m": 28.684242175627105,
+  "front_arrival_day_analytic": 23.94332340303842,
+  "note": "MW-B lies 175 m down-gradient of the basin edge; its 0.5-m rise follows the front arrival by the lateral spreading time",
+  "model_basin_recharge_arrival_day": 24.0,
+  "model_basin_recharge_arrival_def": "first day the recharge to GWF from the 8 basin UZF columns (layers 1+2) exceeds twice its pre-operation value"
+ },
+ "tol_used": {
+  "arrival_day_mwb": [
+   "abs",
+   3.0
+  ],
+  "peak_rise_mwb_m": [
+   "rel",
+   0.05
+  ],
+  "peak_day_mwb": [
+   "abs",
+   4.0
+  ],
+  "riparian_gwet_yr2_m3": [
+   "rel",
+   0.2
+  ]
+ },
+ "tol": {
+  "arrival_day_mwb": [
+   "abs",
+   3.0
+  ],
+  "peak_rise_mwb_m": [
+   "rel",
+   0.05
+  ],
+  "peak_day_mwb": [
+   "abs",
+   4.0
+  ],
+  "riparian_gwet_yr2_m3": [
+   "rel",
+   0.2
+  ]
+ }
+}

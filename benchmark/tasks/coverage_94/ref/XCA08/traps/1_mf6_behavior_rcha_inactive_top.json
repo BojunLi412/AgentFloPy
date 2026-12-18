@@ -1,0 +1,48 @@
+{
+ "trap": "1_mf6_behavior_rcha_inactive_top",
+ "type": "mf6_behavior",
+ "what": "Array recharge (RCHA) without IRCH is applied to layer 1; where the layer-1 cell is inactive (the whole sandstone outcrop) MF6 discards it without a message.",
+ "runs": {
+  "rcha_layer1": {
+   "keys": {
+    "phi_min": {
+     "trap": 38833.86141562026,
+     "reference": 11.33712091179806,
+     "shift_over_tol": 85609.31
+    },
+    "kmax_sandstone_m_per_d": {
+     "trap": 49.999999957346,
+     "reference": 10.017446669974136,
+     "shift_over_tol": 133.04
+    },
+    "recharge_factor": {
+     "trap": 1.9999999999992149,
+     "reference": 1.1070729950651084,
+     "shift_over_tol": 40.33
+    },
+    "head_s07_pred_m": {
+     "trap": 116.12728453421,
+     "reference": 120.87013570024,
+     "shift_over_tol": 94.86
+    },
+    "spring_flow_drought_L_per_s": {
+     "trap": -0.0,
+     "reference": 10.580570940847725,
+     "shift_over_tol": 33.33
+    },
+    "max_rate_average_L_per_s": {
+     "trap": null,
+     "reference": 24.267578125,
+     "shift_over_tol": 99.0
+    },
+    "max_rate_drought_L_per_s": {
+     "trap": null,
+     "reference": null,
+     "shift_over_tol": 0.0
+    }
+   },
+   "max_shift_over_tol": 85609.31
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

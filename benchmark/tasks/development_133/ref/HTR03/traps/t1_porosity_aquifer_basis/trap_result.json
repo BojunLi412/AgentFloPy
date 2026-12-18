@@ -1,0 +1,23 @@
+{
+  "time_influent_below_5ug_yr": {
+    "value": 13.42419837650967,
+    "shift": -4.2774474137702665,
+    "rel_shift": -0.24164122728741044,
+    "shift_over_tol": 4.832824545748209,
+    "outside_tol": true
+  },
+  "influent_pce_2yr_ug_per_L": {
+    "value": 101.33208516040656,
+    "shift": -19.868134534325748,
+    "rel_shift": -0.1639282056119018,
+    "shift_over_tol": 2.7321367601983635,
+    "outside_tol": true
+  },
+  "pce_mass_removed_5yr_kg": {
+    "value": 83.76784945429074,
+    "shift": -7.771354190015558,
+    "rel_shift": -0.08489645835474703,
+    "shift_over_tol": 2.1224114588686755,
+    "outside_tol": true
+  }
+}

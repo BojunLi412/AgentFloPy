@@ -1,0 +1,12 @@
+{
+ "dt5": {
+  "dce_well_25yr_ug_per_L": 678.0413533475112,
+  "time_tce_well_exceeds_5_ug_per_L_yr": 8.886006635235535,
+  "pce_well_25yr_ug_per_L": 3.369059422676773
+ },
+ "rel_diff_dt5": {
+  "dce_well_25yr_ug_per_L": 7.083017372444544e-05,
+  "time_tce_well_exceeds_5_ug_per_L_yr": 0.006216945469780022,
+  "pce_well_25yr_ug_per_L": 0.0009696100133538277
+ }
+}

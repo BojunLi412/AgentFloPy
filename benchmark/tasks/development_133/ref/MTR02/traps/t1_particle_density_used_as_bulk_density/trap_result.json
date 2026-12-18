@@ -1,0 +1,16 @@
+{
+  "time_well_exceeds_0p10_mgP_yr": {
+    "value": 7.928177111924632,
+    "shift": 2.372035504249415,
+    "rel_shift": 0.42692135509517987,
+    "shift_over_tol": 8.538427101903597,
+    "outside_tol": true
+  },
+  "p_well_8yr_mg_per_L": {
+    "value": 0.10696780073621213,
+    "shift": -1.7528944734465999,
+    "rel_shift": -0.9424861710347818,
+    "shift_over_tol": 7.854051425289849,
+    "outside_tol": true
+  }
+}

@@ -1,0 +1,68 @@
+{
+ "trap": "T4_hydrograph_units_not_corrected",
+ "trap_type": "data_issue",
+ "description": "hydrograph.csv values used as feet although they are metres (1950 depth 6.10 contradicts the stated 1950 head of 100 ft amsl): drawdowns 3.3x too small.",
+ "options": {
+  "units_fix": false
+ },
+ "answer": {
+  "ext_compaction_1950_2020_ft": 1.6962,
+  "subsidence_1950_2020_ft": 2.1553,
+  "ext_compaction_2012_2016_ft": 0.4416,
+  "ext_compaction_2016_2020_ft": -0.0301,
+  "clay_compaction_1950_2020_ft": 0.1109
+ },
+ "shifts": {
+  "ext_compaction_1950_2020_ft": {
+   "ref": 9.6941,
+   "value": 1.6962,
+   "shift": 0.825028,
+   "shift_over_tol": 16.501,
+   "beyond_tol": true
+  },
+  "subsidence_1950_2020_ft": {
+   "ref": 12.3008,
+   "value": 2.1553,
+   "shift": 0.824784,
+   "shift_over_tol": 16.496,
+   "beyond_tol": true
+  },
+  "ext_compaction_2012_2016_ft": {
+   "ref": 1.3766,
+   "value": 0.4416,
+   "shift": 0.67921,
+   "shift_over_tol": 11.32,
+   "beyond_tol": true
+  },
+  "ext_compaction_2016_2020_ft": {
+   "ref": -0.0967,
+   "value": -0.0301,
+   "shift": 0.0666,
+   "shift_over_tol": 2.664,
+   "beyond_tol": true
+  },
+  "clay_compaction_1950_2020_ft": {
+   "ref": 0.6394,
+   "value": 0.1109,
+   "shift": 0.826556,
+   "shift_over_tol": 8.266,
+   "beyond_tol": true
+  }
+ },
+ "moves_a_key_beyond_tol": true,
+ "diagnostics": {
+  "head_L8_2020": 49.1599755097961,
+  "cmp_by_layer_2020": [
+   0.0,
+   0.0005,
+   0.0014,
+   0.0023,
+   0.0149,
+   0.0338,
+   0.0581,
+   1.5853,
+   0.4592
+  ],
+  "inelastic_fraction_2020": 0.9723
+ }
+}

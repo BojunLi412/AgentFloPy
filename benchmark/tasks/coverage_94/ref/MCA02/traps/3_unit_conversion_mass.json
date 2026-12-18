@@ -1,0 +1,34 @@
+{
+ "trap": "3_unit_conversion_mass",
+ "type": "unit_conversion",
+ "what": "Source rate entered as 2.5 (kg/d) while concentrations are read as mg/L (needs 2500 g/d).",
+ "keys": {
+  "phi_min": {
+   "trap": 9294.998545940314,
+   "reference": 38.87432599369129,
+   "shift_over_tol": 7936.79
+  },
+  "alpha_l_m": {
+   "trap": 0.30003293883981774,
+   "reference": 2.190963387699003,
+   "shift_over_tol": 28.77
+  },
+  "porosity": {
+   "trap": 0.15478001537353764,
+   "reference": 0.3097978528718606,
+   "shift_over_tol": 25.02
+  },
+  "conc_pb1_day200_mg_per_L": {
+   "trap": 0.00105873955987,
+   "reference": 2.35075448631,
+   "shift_over_tol": 19.99
+  },
+  "peak_conc_pb1_mg_per_L": {
+   "trap": 0.0254590052425,
+   "reference": 2.95371699467,
+   "shift_over_tol": 14.16
+  }
+ },
+ "max_shift_over_tol": 7936.79,
+ "moves_a_key_beyond_tol": true
+}

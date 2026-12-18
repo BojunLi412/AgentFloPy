@@ -1,0 +1,113 @@
+{
+ "reference": {
+  "time_to_limit_days": 1910.244983737766,
+  "subsidence_3yr_ft": 0.1125602963886258,
+  "subsidence_25yr_ft": 0.4865633655300456,
+  "drawdown_25yr_ft": 41.96094009658327
+ },
+ "dt_half_pct": {
+  "time_to_limit_days": -0.096,
+  "subsidence_3yr_ft": 0.116,
+  "subsidence_25yr_ft": 0.009,
+  "drawdown_25yr_ft": 0.005,
+  "max_abs_budget_discrepancy_pct": 0.0
+ },
+ "dt_monthly_pct": {
+  "time_to_limit_days": 0.55,
+  "subsidence_3yr_ft": -0.641,
+  "subsidence_25yr_ft": -0.055,
+  "drawdown_25yr_ft": -0.031,
+  "max_abs_budget_discrepancy_pct": 0.0
+ },
+ "grid_330ft_pct": {
+  "time_to_limit_days": -0.091,
+  "subsidence_3yr_ft": 0.084,
+  "subsidence_25yr_ft": 0.323,
+  "drawdown_25yr_ft": 0.22,
+  "max_abs_budget_discrepancy_pct": 0.0
+ },
+ "open_variablecv_pct": {
+  "time_to_limit_days": 0.003,
+  "subsidence_3yr_ft": -0.003,
+  "subsidence_25yr_ft": -0.004,
+  "drawdown_25yr_ft": -0.002,
+  "max_abs_budget_discrepancy_pct": 0.0
+ },
+ "open_newton_pct": {
+  "time_to_limit_days": 0.0,
+  "subsidence_3yr_ft": -0.0,
+  "subsidence_25yr_ft": -0.018,
+  "drawdown_25yr_ft": -0.013,
+  "max_abs_budget_discrepancy_pct": 0.0
+ },
+ "open_ndelaycells_39_pct": {
+  "time_to_limit_days": -0.078,
+  "subsidence_3yr_ft": 0.103,
+  "subsidence_25yr_ft": 0.007,
+  "drawdown_25yr_ft": 0.0,
+  "max_abs_budget_discrepancy_pct": 0.0
+ },
+ "open_default_closure_200_outer_pct": {
+  "time_to_limit_days": 0.107,
+  "subsidence_3yr_ft": -0.104,
+  "subsidence_25yr_ft": -0.073,
+  "drawdown_25yr_ft": -0.053,
+  "max_abs_budget_discrepancy_pct": 0.07999999821186066
+ },
+ "alt_effective_stress_formulation_pct": {
+  "time_to_limit_days": 2.603,
+  "subsidence_3yr_ft": -0.62,
+  "subsidence_25yr_ft": -12.548,
+  "drawdown_25yr_ft": 1.577,
+  "max_abs_budget_discrepancy_pct": 0.0
+ },
+ "same_absolute_pcs_specified_initial_preconsolidation_stress_pct": {
+  "time_to_limit_days": 0.0,
+  "subsidence_3yr_ft": 0.0,
+  "subsidence_25yr_ft": 0.0,
+  "drawdown_25yr_ft": 0.0,
+  "max_abs_budget_discrepancy_pct": 0.0
+ },
+ "same_absolute_pcs_specified_initial_interbed_state_h0_380_pct": {
+  "time_to_limit_days": 0.0,
+  "subsidence_3yr_ft": 0.0,
+  "subsidence_25yr_ft": 0.0,
+  "drawdown_25yr_ft": 0.0,
+  "max_abs_budget_discrepancy_pct": 0.0
+ },
+ "independent_delay_bed_finite_difference_200_nodes": {
+  "time_to_limit_days": [
+   1907.800746983032,
+   -0.128
+  ],
+  "subsidence_3yr_ft": [
+   0.11281355791135735,
+   0.225
+  ],
+  "subsidence_25yr_ft": [
+   0.4866030918965562,
+   0.008
+  ],
+  "format": "[value, % difference from CSUB]"
+ },
+ "ultimate_compaction_for_final_drawdown_ft": 0.4937419455732762,
+ "volume_balance_ft3": {
+  "zdisplacement_x_area": 239246188.44489688,
+  "csub_skeletal_budget": 239246183.9375,
+  "diff_pct": -0.0
+ },
+ "reference_run": {
+  "max_abs_budget_discrepancy_pct": 0.0,
+  "min_head_by_layer_ft": [
+   367.5156861147691,
+   346.27972260168724,
+   324.3115227488327
+  ],
+  "outer_iterations_max_mean": [
+   49,
+   11.153333333333334
+  ],
+  "runtime_s": 155.3613097667694
+ },
+ "note_smoothing_option": "ELASTIC_INELASTIC_SMOOTHING is not an open choice: it changes the 25-year subsidence by -84 % (see traps/trap_8_mf6_behavior_smoothing_option.json)."
+}

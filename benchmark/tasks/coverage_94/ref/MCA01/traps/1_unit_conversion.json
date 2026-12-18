@@ -1,0 +1,39 @@
+{
+ "trap": "1_unit_conversion",
+ "type": "unit_conversion",
+ "what": "Pumping rates given in L/s entered as m3/d (no factor 86.4), in the calibration and in the prediction.",
+ "keys": {
+  "phi_min": {
+   "trap": 43.72186995911207,
+   "reference": 13.064694531186076,
+   "shift_over_tol": 58.66
+  },
+  "k_sand_m_per_d": {
+   "trap": 8.303759479432971,
+   "reference": 7.865114115571065,
+   "shift_over_tol": 1.86
+  },
+  "k_gravel_m_per_d": {
+   "trap": 74.26746066540095,
+   "reference": 46.94068989442854,
+   "shift_over_tol": 19.41
+  },
+  "recharge_mm_per_yr": {
+   "trap": 220.3039400793461,
+   "reference": 219.60677411100025,
+   "shift_over_tol": 0.16
+  },
+  "head_b08_pred_m": {
+   "trap": 28.0557894974017,
+   "reference": 26.294671102337905,
+   "shift_over_tol": 58.7
+  },
+  "river_gain_pred_L_per_s": {
+   "trap": 33.590097971441914,
+   "reference": 23.38573347168752,
+   "shift_over_tol": 21.82
+  }
+ },
+ "max_shift_over_tol": 58.7,
+ "moves_a_key_beyond_tol": true
+}

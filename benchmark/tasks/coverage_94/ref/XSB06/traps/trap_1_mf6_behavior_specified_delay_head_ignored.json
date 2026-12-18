@@ -1,0 +1,40 @@
+{
+ "trap": "1_mf6_behavior_specified_delay_head_ignored",
+ "description": "starting head of the clay beds given as an absolute head (the earlier steady state) with SPECIFIED_INITIAL_DELAY_HEAD: MF6 ignores H0 under this option and starts the beds at the cell head, so the stored excess pore pressure is lost",
+ "changed": {
+  "bed_start": "absolute_h0"
+ },
+ "keys": {
+  "compaction_l2_2025_mm": {
+   "reference": 23.01452187820897,
+   "trap": 23.68551269526388,
+   "shift_over_tol": 1.17
+  },
+  "compaction_l3_2025_mm": {
+   "reference": 95.25126776322226,
+   "trap": 48.38875558321501,
+   "shift_over_tol": 16.4
+  },
+  "days_to_100mm": {
+   "reference": 4088.5083417422297,
+   "trap": null,
+   "shift_over_tol": null
+  },
+  "residual_subsidence_2080_mm": {
+   "reference": 88.77638766922362,
+   "trap": 42.574851661401496,
+   "shift_over_tol": 20.82
+  },
+  "days_after_shutdown_back_to_50mm": {
+   "reference": null,
+   "trap": 243.5,
+   "wrong": true
+  }
+ },
+ "minimum_subsidence_after_shutdown_mm": {
+  "reference": 88.77638766922362,
+  "trap": 42.574851661401496
+ },
+ "note": "shift_over_tol null = 100 mm is never reached in the trap run; 'wrong' = the trap run returns a number for the key whose correct answer is null",
+ "moves_a_key_beyond_tol": true
+}

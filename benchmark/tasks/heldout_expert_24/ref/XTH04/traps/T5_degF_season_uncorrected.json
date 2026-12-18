@@ -1,0 +1,74 @@
+{
+ "trap": "T5_degF_season_uncorrected",
+ "trap_type": "data_issue",
+ "description": "summer-2027 warm-well injection temperatures used as listed (61-63, i.e. degF under a degC header)",
+ "variant": {
+  "degF_uncorrected": true
+ },
+ "keys": {
+  "warm_extraction_temp_winter5_C": {
+   "value": 17.185752096859577,
+   "shift": 1.5080883722102776,
+   "shift_over_tol": 7.540441861051388
+  },
+  "warm_recovery_efficiency_cycle5": {
+   "value": 1.0948141177846655,
+   "shift": 0.2903883976360231,
+   "shift_over_tol": 14.519419881801154
+  },
+  "cold_extraction_temp_summer5_C": {
+   "value": 8.196063475334329,
+   "shift": 0.004371750766882343,
+   "shift_over_tol": 0.021858753834411715
+  },
+  "warm_bubble_radius_14C_east_m": {
+   "value": 105.40846338442327,
+   "shift": 34.25776404419355,
+   "shift_over_tol": 9.7879325840553
+  },
+  "clay_temp_m38p5_above_W_end_sep2029_C": {
+   "value": 18.19960311906759,
+   "shift": 2.7653348647899687,
+   "shift_over_tol": 13.826674323949844
+  },
+  "clay_temp_m33_above_W_end_sep2029_C": {
+   "value": 17.86016461678401,
+   "shift": 4.340956646339832,
+   "shift_over_tol": 43.40956646339831
+  }
+ },
+ "keys_beyond_tol": [
+  "warm_extraction_temp_winter5_C",
+  "warm_recovery_efficiency_cycle5",
+  "warm_bubble_radius_14C_east_m",
+  "clay_temp_m38p5_above_W_end_sep2029_C",
+  "clay_temp_m33_above_W_end_sep2029_C"
+ ],
+ "normal_termination": true,
+ "tol": {
+  "warm_extraction_temp_winter5_C": [
+   "abs",
+   0.2
+  ],
+  "warm_recovery_efficiency_cycle5": [
+   "abs",
+   0.02
+  ],
+  "cold_extraction_temp_summer5_C": [
+   "abs",
+   0.2
+  ],
+  "warm_bubble_radius_14C_east_m": [
+   "abs",
+   3.5
+  ],
+  "clay_temp_m38p5_above_W_end_sep2029_C": [
+   "abs",
+   0.2
+  ],
+  "clay_temp_m33_above_W_end_sep2029_C": [
+   "abs",
+   0.1
+  ]
+ }
+}

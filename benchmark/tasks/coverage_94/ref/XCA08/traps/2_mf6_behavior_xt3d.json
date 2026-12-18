@@ -1,0 +1,48 @@
+{
+ "trap": "2_mf6_behavior_xt3d",
+ "type": "mf6_behavior",
+ "what": "K tensor rotated by ANGLE1 without the XT3D option: MF6 runs but only uses the directional K along each connection (no cross terms).",
+ "runs": {
+  "no_xt3d": {
+   "keys": {
+    "phi_min": {
+     "trap": 450.39468082097363,
+     "reference": 11.33712091179806,
+     "shift_over_tol": 968.19
+    },
+    "kmax_sandstone_m_per_d": {
+     "trap": 7.749870919890117,
+     "reference": 10.017446669974136,
+     "shift_over_tol": 7.55
+    },
+    "recharge_factor": {
+     "trap": 1.2948556521729788,
+     "reference": 1.1070729950651084,
+     "shift_over_tol": 8.48
+    },
+    "head_s07_pred_m": {
+     "trap": 121.4846672763,
+     "reference": 120.87013570024,
+     "shift_over_tol": 12.29
+    },
+    "spring_flow_drought_L_per_s": {
+     "trap": 10.966864110571182,
+     "reference": 10.580570940847725,
+     "shift_over_tol": 1.22
+    },
+    "max_rate_average_L_per_s": {
+     "trap": 30.48828125,
+     "reference": 24.267578125,
+     "shift_over_tol": 12.44
+    },
+    "max_rate_drought_L_per_s": {
+     "trap": null,
+     "reference": null,
+     "shift_over_tol": 0.0
+    }
+   },
+   "max_shift_over_tol": 968.19
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

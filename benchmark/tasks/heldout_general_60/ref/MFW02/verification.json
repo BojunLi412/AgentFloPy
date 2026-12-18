@@ -1,0 +1,3 @@
+{
+ "text": "Alternative formulation: SFR replaced by RIV cells with the same streambed conductances and the SFR stages gives gain 6.0562 L/s and depletion 6.1009 L/s (reference 6.0562, 6.1009); standard (non-Newton) formulation: gauge 0.80615 m3/s, gain 6.151 (+1.56 %), depletion 6.105 L/s (+0.06 %); depletion from gauge flows equals the change in groundwater gain (6.1009). Trap runs (ref/MFW02/traps/): cell_rlen: stream_gain_with_pumping_L_per_s 6.056 -> 6.874 (3.4 x tol); ghb_leakance: stream_gain_with_pumping_L_per_s 6.056 -> 47.3 (170.2 x tol); no_timeconv: stream_gain_with_pumping_L_per_s 6.056 -> -793.7 (3301.6 x tol)."
+}

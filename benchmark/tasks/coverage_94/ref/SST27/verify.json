@@ -1,0 +1,27 @@
+{
+ "reference": {
+  "conc_mw_mg_per_L": 140.66899193240783
+ },
+ "velocity_m_per_d": 0.1509433962264151,
+ "ogata_banks_mg_per_L": 140.08889707588497,
+ "rel_diff_ogata_banks": 0.004140905301071918,
+ "head_in_estuary_cell_model_m": 1.5094339637011902,
+ "head_in_estuary_cell_closed_form_m": 1.5094339622641508,
+ "variants_mg_per_L": {
+  "grid_x3_600_steps": 140.33908535670187,
+  "800_steps": 141.51963008029864,
+  "100_steps": 139.60253148649048,
+  "tvd_scheme": 142.5790878151441,
+  "default_closure_bicgstab": 140.66418321045418,
+  "convertible_cells": 140.66899193240783
+ },
+ "rel_diff_variants": {
+  "grid_x3_600_steps": 0.002345268642178655,
+  "800_steps": 0.0060470906644412015,
+  "100_steps": 0.007581347042209585,
+  "tvd_scheme": 0.013578656223356411,
+  "default_closure_bicgstab": 3.4184662075054106e-05,
+  "convertible_cells": 0.0
+ },
+ "ogata_banks_if_estuary_were_fixed_head_mg_per_L": 244.55433021478757
+}

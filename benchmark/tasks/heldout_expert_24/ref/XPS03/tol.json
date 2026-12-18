@@ -1,0 +1,7 @@
+{
+ "ext_compaction_1950_2020_ft": ["rel", 0.05],
+ "subsidence_1950_2020_ft": ["rel", 0.05],
+ "ext_compaction_2012_2016_ft": ["rel", 0.06],
+ "ext_compaction_2016_2020_ft": ["abs", 0.025],
+ "clay_compaction_1950_2020_ft": ["rel", 0.10]
+}

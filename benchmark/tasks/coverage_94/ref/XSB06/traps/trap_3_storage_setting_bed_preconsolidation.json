@@ -1,0 +1,40 @@
+{
+ "trap": "3_storage_setting_bed_preconsolidation",
+ "description": "PCS0 = 0 for the clay beds: the preconsolidation stress is then the cell stress, which is higher than the stress inside the beds by their excess pore pressure, so draining the excess is treated as elastic",
+ "changed": {
+  "bed_pcs": "cell_stress"
+ },
+ "keys": {
+  "compaction_l2_2025_mm": {
+   "reference": 23.01452187820897,
+   "trap": 23.65605919191965,
+   "shift_over_tol": 1.12
+  },
+  "compaction_l3_2025_mm": {
+   "reference": 95.25126776322226,
+   "trap": 53.08524520616986,
+   "shift_over_tol": 14.76
+  },
+  "days_to_100mm": {
+   "reference": 4088.5083417422297,
+   "trap": null,
+   "shift_over_tol": null
+  },
+  "residual_subsidence_2080_mm": {
+   "reference": 88.77638766922362,
+   "trap": 47.24248060194799,
+   "shift_over_tol": 18.71
+  },
+  "days_after_shutdown_back_to_50mm": {
+   "reference": null,
+   "trap": 928.34375,
+   "wrong": true
+  }
+ },
+ "minimum_subsidence_after_shutdown_mm": {
+  "reference": 88.77638766922362,
+  "trap": 47.24248060194799
+ },
+ "note": "shift_over_tol null = 100 mm is never reached in the trap run; 'wrong' = the trap run returns a number for the key whose correct answer is null",
+ "moves_a_key_beyond_tol": true
+}

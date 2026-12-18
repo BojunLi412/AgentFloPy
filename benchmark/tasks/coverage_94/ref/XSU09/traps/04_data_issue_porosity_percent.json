@@ -1,0 +1,29 @@
+{
+ "trap": "porosity range 22 to 30 used as a fraction (and 26 for the base case): velocities 100 times too small",
+ "trap_type": "data_issue",
+ "answer": {
+  "capture_base": 0.0,
+  "capture_worst": 0.0,
+  "capture_best": 0.0,
+  "capture_mean_corners": 0.0,
+  "river_discharge_base_cfs": 13.395208634989675,
+  "river_discharge_min_cfs": 8.318579629024553
+ },
+ "reference": {
+  "capture_base": 0.25,
+  "capture_worst": 0.3611111111111111,
+  "capture_best": 0.0,
+  "capture_mean_corners": 0.2326388888888889,
+  "river_discharge_base_cfs": 13.395208634989675,
+  "river_discharge_min_cfs": 8.318579629024553
+ },
+ "shift_over_tol": {
+  "capture_base": 12.5,
+  "capture_worst": 18.055555555555554,
+  "capture_best": 0.0,
+  "capture_mean_corners": 11.631944444444445,
+  "river_discharge_base_cfs": 0.0,
+  "river_discharge_min_cfs": 0.0
+ },
+ "moves_a_key_beyond_tol": true
+}

@@ -1,0 +1,204 @@
+{
+ "reference": {
+  "outflow_base_Ls": 319.23021202478947,
+  "gain_change_drought_Ls": -53.06191206823591,
+  "depletion_emergency_Ls": 6.319310401795747,
+  "drawdown_obs_m": 0.7459546554876937
+ },
+ "runtime_reference_s": 1.1,
+ "variants": {
+  "nstp_12": {
+   "outflow_base_Ls": {
+    "value": 319.2302,
+    "change_in_tol": 0.0
+   },
+   "gain_change_drought_Ls": {
+    "value": -52.8298,
+    "change_in_tol": 0.088
+   },
+   "depletion_emergency_Ls": {
+    "value": 6.2579,
+    "change_in_tol": -0.162
+   },
+   "drawdown_obs_m": {
+    "value": 0.7429,
+    "change_in_tol": -0.081
+   }
+  },
+  "nstp_48": {
+   "outflow_base_Ls": {
+    "value": 319.2302,
+    "change_in_tol": 0.0
+   },
+   "gain_change_drought_Ls": {
+    "value": -53.1779,
+    "change_in_tol": -0.044
+   },
+   "depletion_emergency_Ls": {
+    "value": 6.352,
+    "change_in_tol": 0.086
+   },
+   "drawdown_obs_m": {
+    "value": 0.7475,
+    "change_in_tol": 0.04
+   }
+  },
+  "nstp_96": {
+   "outflow_base_Ls": {
+    "value": 319.2302,
+    "change_in_tol": 0.0
+   },
+   "gain_change_drought_Ls": {
+    "value": -53.2358,
+    "change_in_tol": -0.066
+   },
+   "depletion_emergency_Ls": {
+    "value": 6.3688,
+    "change_in_tol": 0.131
+   },
+   "drawdown_obs_m": {
+    "value": 0.7482,
+    "change_in_tol": 0.061
+   }
+  },
+  "grid_100m": {
+   "outflow_base_Ls": {
+    "value": 320.0122,
+    "change_in_tol": 0.245
+   },
+   "gain_change_drought_Ls": {
+    "value": -53.3063,
+    "change_in_tol": -0.092
+   },
+   "depletion_emergency_Ls": {
+    "value": 6.4105,
+    "change_in_tol": 0.241
+   },
+   "drawdown_obs_m": {
+    "value": 0.7606,
+    "change_in_tol": 0.394
+   }
+  },
+  "grid_50m": {
+   "outflow_base_Ls": {
+    "value": 320.4077,
+    "change_in_tol": 0.369
+   },
+   "gain_change_drought_Ls": {
+    "value": -53.3616,
+    "change_in_tol": -0.113
+   },
+   "depletion_emergency_Ls": {
+    "value": 6.4256,
+    "change_in_tol": 0.28
+   },
+   "drawdown_obs_m": {
+    "value": 0.7513,
+    "change_in_tol": 0.144
+   }
+  },
+  "grid_50m_nstp_96": {
+   "outflow_base_Ls": {
+    "value": 320.4077,
+    "change_in_tol": 0.369
+   },
+   "gain_change_drought_Ls": {
+    "value": -53.5373,
+    "change_in_tol": -0.179
+   },
+   "depletion_emergency_Ls": {
+    "value": 6.4765,
+    "change_in_tol": 0.415
+   },
+   "drawdown_obs_m": {
+    "value": 0.7536,
+    "change_in_tol": 0.205
+   }
+  },
+  "newton": {
+   "outflow_base_Ls": {
+    "value": 319.1893,
+    "change_in_tol": -0.013
+   },
+   "gain_change_drought_Ls": {
+    "value": -53.1241,
+    "change_in_tol": -0.023
+   },
+   "depletion_emergency_Ls": {
+    "value": 6.3685,
+    "change_in_tol": 0.13
+   },
+   "drawdown_obs_m": {
+    "value": 0.7456,
+    "change_in_tol": -0.01
+   }
+  },
+  "flopy_default_ims": {
+   "outflow_base_Ls": {
+    "value": 319.2419,
+    "change_in_tol": 0.004
+   },
+   "gain_change_drought_Ls": {
+    "value": -53.0698,
+    "change_in_tol": -0.003
+   },
+   "depletion_emergency_Ls": {
+    "value": 6.3199,
+    "change_in_tol": 0.001
+   },
+   "drawdown_obs_m": {
+    "value": 0.746,
+    "change_in_tol": 0.001
+   }
+  },
+  "isotropic_k33": {
+   "outflow_base_Ls": {
+    "value": 318.9368,
+    "change_in_tol": -0.092
+   },
+   "gain_change_drought_Ls": {
+    "value": -53.1102,
+    "change_in_tol": -0.018
+   },
+   "depletion_emergency_Ls": {
+    "value": 6.2701,
+    "change_in_tol": -0.13
+   },
+   "drawdown_obs_m": {
+    "value": 0.744,
+    "change_in_tol": -0.053
+   }
+  }
+ },
+ "mass_balance_A_Ls": {
+  "recharge_by_hand": 136.986301369863,
+  "recharge_model": 136.98630138888885,
+  "wells": -35.99999999999999,
+  "ghb": -31.756093756605253,
+  "gain_from_budget": 69.23020761325776,
+  "gain_from_sfr": 69.23021202478948,
+  "outflow_from_balance": 319.23020761325773,
+  "outflow_from_sfr": 319.23021202478947
+ },
+ "mass_balance_B_end_Ls": {
+  "sum_gw_terms_without_sfr": 16.16830008720661,
+  "gain_from_sfr": 16.168299956553565
+ },
+ "states": {
+  "base": {
+   "hmax": 49.118294015564736,
+   "hmin_layer1": 42.48351364297999,
+   "max_budget_discrepancy_pct": 0.0
+  },
+  "drought": {
+   "hmax": 49.118294015564736,
+   "hmin_layer1": 41.6964155678266,
+   "max_budget_discrepancy_pct": 0.0
+  },
+  "emergency": {
+   "hmax": 49.118294015564736,
+   "hmin_layer1": 39.61146153811072,
+   "max_budget_discrepancy_pct": 0.0
+  }
+ }
+}

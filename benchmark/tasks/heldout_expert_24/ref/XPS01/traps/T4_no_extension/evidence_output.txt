@@ -1,0 +1,4 @@
+steady, 1-day period, default        : status 10 at t = 1.00 d, x = 15.3 m
+steady, 1-day period, EXTEND_TRACKING : status 5 at t = 665.00 d, x = 190.0 m
+transient last period (5 steps), EXTEND_TRACKING: status 5 at t = 665.00 d, x = 190.0 m
+Result: without EXTEND_TRACKING the particle times out (status 10) at the end of the simulation; with it the particle reaches the CHD boundary (status 5), also when the final period is transient with 5 steps.

@@ -1,0 +1,35 @@
+{
+ "1_mf6_chd_head_lags_one_step": [
+  "inlet_m3",
+  "h_mw_max_m",
+  "h_mw_min_m",
+  "weir_level_day122_m"
+ ],
+ "2_mf6_chd_bound_ignored": [
+  "inlet_m3",
+  "net_drainage_m3",
+  "h_mw_max_m",
+  "h_mw_min_m",
+  "weir_level_day122_m"
+ ],
+ "3_storage_iconvert_default": [
+  "net_drainage_m3",
+  "h_mw_max_m",
+  "h_mw_min_m",
+  "weir_level_day122_m"
+ ],
+ "4_bc_seepage_conductance_per_m2": [
+  "net_drainage_m3"
+ ],
+ "5_default_crop_factor_ignored": [
+  "net_drainage_m3"
+ ],
+ "6_time_weather_one_day_late": [
+  "net_drainage_m3",
+  "weir_level_day122_m"
+ ],
+ "7_sign_inlet_drainage_swapped": [
+  "inlet_m3",
+  "net_drainage_m3"
+ ]
+}

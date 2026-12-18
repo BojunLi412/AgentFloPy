@@ -1,0 +1,22 @@
+{
+ "dx1": {
+  "head_rise_obs_m": 1.6340405112928087,
+  "temperature_obs_C": 56.173464398736435
+ },
+ "dt0.25": {
+  "head_rise_obs_m": 1.6300127762710206,
+  "temperature_obs_C": 59.366985213126846
+ },
+ "dx1_dt0.25": {
+  "head_rise_obs_m": 1.6338201540042405,
+  "temperature_obs_C": 57.30984626670029
+ },
+ "dx4": {
+  "head_rise_obs_m": 1.6380051923310228,
+  "temperature_obs_C": 61.11216804258835
+ },
+ "reference": {
+  "head_rise_obs_m": 1.6303487101430374,
+  "temperature_obs_C": 58.100965898885114
+ }
+}

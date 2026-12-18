@@ -1,0 +1,21 @@
+{
+ "what": "ATV (transverse dispersivity for vertical flow) set to 1.0 m instead of 0.2 m; ATH2 = 0.2 m as in the reference",
+ "keys": {
+  "toe_2025_m": {
+   "value": 220.148,
+   "change_in_tol": -0.199
+  },
+  "toe_shift_2100_m": {
+   "value": 59.2631,
+   "change_in_tol": -0.079
+  },
+  "canal_flow_change_m3d": {
+   "value": 0.309,
+   "change_in_tol": 0.0
+  },
+  "salt_mass_increase_t": {
+   "value": 7.7952,
+   "change_in_tol": -0.09
+  }
+ }
+}

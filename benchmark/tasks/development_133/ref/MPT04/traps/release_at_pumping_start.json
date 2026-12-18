@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "frac_captured": 0.4380165289256198,
+  "first_arrival_yr": 5.296322196795343
+ },
+ "info": {
+  "status": {
+   "10": 68,
+   "5": 53
+  },
+  "trelease_d": 1.0
+ },
+ "shift": {
+  "frac_captured": 0.1322314049586777,
+  "first_arrival_yr": 0.14807629263305078
+ },
+ "rel_shift_first_arrival": 0.02876247471266533
+}

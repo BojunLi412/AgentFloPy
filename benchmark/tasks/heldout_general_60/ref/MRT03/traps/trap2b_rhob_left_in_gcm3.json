@@ -1,0 +1,17 @@
+{
+ "override": {
+  "rhob": 1.85
+ },
+ "answer": {
+  "tce_shallow_1to2m_12yr_ug_per_L": 167.4353957631431,
+  "tce_deep_7to8m_12yr_ug_per_L": 95.20704703901644
+ },
+ "rel_shift": {
+  "tce_shallow_1to2m_12yr_ug_per_L": 2.754376263968477,
+  "tce_deep_7to8m_12yr_ug_per_L": 3.7776542713252272
+ },
+ "shift_over_tol": {
+  "tce_shallow_1to2m_12yr_ug_per_L": 55.08752527936954,
+  "tce_deep_7to8m_12yr_ug_per_L": 75.55308542650454
+ }
+}

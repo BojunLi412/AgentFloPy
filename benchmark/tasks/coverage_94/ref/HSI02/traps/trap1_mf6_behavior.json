@@ -1,0 +1,38 @@
+{
+ "trap": "trap1_mf6_behavior",
+ "wrong_setup": "edge heads: the fresh-zone head +2.0 ft entered in every layer (MF6 heads are heads of the local water; below the interface the hydrostatic head is -0.975 ft)",
+ "answer": {
+  "days_to_250_seasonal": 71.17129730080718,
+  "cl_end_season2_mgL": 6741.85,
+  "days_to_250_continuous": 151.59173334325993
+ },
+ "reference": {
+  "days_to_250_seasonal": 412.0,
+  "cl_end_season2_mgL": 495.9,
+  "days_to_250_continuous": null
+ },
+ "shift_in_units_of_tol": {
+  "days_to_250_seasonal": -13.79,
+  "cl_end_season2_mgL": 83.97,
+  "days_to_250_continuous": "WRONG: a number (151.6) where the reference is null"
+ },
+ "normal_termination": true,
+ "diag_A": {
+  "mf6_seconds": 28.1,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_ft": 0.2733820131237742,
+  "head_max_ft": 2.0
+ },
+ "diag_B": {
+  "mf6_seconds": 26.1,
+  "flow_max_pct_discrepancy": 0.0,
+  "head_min_ft": 0.2594739185170819,
+  "head_max_ft": 2.0
+ },
+ "season_end_A": [
+  1813.79,
+  6741.85,
+  7805.07
+ ],
+ "max_chloride_continuous_mgL": 6737.37008006528
+}

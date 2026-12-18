@@ -1,0 +1,68 @@
+{
+ "reference": {
+  "headgate_volume_acft": 202.00925719932994,
+  "seepage_volume_acft": 29.418410465891448,
+  "headgate_q_hour72_cfs": 34.37121221735779,
+  "gauge_depth_hour72_ft": 2.1731977631422694,
+  "tail_depth_hour72_ft": 0.7341147512842241
+ },
+ "seepage_from_gwf_list_budget_acft": 29.418411254882812,
+ "dt_15min": {
+  "headgate_volume_acft": 203.93381294438785,
+  "seepage_volume_acft": 29.602017021488294,
+  "headgate_q_hour72_cfs": 34.3637400804092,
+  "gauge_depth_hour72_ft": 2.173110708948684,
+  "tail_depth_hour72_ft": 0.7341299552593057
+ },
+ "grid_refine3": {
+  "headgate_volume_acft": 200.4002797479763,
+  "seepage_volume_acft": 27.62785423116613,
+  "headgate_q_hour72_cfs": 34.129800946642064,
+  "gauge_depth_hour72_ft": 2.1827465617748487,
+  "tail_depth_hour72_ft": 0.7339886824849629
+ },
+ "ft_seconds_cdb_width_scaled": {
+  "headgate_volume_acft": 202.00314446534134,
+  "seepage_volume_acft": 29.41390113684712,
+  "headgate_q_hour72_cfs": 34.37061684622114,
+  "gauge_depth_hour72_ft": 2.173137950066092,
+  "tail_depth_hour72_ft": 0.7274516049092199
+ },
+ "replay_without_api": {
+  "headgate_volume_acft": 202.00925719921227,
+  "seepage_volume_acft": 29.418410465913166,
+  "headgate_q_hour72_cfs": 34.3712122173579,
+  "gauge_depth_hour72_ft": 2.1731977631421557,
+  "tail_depth_hour72_ft": 0.734114751284153
+ },
+ "relative_change_vs_reference": {
+  "dt_15min": {
+   "headgate_volume_acft": 0.009527067084647938,
+   "seepage_volume_acft": 0.006241212651843469,
+   "headgate_q_hour72_cfs": -0.00021739521147328718,
+   "gauge_depth_hour72_ft": -4.0058109327092215e-05,
+   "tail_depth_hour72_ft": 2.0710624674130484e-05
+  },
+  "grid_refine3": {
+   "headgate_volume_acft": -0.007964869895868195,
+   "seepage_volume_acft": -0.060865159142481244,
+   "headgate_q_hour72_cfs": -0.007023647265888633,
+   "gauge_depth_hour72_ft": 0.004393893089035991,
+   "tail_depth_hour72_ft": -0.00017172900972321962
+  },
+  "ft_seconds_cdb_width_scaled": {
+   "headgate_volume_acft": -3.0259672617724097e-05,
+   "seepage_volume_acft": -0.00015328255241922644,
+   "headgate_q_hour72_cfs": -1.7321796300994228e-05,
+   "gauge_depth_hour72_ft": -2.7523070928814804e-05,
+   "tail_depth_hour72_ft": -0.009076437114699062
+  },
+  "replay_without_api": {
+   "headgate_volume_acft": -5.824776481691993e-13,
+   "seepage_volume_acft": 7.382363076240178e-13,
+   "headgate_q_hour72_cfs": 3.3076179275458635e-15,
+   "gauge_depth_hour72_ft": -5.231315789559529e-14,
+   "tail_depth_hour72_ft": -9.67890557323786e-14
+  }
+ }
+}

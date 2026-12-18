@@ -1,0 +1,18 @@
+{
+  "trap": "trap3_k22_given_as_ratio_without_K22OVERK",
+  "kwargs": {
+    "k22_trap": true
+  },
+  "answer": {
+    "dd_A_m": 10.046118331096734,
+    "dd_B_m": 2.356514607795564
+  },
+  "reference": {
+    "dd_A_m": 3.6140004300228172,
+    "dd_B_m": 2.3088160854401263
+  },
+  "rel_shift": {
+    "dd_A_m": 1.7797778460788138,
+    "dd_B_m": 0.02065929922103127
+  }
+}

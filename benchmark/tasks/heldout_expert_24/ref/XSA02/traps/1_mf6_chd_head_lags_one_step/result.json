@@ -1,0 +1,49 @@
+{
+ "trap": "1_mf6_chd_head_lags_one_step",
+ "description": "New weir level written to the CHD HEAD array after prepare_solve (where modflowapi's timestep_start/stress_period_start callbacks run). MF6 copies CHD heads into the solution vector in chd_ad during prepare_solve, so the change only acts from the following day (one-step lag) unless X of the CHD cells is also set.",
+ "answer": {
+  "inlet_m3": 2706.315382283582,
+  "net_drainage_m3": 849.2000603656388,
+  "h_mw_max_m": -0.24256664378693613,
+  "h_mw_min_m": -0.812084792978392,
+  "weir_level_day122_m": -0.36151753146890964
+ },
+ "shifts": {
+  "inlet_m3": {
+   "value": 2706.315382283582,
+   "reference": 1839.893567441761,
+   "shift": 0.4709086602474066,
+   "shift_over_tol": 2.3545433012370327
+  },
+  "net_drainage_m3": {
+   "value": 849.2000603656388,
+   "reference": 829.5870461429392,
+   "shift": 0.02364190028507294,
+   "shift_over_tol": 0.3152253371343059
+  },
+  "h_mw_max_m": {
+   "value": -0.24256664378693613,
+   "reference": -0.34246525507580755,
+   "shift": 0.09989861128887143,
+   "shift_over_tol": 3.3299537096290477
+  },
+  "h_mw_min_m": {
+   "value": -0.812084792978392,
+   "reference": -0.7792051964031973,
+   "shift": 0.03287959657519468,
+   "shift_over_tol": 1.0959865525064894
+  },
+  "weir_level_day122_m": {
+   "value": -0.36151753146890964,
+   "reference": -0.4747381320785329,
+   "shift": 0.11322060060962325,
+   "shift_over_tol": 11.322060060962324
+  }
+ },
+ "moved_beyond_tol": [
+  "inlet_m3",
+  "h_mw_max_m",
+  "h_mw_min_m",
+  "weir_level_day122_m"
+ ]
+}

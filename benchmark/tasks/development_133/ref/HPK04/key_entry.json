@@ -1,0 +1,8 @@
+{
+ "answer": {
+  "cum_mass_to_creek_1975_2030_kg": 349.994,
+  "peak_conc_gauge_ug_per_L": 7.9428
+ },
+ "reference_script": "ref/HPK04/model.py",
+ "verification": "Reference (25 m grid, 0.25-yr steps, TVD, as stated in the text): cum mass 350.0 kg, peak 7.943 ug/L (peak in 2013.75). Time-step halving (0.125 yr): cum +0.3 %, peak +1.5 % (< tol/2 = 3 %). Not grid-converged, hence the grid is specified in the text: 12.5 m cells give cum +2.9 %, peak +2.5 %; upstream advection instead of TVD gives cum -2.1 %, peak -7.9 % (TVD is specified). Mass balance: 810 kg leached (0.6 m/yr x 22,500 m2 x 3 g/m3 x 20 yr); total delivered to the brook through 2100 387.7 kg, the rest decayed. Trap shifts (tol 6 % rel each): grain_density: cum -24.9 % (4.2 tol), peak -15.9 % (2.6 tol); decay_sorbed: cum -72.0 % (12.0 tol), peak -71.4 % (11.9 tol); lagoon_no_ssm: cum -100.0 % (16.7 tol), peak -100.0 % (16.7 tol); no_time_conv: cum -100.0 % (16.7 tol), peak -100.0 % (16.7 tol). All trap runs Normal termination."
+}

@@ -1,0 +1,231 @@
+{
+ "type": "FeatureCollection",
+ "name": "briar_creek_headwaters",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "local grid, metres, origin SW corner of model"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "land_use",
+    "land_use": "cropland"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ],
+      [
+       800,
+       1000
+      ],
+      [
+       0,
+       1000
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "land_use",
+    "land_use": "woodland"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       800,
+       0
+      ],
+      [
+       1250,
+       0
+      ],
+      [
+       1250,
+       500
+      ],
+      [
+       800,
+       500
+      ],
+      [
+       800,
+       0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "land_use",
+    "land_use": "pasture"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       800,
+       500
+      ],
+      [
+       1250,
+       500
+      ],
+      [
+       1250,
+       1000
+      ],
+      [
+       800,
+       1000
+      ],
+      [
+       800,
+       500
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "land_use",
+    "land_use": "wetland"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1250,
+       0
+      ],
+      [
+       1500,
+       0
+      ],
+      [
+       1500,
+       1000
+      ],
+      [
+       1250,
+       1000
+      ],
+      [
+       1250,
+       0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "land_use",
+    "land_use": "farmstead",
+    "note": "dairy farmstead; overrides the polygon it lies in"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       450,
+       550
+      ],
+      [
+       600,
+       550
+      ],
+      [
+       600,
+       700
+      ],
+      [
+       450,
+       700
+      ],
+      [
+       450,
+       550
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "manure_lagoon",
+    "id": "L-1"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       500,
+       600
+      ],
+      [
+       550,
+       600
+      ],
+      [
+       550,
+       650
+      ],
+      [
+       500,
+       650
+      ],
+      [
+       500,
+       600
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "supply_well",
+    "id": "PW-1"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     862.5,
+     437.5
+    ]
+   }
+  }
+ ]
+}

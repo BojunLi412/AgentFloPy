@@ -1,0 +1,8 @@
+case                                   age in cell 1 (yr)   age in cell 20 (yr)   max age (yr)
+A_delivered_tdis_1yr                           0.9259               1.0000         1.0000
+B_100yr                                       12.4943              99.9960        99.9960
+C_10000yr                                     12.5000             250.0000       250.0000
+D_one_step_1e9yr                              12.5000             250.0000       250.0000
+steady state (upstream, 20 cells x 100 m x 0.25 / 2 m/yr = 12.5 yr per cell): 12.5 yr and 250 yr
+=> the age of a GWT run is capped by the elapsed time; a steady flow period does not make transport steady;
+   one very long implicit step (or a run several times longer than the oldest age) gives the steady state.

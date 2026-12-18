@@ -1,0 +1,12 @@
+{
+ "nstp180": {
+  "max_rate_L_per_s": 144.28192138671875
+ },
+ "nstp45": {
+  "max_rate_L_per_s": 151.31683349609375
+ },
+ "forward_check_subsidence_at_optimum_m": 0.10000855118644142,
+ "reference": {
+  "max_rate_L_per_s": 147.30133056640625
+ }
+}

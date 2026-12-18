@@ -1,0 +1,74 @@
+{
+ "answer": {
+  "days_to_250_seasonal": 412.0,
+  "cl_end_season2_mgL": 495.9,
+  "days_to_250_continuous": null
+ },
+ "A": {
+  "t_exceed_d": 412.0340990541515,
+  "t_exceed_cellmean_d": 471.6439616005477,
+  "c_end_last_pumping_mgL": 690.1246234374759,
+  "cmean_end_last_pumping_mgL": 440.2503931666667,
+  "c_max_pumping_mgL": 690.1246234374759,
+  "season_end_mgL": [
+   178.47,
+   495.88,
+   690.12
+  ],
+  "season_end_cellmean_mgL": [
+   103.81,
+   306.96,
+   440.25
+  ],
+  "year_end_mgL": [
+   24.2,
+   75.12,
+   109.39
+  ],
+  "screen_inflow_fractions_step3": [
+   0.1769,
+   0.1619,
+   0.6613
+  ],
+  "diag": {
+   "mf6_seconds": 23.5,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.975609756,
+   "head_max_ft": 2.0
+  }
+ },
+ "B": {
+  "t_exceed_d": null,
+  "t_exceed_cellmean_d": null,
+  "c_end_last_pumping_mgL": 32.26913657886359,
+  "cmean_end_last_pumping_mgL": 19.436541598666665,
+  "c_max_pumping_mgL": 32.26913657886359,
+  "season_end_mgL": [
+   0.01,
+   4.32,
+   21.24
+  ],
+  "season_end_cellmean_mgL": [
+   0.01,
+   2.41,
+   12.59
+  ],
+  "year_end_mgL": [
+   0.97,
+   13.06,
+   32.27
+  ],
+  "screen_inflow_fractions_step3": [
+   0.1769,
+   0.1619,
+   0.6613
+  ],
+  "diag": {
+   "mf6_seconds": 20.1,
+   "flow_max_pct_discrepancy": 0.0,
+   "head_min_ft": -0.9829559021385822,
+   "head_max_ft": 2.0
+  }
+ },
+ "workflow_seconds": 44.5
+}

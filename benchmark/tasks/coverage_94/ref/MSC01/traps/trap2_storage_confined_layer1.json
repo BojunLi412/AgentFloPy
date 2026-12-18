@@ -1,0 +1,26 @@
+{
+ "what": "layer 1 left at the MF6 defaults icelltype=0 / iconvert=0 (confined T, no specific yield)",
+ "keys": {
+  "outflow_base_Ls": {
+   "reference": 319.2302,
+   "trap": 316.7589,
+   "shift_in_tol": -0.77
+  },
+  "gain_change_drought_Ls": {
+   "reference": -53.0619,
+   "trap": -84.0181,
+   "shift_in_tol": -11.67
+  },
+  "depletion_emergency_Ls": {
+   "reference": 6.3193,
+   "trap": 24.3215,
+   "shift_in_tol": 47.48
+  },
+  "drawdown_obs_m": {
+   "reference": 0.746,
+   "trap": 1.1364,
+   "shift_in_tol": 10.47
+  }
+ },
+ "max_abs_shift_in_tol": 47.48
+}

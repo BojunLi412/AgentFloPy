@@ -1,0 +1,21 @@
+{
+ "reference": {
+  "drawdown_100m_m": 1.084612843657041,
+  "drawdown_200m_m": 0.6325341484952318
+ },
+ "theis": {
+  "drawdown_100m_m": 1.078252163469277,
+  "drawdown_200m_m": 0.6266750951442759
+ },
+ "theis_with_no_flow_edges_as_images": {
+  "drawdown_100m_m": 1.083729722326447,
+  "drawdown_200m_m": 0.6342996071008428
+ },
+ "max_rel_diff_theis": 0.009262825358748339,
+ "max_rel_diff_theis_with_images": 0.0027910882120925073,
+ "max_rel_diff_600_steps": 0.003695814993311508,
+ "max_rel_diff_30_steps_multiplier_1.2": 0.010009908055706562,
+ "max_rel_diff_grid_x3": 0.0033667826372240084,
+ "max_rel_diff_default_solver": 0.0004099528964484067,
+ "max_rel_diff_convertible_cells": 2.2426505097428162e-14
+}

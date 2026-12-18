@@ -1,0 +1,13 @@
+{
+  "trap": "icelltype=0 (confined)",
+  "answer": {
+    "x_divide_m": 0.0,
+    "q_canalB_m2_per_d": 1.4228383556720308,
+    "h_x750_m": 22.83775684820072
+  },
+  "reference": {
+    "x_divide_m": 222.54680694383856,
+    "q_canalB_m2_per_d": 1.0499615243667721,
+    "h_x750_m": 24.114195083190317
+  }
+}

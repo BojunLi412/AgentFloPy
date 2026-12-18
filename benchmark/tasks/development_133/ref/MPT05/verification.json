@@ -1,0 +1,36 @@
+{
+ "reference": {
+  "tot_distance_2yr_m": 417.69550743304603,
+  "tot_distance_10yr_m": 1231.8343969594698
+ },
+ "forward_check": {
+  "arrival_yr": [
+   1.995481444333589,
+   9.989563595040375
+  ],
+  "status": [
+   5,
+   5
+  ]
+ },
+ "dx10": {
+  "answer": {
+   "tot_distance_2yr_m": 415.305880312535,
+   "tot_distance_10yr_m": 1228.303051782379
+  },
+  "rel_diff": {
+   "tot_distance_2yr_m": 0.00572097874644741,
+   "tot_distance_10yr_m": 0.002866736945978429
+  }
+ },
+ "nface20": {
+  "answer": {
+   "tot_distance_2yr_m": 418.2779828119469,
+   "tot_distance_10yr_m": 1232.779338877168
+  },
+  "rel_diff": {
+   "tot_distance_2yr_m": 0.0013944975910334591,
+   "tot_distance_10yr_m": 0.0007671014220990121
+  }
+ }
+}

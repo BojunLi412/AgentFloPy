@@ -1,0 +1,21 @@
+{
+ "trap": "unit_conversion",
+ "description": "pumping rate 0.82 ML/d entered as 0.82 m3/d (not multiplied by 1000)",
+ "keys": {
+  "drawdown_east_m": {
+   "reference": 1.1790545214782107,
+   "trap": 0.0011443281302412345,
+   "shift": -1.1779101933479694,
+   "tolerance": 0.03537163564434632,
+   "shift_over_tol": 33.30098175814051
+  },
+  "drawdown_north_m": {
+   "reference": 0.8264026536092928,
+   "trap": 0.0008093432582576554,
+   "shift": -0.8255933103510351,
+   "tolerance": 0.024792079608278783,
+   "shift_over_tol": 33.30068809860331
+  }
+ },
+ "moves_a_key_beyond_tol": true
+}

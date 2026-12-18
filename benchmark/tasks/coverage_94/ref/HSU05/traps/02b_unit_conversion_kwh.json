@@ -1,0 +1,35 @@
+{
+ "trap": "kWh converted to J with 3.6e3 (kJ) instead of 3.6e6",
+ "trap_type": "unit_conversion",
+ "answer": {
+  "dT_well_K": -0.000920117609334,
+  "t_half_kelvin_d": null,
+  "energy_deficit_GJ": 0.19441904688667042,
+  "css_dT_hk_K": 0.0007452288839999901,
+  "css_dT_lambda_K": 0.00022736368119999524,
+  "css_thalf_heatcap_d": null,
+  "css_dT_porosity_K": 3.599998988149111e-11,
+  "css_energy_hk_GJ": -0.22623778798284422
+ },
+ "reference": {
+  "dT_well_K": -0.920117609773,
+  "t_half_kelvin_d": 793.8452357691874,
+  "energy_deficit_GJ": 194.41904681973813,
+  "css_dT_hk_K": 0.7452288803999951,
+  "css_dT_lambda_K": 0.22736370429999875,
+  "css_thalf_heatcap_d": 994.0189682452569,
+  "css_dT_porosity_K": 0.0,
+  "css_energy_hk_GJ": -226.23778824609246
+ },
+ "shift_over_tol": {
+  "dT_well_K": 19.98000000000954,
+  "t_half_kelvin_d": 1000000000.0,
+  "energy_deficit_GJ": 19.97999999999311,
+  "css_dT_hk_K": 12.487499999939617,
+  "css_dT_lambda_K": 9.990000001015993,
+  "css_thalf_heatcap_d": 1000000000.0,
+  "css_dT_porosity_K": 3.5999989881491112e-09,
+  "css_energy_hk_GJ": 12.487500000014544
+ },
+ "moves_a_key_beyond_tol": true
+}

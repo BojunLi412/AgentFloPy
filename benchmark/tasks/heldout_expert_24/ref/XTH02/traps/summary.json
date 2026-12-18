@@ -1,0 +1,65 @@
+{
+ "T1_evt_aux": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "drain_tds_2045_mg_per_L",
+   "drain_salt_2045_tonnes",
+   "salt_storage_gain_2026_2045_tonnes"
+  ],
+  "max_shift_over_tol": 6.6
+ },
+ "T2_ssm_record_lumped": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "drain_salt_2045_tonnes"
+  ],
+  "max_shift_over_tol": 6.8
+ },
+ "T3_atv_not_ath2": {
+  "type": "mf6_behavior",
+  "keys_beyond_tol": [
+   "mw3_tds_end2045_mg_per_L"
+  ],
+  "max_shift_over_tol": 1.81
+ },
+ "T4_ghb_bottom_not_in_ssm": {
+  "type": "missing_ssm",
+  "keys_beyond_tol": [
+   "salt_storage_gain_2026_2045_tonnes",
+   "mw3_tds_end2045_mg_per_L"
+  ],
+  "max_shift_over_tol": 11.82
+ },
+ "T5_recharge_tds_canal": {
+  "type": "inlet_type",
+  "keys_beyond_tol": [
+   "drain_tds_2045_mg_per_L",
+   "drain_salt_2045_tonnes",
+   "salt_storage_gain_2026_2045_tonnes"
+  ],
+  "max_shift_over_tol": 11.65
+ },
+ "T6_canal_units_uncorrected": {
+  "type": "data_issue",
+  "keys_beyond_tol": [
+   "drain_tds_2045_mg_per_L",
+   "drain_salt_2045_tonnes",
+   "salt_storage_gain_2026_2045_tonnes"
+  ],
+  "max_shift_over_tol": 15.88
+ },
+ "T7_storage_sign": {
+  "type": "sign_convention",
+  "keys_beyond_tol": [
+   "salt_storage_gain_2026_2045_tonnes"
+  ],
+  "max_shift_over_tol": 33.33
+ },
+ "T8_unweighted_drain_tds": {
+  "type": "output_extraction",
+  "keys_beyond_tol": [
+   "drain_tds_2045_mg_per_L"
+  ],
+  "max_shift_over_tol": 2.85
+ }
+}

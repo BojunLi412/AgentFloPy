@@ -1,0 +1,50 @@
+{
+ "what": "weir outlet added without LENGTH_CONVERSION / TIME_CONVERSION in the LAK options (model in feet and days)",
+ "keys": {
+  "stage_base_end_ft": {
+   "reference": 4196.2237,
+   "trap": 4211.1604,
+   "shift_in_tol": 149.37
+  },
+  "stage_drop_drought_ft": {
+   "reference": 2.6267,
+   "trap": 17.2238,
+   "shift_in_tol": 145.97
+  },
+  "stage_gain_cut_ft": {
+   "reference": 1.2493,
+   "trap": 1.6813,
+   "shift_in_tol": 4.32
+  },
+  "lake_tds_rise_mgL": {
+   "reference": 1536.3799,
+   "trap": 1589.1269,
+   "shift_in_tol": 1.14
+  },
+  "creek_to_lake_change_acft": {
+   "reference": -10268.8313,
+   "trap": -10990.8594,
+   "shift_in_tol": -2.34
+  },
+  "diverted_change_acft": {
+   "reference": -1482.704,
+   "trap": -1482.704,
+   "shift_in_tol": 0.0
+  }
+ },
+ "max_abs_shift_in_tol": 149.37,
+ "min_cut_pct": {
+  "reference": null,
+  "trap": 60.0,
+  "changes": true
+ },
+ "note": {
+  "lowest_drought_stage_ft": 4193.539,
+  "base_end_stage_ft": 4211.16,
+  "lowest_drought_stage_by_cut_ft": {
+   "0.0": 4193.539,
+   "0.5": 4195.31,
+   "1.0": 4196.471
+  }
+ }
+}

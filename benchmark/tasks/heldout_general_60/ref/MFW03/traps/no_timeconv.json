@@ -1,0 +1,47 @@
+{
+ "variant": "no_timeconv",
+ "trap": "LAK TIME_CONVERSION not set although the model runs in days (weir flow computed with g in m/s2)",
+ "trap_type": "unit_conversion",
+ "keys": {
+  "lake_stage_m": {
+   "reference": 35.22622005580682,
+   "trap_value": 36.46238138967427,
+   "abs_shift": 1.2361613338674502,
+   "rel_shift": 0.03509208004461088,
+   "tol": [
+    "abs",
+    0.003
+   ],
+   "shift_over_tol": 412.0537779558167
+  },
+  "outlet_discharge_L_per_s": {
+   "reference": 30.58611523784563,
+   "trap_value": 0.11826222227029078,
+   "abs_shift": -30.467853015575336,
+   "rel_shift": -0.9961334670535746,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 33.204448901785824
+  },
+  "net_groundwater_inflow_to_lake_m3_per_d": {
+   "reference": 1352.9964969617158,
+   "trap_value": -1279.4255641042,
+   "abs_shift": -2632.422061065916,
+   "rel_shift": -1.9456237078050636,
+   "tol": [
+    "rel",
+    0.05
+   ],
+   "shift_over_tol": 38.91247415610127
+  }
+ },
+ "keys_outside_tol": [
+  "lake_stage_m",
+  "outlet_discharge_L_per_s",
+  "net_groundwater_inflow_to_lake_m3_per_d"
+ ],
+ "outside_tol": true,
+ "extra": {}
+}

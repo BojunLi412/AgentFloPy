@@ -1,0 +1,13 @@
+A. anisotropic strip on a Voronoi grid: exact flow of an infinitely long strip 228.6 m3/d
+     887 cells, XT3D     flow   234.2 m3/d  (+2.5 % against the infinite strip)
+     887 cells, no XT3D  flow   205.0 m3/d  (-10.3 % against the infinite strip, -12.5 % against XT3D on the same mesh)
+    3447 cells, XT3D     flow   234.2 m3/d  (+2.5 % against the infinite strip)
+    3447 cells, no XT3D  flow   206.9 m3/d  (-9.5 % against the infinite strip, -11.7 % against XT3D on the same mesh)
+A0. uniform gradient across an anisotropic square (Voronoi grid): exact inflow through the west side 1625.0 m3/d, exact flow through the south side 649.5 m3/d (the listed flows are those of the fixed-head cells of each side without the corner cells and without what passes between neighbouring fixed-head cells, so they stay a little below these totals)
+   XT3D     largest head error inside 0.0000 m; flow in through the west side  1574.2, out through the east  1574.2, south  +629.0, north  -629.2 m3/d
+   no XT3D  largest head error inside 0.0588 m; flow in through the west side  1107.8, out through the east  1097.2, south  +252.6, north  -260.1 m3/d
+B. river across a two-layer strip (Voronoi grid, 298 cells per layer, 10 river cells)
+   inflow at the west end 102.3 m3/d, of which the river takes 44.6 m3/d
+   B1 RIV IFLOWFACE = -1:             shallow particle: x =  473.9 m, z = 20.00 m, layer 1, t =  3629.8 d, istatus 2; deep particle: x =  984.9 m, z =  9.03 m, layer 2, t = 12246.5 d, istatus 5  (0.1 s)
+   B2 no IFLOWFACE, default:          shallow particle: x =  985.1 m, z = 19.46 m, layer 1, t = 12363.0 d, istatus 5; deep particle: x =  984.9 m, z =  9.03 m, layer 2, t = 12246.5 d, istatus 5  (0.1 s)
+   B3 no IFLOWFACE, STOP_AT_WEAK_SINK: shallow particle: x =  469.6 m, z = 19.06 m, layer 1, t =  3591.7 d, istatus 3; deep particle: x =  984.9 m, z =  9.03 m, layer 2, t = 12246.5 d, istatus 5  (0.1 s)

@@ -1,0 +1,12 @@
+{
+ "reference": {
+  "drain_flow_m3_per_d": 1962.5482462680432
+ },
+ "refined_x3": 1976.3085775859718,
+ "refined_x5": 1977.4355047991007,
+ "rel_diff_refined_x3": 0.00701146142220721,
+ "rel_diff_refined_x5": 0.007585677732696139,
+ "rel_diff_default_solver": 9.780540821680006e-10,
+ "rel_diff_convertible_cells": 0.0,
+ "thiem_series_estimate_m3_per_d": 2055.7717805274888
+}

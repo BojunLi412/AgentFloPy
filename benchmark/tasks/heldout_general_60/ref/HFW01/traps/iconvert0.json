@@ -1,0 +1,53 @@
+{
+ "variant": "iconvert0",
+ "trap": "STO ICONVERT left at 0 for the water-table layer",
+ "trap_type": "storage_setting",
+ "keys": {
+  "peak_lake_stage_m": {
+   "reference": 31.74995414188778,
+   "trap_value": 31.763932948692272,
+   "abs_shift": 0.013978806804491484,
+   "rel_shift": 0.000440278015584571,
+   "tol": [
+    "abs",
+    0.02
+   ],
+   "shift_over_tol": 0.6989403402245742
+  },
+  "lake_stage_30d_m": {
+   "reference": 31.005736915041908,
+   "trap_value": 30.91079031470833,
+   "abs_shift": -0.0949466003335786,
+   "rel_shift": -0.003062226858008231,
+   "tol": [
+    "abs",
+    0.01
+   ],
+   "shift_over_tol": 9.49466003335786
+  },
+  "weir_outflow_30d_m3": {
+   "reference": 1244504.6453525042,
+   "trap_value": 1379626.18791359,
+   "abs_shift": 135121.5425610859,
+   "rel_shift": 0.10857455861308811,
+   "tol": [
+    "rel",
+    0.03
+   ],
+   "shift_over_tol": 3.6191519537696037
+  }
+ },
+ "keys_outside_tol": [
+  "lake_stage_30d_m",
+  "weir_outflow_30d_m3"
+ ],
+ "outside_tol": true,
+ "extra": {
+  "t_peak_d": 1.875,
+  "stage_ss": 31.005408895153025,
+  "weir_ss_m3_per_d": 371.3998714313853,
+  "max_wt_above_land_ss": -1.3021332968107444,
+  "drn_seepage_total_m3": 2594519.1768290903,
+  "drn_max_rate": 20105114.47943396
+ }
+}
