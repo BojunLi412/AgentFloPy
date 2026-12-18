@@ -79,7 +79,8 @@ that has seen the reference values can no longer be tested with them. The notice
 
 ## License
 
-The license will be added before the repository is made public.
+MIT License; see [`LICENSE`](LICENSE). The five published models of the U.S. Geological Survey are not part of this
+repository and keep the terms of their data releases.
 
 ## Citation
 

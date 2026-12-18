@@ -17,3 +17,4 @@ authors:
     given-names: Jian
 version: "2.7.1"
 repository-code: "https://github.com/BojunLi412/AgentFloPy"
+license: MIT
