@@ -3,7 +3,7 @@
 AgentFloPy is an LLM agent that builds, runs, and checks MODFLOW 6 groundwater models through FloPy from natural
 language problem descriptions. This repository holds the material of the paper
 
-> Li, B., Liu, Y., Song, W., Bi, T., He, Y., Luo, J. AgentFloPy: an LLM agent for building groundwater models from
+> Li, B., Liu, Y., Song, W., Bi, T., Luo, J. AgentFloPy: an LLM agent for building groundwater models from
 > natural language problem descriptions. Manuscript, 2026.
 
 | Folder | Content |

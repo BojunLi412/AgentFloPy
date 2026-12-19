@@ -11,8 +11,6 @@ authors:
     given-names: Wenjin
   - family-names: Bi
     given-names: Tianyi
-  - family-names: He
-    given-names: Yu
   - family-names: Luo
     given-names: Jian
 version: "2.7.1"
